@@ -1,0 +1,49 @@
+{{Ficha de taxón 
+| name = Castaño Seguin
+| image = Castanea seguinii 01.jpg
+| image_width = 255px
+| image_caption = Follaje y cápsulas ''in situ''.
+| regnum = [[Plantae]] 
+| divisio = [[Magnoliophyta]] 
+| classis = [[Magnoliopsida]] 
+| ordo = [[Fagales]] 
+| familia = [[Fagaceae]]
+| subfamilia = [[Quercoideae]]
+| genus = [[Castanea]]
+| species = ''C. seguinii''
+| binomial = Castanea seguinii
+| binomial_authority = [[Louis-Albert Dode|Dode]]
+}}
+'''''Castanea seguinii''''', el '''castaño Seguin''' (茅 栗, ''mao li'' en [[Idioma chino|Chino]]) es una [[especie]] perteneciente a la familia [[Fagaceae]].
+[[Archivo:Castanea seguinii 03.jpg|thumb|250px|Inflorescencia]]
+[[Archivo:Castanea seguinii 02.jpg|thumb|Amentos masculinos e inflorescencias femeninas en su base.]]
+
+== Descripción ==
+Son [[árbol]]es o arbustos pequeños, llegando raramente hasta 12 m de altura. Las [[estípula]]s son estrechamente lanceoladas, de 0,7-1,5 cm, caducas en la fructificación. Las [[hoja]]s tienen un [[pecíolo]] de 0,5-1,5 cm con el limbo oblongo-obovado a elíptico-oblongo, de 6-14 cm, con el envés cubierto de glándulas escuamiformes marrones o grisáceo-amarillentas y escasamente piloso a lo largo de los nervios cuando joven; son de base redondeada a subcordada, pero cuneiforme en la juventud, de margen toscamente aserrado y ápice acuminado. Los [[amento]]s masculinos tienen 5-12 cm, y las [[inflorescencia]] femeninas son de una [[flor]] solitaria o pocas flores por [[Cúpula (botánica)|cúpula]]. Dichas cúpulas miden 3-5 cm de diámetro y son cubiertas de espinas escasamente pilosas de 6-10 mm. Hay igual número (1 o 3) [[aquenio]]s por [[infrutescencia]] que de flores por cúpula y miden 1,5-2 cm de diámetro.<ref name = FOC>[http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200006227 ''Castanea seguinii'' en Flora of China]</ref>
+
+== Hábitat y distribución ==
+Es especie nativa y endémica del centro y este de China. Florece en mayo-julio y fructifica en septiembre-noviembre en
+bosques mixtos, matorrales, y en los huertos a altitudes comprendidas entre 400 y 2000 m.<ref name = FOC/>
+
+== Taxonomía ==
+''Castanea seguinii'' fue descrita por [[Louis-Albert Dode]] y publicado en ''[[Bulletin de la Societe Dendrologique de France]]'', 8: 152, f. s.n., 1908.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/13100610 |título= ''Castanea seguinii''|fechaacceso=12 de febrero de 2013 |formato= |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref>
+;Etimología: 
+* '''''Castanea''''': nombre genérico que deriva del [[idioma griego|Griego]] ''χάστανον'' y luego el Latín ''castănĕa, -ae'', nombre del castaño y de la castaña ([[Virgilio]], [[Bucolicas]],1, 82), esta última también llamada ''castanea nux'' (Virgilio, Bucolicas, 2, 52), la nuez del castaño.<ref>[http://www.lexilogos.com/latin/gaffiot.php?q=castanea Gaffiot F., Dictionnaire Latin-Français, p. 271, Hachette, Paris, 1934]</ref> También podría derivar de ''Castanaea, -ae'' o ''Castana, -ae'', ciudad de Asia Menor o, según otros, del nombre armenio de este árbol.<ref name = FLIB>[http://www.floraiberica.es/floraiberica/texto/pdfs/02_041_02_Castanea.pdf ''Castanea'' en Flora Ibérica, RJB/CSIC, Madrid]</ref>
+
+* '''''seguinii''''': [[epíteto]] aludiendo a un tal Seguin, personaje desconocido, probablemente un explorador en China, pues el autor de la especie fue particularmente activo en describir y documentar materiales introducidos a Francia de ''arboreta'' china. 
+
+;Sinonimia:
+* ''Castanea davidii'' [[Dode]], ''Bull. Soc. Dendrol. France'', 1908, p. 153, 1908<ref name = Kew>{{cita web |url=http://apps.kew.org/wcsp/namedetail.do;jsessionid=906BFBF47A8C371FE4F93948E3003312?accepted_id=35054&repSynonym_id=-9998&name_id=35054&status=true |título= ''Castanea seguinii''|fechaacceso=19 de marzo de 2010 |formato= |obra=  [[Real Jardín Botánico de Kew]]: World Checklist of Selected Plant Families}}</ref><ref>[http://www.theplantlist.org/tpl/search?q=Castanea+seguinii ''Castanea seguinii'' en PlantList]</ref>
+
+== Usos ==
+Extensiva e intensamente cultivado en China por sus nueces comestibles, pero no tan ampliamente que ''[[Castanea mollissima]]''.<ref name = FOC/>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+
+{{Control de autoridades}}
+[[Categoría:Castanea|seguinii]]
+[[Categoría:Árboles de China]]
+[[Categoría:Plantas descritas en 1908]]

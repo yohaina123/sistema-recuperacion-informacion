@@ -1,0 +1,118 @@
+{{Referencias adicionales|t=20220309142053|literatura}}
+[[Archivo:An Illustration of The Allegory of the Cave, from Plato’s Republic.jpg|thumb|450px|[[Alegoría de la caverna]] de [[Platón]]]]
+
+La '''alegoría''', del [[idioma griego antiguo|griego]] ''ἀλληγορία (allegoría)'' «figuradamente», es una [[figura literaria]] o tema artístico, que busca representar una idea valiéndose de formas humanas, de animales u objetos cotidianos.
+
+La alegoría pretende dar una imagen a lo que no tiene imagen, para que pueda ser mejor entendido por la generalidad. Dibujar lo abstracto, hacer «visible» lo que solo es conceptual, obedece a una intención didáctica. Así, una mujer ciega con una [[balanza]] es alegoría de la [[justicia]], y un [[esqueleto]] que porta una [[guadaña]] es alegoría de la [[muerte]]. El creador de alegorías suele esforzarse en explicarlas para que todos puedan comprenderlas. Por su carácter evocador, se empleó profusamente como recurso en temas religiosos y profanos. Fue utilizada desde la Antigüedad, en la época del [[Antiguo Egipto|Egipto faraónico]], la [[Antigua Grecia]], [[Antigua Roma|Roma]], la [[Edad Media]] y el [[Barroco]], aunque el uso del término "alegoría" en gramática y retórica comienza en el {{siglo|I|a|s}} con [[Cicerón]] y [[Quintiliano]] como principales sistematizadores.<ref>{{cita libro|título=Injertando a Dioniso: Las interpretaciones del dios, de nuestros días a la Antigüedad|apellidos=Mariño Sánchez|nombre=Diego|páginas=337-338|editorial=Siglo XXI de España Editores|año=2014|isbn=978-84-323-1692-0}}</ref>
+
+Una alegoría puede entenderse como una temática artística o una figura literaria utilizada para simbolizar una idea abstracta a partir de recursos que permitan representarla, ya sea apelando a individuos, animales u objetos. Por citar un ejemplo: la imagen de una calavera con dos huesos cruzados constituye una alegoría de la piratería.
+
+{{cita|«… contra la desafortunada confusión entre [[símbolo]] y alegoría. La alegoría es una representación más o menos artificial de generalidades y abstracciones perfectamente cognoscibles y expresables por otras vías. El símbolo es la única expresión posible de lo simbolizado, es decir, del significado con aquello que simboliza. Nunca se descifra por completo. La percepción simbólica opera una transmutación de los datos inmediatos (sensible, literales), los vuelve transparentes. Sin esta transparencia resulta imposible pasar de un plano al otro. Recíprocamente sin una pluralidad de sentidos escalonados en perspectiva ascendente, la exégesis simbólica desaparece, carente de función y de sentido».|[[Henry Corbin]]}}
+
+También se denomina alegoría a un procedimiento retórico de más amplio alcance, en tanto que por él se crea un sistema extenso y subdividido de imágenes [[metáfora|metafóricas]] que representa un pensamiento más complejo o una experiencia humana real, y en ese sentido puede constituir obras enteras, como el ''Roman de la Rose'' de [[Jean de Meung]]; la alegoría se transforma entonces en un instrumento cognoscitivo y se asocia al razonamiento por analogías o analógico.
+
+[[Tzvetan Todorov]] dice que una alegoría implica la existencia de, por lo menos, dos sentidos para las mismas palabras; se nos dice a veces que el sentido primero debe desaparecer, y otras que ambos deben estar juntos. En segundo lugar, este doble sentido está indicado en la obra explícitamente y no depende de la interpretación. La imposibilidad de atribuir un sentido alegórico a los elementos sobrenaturales del cuento, nos remite al sentido literal.
+
+Los escritores y oradores suelen utilizar alegorías para transmitir significados (semi)ocultos o complejos a través de figuras, acciones, imágenes o acontecimientos simbólicos, que en conjunto crean el significado moral, espiritual o político que el autor desea transmitir.<ref>{{cite web|url=http://web.cn.edu/kwheeler/lit_terms_A.html|title=Literary Terms and Definitions: A|last=Wheeler|first=L. Kip|date=2018-01-11|work=Literary Vocabulary|publisher=Carson-Newman University|access-date=2020-05-19}} (en inglés)</ref> Muchas alegorías utilizan la [[personificación]] de conceptos abstractos.
+
+== Etimología ==
+[[Archivo:Pearl_Poet.jpg|miniaturadeimagen|''Perla'', miniatura de Algodón Nero A.x. El Soñador se encuentra al otro lado del arroyo de la doncella Perla. ''Perla'' es una de las mayores alegorías de la Alta Edad Media.<ref name="barney">Stephen A. Barney (1989). "''Alegoría''". ''[[Dictionary of the Middle Ages|Diccionario de las Edades Medias]]''. vol. 1. {{ISBN|0-684-16760-3}}</ref>]]
+Atestiguada por primera vez en inglés en 1382, la palabra alegoría procede del latín ''allegoria'', latinización del griego ''ἀλληγορία'' (alegoría), "lenguaje velado, figurado",<ref>[https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Da%29llhgori%2Fa ἀλληγορία], Henry George Liddell, Robert Scott, ''A Greek-English Lexicon'', on Perseus Digital Library</ref> que a su vez procede tanto de ''ἄλλος'' (allos), "otro, diferente"<ref>[https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Da%29%2Fllos1 ἄλλος], Henry George Liddell, Robert Scott, ''A Greek-English Lexicon'', on Perseus Digital Library</ref> como de ''ἀγορεύω'' (agoreuo), "arengar, hablar en la asamblea",<ref>[https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Da%29goreu%2Fw ἀγορεύω], Henry George Liddell, Robert Scott, ''A Greek-English Lexicon'', on Perseus Digital Library</ref> que procede de ''ἀγορά'' (agora), "asamblea".<ref>[https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3Da%29gora%2F ἀγορά], Henry George Liddell, Robert Scott, ''A Greek-English Lexicon'', in the Perseus Digital Library.</ref>
+
+== Alegoría literaria ==
+Por ejemplo, [[Omar Khayyam]] afirma que la vida humana es como una partida de [[ajedrez]], en la cual las casillas negras representan las [[noche]]s y las blancas los [[día]]s; en ella, el jugador es una pieza más en el tablero. [[Jorge Manrique]], por otra parte, afirma, tomándolo del ''[[Eclesiastés]]'', que nuestras vidas son ríos y como ellos solo parecen diferentes en su curso y caudal, pero no en su final, que es el mar/la muerte: el final ha sido ya escrito, pero no el transcurso de la vida. Y [[Bernardo de Chartres]] enseñaba que somos «[[Enanos (mitología)|enanos]] a hombros de [[Gigante (mitología)|gigantes]]», porque por nosotros mismos no podemos ver muy lejos, pero subidos a hombros del saber antiguo podemos ver incluso más de lo que vieron los grandes hombres del pasado.
+
+El significado alegórico es también uno de los cuatro que es posible extraerle a la [[Biblia|Sagrada Escritura]] según los [[teólogo]]s.<ref name="alegoría_cic">[http://www.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html Artículo del Catecismo de la Iglesia Católica sobre la Sagrada Escritura]</ref> Por otra parte, se conoce como [[Escuela alegórico-dantesca]] la poesía alegórica española del {{siglo|XV||s}} influenciada por la Divina Comedia de [[Dante Alighieri]]. Podemos ver en la ''Divina Comedia'' de Dante que la loba es alegoría de la traición y el león es alegoría de soberbia. Los principales representantes fueron don [[Íñigo López de Mendoza]], el [[Marqués de Santillana]] y [[Juan de Mena]].
+
+El dramaturgo barroco [[Pedro Calderón de la Barca]] llevó a su perfección el subgénero dramático alegórico en un acto de tema eucarístico denominado [[auto sacramental]], donde los personajes son en realidad alegorías de conceptos abstractos. En ''El verdadero dios Pan'', define así la alegoría:
+
+::''La alegoría no es más
+::''que un espejo que traslada
+::''lo que es con lo que no es,
+::''y está toda su elegancia
+::''en que salga parecida
+::''tanto la copia en la tabla,
+::''que el que está mirando a una
+::''piense que está viendo a entrambas.
+
+Un buen ejemplo de alegoría son los siguientes versos de [[Jorge Manrique]]:
+
+::''Este mundo es el camino
+::''para el otro, que es morada
+::''sin pesar
+::''mas cumple tener buen tino
+::''para andar esta jornada
+::''sin errar.
+::''Partimos cuando nacemos
+::''andamos, mientras vivimos,
+::''y llegamos
+::''al tiempo que fallecemos
+::''así que cuando morimos
+::''descansamos.
+::::(''Coplas a la muerte de su padre'')
+
+O estas frases de [[Cervantes]]:
+
+{{cita|«Dime: ¿no has visto tú representar alguna comedia adonde se introducen reyes, emperadores y pontífices, caballeros, damas y otros diversos personajes? Uno hace el rufián, otro el embustero, éste el mercader, aquél el soldado, otro el simple discreto, otro el enamorado simple; y, acabada la comedia y desnudándose de los vestidos della, quedan todos los recitantes iguales.
+
+-Sí he visto —respondió Sancho.
+
+-Pues lo mismo —dijo don Quijote— acontece en la comedia y trato de este mundo, donde unos hacen los emperadores, otros los pontífices, y, finalmente, todas cuantas figuras se pueden introducir en una comedia; pero, en llegando al fin, que es cuando se acaba la vida, a todos les quita la muerte las ropas que los diferenciaban, y quedan iguales en la sepultura.
+
+-¡Brava comparación! —dijo Sancho—, aunque no tan nueva que yo no la haya oído muchas y diversas veces, como aquella del juego del ajedrez, que, mientras dura el juego, cada pieza tiene su particular oficio; y, en acabándose el juego, todas se mezclan, juntan y barajan, y dan con ellas en una bolsa, que es como dar con la vida en la sepultura.
+
+-Cada día, Sancho —dijo don Quijote—, te vas haciendo menos simple y más discreto». |''[[Quijote]]'', II}}
+
+== La alegoría en la filosofía ==
+En la [[filosofía]], una alegoría se usa para ilustrar ideas que son difíciles de comprender, especialmente cuando se quiere explicar un concepto abstracto. Por lo general, este recurso  es utilizado en libros y tratados filosóficos. Algunos de los filósofos que han recurrido a este han sido [[Platón]], [[Hegel]] y [[Kant]].
+=== La alegoría de la caverna de Platón ===
+{{AP|Alegoría de la caverna}}
+En la alegoría de la caverna, [[Platón]] busca explicar que la humanidad no puede acceder al verdadero conocimiento, aunque lo intente; sino que solo ve una sombra de este. Esta alegoría consiste en una cueva, donde se encuentra un grupo de prisioneros y una fogata, que proyecta las sombras de lo que ocurre fuera de la cueva. Los prisioneros consideran que las sombras que ven son la verdad y cuando uno de ellos sale de la caverna, por haber estado tanto tiempo en la oscuridad, ve con dificultad el mundo exterior que era la verdad.
+
+=== Dialéctica del amo y el esclavo===
+{{AP|Dialéctica del amo y el esclavo}}
+En esta alegoría, [[Hegel]] busca explicar la historia universal y su teoría del desarrollo la autoconciencia. Para Hegel, la historia universal consiste en una sociedad en la que se han desarrollado relaciones desiguales, donde hay una entidad reconocida como el amo, y una que reconoce al amo, es decir, el esclavo. Esto debido a que, al haber un choque de deseos de los individuos, la entidad reconocida intenta imponerse sobre los otros. Esto es importante ya que construimos nuestra propia identidad dependiendo de la forma en la que nos relacionemos con los otros.
+
+=== La paloma de Kant ===
+En ''[[Crítica de la razón pura]]'' (1781), [[Kant]] utiliza la alegoría como un recurso retórico para ampliar el sentido de una metáfora. En esta alegoría, Kant hace un juicio sobre la [[metafísica]], afirmando que esta no hace parte de la razón pura porque no puede ser una ciencia al no tener ninguna certeza en sus ideas. Para esto, él dice que la metafísica es como una paloma que vuela por el espacio vacío, sin ningún apoyo, ni ningún fundamento. Además, Kant ejemplifica esto con el filósofo Platón, ya que este último confiaba en la verdad de sus ideas metafísicas, pero para Kant estas solo son especulaciones ya que no tienen una base o una certeza de la cual partir para desarrollar otras ideas.
+{{ cita|«La ligera paloma, que siente la resistencia del aire que surca al volar libremente, podría imaginarse que volaría mucho mejor aún sin un espacio vacío. De esta misma forma abandonó Platón el mundo de los sentidos, por imponer límites tan estrechos al entendimiento. Platón se atrevió a ir más allá de ellos, volando en el espacio vacío de la razón pura por medio de las alas de las ideas. No se dio cuenta de que, con todos sus esfuerzos, no avanzaba nada, ya que no tenía punto de apoyo, por así decirlo, no tenía base donde sostenerse y donde aplicar sus fuerzas para hacer mover el entendimiento. Pero suele ocurrirle a la razón humana que termina cuanto antes su edificio en la especulación y no examina hasta después si los cimientos tienen el asentamiento adecuado.»
+|<ref>{{cita libro|apellidos1=Kant|nombre1=Immanuel|título=Crítica de la razón pura|editorial=Alfaguara|ubicación=Madrid|isbn=84-204-0407-1|página=46-47}}</ref>}}
+
+== La alegoría en la pintura ==
+
+En '''[[historia del arte]]''' es la representación artística de ideas abstractas por medio de figuras o atributos. Son características las alegorías del pintor flamenco [[El Bosco]], en ''[[El carro de heno]]'' o ''[[El jardín de las delicias]]'', aunque también son propias de otros autores, como [[Botticelli]] en su ''[[Alegoría de la Primavera]]'', o ''[[La calumnia de Apeles]]''.
+{{VT|Manierismo#Alegoría}}
+<gallery mode="packed">
+Archivo:Hieronymus Bosch 074.jpg|''El carro de heno''
+Archivo:Hieronymus Bosch - The Garden of Earthly Delights - Garden of Earthly Delights (Ecclesia's Paradise).jpg|''El Jardín de las delicias''
+Archivo:Botticelli-primavera.jpg|''Alegoría de la Primavera''
+Archivo:Sandro Botticelli 024.jpg|''La calumnia de Apeles''
+Archivo:Jacob Jordaens- Al·legoria de la Pau.jpg|''[[Alegoría de la Paz y la felicidad del Estado]]''
+Archivo:Vermeer The Allegory of the Faith.jpg|''[[Alegoría de la fe]]''</gallery>
+
+== Véase también ==
+* [[Alegoresis]]
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+* Alexander Kojeve, ''La dialéctica del amo y del esclavo en Hegel''. Buenos Aires: La Pleyade, 1975.
+* Equipo editorial, Etecé, ''Alegoría''. Argentina. Disponible en: https://concepto.de/alegoria/. 
+* Ecopalabras. ''La paloma de Kant''. Disponible en: https://ecopalabras.com/2017/07/18/la-paloma-de-kant/
+* Significado.com, ''Alegoría''.Disponible en: https://www.significados.com/alegoria/
+*  Filosofía&Co, ''¿Necesitamos el reconocimiento del otro para forjar nuestra identidad?'', 2021. Disponible en: https://www.filco.es/el-amo-y-el-esclavo-hegel/
+* Alexander Jojeve, ''La dialéctica entre el amo y el esclavo de Hegel''. Madrid, 2006. Disponible en: https://lamenteesmaravillosa.com/la-dialectica-del-amo-y-el-esclavo-de-hegel/
+
+== Enlaces externos ==
+{{Traducido ref|en|Allegory|oldid=1104485203}}{{wikcionario}}
+{{wikiquote}}
+* [http://bdh.bne.es/bnesearch/Search.do?tipomaterial1=Dibujos%2c+Grabados+y+Fotograf%C3%ADas&tipomaterial3=Dibujos+aleg%C3%B3ricos&tipomaterial3=Grabados+aleg%C3%B3ricos&doctype2=Dibujos&doctype2=Fotograf%C3%ADas&doctype2=Grabados Colecciones de Dibujos y Grabados alegóricos digitalizados] en la [[Biblioteca Digital Hispánica]] de la [[Biblioteca Nacional de España]]
+* [[Mariano Akerman|Akerman, Mariano]]. «Las alegorías de la Fe en el arte de occidental», ''Atualidade Teológica'', Vol. 20, No. 54 (Pontifícia Universidade Católica, Río de Janeiro, 2016), pp. 807-831: [http://www.maxwell.vrac.puc-rio.br/rev_ateo.php?strSecao=fasciculo&fas=28053&NrSecao=139 texto] e [http://akermariano.blogspot.com/2015/12/fe.html ilustraciones].
+
+
+{{Control de autoridades}}
+[[Categoría:Figuras retóricas]]
+[[Categoría:Alegorías]]
+[[Categoría:Alegorías en el arte| ]]
+[[Categoría:Subgéneros didácticos]]

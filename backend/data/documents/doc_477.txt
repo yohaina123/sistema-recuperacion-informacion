@@ -1,0 +1,208 @@
+{{Otros usos|Ciudad (desambiguación)}}
+{{multiple image
+| total_width       = 300px
+| perrow            = 1/2/3/2
+| image1            = Palace of Westminster from the dome on Methodist Central Hall (cropped).jpg
+| alt1              = London skyline with Palace of Westminster in midground
+| image2            = Tokyo Shibuya Scramble Crossing 2018-10-09.jpg
+| alt2              = People cross busy Shibuya intersection lined with electronic billboards at dusk
+| image3            = Camille Pissarro - Boulevard Montmartre, Spring - Google Art Project.jpg
+| alt3              = Impressionist painting of wide tree-lined Boulevard Montmartre with horse-drawn carts in the 1890s
+| image4            = 1 rocinha night 2014 panorama (vertical cropped).jpg
+| alt4              = Informal settlements built into the hillside in Rocinha, Rio de Janeiro, Brazil at dusk
+| image5            = Fast-Paced Streets of New York City.jpg
+| alt5              = Skyscrapers line a busy sidewalk along 6th Avenue in New York City
+| image6            = 20191205 Targ przypraw w Starym Delhi 0703 6755 (cropped).jpg
+| alt6              = Vendors and signs along a busy dirt street in Old Delhi
+| image7            = Hong Kong Harbour Night 2019-06-11.jpg
+| alt7              = Hong Kong skyline
+| image8            = Metro de São Paulo, Luz Station, Brazil (square cropped).jpg
+| alt8              = An underground train in the São Paulo Metro
+| footer            = '''De arriba a abajo, de izquierda a derecha''': [[Palacio de Westminster]] en [[Londres]]; [[Shibuya Crossing]] en [[Tokio]]; pintura del [[Bulevar Montmartre]] en [[París]] por [[Camille Pissarro]]; la  [[favela]] [[Rocinha]] en [[Río de Janeiro]]; [[Sexta Avenida (Manhattan)|Sexta Avenida]] en [[Manhattan]]; mercado de especias en [[Delhi]]; rascacielos de [[Hong Kong]]; y el [[Metro de São Paulo]].
+}}
+Una '''ciudad''' es un [[Asentamiento|asentamiento humano]] de tamaño considerable. El término «ciudad» tiene diferentes significados en todo el mundo, y en algunos lugares el asentamiento puede ser muy pequeño. Incluso cuando el término se limita a asentamientos más grandes, no existe una definición universalmente aceptada sobre el límite inferior de su tamaño.<ref name="Goodall2">{{cite book|last=Goodall|first=B.|year=1987|title=The Penguin Dictionary of Human Geography|location=London|publisher=Penguin}}</ref><ref name="Kuper and Kuper2">{{cite book|editor-last1=Kuper|editor-first1=A.|editor-last2=Kuper|editor-first2=J.|year=1996|title=The Social Science Encyclopedia|edition=2nd|location=London|publisher=Routledge}}</ref> En un sentido más estricto, una ciudad puede definirse como un lugar permanente y [[Densidad urbana|densamente]] poblado con límites administrativos definidos, cuyos habitantes trabajan principalmente en actividades no agrícolas.<ref>{{Cite book|title=Encyclopedia of the City|last=Caves|first=R. W.|publisher=Routledge|year=2004|pages=99}}</ref> Las ciudades generalmente cuentan con sistemas extensivos para la vivienda, el transporte, el [[Saneamiento ambiental|saneamiento]], los [[Servicio público|servicios públicos]], el [[Usos del suelo|uso del suelo]], la [[Manufactura|producción de bienes]] y la [[comunicación]].<ref>{{cite journal|title=Cities, Productivity, and Quality of Life|last1=Glaeser|first1=Edward|journal=[[Science (revista)|Science]]|volume=333|issue=6042|pages=592–594|bibcode=2011Sci...333..592G|issn=0036-8075|doi=10.1126/science.1209264|pmid=21798941|year=2011|s2cid=998870}}</ref><ref>{{cite journal|title=A unified theory of urban living|last1=Bettencourt|first1=Luis|last2=West|first2=Geoffrey|journal=[[Nature (revista)|Nature]]|volume=467|issue=7318|pages=912–913|bibcode=2010Natur.467..912B|doi=10.1038/467912a|pmid=20962823|year=2010}}</ref> Su densidad facilita la interacción entre personas, propiedad estatal y negocios, a veces beneficiando a distintas partes en el proceso, como la mejora en la eficiencia de la distribución de bienes y servicios.
+
+Históricamente, los habitantes de las ciudades han sido una pequeña proporción de la humanidad en general, pero después de dos siglos de [[Proceso de urbanización|urbanización]] rápida y sin precedentes, más de la mitad de la [[población mundial]] vive ahora en ciudades, lo que ha tenido profundas consecuencias para [[Sostenibilidad|la sostenibilidad global]].<ref>{{Cita publicación|url=https://ourworldindata.org/urbanization|título=Urbanization|apellidos=Ritchie|nombre=Hannah|enlaceautor=Hannah Ritchie|apellidos2=Roser|nombre2=Max|enlaceautor2=Max Roser|fecha=2018-06-13|publicación=Our World in Data|fechaacceso=2021-02-14|urlarchivo=https://web.archive.org/web/20201029185610/https://ourworldindata.org/urbanization|fechaarchivo=2020-10-29}}</ref><ref>{{Cita libro|apellidos=James|nombre=Paul|url=https://www.academia.edu/9294719|título=Urban Sustainability in Theory and Practice: Circles of Sustainability|apellidos2=with Magee|nombre2=Liam|apellidos3=Scerri|nombre3=Andy|apellidos4=Steger|nombre4=Manfred B.|editorial=Routledge|año=2015|ubicación=London|isbn=978-1315765747|enlaceautor=Paul James (academic)|fechaacceso=2017-12-20|fechaarchivo=2020-03-01|urlarchivo=https://web.archive.org/web/20200301210732/https://www.academia.edu/9294719}}</ref><ref>{{Cita publicación|título=Rise of the City|url=https://archive.org/details/sim_science_science_2016-05-20_352_6288/page/906|publicación=[[Science (revista)|Science]]|volumen=352|número=6288|páginas=906–907|doi=10.1126/science.352.6288.906|pmid=27199408|año=2016}}</ref><ref>{{Cita publicación|título=Cities: The century of the city|url=https://archive.org/details/sim_nature-uk_2010-10-21_467_7318/page/900|publicación=[[Nature (revista)|Nature]]|volumen=467|número=7318|páginas=900–901|doi=10.1038/467900a|pmid=20962819|año=2010}}</ref><ref>{{Cita publicación|título=Dramatic uneven urbanization of large cities throughout the world in recent decades|apellidos=Sun|nombre=Liqun|apellidos2=Chen|nombre2=Ji|publicación=[[Nature Communications]]|volumen=11|número=1|páginas=5366|bibcode=2020NatCo..11.5366S|doi=10.1038/s41467-020-19158-1|pmc=7584620|pmid=33097712|apellidos3=Li|nombre3=Qinglan|apellidos4=Huang|nombre4=Dian|año=2020}}</ref> Las ciudades actuales suelen formar el núcleo de [[Área metropolitana|áreas metropolitanas]] y [[Espacio urbano|áreas urbanas]] más grandes, lo que genera numerosos [[Migración pendular|viajeros]] que van hacia los centros de las ciudades en busca de empleo, entretenimiento y educación. Sin embargo, en un mundo de creciente [[globalización]], todas las ciudades están, en distintos grados, conectadas globalmente, más allá de estas regiones. Esta mayor influencia significa que las ciudades también tienen una influencia significativa en [[Anexo:Problemas mundiales|cuestiones globales]], como [[Desarrollo sostenible|el desarrollo sostenible]], [[Cambio climático y ciudades|el cambio climático]] y [[Salud global|la salud global]]. Debido a estas importantes influencias en los problemas globales, la comunidad internacional ha priorizado la inversión en [[Ecociudad|ciudades sostenibles]] a través [[Objetivo de Desarrollo Sostenible 11|del Objetivo de Desarrollo Sostenible 11]]. Debido a la eficiencia del transporte y al menor consumo de tierra, las ciudades densas tienen el potencial de tener una [[huella ecológica]] menor por habitante que las áreas escasamente pobladas.<ref>{{Cita web|url=https://news.un.org/en/story/2019/09/1046662|título=Cities: a 'cause of and solution to' climate change|fechaacceso=2021-03-20|fecha=2019-09-18|editorial=UN News|urlarchivo=https://web.archive.org/web/20210304125023/https://news.un.org/en/story/2019/09/1046662|fechaarchivo=2021-03-04|urlmuerta=live}}</ref><ref>{{Cita web|url=https://www.technologyreview.com/2021/04/28/1023236/how-megacities-fight-climate-change/|título=How megacities could lead the fight against climate change|autor=Merite|nombre=Gabrielle|sitioweb=[[MIT Technology Review]]}}</ref> Por ello, a menudo se hace referencia a las [[Ciudad compacta|ciudades compactas]] como un elemento crucial en la lucha contra el cambio climático.<ref>{{Cita web|url=https://www.theguardian.com/environment/georgemonbiot/2011/jun/30/sustainable-cities-urban-planning|título=Sustainable cities must be compact and high-density|fechaacceso=2021-03-20|fecha=2011-06-30|sitioweb=The Guardian|urlarchivo=https://web.archive.org/web/20210309124623/https://www.theguardian.com/environment/georgemonbiot/2011/jun/30/sustainable-cities-urban-planning|fechaarchivo=2021-03-09|urlmuerta=live}}</ref><ref>{{Cita publicación|título=Why does everyone think cities can save the planet?|apellidos=Angelo|nombre=Hillary|apellidos2=Wachsmuth|nombre2=David|publicación=[[Urban Studies (revista)|Urban Studies]]|volumen=57|número=11|páginas=2201–2221|bibcode=2020UrbSt..57.2201A|doi=10.1177/0042098020919081|año=2020}}</ref><ref>{{Cita publicación|título=Compact city planning and development: Emerging practices and strategies for achieving the goals of sustainability|apellidos=Bibri|nombre=Simon Elias|apellidos2=Krogstie|nombre2=John|publicación=Developments in the Built Environment|volumen=4|páginas=100021|doi=10.1016/j.dibe.2020.100021|apellidos3=Kärrholm|nombre3=Mattias|año=2020}}</ref> Sin embargo, esta concentración también puede tener algunas consecuencias negativas importantes, como la formación de [[Isla de calor|islas de calor urbanas]], la concentración [[Contaminación|de la contaminación]] y la presión sobre el suministro de agua y otros recursos.
+
+== Significado ==
+{{multiple image
+| perrow            = 1/1/1
+| image1            = Skyscrapers of Shinjuku 2009 January.jpg
+| image2            = StDavidsCathedral.jpg
+| image3            = Angkor Wat W-Seite.jpg
+| texto2            = [[St Davids]], ciudad británica con 1 751 habitantes.
+| texto1            = [[Tokio]], ciudad japonesa con más de 14 millones de habitantes.
+| texto3            = [[Angkor Wat]], complejo de templos hindúes-budistas de la antigua ciudad jemer de [[Angkor]].
+}}
+
+Una ciudad se distingue de otros asentamientos humanos por su tamaño relativamente grande, pero también por sus funciones y su [[Título de ciudad|estatus simbólico especial]], que puede ser otorgado por una autoridad central. El término también puede referirse tanto a las calles y edificios físicos de la ciudad como al conjunto de personas que viven allí, y puede usarse en un sentido general para referirse a un territorio [[Espacio urbano|urbano]] en lugar de [[Medio rural|rural]].<ref name="OED" /><ref name="Lynch2008p678">Kevin A. Lynch, "What Is the Form of a City, and How is It Made?"; in Marzluff et al. (2008), p. 678. "The city may be looked on as a story, a pattern of relations between human groups, a production and distribution space, a field of physical force, a set of linked decisions, or an arena of conflict. Values are embedded in these metaphors: historic continuity, stable equilibrium, productive efficiency, capable decision and management, maximum interaction, or the progress of political struggle. Certain actors become the decisive elements of transformation in each view: political leaders, families and ethnic groups, major investors, the technicians of transport, the decision elite, the revolutionary classes."</ref>
+
+Los [[Censo (estadística)|censos]] nacionales utilizan una variedad de definiciones (que invocan factores como la [[población]], la [[densidad de población]], el número de [[Vivienda|viviendas]], la función económica y la [[Infraestructura urbana|infraestructura]]) para clasificar poblaciones como urbanas. Las definiciones típicas para las poblaciones de ciudades pequeñas comienzan en alrededor de 100 000 personas.<ref>{{Cite web|url= http://data.oecd.org/popregion/urban-population-by-city-size.htm|title= Population by region – Urban population by city size – OECD Data|website= theOECD|access-date= 2019-06-03|archive-date= 2019-06-03|archive-url= https://web.archive.org/web/20190603220158/https://data.oecd.org/popregion/urban-population-by-city-size.htm}}</ref> Las definiciones de población comunes para un área urbana (ciudad o pueblo) varían entre 1 500 y 50 000 personas, y la mayoría de los estados de EE. UU. utilizan un mínimo de entre 1 500 y 5 000 habitantes.<ref>"[https://unstats.un.org/unsd/demographic/products/dyb/dyb2015/notes/notes06.pdf Table 6] {{Webarchive|url=https://web.archive.org/web/20170811011352/https://unstats.un.org/unsd/demographic/products/dyb/dyb2015/notes/notes06.pdf|date=2017-08-11}}" in [[United Nations Demographic Yearbook]] ([https://unstats.un.org/unsd/demographic/products/dyb/dyb2015.htm 2015] {{Webarchive|url=https://web.archive.org/web/20180708191849/https://unstats.un.org/unsd/demographic/products/dyb/dyb2015.htm|date=2018-07-08}}), the 1988 version of which is quoted in Carter (1995), pp. 10–12.</ref> Algunas jurisdicciones no establecen tales mínimos.<ref>{{cite web|url=http://www.nclm.org/resource-center/Pages/How-Municipalities-Work.aspx|title=How NC Municipalities Work – North Carolina League of Municipalities|website=nclm.org|archive-url=https://web.archive.org/web/20100516211303/http://www.nclm.org/resource-center/Pages/How-Municipalities-Work.aspx|archive-date=16 May 2010}}</ref> En el [[Reino Unido]], [[Estatus de ciudad en el Reino Unido|el estatus de ciudad lo otorga la Corona]] y luego permanece permanente. Históricamente, el factor calificador fue la presencia de una [[catedral]], lo que resultó en algunas ciudades muy pequeñas como [[Wells]], con una población de 12 000 en 2018, y [[Saint David's|St Davids]], con una población de 1 751 en 2021. Según la "definición funcional", una ciudad no se distingue solo por su tamaño, sino también por el papel que desempeña dentro de un contexto político más amplio. Las ciudades sirven como centros administrativos, comerciales, religiosos y culturales para sus áreas circundantes más grandes.<ref name="Marshall14">Marshall (1989), pp. 14–15.</ref>
+
+La presencia de una élite alfabetizada a menudo se asocia con las ciudades debido a las diversidades culturales presentes en una ciudad.<ref>Prokopovych, M. (13 May 2015). Literary and artistic metropolises. EGO. Retrieved 5 March 2023, from http://ieg-ego.eu/en/threads/crossroads/courts-and-cities/markian-prokopovych-rosemary-h-sweet-literary-and-artistic-metropolises</ref><ref>Kaplan et al. (2004), pp. 23–24.</ref> Una ciudad típica tiene [[Administración pública|administradores]] profesionales, regulaciones y alguna forma de [[Impuesto|impuestos]] para apoyar a los trabajadores del gobierno. Este arreglo contrasta con las relaciones más típicamente horizontales en una tribu o aldea que logra objetivos comunes a través de acuerdos informales entre vecinos o el liderazgo de un jefe. Los gobiernos pueden basarse en la herencia, la religión, el poder militar, sistemas de trabajo como la construcción de canales, la distribución de alimentos, la propiedad de la tierra, la agricultura, el comercio, la manufactura, las finanzas o una combinación de estos. Las sociedades que viven en ciudades a menudo son llamadas [[Civilización|civilizaciones]].
+
+El ''grado de urbanización'' es una métrica moderna que ayuda a definir lo que comprende una ciudad: "una población de al menos 50 000 habitantes en celdas de cuadrícula densas contiguas (>1 500 habitantes por kilómetro cuadrado)".<ref>{{cite web|url=https://blogs.worldbank.org/sustainablecities/how-do-we-define-cities-towns-and-rural-areas|title=How do we define cities, towns, and rural areas?|access-date=2021-10-02|date=2020-03-10|archive-url=https://web.archive.org/web/20211006193626/https://blogs.worldbank.org/sustainablecities/how-do-we-define-cities-towns-and-rural-areas|archive-date=2021-10-06|first1=Lewis|last1=Dijkstra|first2=Ellen|last2=Hamilton|first3=Somik|last3=Lall|first4=Sameh|last4=Wahba}}</ref> Esta métrica fue "ideada a lo largo de los años por la [[Comisión Europea]], la [[Organización para la Cooperación y el Desarrollo Económicos|OCDE]], el [[Banco Mundial]] y otros, y aprobada en marzo [de 2021] por las Naciones Unidas ... en gran medida con el propósito de realizar comparaciones estadísticas internacionales".<ref>{{cite news|title=What makes a city a city? It's a little complicated|first=Oliver|last=Moore|date=2021-10-02|newspaper=[[The Globe and Mail]]|page=A11}}</ref>
+
+== Etimología ==
+La palabra ''ciudad'' y la relacionada ''[[civilización]]'' provienen de la raíz latina ''civĭtas, -ātis'' que originalmente significaba "ciudadanía" o "miembro de la comunidad" y que con el tiempo llegó a corresponderse con ''urbs'', que significa "ciudad" en un sentido más físico.<ref>{{Cita web|url=https://dle.rae.es/ciudad|título=Ciudad|sitioweb=Diccionario de la lengua española}}</ref><ref name="OED">"city, n.", ''Oxford English Dictionary'', June 2014.</ref> La ''civitas'' romana estaba estrechamente vinculada con la ''polis'' griega, otra raíz común que aparece en palabras españolas como ''[[Metrópoli|metrópolis]]''.<ref>{{cite journal | last=Jianping | first=Yi | title="Civilization" and "State": An Etymological Perspective | journal=Social Sciences in China | volume=33 | issue=2 | date=2012 | issn=0252-9203 | doi=10.1080/02529203.2012.677292 | pages=181–197}}</ref>
+
+== Historia ==
+
+{{AP|Historia de la ciudad}}
+[[Archivo:Genova1493.png|thumb|left|200px|[[Génova]] en 1493.]]
+[[Archivo:Tampere 1837.jpg|miniatura|left|200px|La ciudad industrial de [[Tampere]], en 1837.]]
+[[Archivo:Detroit-1895-map.jpg|thumb|left|200px|Mapa de la porción central de [[Detroit]], [[Estados Unidos]], 1895.]]
+
+La historia de las ciudades del mundo es en general larga, dado que las primeras ciudades habrían surgido entre quince a cinco mil años atrás, como asentamientos permanentes poco complejos. Las sociedades sedentarias que viven en ciudades son frecuentemente llamadas [[civilización|civilizaciones]]. La rama de la [[historia]] y del [[urbanismo]] encargada del estudio de las ciudades y del [[proceso de urbanización]] es la [[historia urbana]]. Las primeras ciudades verdaderas son a veces consideradas aquellos grandes asentamientos permanentes donde sus habitantes ya no eran los simples dueños de las áreas cercanas al asentamiento, sino que pasaron a trabajar en ocupaciones más especializadas en la ciudad, donde el comercio, la provisión de alimentos y el poder fueron centralizados.
+
+Usando esta definición, las primeras ciudades conocidas aparecieron en [[Mesopotamia]] ([[Ur]], por ejemplo), a lo largo del [[río Nilo]], en el [[cultura del valle del Indo|valle del Indo]] y en [[China]], entre aproximadamente siete a cinco mil años atrás, siendo generalmente resultado del crecimiento de pequeñas [[aldea]]s o de la fusión de pequeños asentamientos. Antes de esta época, los asentamientos raramente alcanzaron algún tamaño significativo, aunque hay casos excepcionales como [[Jericó (Cisjordania)|Jericó]], [[Çatal Höyük]] y [[Mehrgarh]]. [[Harappa]] y [[Mohenjo-Daro]], ambas ciudades del valle del Indo, eran las más populosas de estas antiguas ciudades, con una población conjunta estimada entre 100 y 150 mil habitantes.
+
+El crecimiento de los [[imperio]]s [[Antigüedad clásica|antiguos]] y [[medieval]]es coadyuvó en la aparición, en el [[mar Mediterráneo]], de grandes ciudades capitales y sedes de la [[provincia|administración provincial]], como [[Babilonia (ciudad)|Babilonia]], [[Antigua Roma|Roma]], [[Antioquía]], [[Alejandría]], [[Cartago]], [[Seleucia del Tigris]], [[Pataliputra]] (localizada en la actual [[India]]), [[Chang'an]] (localizada en la actual [[República Popular de China]]), [[Constantinopla]] (actual [[Estambul]]), y, posterior y sucesivamente, diversas ciudades chinas e indias. Roma contaba con más de un millón de habitantes en el {{siglo|I|a|s}}, siendo considerada por muchos como la única ciudad a superar esta marca hasta el inicio de la [[Revolución industrial]]. En la [[antigua Roma]] se denominaba ciudad ''(cívitas)'' a la zona habitada por ciudadanos ''(cívis)'', los cuales eran aquellos que poseían derechos ciudadanos, independientemente de su actividad (fuera la [[industria]], la [[agricultura]] o los servicios). Otros grandes centros administrativos, comerciales, industriales y ceremoniales emergieron en otras áreas, siendo considerada [[Bagdad]] como la primera ciudad en batir la marca del millón de habitantes, que ostentaba Roma.
+
+Durante la Edad Media en [[Europa]], una ciudad era tanto una entidad político-administrativa como una agrupación de casas. En la [[Baja Edad Media en España|España medieval]] y del [[Renacimiento español|Renacimiento]], una ciudad era la población que no tenía señor y era regida directamente por el [[monarca|rey]]. Tenía el privilegio de enviar [[procurador en Cortes|procuradores]] a las [[Cortes españolas|cortes]] para negociar las [[Tasa (tributo)|tasas]] y [[gabela]]s que le pudieran ser impuestas, a cambio de [[fuero]]s. Esta calificación de ciudad era independiente del tamaño, así, [[Madrid]], capital de España desde 1561, no era ciudad sino [[Villa (población)|villa]], estatus que aún conserva. Algunas ciudades, excepcionalmente, tales como [[Venecia]], [[Génova]] o [[Lübeck]], se convirtieron en [[ciudad-estado|ciudades-estados]] poderosas, tomando en ocasiones el control de las tierras próximas o estableciendo extensos imperios marítimos. Tal fenómeno no se limitó solamente a Europa, sino que se dieron casos como el de [[Sakai (Osaka)|Sakai]], que poseía un considerable grado de autonomía en el [[Historia de Japón#Edad Media|Japón medieval]]. En Europa se consideraban las ciudades más importantes de esta época Venecia, [[Róterdam]], [[Florencia]] y [[Lisboa]], las cuales crecieron todas al alero de sus [[puerto]]s y un rol importante en el intercambio comercial.
+
+A medida que las ciudades-estados situadas en los litorales del [[Mar Mediterráneo|Mediterráneo]] y del [[mar Báltico]] comenzaban a desaparecer a partir del {{siglo|XVI||s}}, las grandes capitales europeas se beneficiaron del incremento del comercio que surgió fruto de la colonización de [[América]] y el establecimiento de una economía transatlántica. Hacia finales del {{siglo|XVIII||s}}, Londres se había convertido en la mayor ciudad del mundo, con una población que se aproximaba al millón de habitantes, con [[París]], Bagdad, [[Pekín]], Estambul y [[Kioto]] como otras grandes ciudades. Pero fue el inicio de la Revolución Industrial y el crecimiento de la industria moderna, a fines del {{siglo|XVIII||s}}, lo que permitió la urbanización masiva y el surgimiento de nuevas grandes ciudades, primeramente en Europa, y luego en otras regiones, a medida que las nuevas oportunidades generadas en las ciudades hicieran que un gran número de [[éxodo rural|emigrantes provenientes de comunidades rurales]] se instalasen en áreas urbanas.
+
+{{VT|Población estimada de ciudades históricas|Ciudad griega|Ciudad romana}}
+
+== Ciudades en la actualidad ==
+
+=== Geografía ===
+
+[[Archivo:Urbanizacion mundo.png|thumb|300px|Urbanización mundial hacia 1995.]]
+
+Actualmente, las grandes ciudades son mucho mayores y más populosas que en tiempos pasados. Un ejemplo es París, que en 1400, tenía 225 mil habitantes en 8&nbsp;km² de área. Hoy en día, la ciudad cuenta con 2,2 millones de habitantes y 105&nbsp;km², y su [[área metropolitana de París|región metropolitana]] posee más de 11,2 millones de habitantes y 14&nbsp;518&nbsp;km² de área.
+
+En [[Estados Unidos]] y en [[Canadá]], el padrón más común de las vías públicas es el [[plan hipodámico]] o de [[Plan hipodámico|damero]], esto es, arterias viales corriendo paralelas entre sí, con otras [[calle]]s paralelas cortándolas perpendicularmente. Este sistema fue también usado por millares de años en China, y por los españoles al fundar ciudades en [[América]]. En Europa, dado que la mayoría de las ciudades no se planificaron de antemano, su sistema de vías públicas, calle y avenidas se extienden desorganizadamente por la ciudad. Muchas de las [[muralla]]s que cercaban las antiguas ciudades europeas dieron lugar a modernas vías públicas de alta capacidad.
+
+Comúnmente, las grandes ciudades poseen un [[distrito financiero]], donde se localizan [[banco|instituciones financieras]], sedes de grandes [[corporación|compañías]] y [[centro comercial|centros comerciales]]. Personas de todas partes de la ciudad (así como de ciudades vecinas) acuden a este centro financiero a trabajar diariamente. Este generalmente es pequeño en área, pero puede albergar hasta decenas de miles de puestos de trabajo, gracias a la existencia de los [[rascacielos]]. La región de la ciudad de [[Londres]] propiamente dicha, a modo de ejemplo, centro financiero de la región metropolitana de Londres, posee 2900&nbsp;km² y 8,6 millones de habitantes permanentes, y más de 300 mil personas de otros lugares de la región metropolitana van a la ''City'' a trabajar cada día.
+
+=== Administración ===
+[[Archivo:Собор Святого Николая - Кафедральный собор (Helsingin tuomiokirkko) на Сенатской площади - panoramio.jpg|thumb|293x293px|[[Helsinki]], la ciudad más grande de [[Finlandia]].]]
+
+[[Archivo:Sedem a polmiliónové mesto pod nohami (34464154471).jpg|thumb|[[Bogotá]] capital de [[Colombia]] siendo una de las ciudades más grandes y extensas de América, como un  centro económico, cultural y turístico en América Latina.]] 
+[[Archivo:Greater london outline map bw.png|thumb|left|200px|Las zonas edificadas (en gris) se extienden más allá de las fronteras de Londres y sus distritos]]La administración de las ciudades corresponde a distintas instituciones, dependiendo de cada país. Entre las denominaciones más corrientes que se emplean para designar al órgano administrativo de una ciudad se encuentran [[municipalidad]], [[ayuntamiento]] y [[prefectura]]. Estas organizaciones son responsables por la planificación de la ciudad, y de acuerdo a las competencias dadas por las respectivas legislaciones nacionales, pueden encargarse de la administración del sistema de [[transporte público]], del sistema [[escuela|escolar]] y de [[biblioteca]]s públicas, de [[policía]] y de [[bomberos]]. La administración de una ciudad está encabezada generalmente por un [[alcalde]] o presidente municipal y un [[concejo municipal|concejo]], todos elegidos por [[votación popular]] (en regímenes democráticos). Habitualmente está a cargo de velar por los intereses de sus conciudadanos, representándolos ante la autoridad jerárquica mayor, además de impulsar políticas locales para mejorar su calidad de vida, como programas de salud o deporte, y combatir contra la delincuencia, entre otras diversas tareas. Su presupuesto proviene por lo general de fondos nacionales y de ciertos ingresos propios, como permisos de comercio, edificación o impuestos específicos.
+
+Algunas grandes ciudades suelen subdividirse administrativamente en [[comuna]]s, [[barrio]]s, [[distrito]]s, [[Delegaciones del Distrito Federal (México)|delegaciones]] o [[pedanías]].
+
+{{VT|Administración local|Municipalidad|Ayuntamiento}}
+
+=== Economía ===
+
+[[Archivo:Buenos Aires - Puerto Madero 142.jpg|thumb|265x265px|right|[[Puerto Madero]], donde se evidencia el dinamismo del sector de la construcción<ref name="anuario06econ">[http://www.buenosaires.gov.ar/areas/hacienda/sis_estadistico/anuario_2006/tomo1/09.pdf Anuario Estadístico de la Ciudad de Buenos Aires 2006] - Sección Economía (consultado el 27 de septiembre de 2008).</ref> en [[Buenos Aires]], [[Argentina]].]]
+[[Archivo : MEDELLÍN.jpg|thumb|265px|[[Medellín]] una de las ciudades con mayor innovación, y tecnología de Latinoamérica siendo lugar para las innovaciones de ciencia y negocios.]]
+Actualmente, la economía de las ciudades es general y altamente diversificada, variando entre ciudades. Ya que la economía urbana nunca se basa solamente en un determinado [[sector económico]], varias ciudades dependen principalmente de un único, o de algunos pocos, sectores económicos. Algunas ciudades, sin embargo, aún dependen mucho de la [[agricultura]] y la [[ganadería]], tales como [[Saskatoon]]. La economía de las grandes ciudades tiende a ser más diversificada, pero esto no siempre sucede. En las ciudades de mayor tamaño, la [[manufactura|industria manufacturera]] es casi siempre una de las principales fuentes de ingresos, generando miles de empleos, aunque la industria ya no es actualmente la mayor actividad económica de las ciudades, traspasando esta posición al [[sector servicios]]. En varias grandes ciudades, miles de personas trabajan diariamente en oficinas e instituciones financieras. Urbes como [[Nueva York]], [[Tokio]], [[Londres]], [[París]] y [[Hong Kong]] son grandes polos financieros, donde esta actividad es la principal fuente de ingresos de la ciudad. En otras ciudades, como [[Roma]], [[Ciudad de Quebec|Quebec]] y [[Foz do Iguazú]], dependen enormemente del [[turismo]]. Diversas ciudades poseen una economía altamente diversificada, es decir, donde todos los sectores tienen aproximadamente la misma importancia, por lo que están menos vulnerables a [[recesión|recesiones económicas]] en comparación a aquellas ciudades que dependen de un sector económico en particular.
+
+=== Metrópolis ===
+
+{{AP|Área metropolitana}}
+
+[[Archivo:Skyscrapers of Shinjuku 2009 January.jpg|thumb|264x264px|[[Tokio]], metrópolis de [[Japón]].]]
+Una [[área metropolitana|metrópolis]] es un gran centro poblacional, que consiste en una gran ciudad central (a veces, dos o más) y su zona adyacente de influencia, constituida por otras ciudades y localidades menores y relativamente próximas. Generalmente, las metrópolis forman [[conurbación|conurbaciones]], formando una única área urbana. Por ejemplo, la [[Ciudad de México]] es una ciudad central, y con [[Naucalpan]], [[Municipio de Ecatepec de Morelos|Ecatepec de Morelos]], [[Tultitlán]] y otras localidades adyacentes juntas forman una conurbación, conocida como "[[Zona Metropolitana del Valle de México]]".
+
+Sin embargo, una metrópolis no necesita estar obligatoriamente formada por una única área urbanizada contigua, pudiendo designarse como metrópolis la unión de dos o más [[espacio urbano|áreas urbanizadas]] intercaladas con [[zona rural|áreas rurales]]. Las ciudades que forman una metrópolis tienen un alto grado de integración entre sí. Una región formada por diversas metrópolis localizadas próximas entre sí son conocidas como [[megalópolis]]. Actualmente, las metrópolis más populosas del mundo, que poseen entre 10 y 40 millones de habitantes, son [[Tokio]], [[Ciudad de México]], [[Seúl]], [[Nueva York]], [[Buenos Aires]] y [[São Paulo]].
+
+=== Crecimiento urbano ===
+
+[[Archivo:New-York-Jan2005.jpg|264x264px|thumb|[[Nueva York]], [[Estados Unidos]] una de las ciudades más influyentes en la economía mundial.]]Según cálculos fidedignos, el crecimiento de la [[población urbana]] es asombroso, pues supera el millón de [[persona]]s semanalmente. Más de doscientas ciudades de los [[países en vías de desarrollo]] sobrepasan el millón de [[habitante]]s, y hay unas veinte [[Megaciudad|metrópolis]] con más de diez millones de residentes. Además, no se prevé que aminore el aumento. De acuerdo con un informe del [[Instituto Worldwatch]], la ciudad nigeriana de [[Lagos]], “tendrá 25.000.000 de habitantes en el año 2015, con lo que la decimotercera ciudad más grande del mundo pasará a ser la tercera”.
+
+=== Ciudades globales ===
+
+{{AP|Ciudad global}}Una [[ciudad global]] es un gran centro bancario, comercial, financiero, político e industrial. El término ''ciudad global'' (que no debe ser confundido con [[megalópolis]] o con [[megaciudad]]) fue inventado por la [[sociología|socióloga]] [[Saskia Sassen]] en 1991. La expresión ''megaciudad'' se refiere a una gran área urbana, mientras que una ciudad global se distingue por su gran influencia a nivel regional, nacional e internacional. Las ciudades globales, según Sassen, tienen más características semejantes entre sí que con otras ciudades de su mismo país.<ref name="globales 2008">{{Cita web
+ |url          = http://www.fp-es.org/ranking-de-ciudades-globales
+ |título       = ESCALAFÓN DE CIUDADES GLOBALES
+ |autor        = Kearney, Inc., The Chicago Council on Global Affairs, y Washingtonpost
+ |año          = 2008
+ |fechaacceso  = 3 de enero de 2009
+ |urlarchivo   = https://web.archive.org/web/20081221001102/http://www.fp-es.org/ranking-de-ciudades-globales
+ |fechaarchivo = 21 de diciembre de 2008
+}}</ref>
+[[Archivo:Super moon over City of London from Tate Modern 2018-01-31 4.jpg|miniaturadeimagen|276x276px|[[Londres]], capital y ciudad más importante del [[Reino Unido]], es un ejemplo de ciudad global.]]
+La noción de ciudad global visualiza a la ciudad como un [[contenedor]] donde habilidades y recursos están concentrados. Cuanto más una ciudad es capaz de concentrar habilidades y recursos, más próspera y poderosa es, volviéndose suficientemente poderosa para influenciar lo que ocurre alrededor del mundo. Críticos de esta noción alegan la ambigüedad de la expresión "poder". En una ciudad global, ''poder'' se refiere primariamente a [[poder económico]] y [[poder político|político]] y, por lo tanto, puede no incluir ciudades que son poderosas en otros sentidos. Por ejemplo, ciudades como [[Roma]] o [[Jerusalén]] son poderosas en términos históricos y religiosos.
+
+== Parques urbanos ==
+[[Archivo:New York City-Manhattan-Central Park (Gentry).jpg|miniaturadeimagen|275x275px|El [[Central Park]] de [[Nueva York]] es uno de los parques urbanos más famosos del mundo.]]
+En 2000, los líderes municipales firmaron la [[Carta de Aalborg]], una iniciativa comunitaria conocida como la [[Agenda 21]], que promovía el desarrollo sostenible de las ciudades bajo principios medioambientales. Las principales directrices orientadoras de las actuaciones que debían emprenderse estaban centradas en los ciclos de los recursos naturales en las ciudades, la calidad del medio ambiente urbano y la planificación territorial y urbanística. Sobre la calidad del medio ambiente urbano en concreto, las actuaciones debían encaminarse a mejorar y proteger el entorno natural urbano con una planificación de los usos del suelo adecuada, la creación de parques, zonas verdes y de uso social y la recuperación de espacios de interés. Esta Agenda 21 surge ante la preocupación por la masiva urbanización mundial. Se espera que dentro de 35 años el número de población que vive en las ciudades se multiplique por tres, lo cual hace necesario un cambio que garantice la calidad de vida de las ciudades futuras.
+Tradicionalmente los parques han cumplido tres funciones, satisfacer las demandas recreativas y de ocio de los ciudadanos, mejorar la calidad de vida y ayudar a estructurar el entramado urbano. Estas funciones son de vital importancia para la vida de la población dentro de las ciudades, sin embargo aunque la consideración social de estas zonas verdes es muy positiva, es necesaria una mayor implicación por parte de todos los actores, (instituciones gubernamentales, ciudadanos y medios de comunicación) para conseguir que los parques contribuyan de forma eficaz a la sostenibilidad de las ciudades.
+
+== Distinción entre pueblos, villas y ciudades ==
+
+La diferencia entre pueblo, villa y ciudad se entiende de diverso modo en distintas partes del mundo. Algunos idiomas tienen una distinción tripartita, como los idiomas ibéricos portugués y español, por ejemplo: ''vila'' (villa), ''povo'' (pueblo),y ''cidade'' (ciudad).
+Otros tienen distinción bipartita, como el francés: ''village'' (pueblo/villa) y ''ville'' (ciudad).
+
+Aunque en el mundo hispanohablante, no hay consenso universal sobre las distinciones exactas. El término se puede usar para villas dotadas de posición de ciudad, o para una villa que ejerce control sobre otras villas vecinas. No obstante, los términos se suelen entender así en el mundo hispanohablante:
+* [[Aldea]]: núcleo muy pequeño de población sin ningún personal de la administración trabajando ni a tiempo completo ni parcial.
+* [[Pueblo]]: núcleo pequeño de población, con algún personal de la administración trabajando, pero sin Ayuntamiento propio.
+* [[Villa (población)|Villa]]: núcleo de población, con Ayuntamiento propio y otro personal de la administración.
+* '''Ciudad''': núcleos, con Ayuntamiento propio y con personal para casi la totalidad de todos los servicios administrativos. Son consideradas ciudades las sedes episcopales, las capitales de un territorio o entidad administrativa (Estado, región, provincia...), aquellas de origen romano fundadas como tal y las ciudades que han sido capitales de alguna entidad político-administrativa del pasado (reino, provincia...).
+
+La definición es borrosa, porque históricamente la administración se entendía de manera religiosa, es decir: en la aldea había ermitas no atenidas, en las villas había parroquias con curas compartidos con otras villas, en los pueblos había curas permanentes y en las ciudades había autoridades religiosas (obispo). Al laicizarse la administración en el mundo hispanohablante, esta definición histórica ha perdido sentido y el uso de los términos es ahora un tanto ambiguo.
+
+Aunque ''ciudad'' puede referirse a una aglomeración, suburbios y satélites incluso, no se aplica a una conurbación (grupo) de áreas urbanas distintas, ni a un área metropolitana.
+
+== Véase también ==
+{{lista de columnas|3|
+* [[Aglomeración urbana]]
+* [[Anexo:Áreas metropolitanas de América]]
+* [[Anexo:Áreas metropolitanas por población estimada en 2005]]
+* [[Anexo:Aglomeraciones urbanas más pobladas del mundo|Anexo:Ciudades más grandes del mundo]]
+* [[Anexo:Áreas urbanas de la Unión Europea]]
+* [[Asentamiento informal]]
+* [[Ciudad capital]]
+* [[Ciudad dormitorio]]
+* [[Ciudad estado]], concepto político.
+* [[Ciudad independiente]], concepto administrativo.
+* [[Ciudad Jardín]]
+* [[Ciudad satélite]]
+* [[Ciudad temporal]]
+* [[Diseño urbano]]
+* [[Ecología urbana]]
+* [[Entidad singular de población]]
+* [[Espacio periurbano]]
+* [[Estructura urbana]]
+* [[Geografía urbana]]
+* [[Medina (barrio)|Medina]]
+* [[Planeamiento urbanístico]]
+* [[Región urbana]]
+* [[Renovación urbana]]
+* [[Sistema urbano]]
+* [[Tamaños de ciudades históricas|Población estimada de ciudades en la historia]]
+* [[Urbanismo]]
+* [[Vitalidad urbana]]
+}}
+
+== Referencias ==
+{{listaref|2}}
+
+== Bibliografía ==
+
+* Bridge, G. y Watson, S. (2002). ''A Companion to the City''. Blackwell Publishers. ISBN 0-631-23578-7
+* Egea, C. y Sánchez-González, D. (2016). ''Ciudades amigables. Perspectivas, políticas y prácticas''. Granada: Comares. ISBN 978-84-9045-384-1
+* Dutour, T. (2005). ''La ciudad medieval: orígenes y triunfo de la Europa urbana''. Buenos Aires: Paidós. ISBN 950-12-5043-1.
+* {{versalita|Manzanilla}}. L. (2001). Agrupaciones sociales y gobierno de Teotihuacan. Centro de México; 461-482. En A. Ciudad Ruiz; M.ª J. Iglesias Ponce de León y M.ª del C. Martínez Martínez (eds.), ''Reconstruyendo la ciudad maya: el urbanismo en las ciudades antiguas''. Publicaciones de la S.E.E.M. (6). Madrid, España: Sociedad Española de Estudios Mayas. https://dialnet.unirioja.es/descarga/articulo/2776130.pdf.
+* Mumford, L. (1968). ''The City in History: Its Origins, Its Transformations, and Its Prospects''. Harvest Books. ISBN 0-15-618035-9
+* Sánchez-González, D. y Egea, C. (2013). ''La ciudad, un espacio para la vida. Miradas y enfoques desde la experiencia espacial''. Granada: Universidad de Granada. ISBN 978-84-338-5557-2.
+* Toynbee, A. (1967). ''Cities of Destiny''. McGraw-Hill.
+* Whitfield, P. (2005). ''Cities of the World: A History in Maps''. [[University of California Press]]. ISBN 0-520-24725-6
+* {{Cita publicación|
+apellido= Camoyán|
+nombre= Antonio|
+título=Desarrollo urbano, sostenibilidad, su largo camino|
+revista= Andalucía Ecológica|
+número=42|
+fecha=julio/agosto de 2002|
+id=p4}}
+
+== Enlaces externos ==
+
+{{wikiquote|Ciudad}}
+{{commonscat|Cities}}
+{{wikcionario|ciudad}}
+* {{Cita web |url=http://www.diagonalperiodico.net/global/tipo-ciudad-queremos-vivir-esta-ligado-al-tipo-personas-queremos-ser.html |título=El tipo de ciudad en que queremos vivir está ligado al tipo de personas que queremos ser |obra=[[Periódico Diagonal]] |fecha=12 de marzo de 2013 |formato=Entrevista a [[David Harvey]]}}
+* [http://www.iaph.es/revistaph/index.php/revistaph/article/view/3589/ Preexistencias y ciudad histórica contemporánea]
+
+{{control de autoridades|wiktionary=ciudad}}
+
+[[Categoría:Localidades| ]]
+[[Categoría:Ciudades]]
+[[Categoría:Tipos de áreas urbanas]]

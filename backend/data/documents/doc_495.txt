@@ -1,0 +1,66 @@
+__NOTOC__
+
+=[[Astronomía]] y [[Astrofísica]] (21)=
+
+==2101 [[Cosmología]] y [[Cosmogonía]]==
+:01 Estrellas dobles
+:02 Enjambres o cúmulos
+:03 [[Rayos cósmicos]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/25 Ciencias de la Tierra y el Espacio#2501 Ciencias de la Atmósfera (ver 2502 y 2509)|2501.15]])''
+:04 [[Galaxia]]s
+:05 [[Gravitación]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/22 Física#2212 Física Teórica|2212.05]])''
+:06 [[Nebulosa]]s
+:07 [[Nova]]s
+:08 [[Pulsar|Púlsares]]
+:09 [[Quasar|Quásares]]
+:10 [[Estrella]]s
+:11 Evolución estelar y diagrama HR
+:12 Composición estelar
+:13 [[Supernova]]s
+:14 Estrellas variables
+:15 Fuentes de [[rayos X]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/22 Física#2202 Electromagnetismo|2202.12]])''
+:99 Otras (especificar)
+
+==2102 Medio Interplanetario ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/25 Ciencias de la Tierra y el Espacio#2512 Ciencias del Espacio (ver 2102, 2104 y 3324)|2512]] y [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3324 Tecnología del espacio (ver 2512 y 5603.03)|3324]])''==
+:01 Campos interplanetarios
+:02 Materia interplanetaria
+:03 Partículas interplanetarias
+:99 Otras (especificar)
+
+==2103 [[Astronomía Óptica]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/22 Física#2209 Óptica (ver 3311.11)|2209]] y [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3311 Tecnología de la instrumentación|3311.11]])''==
+:01 Astronomía de posición ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/25 Ciencias de la Tierra y el Espacio#2504 Geodesia|2504.01]])''
+:02 [[Telescopio]]s ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3311 Tecnología de la instrumentación|3311.11]])''
+:03 [[Espectroscopia]]
+:99 Otras (especificar)
+
+==2104 [[Planetología]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/25 Ciencias de la Tierra y el Espacio#2512 Ciencias del Espacio (ver 2102, 2104 y 3324)|2512]] y [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3324 Tecnología del espacio (ver 2512 y 5603.03)|3324]])''==
+:01 [[Cometa]]s
+:02 [[Meteorito]]s
+:03 Atmósfera planetaria
+:04 Geología planetaria
+:05 Física planetaria
+:06 Campos magnéticos planetarios
+:07 [[Planeta]]s
+:08 [[Satélite natural|satélites]]
+:09 [[Tectita]]s
+:10 La [[Luna]]
+:11 [[Geografía planetaria]]
+:99 Otras (especificar)
+
+==2105 [[Radioastronomía]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/22 Física#2202 Electromagnetismo|2202.09]])''==
+:01 [[Antena]]s ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3307 Tecnología electrónica (ver 2202, 2203, 3311.07 y 3325)|3307.01]])''
+:02 [[Radiotelescopio]]s
+:99 Otras (especificar)
+
+==2106 [[Sistema Solar]]==
+:01 [[Energía solar]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3322 Tecnología energética (ver 2212.03 y 5312.05)|3322.05]])''
+:02 Física solar
+:03 [[Viento solar]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/25 Ciencias de la Tierra y el Espacio#2501 Ciencias de la Atmósfera (ver 2502 y 2509)|2501.24]])''
+:04 El [[Sol]]
+:99 Otras (especificar)
+
+==2199 Otras especialidades astronómicas==
+
+'''Véase también:''' [[Clasificación Unesco]], [[Clasificación Unesco 4 dígitos]] y [[Clasificación Unesco 6 dígitos]]
+
+
+[[Categoría:Wikipedia:Clasificación Unesco de 6 dígitos|21]]

@@ -1,0 +1,48 @@
+{{Ficha de taxón
+| name = ''Coix''
+| image = Coix lacryma-jobi ja02.jpg
+| image_width = 250px
+| image_caption = ''[[Coix lacryma-jobi]]''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Apogonia]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Panicoideae]]
+| tribus = [[Maydeae]]
+| subtribus = 
+| alliance = 
+| genus = '''Coix'''
+| genus_authority = [[L.]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = <center>Ver texto.</center>
+| synonyms =
+* ''Lacryma'' [[Medik]]
+* ''Lacryma-jobi'' [[Casimiro Gómez Ortega|Ortega]]
+* ''Lacrymaria'' [[Fabric.]]
+* ''Sphaerium'' [[Kuntze]]<ref name = Poa /> 
+}}
+
+'''''Coix''''' es un [[Genus|género]] de plantas [[herbácea]]s de la [[familia (biología)|familia]] de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/coix.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=26 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario de [[Asia]] [[zona intertropical|tropical]]. 
+== Etimología ==
+El nombre del género deriva del [[idioma griego|griego]] ''koix'', una especie de palma. 
+== [[Citología]] ==
+
+El [[cromosoma|número cromosómico]] básico del género es x = 5, con números cromosómicos somáticos de 2n = 10, 20 y 40, ya que hay especies [[diploide]]s y una serie [[poliploide]]. Cromosomas relativamente "pequeños".<ref name = Poa/>
+
+== Especies seleccionadas ==
+* ''[[Coix agrestis]]''
+* ''[[Coix angulata]]''
+* ''[[Coix aquatica]]''
+* ''[[Coix arundinacea]]''
+* ''[[Coix barbata]]''
+* ''[[Coix lacryma-jobi]]''
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+
+* {{en}} [http://www.kew.org/data/grasses-db/www/gen00145.htm Grassbase - The World Online Grass Flora]
+
+{{Control de autoridades}}
+[[Categoría:Coix| ]]

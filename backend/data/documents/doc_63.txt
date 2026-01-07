@@ -1,0 +1,25 @@
+{{Ficha de taxón
+| name = Aromadendron
+| image = Aromadendron elegans from Blume Flora Javae.jpg
+| image_width = 250px
+| image_caption = ''Aromadendron elegans''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| ordo = [[Magnoliales]]
+| familia = [[Magnoliaceae]]
+| genus = '''Aromadendron'''
+| genus_authority = [[Henry Charles Andrews|Andrews]] ex [[Ernst Gottlieb von Steudel|Steud.]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = 
+*''[[Aromadendron elegans|A. elegans]]'' Blume
+}}
+'''''Aromadendron''''' es un género de plantas de la familia de las [[Magnoliaceae|magnoliáceas]]. Flora de [[Tailandia]].
+
+Este género se considera un sinónimo de ''[[Magnolia]]''. 
+
+== Bibliografía ==
+* Nooteboom, H.P. 1993. Magnoliaceae. En: Kubitzki, K., Rohwer, J.G. & Bittrich, V. (Editores). The Families and Genera of Vascular Plants. II. Flowering Plants - Dicotyledons. Springer-Verlag.
+
+{{Control de autoridades}}
+[[Categoría:Magnoliaceae]]

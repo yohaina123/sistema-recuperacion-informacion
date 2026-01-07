@@ -1,0 +1,1093 @@
+{{Ficha de entidad subnacional
+| nombre = Burgos
+| unidad = [[Provincia (España)|Provincia]] de [[España]]
+| artículo escudo = Escudo de Burgos#Escudo de la provincia de Burgos
+| mapa = Burgos in Spain (plus Canarias).svg
+| tamaño_mapa = 266px
+| mapa1 = {{Map draw|geotype=geoshape|width=266|height=150|align=center|zoom=6|fill=#4D87CA|fill-opacity=0.1|frameless=no}}
+| idioma = [[Idioma español|Castellano]]
+| tipo_superior_1 = [[Comunidad autónoma|Comunidad]]
+| superior_1 = {{ESP|CL}}
+| dirigentes_títulos = [[Congreso de los Diputados de España|Congreso]]<br>[[Senado de España|Senado]]<br>[[Cortes de Castilla y León|Cortes CyL]]<br>[[Diputación Provincial de Burgos|Diputación]]
+| dirigentes_nombres = 4 diputados<br>4 senadores<br>11 procuradores<br>25 diputados provinciales
+| fundación_fechas = [[División territorial de España en 1833|División territorial de 1833]]
+| superficie = {{Nts|14292}}
+| superficie_puesto = 12
+| superficie_post = <br>(2,77&nbsp;% de [[España]])
+| elevación_media = 800
+| elevación_alta = [[Pico San Millán]]<br>2131
+| elevación_baja = [[Río Ayega]], [[Arza]], [[Valle de Mena]]<br>150
+| clima = [[Clima mediterráneo continentalizado|Mediterráneo continentalizado]]
+| subdivisión = 371 [[Anexo:Municipios de la provincia de Burgos|municipios]]<br>7 [[Anexo:Partidos judiciales de Castilla y León|partidos judiciales]]
+| población = 359740
+| población_año = 2024
+| población_puesto = 36
+| población_post = <br>(0,74&nbsp;% de [[España]])
+| densidad = {{#expr:{{Población|ES|09|formato=no}}/14022 round 2}}
+| gentilicio = burgalés, -a<ref name="DiccionarioEtimológico">[http://books.google.es/books?id=j6IFAAAAQAAJ&pg=PA216&lpg=PA216&dq=Burgos+etimolog%C3%ADa+%22burgus%22&source=web&ots=a6Emsq3r7z&sig=AkcDVEda0Iu4eGTZidT7jN9N0rE&hl=es&sa=X&oi=book_result&resnum=1&ct=result Diccionario etimológico de la Lengua Castellana]</ref>
+| PIB_puesto = [[Anexo:Provincias de España por PIB|33]]
+| PIB = {{Nts|950024}} miles de [[Euro|€]]
+| PIB_per_capita = {{Nts|26186}} € (2010)
+| prefijo_telefónico = 947
+| código ISO = ES-BU
+| página web = www.burgos.es
+| imagen = no
+| país = 
+}}
+
+'''Burgos''' es una [[Provincia de España|provincia]] de [[España]] perteneciente a la [[comunidad autónoma]] de [[Castilla y León]], situada en el norte de la [[península ibérica]]. Su capital es [[Burgos|la ciudad homónima]]. Limita al norte con [[Cantabria]], al este con el [[País Vasco]] (provincias de Álava y Vizcaya), [[La Rioja (España)|La Rioja]] y la [[provincia de Soria]], al sur con la [[provincia de Segovia]] y al oeste con las provincias de [[provincia de Valladolid|Valladolid]] y [[provincia de Palencia|Palencia]]. Se trata, junto a [[Provincia de Zaragoza|Zaragoza]], de la provincia española que limita con más provincias, un total de ocho. Tiene una extensión de {{Nts|14292}}&nbsp;km² y en 2024 contaba con {{Nts|359740}}&nbsp;habitantes.<ref name="INE">{{Cita web|url=https://www.ine.es/jaxiT3/Datos.htm?t=2852|título=Instituto Nacional de Estadística|fechaacceso=2 de enero de 2019|autor=[[Instituto Nacional de Estadística de España|INE]]}}</ref>
+
+En la provincia se encuentran los [[Área Paterniani|territorios históricos]] que dieron lugar al nacimiento del [[condado de Castilla]]. Además, en la localidad de [[Valpuesta]] se encuentran los documentos con los textos en [[Idioma español|castellano]] más antiguos que se conocen, los llamados ''[[Cartularios de Valpuesta]]''.<ref>{{Cita web |título=La RAE avala que Burgos acoge las primeras palabras escritas en castellano |año=2010 |editorial=El Mundo |url=http://www.elmundo.es/elmundo/2010/11/07/castillayleon/1289123856.html}}</ref> Por la provincia discurre la ruta del [[Camino de Santiago]].
+
+Posee una amplia variedad paisajística (más de ochenta unidades de paisaje), debido a estar enclavada entre los inicios de la [[cordillera Cantábrica]] y el [[sistema ibérico]], y sus aguas son vertidas a tres cuencas hidrográficas peninsulares. Cuenta con la cueva subacuática de mayor longitud del mundo en el ámbito de las aguas continentales.<ref>{{Cita web |autor=Tierras de Burgos |título=Escultura del agua: el Pozo Azul |url=http://tierrasdeburgos.blogspot.com.es/2016/04/escultura-del-agua-el-pozo-azul.html |año=2016}}</ref>
+
+Se trata de la provincia de España con mayor número de municipios, [[Anexo:Municipios de la provincia de Burgos|un total de 371]], agrupados actualmente en siete [[Anexo:Partidos judiciales de la provincia de Burgos|partidos judiciales]]: [[partido judicial de Aranda de Duero|Aranda de Duero]], [[partido judicial de Briviesca|Briviesca]], [[partido de Burgos|Burgos]], [[partido de Lerma|Lerma]], [[partido de Miranda de Ebro|Miranda de Ebro]], [[partido de Salas de los Infantes|Salas de los Infantes]] y [[Partido judicial de Villarcayo de Merindad de Castilla la Vieja|Villarcayo de Merindad de Castilla la Vieja]].<ref>{{Cita web |url=http://www.cgpe.es/provincia.aspx?idprovincia=9 |título=Partidos judiciales de la provincia de Burgos |fechaacceso=17 de agosto de 2010 |editorial=Consejo General de Procuradores de España |fechaarchivo=18 de junio de 2010 |urlarchivo=https://web.archive.org/web/20100618185510/http://www.cgpe.es/provincia.aspx?idprovincia=9 |deadurl=yes }}</ref> Además de la capital, la provincia cuenta con otros dos municipios que sobrepasan los {{Nts|30000}}&nbsp;habitantes: [[Miranda de Ebro]] y [[Aranda de Duero]], con cierto desarrollo industrial.
+
+Posee una economía diversificada en la que destaca la industria manufacturera, convirtiéndose en la 3.ª provincia más industrializada del país.<ref>{{Cita web |autor=Diario de Burgos |título=Burgos, tercera provincia industrial de España |url=http://www.diariodeburgos.es/noticia/Z70329A62-9083-83B7-8289F3288AEB8508/burgos-tercera-provincia-industrial-de-espana |año=2018}}</ref> Cuenta con el único yacimiento petrolífero del país en tierra firme, situado en la comarca de [[La Lora]], activo en la actualidad.<ref>{{Cita web |autor=Diario de Burgos |título=Un viaje al sueño de la Texas española |url=http://www.diariodeburgos.es/noticia/Z030CFC3D-CD52-25BC-0B5CDE5C8AB9BFC0/20150403/viaje/sueño/texas/española |año=2015}}</ref> En la provincia se sitúa la [[Central nuclear Santa María de Garoña|central nuclear]] más antigua de España no desmantelada, y ocupa el primer puesto nacional en generación de energía eólica, al contar con más de 1000 [[aerogenerador]]es.<ref>{{Cita web |autor=Diario de Burgos |título=Ayuntamientos y particulares ingresan casi 8 millones al año por los parques eólicos |url=http://www.diariodeburgos.es/noticia.cfm/Local/20110123/ayuntamientos/particulares/ingresan/casi/8/millones/a%C3%B1o/parques/eolicos/AFC757B7-C24D-4312-86F1A6765ED7D4B6 |año=2011}}</ref>
+
+Existen varias denominaciones de origen en torno al sector vinícola, entre la que destaca la [[Denominación de Origen Ribera del Duero]], elegida mejor región del mundo en 2012.<ref>{{Cita web |autor=Diario de Burgos |título=Ribera del Duero recibe el "Oscar" a la mejor región vinícola del mundo |url=http://www.diariodeburgos.es/noticia/Z5EA97D64-09B4-AFF9-CB2DB6926B08F6C9/20130130/ribera/duero/recibe/oscar/mejor/region/vinicola/mundo |año=2013}}</ref> Es una importante zona de comunicaciones, al conectar [[Francia]] con la meseta central y [[Portugal]].
+
+En 2010, la provincia ocupó la primera posición en nivel de vida de la comunidad autónoma, y la quinta de España.<ref>{{Cita web |título=Los burgaleses tienen el mejor nivel de vida y León se queda a la cola |url=http://www.elmundo.es/elmundo/2010/12/19/castillayleon/1292774302.html |año=2010}}</ref>
+
+{| cellspacing=0 cellpadding=0 style="font-size:90%"
+|
+__TOC__
+|}
+
+== Toponimia ==
+El nombre de la provincia es el de su capital, la ciudad de [[Burgos]], por tanto, su origen etimológico es el mismo. Hay varias versiones sobre su [[etimología]]. La mayoría se inclinan por su origen del bajo [[latín]] ''burgus'', formado del [[idioma griego|griego]] Πύργος ''pyrgos'', que significa torre y que haría referencia a las dos torres de vigilancia edificadas sobre el cerro del Castillo. Otros opinan que procede del [[Idioma alemán|alemán]] ''borg'', montaña. Vegecio indica que ''bergus'', ''burgus'', significa castillo pequeño. Guadix añade que en [[Idioma árabe|árabe]] بورجوا ''burgo'' significa casa pajiza y que podrían haber tomado esta voz de los [[Pueblo godo|godos]].<ref name="DiccionarioEtimológico" />
+
+<!-- Otra fuente: [http://descargas.cervantesvirtual.com/servlet/SirveObras/12159176447099310754624/022773_002.pdf Inscripciones romanas de Burguillos]-->
+Según real despacho de armas de la Diputación Provincial de Burgos, expedido el 24 de septiembre de 1877 por [[Luis Vilar y Pascual]], el nombre de ''Burgo'' significa casas junto al río, y el de ''Burgos'', varias casas o pequeñas poblaciones esparcidas por el territorio, que se reunieron formando una ciudad.<ref>Memoria de la labor desarrollada por la Excma. Diputación Provincial de Burgos en el ejercicio 1950, página 18.-Imprenta Provincial. Burgos</ref>
+
+== Símbolos ==
+[[Archivo:Province of Burgos Coat of arms (Oficial version).png|160px|izquierda|Escudo de la provincia de Burgos]]
+
+El [[escudo de la provincia de Burgos]] consiste en un escudo partido:<ref>[https://web.archive.org/web/19991006200247/http://www.fortunecity.com/victorian/prado/203/of_castl.htm Heráldica oficial, provincia de Burgos]</ref>
+
+* En la primera partición, en campo de plata, medio cuerpo de rey coronado de oro con corona abierta, rostro de carnación y con dalmática de gules cargada con tres castillos de oro; bordura de gules cargada con dieciséis castillos de oro;
+* En la segunda, de gules, un castillo de oro, mazonado de sable, con puerta y ventanas abiertas.
+
+Al timbre [[corona real]] cerrada que es un círculo de oro, engastado de piedras preciosas, compuesta de ocho florones de hojas de [[acanto]], visible cinco, interpoladas de perlas y de cuyas hojas salen sendas diademas sumadas de perlas, que convergen en el mundo de azur, con el [[semimeridiano]] y el [[línea ecuatorial|ecuador]] en oro, sumado de cruz de oro. La corona forrada de gules o rojo.<ref>[https://web.archive.org/web/20080205072529/http://diputaciondeburgos.es/Logotipos.cfm Imagen de la versión oficial del escudo de la provincia de Burgos]</ref>
+
+El cuerpo del rey y la bordura han sido adoptados del escudo de la ciudad de Burgos y el castillo de oro en un campo de gules es el símbolo del antiguo [[Reino de Castilla]] del que formó parte Burgos.
+
+El escudo provincial fue aprobado por el pleno de la [[Diputación Provincial de Burgos]] el 9 de noviembre de 1877.<ref>[https://web.archive.org/web/20080221183315/http://perso.wanadoo.es/hornero_33/espana/capitales/burgos.htm Web hornero_33, España, capitales, escudo de Burgos]</ref> Tradicionalmente el escudo provincial ha estado timbrado con una corona real antigua, abierta y esta aparece con mucha frecuencia pero la heráldica oficial (la Diputación Provincial de Burgos) emplea la corona real cerrada desde el reinado de [[Juan Carlos I]].
+
+En esta provincia surgió el Reino de Castilla, por ello conserva el título de ''Caput Castellae'' (Cabeza de Castilla).<ref>Ballesteros Gaibrois, Manuel. ''Burgos, Cabeza de Castilla''. Edi-Novum, 1981.</ref>
+
+== Geografía ==
+
+[[Archivo:Provincia de Burgos relieve location map.jpg|derecha|240px]]
+La provincia de Burgos se localiza en la parte norte de la península ibérica, en la región histórica de [[Castilla]] y desde 1983 integrada en la comunidad autónoma de [[Castilla y León]]. Limita por el norte con las comunidades autónomas de [[Cantabria]] y del [[País Vasco]], donde la [[cordillera Cantábrica]] juega el papel de frontera natural entre la [[Meseta Norte]] y la costa cantábrica. Por el oeste limita con las de [[provincia de Valladolid|Valladolid]] y [[provincia de Palencia|Palencia]]; al este con el extremo superior de la [[cordillera Ibérica]], que la separan de la comunidad autónoma de [[La Rioja (España)|La Rioja]] y la [[provincia de Soria]] y al sur con la [[provincia de Segovia]].
+
+{{Ubicación geográfica
+|width = 60%
+|Noroeste = [[Cantabria]]
+|Norte = [[Cantabria]]
+|Noreste = [[Vizcaya]]
+|Oeste = [[Provincia de Palencia|Palencia]]
+|Este = [[Álava]]<br>y [[La Rioja (España)|La Rioja]]
+|Suroeste = [[Provincia de Valladolid|Valladolid]]
+|Sur = [[Provincia de Segovia|Segovia]]
+|Sureste = [[Provincia de Soria|Soria]]
+}}
+=== Geología ===
+[[Archivo:Valle delica.jpg|miniatura|izquierda|[[Monumento Natural del Monte Santiago|Monte Santiago]] ]]
+
+En la provincia de Burgos hay fuertes contrastes de relieve entre las zonas orientales-septentrionales y las occidentales-meridionales. Se trata de una de las provincias españolas de mayor altitud, que se puede cifrar en una media superior a los 800 m sobre el nivel del mar, debido sobre todo a sus extensos [[Páramo (geomorfología)|páramos]] caso del [[Páramo de Masa]] y [[La Lora]] y, entre ambos, el [[Valle del Rudrón]].
+
+La [[cordillera Cantábrica]] ciñe a la provincia por el norte y nordeste que incluye los páramos antes citados, mientras que la [[cordillera Ibérica]] lo hace por el este y sureste. En esta última cordillera se encuentra el [[pico San Millán]] ({{Nts|2130}}&nbsp;m), el más alto de la provincia.
+
+La altitud repercute en el clima, caracterizado por inviernos rigurosos y largos.
+
+=== Hidrografía ===
+;Ríos
+[[Archivo:Ura mataviejas.jpg|miniatura|izquierda|[[Río Mataviejas]] en el Desfiladero de Ura. Comarca del Arlanza.]]
+
+Lo accidentado del suelo de esta provincia da origen a un profuso sistema hidrográfico, que presenta la singular circunstancia de llevar sus aguas a los tres mares que circundan la península ibérica.
+
+Estacionalmente hay sensibles diferencias de caudal; durante el [[verano]] se reduce notablemente, contribuyendo a ello la escasez de lluvias, la evaporación, que alcanza extraordinarias proporciones a causa de la falta de vegetación, y los vientos secos y asoladores que en ciertos días se dejan sentir. En [[otoño]], las lluvias aumentan el caudal y la velocidad de la corriente, lo que se traduce en una [[erosión]] más activa. Las [[fusión (cambio de estado)|fusión]] de las [[nieve]]s, provocada por las lluvias primaverales, eleva el nivel de los ríos a su mayor altura en los meses de marzo y abril.
+
+[[Archivo:Peñaranda de Duero 03.jpg|miniatura|izquierda|[[Peñaranda de Duero]] ]]
+
+Las aguas que discurren por la provincia se reparten muy desigualmente entre los tres mares que circundan la [[península ibérica]]. La cuenca del [[río Cadagua]] conduce al mar [[Cantábrico]] las aguas que riegan una pequeña zona al norte; la cuenca del [[río Ebro]] recoge las aguas del norte para conducirlas al [[Mediterráneo]]; y finalmente la cuenca del [[río Duero]], que abarca la mayor extensión, las conduce al [[océano Atlántico]].
+
+Al entrar el Ebro en la provincia, lo hace a una altitud de 710&nbsp;m&nbsp;sobre el nivel del mar y la abandona, después de haber recorrido 145&nbsp;km, con una altitud de 450&nbsp;m. Sus principales afluentes son, por la izquierda: Nava, Pandraves, Trueba y [[Río Nela|Nela]]; por la derecha: [[Río Rudrón|Rudrón]], [[Río Oca|Oca]], [[Río Oroncillo|Oroncillo]], [[río Tirón|Tirón]] y [[Río Najerilla|Najerilla]].
+
+El río Duero tiene un recorrido de 68&nbsp;km. Sus principales afluentes son, por la izquierda:Riaza y Arroyo de La Nava; por la derecha: [[Río Lobos|Lobos]], [[Río Arandilla (Burgos)|Arandilla]], [[Río Bañuelos|Bañuelos]], [[Gromejón]], [[Pisuerga]] y [[Aranzuelo]].
+
+Al Pisuerga llegan las aguas del [[río Arlanza|Arlanza]], que con una longitud de 135&nbsp;km es el segundo en longitud, [[Río Arlanzón|Arlanzón]], Abejo, Pedroso, [[Río Franco|Franco]], [[Río Pico (España)|Pico]], [[Río Vena|Vena]], [[Río Ubierna|Ubierna]], [[Río Esgueva|Esgueva]], Hormaza, [[Río Urbel|Urbel]], Cogollos, Lucio, [[Odra]], Brulles y Odrilla.
+
+<center>
+{| class="wikitable" style="text-align:right; clear:all; "
+! Cuenca
+! Superficie (km²)
+! Porcentaje
+|-
+|align=left| Vertiente Cantábrica
+| 392
+| 2,48 %
+|-
+|align=left| Cuenca del Ebro
+| {{Nts|4882}}
+| 34,07 %
+|-
+|align=left| Cuenca del Duero
+| {{Nts|9054}}
+| 63,45 %
+|}</center>
+
+;Embalses
+[[Archivo:Rozas-pantano-del-ebro-3.JPG|miniatura|[[Embalse del Ebro]] ]]
+Los principales embalses de la provincia son: el [[embalse del Ebro|del Ebro]] 540&nbsp;hm³; el [[embalse de Úzquiza|de Úzquiza]] con 134&nbsp;hm³, el [[embalse de Sobrón|del Sobrón]] y el [[embalse del Oca|del Oca]]; los pantanos de [[Embalse del Arlanzón|Arlanzón]] y de [[Embalse del Ordunte|Ordunte]]; y la laguna Negra. Por último, se encuentra en construcción el [[embalse de Castrovido]], situado en la [[sierra de la Demanda]].
+
+;Canales
+Los principales canales son: [[canal de Castilla]], canal de Guma, canal de Aranda, canal de Arandilla, canal de Cillaperlata, canal de Fontecha, canal Oro María, canal de Adrada, canal de Quemada, canal de Riaza, canales del Arlanzón y canal del Pisuerga.
+
+=== Clima ===
+La provincia de Burgos está situada en el sector nordeste de la [[Meseta Septentrional]] y se extiende desde la [[cordillera Cantábrica]] y sistema Ibérico hasta el curso del [[Duero]], de modo que la mayor parte de su territorio es una elevada y desigual meseta, que se extiende por el [[valle del Duero]] y la [[cabecera del Ebro]], con una altitud media entre los 700 y los 900&nbsp;m&nbsp;sobre el nivel del mar, sin contar las altas montañas. Debido a la barrera que supone la cordillera Cantábrica el clima tiende a ser frío y poco húmedo, excepto en la comarca de las Merindades y la vertiente norte de la sierra de la Demanda, donde el clima es [[Clima atlántico|atlántico]]. 
+<center>
+{{Clima
+|metric_first=y
+|single_line=y
+|location=Burgos (1971 - 2000)
+|Jan_Hi_°C=6.7
+|Feb_Hi_°C=8.9
+|Mar_Hi_°C=12.0
+|Apr_Hi_°C=13.3
+|May_Hi_°C=17.2
+|Jun_Hi_°C=22.0
+|Jul_Hi_°C=26.4
+|Aug_Hi_°C=26.7
+|Sep_Hi_°C=22.9
+|Oct_Hi_°C=16.5
+|Nov_Hi_°C=10.7
+|Dec_Hi_°C=7.6
+|Year_Hi_°C=15.9
+|Jan_Lo_°C=-1.2
+|Feb_Lo_°C=-0.6
+|Mar_Lo_°C=0.6
+|Apr_Lo_°C=2.2
+|May_Lo_°C=5.6
+|Jun_Lo_°C=8.4
+|Jul_Lo_°C=11.0
+|Aug_Lo_°C=11.1
+|Sep_Lo_°C=8.5
+|Oct_Lo_°C=5.3
+|Nov_Lo_°C=1.6
+|Dec_Lo_°C=0.3
+|Year_Lo_°C=4.4
+|Jan_MEDIA_°C=2.7
+|Feb_MEAN_°C=4.1
+|Mar_MEAN_°C=6.3
+|Apr_MEAN_°C=7.8
+|May_MEAN_°C=11.4
+|Jun_MEAN_°C=15.2
+|Jul_MEAN_°C=18.7
+|Aug_MEAN_°C=18.9
+|Sep_MEAN_°C=15.7
+|Oct_MEAN_°C=10.9
+|Nov_MEAN_°C=6.2
+|Dec_MEAN_°C=3.9
+|Year_MEAN_°C=10.1
+|Jan_Precip_cm=	|Jan_Precip_mm=46
+|Feb_Precip_cm=	|Feb_Precip_mm=42
+|Mar_Precip_cm=	|Mar_Precip_mm=31
+|Apr_Precip_cm=	|Apr_Precip_mm=65
+|May_Precip_cm=	|May_Precip_mm=69
+|Jun_Precip_cm=	|Jun_Precip_mm=46
+|Jul_Precip_cm=	|Jul_Precip_mm=30
+|Aug_Precip_cm=	|Aug_Precip_mm=27
+|Sep_Precip_cm=	|Sep_Precip_mm=36
+|Oct_Precip_cm=	|Oct_Precip_mm=50
+|Nov_Precip_cm=	|Nov_Precip_mm=56
+|Dec_Precip_cm=	|Dec_Precip_mm=57
+|Year_Precip_cm= |Year_Precip_mm=555
+|Jan_Sun= 90
+|Feb_Sun= 113
+|Mar_Sun= 171
+|Apr_Sun= 173
+|May_Sun= 213
+|Jun_Sun= 270
+|Jul_Sun= 312
+|Aug_Sun= 291
+|Sep_Sun= 218
+|Oct_Sun= 150
+|Nov_Sun= 108
+|Dec_Sun= 74
+|Year_Sun= 2183
+|Jan_Rain_days=8 |Jan_Snow_days=5 |Jan_Precip_days=
+|Feb_Rain_days=8 |Feb_Snow_days=4 |Feb_Precip_days=
+|Mar_Rain_days=6 |Mar_Snow_days=3 |Mar_Precip_days=
+|Apr_Rain_days=9 |Apr_Snow_days=2 |Apr_Precip_days=
+|May_Rain_days=10 |May_Snow_days=0 |May_Precip_days=
+|Jun_Rain_days=6 |Jun_Snow_days=0 |Jun_Precip_days=
+|Jul_Rain_days=4 |Jul_Snow_days=0 |Jul_Precip_days=
+|Aug_Rain_days=4 |Aug_Snow_days=0 |Aug_Precip_days=
+|Sep_Rain_days=5 |Sep_Snow_days=0 |Sep_Precip_days=
+|Oct_Rain_days=8 |Oct_Snow_days=0 |Oct_Precip_days=
+|Nov_Rain_days=8 |Nov_Snow_days=2 |Nov_Precip_days=
+|Dec_Rain_days=9 |Dec_Snow_days=3 |Dec_Precip_days=
+|publicación=[[INM|Instituto Nacional de Meteorología]]
+|accessdate =28 de abril de 2010
+}}
+{{Clima
+|metric_first=y
+|single_line=y
+|location=Miranda de Ebro
+|Jan_Hi_°C=8
+|Feb_Hi_°C=10
+|Mar_Hi_°C=14
+|Apr_Hi_°C=15
+|May_Hi_°C=19
+|Jun_Hi_°C=23
+|Jul_Hi_°C=25
+|Aug_Hi_°C=26
+|Sep_Hi_°C=23
+|Oct_Hi_°C=18
+|Nov_Hi_°C=12
+|Dec_Hi_°C=9
+|Year_Hi_°C=16.8
+|Jan_Lo_°C=2
+|Feb_Lo_°C=2
+|Mar_Lo_°C=4
+|Apr_Lo_°C=5
+|May_Lo_°C=8
+|Jun_Lo_°C=10
+|Jul_Lo_°C=13
+|Aug_Lo_°C=13
+|Sep_Lo_°C=11
+|Oct_Lo_°C=8
+|Nov_Lo_°C=5
+|Dec_Lo_°C=3
+|Year_Lo_°C=7
+|Jan_MEDIA_°C=
+|Feb_MEAN_°C=
+|Mar_MEAN_°C=
+|Apr_MEAN_°C=
+|May_MEAN_°C=
+|Jun_MEAN_°C=
+|Jul_MEAN_°C=
+|Aug_MEAN_°C=
+|Sep_MEAN_°C=
+|Oct_MEAN_°C=
+|Nov_MEAN_°C=
+|Dec_MEAN_°C=
+|Year_MEAN_°C=
+|Jan_Precip_cm=	|Jan_Precip_mm=51
+|Feb_Precip_cm=	|Feb_Precip_mm=41
+|Mar_Precip_cm=	|Mar_Precip_mm=37
+|Apr_Precip_cm=	|Apr_Precip_mm=58
+|May_Precip_cm=	|May_Precip_mm=45
+|Jun_Precip_cm=	|Jun_Precip_mm=31
+|Jul_Precip_cm=	|Jul_Precip_mm=30
+|Aug_Precip_cm=	|Aug_Precip_mm=25
+|Sep_Precip_cm=	|Sep_Precip_mm=31
+|Oct_Precip_cm=	|Oct_Precip_mm=52
+|Nov_Precip_cm=	|Nov_Precip_mm=66
+|Dec_Precip_cm=	|Dec_Precip_mm=54
+|Year_Precip_cm= |Year_Precip_mm=521
+|Jan_Sun=
+|Feb_Sun=
+|Mar_Sun=
+|Apr_Sun=
+|May_Sun=
+|Jun_Sun=
+|Jul_Sun=
+|Aug_Sun=
+|Sep_Sun=
+|Oct_Sun=
+|Nov_Sun=
+|Dec_Sun=
+|Year_Sun=
+|Jan_Rain_days=	|Jan_Snow_days=	|Jan_Precip_days=
+|Feb_Rain_days=	|Feb_Snow_days=	|Feb_Precip_days=
+|Mar_Rain_days=	|Mar_Snow_days=	|Mar_Precip_days=
+|Apr_Rain_days=	|Apr_Snow_days=	|Apr_Precip_days=
+|May_Rain_days=	|May_Snow_days=	|May_Precip_days=
+|Jun_Rain_days=	|Jun_Snow_days=	|Jun_Precip_days=
+|Jul_Rain_days=	|Jul_Snow_days=	|Jul_Precip_days=
+|Aug_Rain_days=	|Aug_Snow_days=	|Aug_Precip_days=
+|Sep_Rain_days=	|Sep_Snow_days=	|Sep_Precip_days=
+|Oct_Rain_days=	|Oct_Snow_days=	|Oct_Precip_days=
+|Nov_Rain_days=	|Nov_Snow_days=	|Nov_Precip_days=
+|Dec_Rain_days=	|Dec_Snow_days=	|Dec_Precip_days=
+|publicación=MSN Clima<ref>{{Cita web |url=http://clima.msn.com/monthly_averages.aspx?&wealocations=wc%3aSPXX0152&q=Miranda+de+Ebro%2c+ESP&setunit=C |título=Promedios mensuales - Miranda de Ebro, ESP |editor=[[MSN]] clima |fechaacceso=8 de enero de 2009 }}</ref>
+|accessdate =26 de agosto de 2010
+}}
+</center>
+
+=== Espacios naturales ===
+[[Archivo:Cañón del Ebro.jpg|miniatura|Cañón del Ebro, [[Pesquera de Ebro]] ]]
+
+El profesor Moreno Gallo<ref>Moreno Gallo, pg.218-219</ref> considera ochenta unidades de paisaje, destacando:
+
+* El río Ebro en todo su recorrido, y principalmente los desfiladeros que forma al atravesar sistemas calcáreos: Orbaneja, Pesquera, Tudanca, Hocinos, Horadada y Sobrón. Destaca la peculiaridad del llamado [[Pozo Azul]].
+* Los valles [[valle de Mena|de Mena]], [[valle de Valdivielso|de Valdivielso]], [[Las Machorras]].
+* Desfiladeros: Yecla, Río Lobos, Arlanza, Nela.
+* La [[sierra de la Demanda]] y sus estribaciones.
+* Cuencas visuales cerradas: [[Poza de la Sal]], [[Huidobro (Burgos)|Huidobro]], [[Alba (Oca)|Alba]] o [[Valle de las Caderechas|Caderechas]].
+* Sistemas montañosos de gran relieve: [[Monumento Natural de Monte Santiago|Monte Santiago]], [[Montes Obarenes]], Montes de la Peña, Las Mamblas, Neila-Umbría.
+* Campiñas que han mantenido la diversidad de usos del suelo: Demanda baja, Alto Arlanza, Juarros, Lara, etc.
+* Montañas de Espinosa: Zona de Especial interés cerca del [[Castro Valnera]] y [[estación de esquí de Lunada]] en [[Espinosa de los Monteros]], [[Ojo Guareña]]
+[[Archivo:Neila lagunas.jpg|miniatura|izquierda|[[Lagunas de Neila]] ]]
+En función de su grado de protección, considera otras cuatro categorías: protección administrativa suficiente, en peligro por falta de protección, degradadas con recuperación posible y de difícil recuperación por uso prolongado.
+
+El famoso naturalista [[Félix Rodríguez de la Fuente]] era natural de [[Poza de la Sal]].
+
+== Historia ==
+{{AP|Historia de la provincia de Burgos}}
+=== Prehistoria ===
+[[Archivo:Homo heidelbergensis-Cranium -5.jpg|miniatura|[[Cráneo número 5]] de ''[[Homo heidelbergensis]]'', tal como apareció en la campaña de 1992, extraído de la [[sierra de Atapuerca]] ]]
+
+En la provincia de Burgos se encuentra el yacimiento prehistórico más importante de España y uno de los más importantes del mundo. Se trata del yacimiento de la [[sierra de Atapuerca]], que se extiende de noroeste a sudeste, entre los sistemas montañosos de la [[cordillera Cantábrica]] y el [[sistema Ibérico]]. Ha sido declarado [[espacio natural|espacio de interés natural]], [[Bien de Interés Cultural (España)|bien de interés cultural]] y [[patrimonio de la humanidad]] por la UNESCO en el año 2000 como consecuencia de los excepcionales hallazgos arqueológicos y paleontológicos que alberga en sus cuevas y red de galerías. Se han datado restos humanos en los [[Sitio arqueológico de Atapuerca|yacimientos de la sierra de Atapuerca]] con más de {{Formatnum|1000000}} de años de antigüedad. Según las investigaciones arqueopaleontológicas, hasta la fecha hay restos óseos humanos de cuatro especies distintas: ''[[Homo antecessor]]'' (Pleistoceno Inferior), ''[[Homo heidelbergensis]]'' (Pleistoceno Medio), ''[[Homo neanderthalensis]]'' (Pleistoceno Superior) y ''[[Homo sapiens]]'' (Holoceno), evidencias que se correlacionan con los análisis geoespaciales de distribución de asentamientos prehistóricos al aire libre realizados en la cuenca del río Arlanzón, una de las principales arterias fluviales de la provincia de Burgos.<ref>{{Cita libro |apellido= Marcos Saiz |nombre= F. Javier |título= La Sierra de Atapuerca y el Valle del Arlanzón. Patrones de asentamiento prehistóricos |año= 2006 |editorial= Editorial Dossoles. Burgos |ISBN = 9788496606289 |url=https://dialnet.unirioja.es/servlet/libro?codigo=264088}}</ref><ref>{{Cita libro |apellido= Marcos Saiz |nombre= F. Javier |título= La Prehistoria Reciente del entorno de la Sierra de Atapuerca (Burgos, España) |año= 2016 |editorial= Editorial British Archaeological Reports (Oxford, U.K.), BAR International Series 2798 |ISBN = 9781407315195 |url= https://dialnet.unirioja.es/servlet/libro?codigo=663925}}</ref><ref>{{Cita web |título= El primer europeo nació en Atapuerca hace 1,2 millones de años |año= 2007 |periódico= El Mundo |url= http://www.elmundo.es/elmundo/2007/06/29/ciencia/1183104013.html}}</ref><ref>{{Cita publicación |autor= Carbonell ''et al.''|título= The first hominid of Europe | revista = Nature 452 (7186): 465-469 |año= 2008 |url= http://www.nature.com/nature/journal/v452/n7186/full/nature06815.html}}</ref>
+
+[[Archivo:Dolmen 2011.JPG|miniatura|izquierda|[[Dolmen de Cubillejo de Lara]] ]]
+
+El año 1997 es de gran importancia para el yacimiento ya que se define una nueva especie humana, el ''[[Homo antecessor]]''. Las investigaciones reciben varios premios de prestigio, entre ellos el [[Premios Príncipe de Asturias|Príncipe de Asturias]] y el de [[Ciencias Sociales]] de la [[Junta de Castilla y León]]. En el año 1998 hay registro de que los restos óseos humanos hallados en la [[Sima de los Huesos]], con 28 individuos hasta la fecha asignados al ''[[Homo heidelbergensis]]'', pertenecen a seres humanos que además de tener capacidades tecnológicas para la realización de herramientas de piedra, y de abstracción y simbología, se plantean los problemas místicos inherentes al ser humano. Esto se sugiere como hipótesis en las publicaciones científicas por el hallazgo singular en la [[Sima de los Huesos]] de una herramienta [[bifaz]] (Modo 2) sin utilizar y realizada con un material muy apreciado (cuarcita de color rojo), el llamado Excalibur, arrojada posiblemente como homenaje a algún miembro del grupo allí depositado. Los hallazgos del yacimiento son expuestos, desde el año 2010 en el [[Museo de la Evolución Humana]]. La provincia de Burgos fue ocupada intensamente en la mayoría de los periodos prehistóricos: Paleolítico Inferior, Paleolítico Medio, Paleolítico Superior, Epipaleolítico, Neolítico, Calcolítico, Edad del Bronce y Edad del Hierro. Asimismo, también son muy numerosos los túmulos megalíticos del Neolítico y Calcolítico. Por ejemplo, la Prehistoria Reciente del Neolítico a la Edad del Bronce está muy bien documentada en El Castillo y en el cerro de San Miguel de Burgos, en las cuevas de la sierra de Atapuerca ({{esd|p. ej.}}, cueva Mayor y cueva del Mirador), y en la mayoría de las cuencas fluviales (Duero, Ebro, Arlanzón y Arlanza), destacando el valle del Arlanzón con numerosos asentamientos del Neolítico (<span style="font-variant:small-caps;text-transform:lowercase">VI</span> al <span style="font-variant:small-caps;text-transform:lowercase">IV</span> milenio a.&nbsp;C.), Calcolítico (<span style="font-variant:small-caps;text-transform:lowercase">III</span> milenio a.&nbsp;C.) y Edad del Bronce (<span style="font-variant:small-caps;text-transform:lowercase">II</span> milenio a.&nbsp;C.).<ref>Marcos Saiz (2006), pg.225-270</ref><ref>Marcos Saiz (2016), pg.686-696</ref>
+=== Edad Antigua ===
+[[Archivo:20141227 163226.jpg|miniatura|Ruinas autrigonas de [[Deóbriga]] ]]
+
+Durante la Edad Antigua, la provincia contó con numerosos asentamientos. Quizá el más importante sea el de la ciudad romana de [[Clunia]], entre las localidades de [[Coruña del Conde]] y [[Peñalba de Castro]]. Se trató de una de las ciudades romanas más importantes de la mitad norte de ''[[Hispania]]'' y fue la capital de un [[Conventus|convento jurídico]] en la provincia ''[[Tarraconense|Hispania Citerior Tarraconensis]]'', el denominado ''Conventus Cluniensis''. La ciudad estaba situada en la vía que iba de ''Caesaraugusta'' ([[Zaragoza]]) a ''Asturica Augusta'' ([[Astorga]]). ''Clunia'' es un [[Toponimia|topónimo]] de origen [[Arévacos|arévaco]].<ref>[https://archive.today/20120628163537/www.terra.es/personal/soportal/laribera/clunia.html Clunia<!-- Título generado por un bot -->]</ref>
+
+[[Archivo:Ruinas de Clunia 01.JPG|miniatura|izquierda|Ruinas romanas de [[Clunia]] ]]
+Sin embargo, Clunia no es la única ciudad romana. En la enumeración de las ''civitates'' hispánicas anteriores a la llegada de los romanos, [[Plinio el Viejo]] mencionó [[Tritium Autrigonum]] entre las diez que formaban el territorio de los [[autrigones]]. También es mencionada dos veces en el [[Itinerario de Antonino]], localizada en una calzada que se dividía en [[Virovesca]] (Briviesca). La construcción de esta calzada, se relaciona con las campañas militares de Roma contra los [[cántabros]] y [[astures]] y con la campaña de [[Augusto]] del 26&nbsp;a.&nbsp;C.
+
+Dentro del citado Itinerario de Antonino, concretamente en la Iter XXXIV, se ubica la [[ciudad romana]] de [[Deóbriga]], ciudad que ha sido ubicada en el yacimiento arqueológico de [[Arce-Mirapérez]] (término de [[Miranda de Ebro]]). Dicho conjunto arqueológico alberga los restos de época [[autrigones|autrigona]] correspondientes a la citada ciudad de Deóbriga así como su posterior transformación en una ciudad romana. Fue, durante los siglos {{versalita|i}} y {{versalita|ii}}, una de las principales ciudades de la calzada [[Ab Asturica Burdigalam]]. Sobre el yacimiento se localiza actualmente la pequeña aldea de [[Arce (Burgos)|Arce]].<ref>{{Cita web |nombre=G.A.T. |título=El yacimiento de Arce tiene valiosos restos de una gran ciudad romana |año=2008 |edición=22 de octubre |ubicación=Miranda de Ebro, España |editorial=Diario de Burgos |url=http://www.diariodeburgos.es/noticia.cfm/Miranda/20081022/yacimiento/arce/tiene/valiosos/restos/gran/ciudad/romana/213F85F3-1A64-968D-595C55CB5F383AA2 |fechaacceso=2009}}</ref>
+
+=== Edad Media ===
+[[Archivo:LezanaMena.jpg|miniatura|[[Castillo de los Velasco|Torre medieval de los Velasco]] en [[Lezana de Mena]], plena [[Bardulia]] ]][[Archivo:QuintanillaViñas-1.jpg|miniatura|izquierda|[[Ermita de Santa María (Quintanilla de las Viñas)]], de origen [[visigodo]] ]]
+[[Archivo:Monasterio de San Pedro de Arlanza (Burgos).jpg|thumb|[[Monasterio de San Pedro de Arlanza]].]]
+En el inicio de la Edad Media se pudieron escribir en la provincia de Burgos las que algunos autores ven como las primeras palabras escritas en [[lengua castellana|castellano]]: los [[cartularios de Valpuesta]] son una serie de documentos del siglo {{versalita|xii}} que, a su vez, son copias de otros documentos, algunos de los cuales se remontan al siglo {{versalita|ix}}, si bien la autenticidad de algunos de ellos es discutida. Están escritos en un [[latín]] muy deficiente que trasluce algunos elementos propios de un dialecto [[lengua romance|romance]] hispánico, que ya se corresponde con las características propias del [[lengua castellana|castellano]], lengua de la que podrían ser su primera manifestación escrita conservada. El [[estatuto de autonomía de Castilla y León]] los menciona en su preámbulo como uno de los primeros testimonios escritos en lengua castellana. Por ello, [[Valpuesta]], al igual que [[San Millán de la Cogolla]], se atribuye el título de «[[Cuna del Castellano]]». El profesor [[Francisco Cantera]] recoge en sus estudios el [[sustrato vasco en lenguas romances]]. La de Valpuesta desciende de la visigoda [[diócesis de Oca]], en territorio de los [[Autrigones]], que más tarde se conoce como [[Bardulia]] y que es origen de Castilla. Otros monasterios que han servido como centro cultural de desarrollo político y cultural de Castilla son el [[monasterio de San Salvador de Oña]] y el [[monasterio de San Pedro de Cardeña]] ([[Beato de San Pedro de Cardeña]]).
+
+[[Archivo:Interior del Monasterio de las Huelgas II.jpg|miniatura|izquierda|Yesería mudéjar con la heráldica del Reino de Castilla en el [[Monasterio de Las Huelgas (Burgos)|Monasterio de Las Huelgas]], [[Burgos]] ]]
+
+El Reino de Castilla ({{lang-la|Regnum Castellae}}) fue uno de los reinos medievales de la [[península ibérica]]. Castilla surgió como entidad política autónoma en el siglo {{versalita|ix}} bajo la forma de [[Condado de Castilla|condado]] vasallo de [[Reino de León|León]], alcanzando la categoría de «reino» en el siglo {{versalita|xi}}. Su nombre se debió a la gran cantidad de castillos que se encontraban en la zona.
+
+=== Edad Moderna ===
+[[Archivo:Consulado del Mar (Burgos).jpg|miniatura|[[Consulado de Burgos]]. El comercio de lana con [[Flandes]] a través de los puertos cántabros y vascos hizo florecer la ciudad de Burgos en la Edad Moderna]]
+
+La ciudad de Burgos era un punto estratégico en el comercio de la lana castellana en [[Flandes]], a través de los puertos [[Cantabria|cántabros]]. Varias [[Cortes de Castilla|cortes]] fueron celebradas en la ciudad, cuyos diputados tenían en privilegio de ser los primeros en hablar, tal como figura en uno de los lemas de su escudo. Las [[Leyes de Burgos]] sentaron las bases del [[derecho indiano]] y más tarde de los derechos humanos. En esa época nació el jurista [[Francisco de Vitoria]].
+
+=== Edad Contemporánea ===
+[[Archivo:Burgos - Monumento a El Empecinado.jpg|miniatura|[[Mausoleo del Empecinado|Monumento funerario a «El Empecinado» en Burgos]] ]]
+;Guerra de la Independencia
+El hecho de armas más importante que tuvo lugar en la provincia fue la [[batalla de Espinosa de los Monteros]] el 10 y 11 de noviembre de 1808, siendo una de las pocas batallas de todas las [[guerras napoleónicas]] en Europa que duraría dos días.
+
+;Nacimiento de la provincia de Burgos
+{{VT|Anexo:Burgos 1833|1=Burgos 1833}}
+[[Archivo:Carlistas en Miranda de Ebro.jpg|miniatura|Tropas liberales llamadas «peseteros» o [[chapelgorris]] en 1835 en [[Miranda de Ebro]] ]]
+[[Archivo:"Les Gargantas (forges) de Pancorbo- le tunnel" (19942094941).jpg|miniatura|Paso del tren por el [[desfiladero de Pancorbo]] en el {{siglo|XIX||s}}]]
+
+Tras el fallecimiento de [[Fernando VII]], la [[María Cristina de Borbón|reina regente]] designa secretario de Fomento a [[Javier de Burgos]] encomendándole como tarea la división civil del territorio español.<ref>''Gaceta de Madrid'', 22 de octubre de 1833</ref> Los límites de la división provincial de 1833 eran:
+
+{{cita|Por el N. limita esta provincia con la de Santander; por el E. con las de Vizcaya, Álava, Logroño y Soria; por el S. con esta última y la de Segovia, y por el O. con las de Valladolid y Palencia.<ref>''Colección de Decretos del Rey Nuestro Señor D. Fernando VII'', tomo 18, Madrid 1834, páginas 298-299</ref>}}
+
+{{cita|Su límite E. empieza de la [[Peña de Ordunte]], y sigue la línea divisoria actual del Valle de [[Valle de Mena|Mena]] y de [[Valle de Tudela|Tudela]], que quedan para esta provincia con al del señorío de Vizcaya y Alava, hasta nuestra señora de Herrera en la margen derecha del [[Ebro]]; corre luego por la línea divisoria de la nueva provincia de Logroño, por los [[montes Obarenes]], S. de [[Pancorbo]], O. de [[Foncea]], por entre [[Altable]] y [[San Millán de Yécora]], [[Treviana]] y [[Valluércanes]]; atraviesa el [[río Tirón]] en la confluencia con el río [[Lachigo]] y continúa por el E. de [[Espinosa del Monte de Rioja]] y de [[Pradilla (Burgos)|Pradilla]] a buscar el río Tirón, por cuya margen derecha sigue hasta su origen, pasa por el [[puerto de la Demanda]], entre [[Canales (Burgos)|Canales]] y [[Valle de Valdelaguna|Huerta de la Sierra]] y origen del río [[Neila]]. Luego va por el [[pico de Urbión]], S. de [[Regumiel de la Sierra|Regumiel de Canicosa]] a buscar los cerros que se paran de la provincia de Soria a [[Aldea del Pinar|Aldea de Ontoria]], [[Hontoria del Pinar|Ontoria del Pinar]] y [[Navas del Pinar|Navas del Pinar de Ontoria]], que quedan para esta provincia. Psa después por entre [[La Gallega (Burgos)|La Gallega]] y [[Espejón]], San Asensio y [[Huerta de Rey|Huerta del Rey]], [[Alcubilla de Avellaneda]], [[Hinojar del Rey|Hinojal del Rey]], Alcoba de la Torre y [[Brazacorta]] a buscar el monte que da origen al río [[Pilde]], y continúa hasta el puente de Lavid, donde termina.}}
+
+{{cita|El límite S. principia en este punto, quedando [[la Vid (Burgos)|Lavid]] para esta provincia, y sigue por el O. de [[Santa Cruz de la Salceda]], de [[Fuentelcésped]], [[Valdeherreros]], [[Milagros (Burgos)|Milagros]] y [[Pardilla (Burgos)|Pardilla de Moradillo]], [[la Sequera de Haza|La Sequera]], [[Valdezate]] y [[Nava de Roa]] donde termina.}}
+
+{{cita|El límite O. empieza aquí, y sigue por el O. de [[San Martín de Rubiales]], la antigua divisoria hasta pasado [[Peral de Arlanza|el Peral]]; atraviesa el [[río Arlanza]] al O. de este pueblo, y continúa por el E. de Palencia. Cruza el [[río Arlanzón]] y la carretera de Burgos a Valladolid al E. de [[Villodrigo]], y va al encuentro de la margen derecha del [[Pisuerga]], más abajo de la confrontación de [[Astudillo]]. Sigue luego por la orilla de dicho río hasta poco más allá de [[Herrera de Pisuerga]], y continúa quedando el [[Canal de Castilla]] en la provincia de Palencia, por el E. de [[Alar del Rey]], hasta [[Báscones de Ebro]] donde termina.}}
+
+{{cita|El límite N. sigue por la actual línea divisoria del partido de [[Reinosa]], que queda para Santander, y la de las [[Las Merindades|Merindades de Castilla]], [[Espinosa de los Monteros]] y [[Valle de Mena]], que quedan para esta provincia, hasta el monte o peña [[Ordunte]]donde termina.}}
+
+En la segunda mitad del siglo {{versalita|xix}} en la provincia de Burgos se construyeron once estaciones de [[telégrafo óptico]], de la [[Línea de Castilla]], que unía [[Madrid]] con [[Irún]].
+
+;Guerra civil
+{{AP|Guerra civil española en la provincia de Burgos}}
+[[Archivo:Palacio de la Capitanía General, Burgos (Spain).jpg|miniatura|[[Palacio de Capitanía General (Burgos)|Palacio de Capitanía]] ]]
+La [[guerra civil española]] (1936-1939) tuvo un desarrollo desigual en las provincias de la actual comunidad autónoma de [[Castilla y León]]. La provincia de Burgos albergaba el cuartel general de la [[VI División orgánica]] y una nutrida guarnición. Según los planes del [[Emilio Mola|general Mola]], la VI División debía formar una fuerte columna, que confluiría con otra enviada desde [[Zaragoza]] para caer sobre [[Madrid]] a través del puerto de Somosierra por la carretera [[N-I]].
+
+El [[Domingo Batet Mestres|general Batet]] y otros mandos fueron arrestados por los golpistas cuando el 19 de julio sacaron las tropas a la calle.
+[[Archivo:Campo 1945.png|miniaturadeimagen|thumb|right|300px|Vista aérea del campo de concentración de Miranda de Ebro en el año 1945.]]
+Se produjo una fuerte resistencia al golpe en las localidades con mayor concentración de obreros, como [[Miranda de Ebro]], pero los sublevados se hicieron con el control de casi toda la provincia en unos días (excepto algunos valles del norte de las [[Merindades (comarca)|Merindades]]-[[Espinosa de los Monteros]], [[Valle de Mena]], [[Valle de Losa]], [[Alfoz de Santa Gadea]], [[Alfoz de Bricia]]...) y el extremo norte de [[La Lora]], desde los que hubo varios contraataques republicanos no muy exitosos; hasta el verano de 1937, en el que estas zonas son conquistadas durante la caída del frente del Norte, dando comienzo a una violenta represión.
+
+Pero la provincia de Burgos, y sobre todo su capital, destacan por su importancia en la formación y organización de la [[zona sublevada]]. Durante la [[guerra civil española]], la ciudad de Burgos fue sede de la [[Junta de Defensa Nacional]]. En la ciudad tuvo también lugar la formación del Primer Gobierno nacional de España (1938-1939), durante el cual [[Francisco Franco]] asume oficialmente los cargos de [[jefe de Estado]] y de [[Presidente del Gobierno de España|Gobierno]]. Incluso el gobierno franquista permaneció en Burgos hasta el 18 de octubre de 1939, cuando se trasladó a [[Madrid]] (la guerra civil había acabado el 1 de abril, es decir que por ejemplo cuando se inicia la [[Segunda Guerra Mundial]] Burgos es la capital de España). El 9 de agosto se forma en esta ciudad el [[Segundo Gobierno de Francisco Franco|segundo gobierno franquista]].
+
+En la provincia existió, durante y tras la contienda, el [[campo de concentración de Miranda de Ebro]].
+[[Archivo:Félix Rodríguez de la Fuente realizando una exhibición con una rapaz en el hipódromo de Lasarte (3 de 4) - Fondo Marín-Kutxa Fototeka.jpg|thumb|El pozano [[Félix Rodríguez de la Fuente]], divulgador y naturalista.]]
+;Franquismo
+Destaca el desarrollismo y la emigración del campo a la ciudad a partir de los años 50, haciendo que las tres ciudades principales creciesen física y demográficamente. El 3 de diciembre de 1970, tuvo lugar el llamado [[Proceso de Burgos]], un juicio contra dieciséis miembros de la organización terrorista [[Euskadi Ta Askatasuna|ETA]] acusados del asesinato de tres personas. Las [[pena de muerte|condenas a muerte]] de seis de los encausados no se ejecutaron, conmutándose por penas de reclusión.<ref>{{Cita web |título=40 aniversario del Proceso de Burgos |año=2010 |editorial=El Mundo |url=http://www.elmundo.es/elmundo/2010/12/02/paisvasco/1291298318.html}}</ref>
+
+;Etapa democrática
+[[Archivo:Palacio Isla Lateral.JPG|miniatura|[[Instituto Castellano y Leonés de la Lengua]], en la ciudad de [[Burgos]] ]]
+
+Con la aprobación de la [[Constitución española de 1978]] y el desarrollo de las [[comunidades autónomas]], la provincia de Burgos estaría presente en la pretendida región de Castilla y León, formada por las once provincias de los antiguos territorios de [[Castilla la Vieja]] y [[León (región)|León]], algo que se ya se intentó gestar durante la [[II República española|II República]].<ref>Berzal de la Rosa, E., ''Por poco no fuimos "Comunidad Histórica",'' en ''La larga marcha de la Autonomía'', Cortes de Castilla y León, Valladolid, 2007, pp. 47-63.</ref> Pero dos provincias con fuertes lazos y limítrofes con Burgos se desligaron pronto de este proyecto autonómico, creando sus propias comunidades uniprovinciales: [[Provincia de Santander (España)|Santander]] se constituyó en la comunidad autónoma de [[Cantabria]] y lo propio hizo [[Provincia de Logroño|Logroño]], al crear la comunidad autónoma de [[La Rioja (España)|La Rioja]], ambas en 1982.
+
+Entre los planteamientos para crear una autonomía para Castilla y León, se manejaba la idea de que las provincias anteriores finalmente formasen parte de esta región, que sin ellas se planteaba en nueve provincias y con la duda de si [[Provincia de León|León]] participaba del proyecto. Los parlamentarios de Castilla y León se constituyeron en Asamblea en 1977 y el 13 de junio de 1978 un Real Decreto aprueba la [[preautonomía]] para Castilla y León,<ref>[http://www.boe.es/boe/dias/1978/06/30/pdfs/A15580-15581.pdf REAL DECRETO 151911978, de 13 de junio. por el que se desarrolla el Real Decreto-ley 2011978 de 13 de junio, que aprueba el régimen preautonómico para Castilla y León.]</ref> abierta a las once provincias, pero Logroño y Santander lo rechazan y León se incorporará en 1980.
+
+[[Archivo:Lerma VistaAérea1.jpg|miniatura|izquierda|[[Lerma (España)|Lerma]] ]]
+
+El ente preautonómico contaba con el [[Consejo General de Castilla y León|Consejo General]] como órgano ejecutivo, que se estableció en la ciudad de [[Burgos]], concretamente en el palacio de la [[Diputación Provincial de Burgos|Diputación Provincial]] y en el [[Palacio de la Isla]], y que presidió en un primer momento el burgalés [[Juan Manuel Reol|Juan Manuel Reol Tejada]], de la [[Unión de Centro Democrático|UCD]]. Aunque en 1978 unos 4000 burgaleses se manifestaron en favor de la autonomía para Castilla y León,<ref>Berzal de la Rosa, E., ''La larga marcha de la Autonomía'', Cortes de Castilla y León, Valladolid, 2007, p. 86</ref> las tensiones hacían peligrar el proceso. Por una parte, en León había intentos de crear una región propia y también en [[Provincia de Segovia|Segovia]] se dieron pasos para una autonomía de la provincia. En [[Palencia]], en octubre de 1979, se inició formalmente el proceso autonómico castellanoleonés. En el caso de la provincia de Burgos, los 2/3 de los municipios aprobaron la iniciativa autonómica sin problemas, no así en León y Segovia.
+[[Archivo:Aranda de Duero - Iglesia de Santa María la Real 22.JPG|thumb|[[Aranda de Duero]].]]
+Pero la provincia de Burgos vivió momentos convulsos en el proceso a raíz de la pérdida de la capitalidad de la futura autonomía. En mayo de 1981 la [[Unión de Centro Democrático|UCD]] decidió incluir en el proyecto de [[Estatuto de Autonomía]] el traslado de la capital a [[Tordesillas]], que suponía además el protagonismo de la cercana ciudad de [[Valladolid]]. Esto provocó la reacción de dos miembros burgaleses de la UCD como fueron [[José María Codón]] y el alcalde de la capital, [[José María Peña San Martín]], que formaron la Junta pro Burgos Cabeza de Castilla. El enconado enfrentamiento de dos ciudades pujantes como Burgos y Valladolid, sumado a problemas heredados como la entonces no conseguida escisión del [[Universidad de Burgos|campus universitario de Burgos]] de la [[Universidad de Valladolid]], provocó el rechazo de la Cabeza de Castilla a que la capital fuese a tierras vallisoletanas, algo que perdura en el ideario burgalés y que provoca rivalidades. Además, el movimiento burgalesista se unió al leonés, ya que ambos temían el centralismo regional en Valladolid.
+
+Entre otros actos reivindicativos, se celebraron plenos extraordinarios y manifestaciones de adhesión a la capitalidad de Castilla y León para Burgos. Ante la negativa a revertir la situación, se llegó a proponer la creación de una autonomía para Castilla la Vieja (incluyendo Cantabria y La Rioja, pero sin contar con Valladolid o Palencia) e, incluso, la posibilidad de una comunidad autónoma uniprovincial para Burgos.
+
+[[Archivo:Padre Florez.jpg|miniatura|[[Villadiego]] ]]
+
+El momento más crítico tuvo lugar el 6 de mayo de 1982 en [[Villadiego]], cuando su alcalde y diputado provincial de la [[Unión de Centro Democrático|UCD]], Agustín de la Sierra Herrera, consiguió la aprobación de una moción municipal que declaraba nula su adhesión al proyecto autonómico de Castilla y León. La acción fue secundada por el Ayuntamiento de [[Humada]] y posteriormente por otros 19 consistorios. Fue entonces cuando el entonces presidente del Consejo General de Castilla y León, José Manuel García-Verdugo Candón, instó de manera contundente a rechazar tales actos y volver al proceso autonómico para Castilla y León. El mismo día del escrito, el 14 de mayo, la Diputación Provincial burgalesa hizo patente su intención de continuar en el proyecto castellano y leonés, dejando abierta la puerta de la capitalidad y de la incorporación de cántabros y riojanos.<ref>[http://descargas.cervantesvirtual.com/servlet/SirveObras/12706185436714839876657/012030_9.pdf González Clavero, M., ''La reacción burgalesa a la pérdida de la capitalidad,'' en ''Fuerzas políticas en el proceso autonómico de Castilla y León 1975-1983'', pp. 704-711]</ref>
+
+[[Archivo:Escaleras a la Catedral -- 2023 -- Burgos, Castilla y León, España.jpg|miniatura|izquierda|En 2021 la [[catedral de Burgos]] cumple el aniversario de su 800 años]]
+
+Finalmente, tras las diversas dificultades, se creó la comunidad autónoma de [[Castilla y León]], formada por nueve provincias, entre las que se incluye la de Burgos. El [[Estatuto de Autonomía de Castilla y León de 1983|Estatuto de Autonomía de Castilla y León]] fue aprobado por el 25 de febrero de 1983. Aunque la sede del [[Junta de Castilla y León|gobierno]] y el [[Cortes de Castilla y León|parlamento]] regionales, quedó en Valladolid, en Burgos se establecieron órganos autonómicos como el [[Tribunal Superior de Justicia de Castilla y León]].
+
+'''Siglo XXI'''
+
+En el {{siglo|XXI||s}} se construyó una [[Estación de Burgos Rosa Manzano|nueva estación de ferrocarril]] en Burgos se encuentra a las afueras de la ciudad, la antigua estación es actualmente el centro de ocio infantil y juvenil [[La Estación (Burgos)|La Estación]].
+
+También se construyó un nuevo hospital en [[Burgos]] el [[Hospital Universitario de Burgos|HUBU]] para sustituir al antiguo General Yagüe que fue derruido en 2017.
+
+También el 29 de julio del 2009 en Burgos hubo un [[Atentado de Burgos de 2009|atentado en la casa cuartel de la guardia civil]] reivindicado por [[Euskadi Ta Askatasuna|ETA]], afortunadamente no hubo víctimas mortales pero hubo 65 heridos y el edificio quedó seriamente dañado y tuvo que ser rehabilitado.
+
+== Organización territorial ==
+{{AP|Anexo:Divisiones administrativas de la provincia de Burgos|l1=Divisiones administrativas de la provincia de Burgos}}
+
+=== Municipios ===
+{{AP|Anexo:Municipios de la provincia de Burgos|l1=Municipios de la provincia de Burgos}}
+Existen 371 municipios en la provincia.
+
+{| class="infobox" style="text-align:center; width:97%; margin-right:10px; font-size:90%"
+|+ align="center" style="font-weight:bold" | Municipios más poblados
+|-
+! rowspan="12" |
+[[Archivo:Burgos city view facing south east.jpg|border|105px|Burgos]]<br>[[Burgos]]<br>[[Archivo:Miranda de Ebro - panorámica urbana desde el Castillo 1.jpg|border|105px|Miranda de Ebro]]<br>[[Miranda de Ebro]]<br>[[Archivo: Aranda de Duero, Plaza Mayor.jpg|border|105px|Aranda de Duero]]<br>[[Aranda de Duero]]
+|-
+! align="center" style="background:#f5f5f5;" | N.º
+! align="center" style="background:#f5f5f5;" | Municipio
+! align="center" style="background:#f5f5f5;" | Población
+! align="center" style="background:#f5f5f5;" | N.º
+! align="center" style="background:#f5f5f5;" | Municipio
+! align="center" style="background:#f5f5f5;" | Población
+! rowspan="12" |
+[[Archivo:Briviesca - Plaza Mayor 1.jpg|border|105px|Briviesca]]<br>[[Briviesca]]<br>[[Archivo:Medina de Pomar - Alcazar de los Condestables 2.jpg|border|105px|Medina de Pomar]]<br>[[Medina de Pomar]]<br>[[Archivo:Plazavillarcayo.JPG|border|105px|Villarcayo de Merindad de Castilla la Vieja]]<br>[[Villarcayo de Merindad de Castilla la Vieja]]
+|-
+| align="center" style="background:#f0f0f0;" | 1 || align="left" | '''[[Burgos]]''' ||175 895|| align="center" style="background:#f0f0f0;" | 11 || align="left" | '''[[Salas de los Infantes]]''' ||1984
+|-
+| align="center" style="background:#f0f0f0;" | 2 || align="left" | '''[[Miranda de Ebro]]'''||36 018|| align="center" style="background:#f0f0f0;" | 12 || align="left" | '''[[Villagonzalo Pedernales]]''' ||1882
+|-
+| align="center" style="background:#f0f0f0;" | 3 || align="left" | '''[[Aranda de Duero]]''' ||33 757|| align="center" style="background:#f0f0f0;" | 13 || align="left" | '''[[Arcos de la Llana]]''' ||1835
+|-
+| align="center" style="background:#f0f0f0;" | 4 || align="left" | '''[[Briviesca]]''' ||6560|| align="center" style="background:#f0f0f0;" | 14 || align="left" | '''[[Belorado]]''' || 1834
+|-
+| align="center" style="background:#f0f0f0;" | 5 || align="left" | '''[[Medina de Pomar]]''' || 5997 || align="center" style="background:#f0f0f0;" | 15 || align="left" | '''[[Espinosa de los Monteros]]''' ||1648
+|-
+| align="center" style="background:#f0f0f0;" | 6 || align="left" | '''[[Villarcayo de Merindad de Castilla la Vieja]]''' || 4047 || align="center" style="background:#f0f0f0;" | 16 || align="left" | '''[[Quintanar de la Sierra]]''' || 1513
+|-
+| align="center" style="background:#f0f0f0;" | 7 || align="left" | '''[[Valle de Mena]]'''||4140|| align="center" style="background:#f0f0f0;" | 17 || align="left" | '''[[Melgar de Fernamental]]''' ||1513
+|-
+| align="center" style="background:#f0f0f0;" | 8 || align="left" | '''[[Lerma (Burgos)|Lerma]]''' ||2556|| align="center" style="background:#f0f0f0;" | 18 || align="left" | '''[[Villadiego]]''' ||1444
+|-
+| align="center" style="background:#f0f0f0;" | 9 || align="left" | '''[[Roa (Burgos)|Roa]]''' ||2244|| align="center" style="background:#f0f0f0;" | 19 || align="left" | '''[[Villalbilla de Burgos]]''' || 1514
+|-
+| align="center" style="background:#f0f0f0;" | 10 || align="left" | '''[[Alfoz de Quintanadueñas]]''' ||2133|| align="center" style="background:#f0f0f0;" | 20 || align="left" | '''[[Ibeas de Juarros]]''' || 1445
+|-
+| colspan="11" align="center" style="background:#f5f5f5;" |<small>Fuente: [[Instituto Nacional de Estadística (España)|INE 2024]]<ref name="INE"/></small>
+|}{{clear}}
+
+La provincia de Burgos es la 6.ª de España en que existe un mayor porcentaje de habitantes concentrados en su capital (47,64 %, frente al 31,96 % del conjunto de España).
+
+=== Comarcas ===
+[[Archivo:Mapa Comarcas de Burgos.PNG|miniatura|Mapa de las comarcas de Burgos:
+{{Leyenda|#0000AA|Merindades}}
+{{Leyenda|#CCFF00|La Bureba}}
+{{Leyenda|#AA0000|Ebro}}
+{{Leyenda|#808000|Sedano y Las Loras}}
+{{Leyenda|#FF0000|Odra-Pisuerga}}
+{{Leyenda|#00AA00|Alfoz de Burgos}}
+{{Leyenda|#D4AA00|Montes de Oca}}
+{{Leyenda|#892CA0|Arlanza}}
+{{Leyenda|#D40055|Sierra de la Demanda}}
+{{Leyenda|#008080|Ribera del Duero}}]]
+
+La provincia de Burgos está dividida en diez [[Anexo:Comarcas de la provincia de Burgos|comarcas]]:
+
+* Comarca de [[Las Merindades]]: es una comarca que ocupa el tercio norte de la provincia de Burgos. Está limitada al oeste y noroeste por la comunidad autónoma de [[Cantabria]], al noreste la provincia de [[Vizcaya]], al este la provincia de [[Álava]] y al sur por las comarcas burgalesas de Ebro, La Bureba y Páramos. La cabeza de la Comarca es [[Villarcayo]] aunque el municipio más poblado es [[Medina de Pomar]] seguidos de Villarcayo, [[Espinosa de los Monteros]], [[Trespaderne]], [[Frías (Burgos)|Frías]]... Cuenta con 360 [[Entidad Local Menor|entidades locales menores]]. Tiene una población de 21.951 habitantes a 1 de enero de 2024 según los datos del INE.
+* Comarca de [[Páramos (comarca)|Páramos]]: al noroeste de la provincia, también conocida como «Sedano y Las Loras», cuenta con 55 [[Entidad Local Menor|entidades locales menores]]. La capital de esta comarca es [[Sedano]]. Tiene una población de 1.746 habitantes a 1 de enero de 2024, según los datos del INE.
+* Comarca de [[La Bureba]]: al nordeste de la provincia y está regada por multitud de arroyos que van a desembocar a través de los ríos [[Homino]], [[río Oca|Oca]] y [[río Tirón|Tirón]] al [[Ebro]]. Considerada como la ''verdadera esencia de Castilla'' a la que [[Azorín]] definió como ''el corazón de la tierra de Burgos'' fue asentamiento de los antiguos [[Autrigón|Autrigones]], que tenían su capital en la actual [[Briviesca]], cuenta con 46 [[Entidad Local Menor|entidades locales menores]]. Tiene una población de 10.117 habitantes a 1 de enero de 2024, según los datos del INE.
+* [[Comarca del Ebro]]: situada al noreste de la provincia y está recorrida de noroeste a sureste por el [[río Ebro]]; los [[Montes Obarenes]] separan la comarca de la meseta por el oeste y su capital es [[Miranda de Ebro]]. También se incluye dentro de esta comarca el [[enclave de Treviño]]. Cuenta con 48 [[Entidad Local Menor|entidades locales menores]]. Tiene una población de 39.212 habitantes a 1 de enero de 2024, según los datos del INE.
+* Comarca de [[Odra-Pisuerga]]: situada entre el río [[Pisuerga]] y su afluente, el [[Odra]], en la zona centro y oeste de la provincia de Burgos, cuenta con 52 [[Entidad Local Menor|entidades locales menores]]. Tiene una población de 8.941 a 1 de enero de 2024 según los datos del INE.
+* Comarca del [[Alfoz de Burgos]]: cuenta con 82 [[Entidad Local Menor|entidades locales menores]]. Tiene una población de 203.243 habitantes a 1 de enero de 2024 según los datos del INE.
+* Comarca de [[Montes de Oca (comarca)|Montes de Oca]]: cuenta con 31 [[Entidad Local Menor|entidades locales menores]]. Tiene una población de 4.932 habitantes según los datos del INE a 1 de enero de 2024
+* Comarca de [[Comarca del Arlanza|Arlanza]]: está recorrida por el [[río Arlanza]] y su capital es [[Lerma (Burgos)|Lerma]], cuenta con 109 [[Entidad Local Menor|entidades locales menores]]. Tiene una población de 9.167 habitantes a 1 de enero de 2024 según los datos del INE.
+* Comarca de la [[Sierra de la Demanda (comarca)|Sierra de la Demanda]]: situada al sureste de la provincia de Burgos. Recorrida por el [[río Arlanza]], está ubicada dentro del [[Sistema Ibérico]], al sur de las estribaciones de la [[sierra de la Demanda]], cuenta con 12 [[Entidad Local Menor|entidades locales menores]], entre ellas Neila, una de las más preciosas rutas turísticas de España. Tiene una población de 10.082 habitantes a 1 de enero de 2024, según los datos del INE.
+* Comarca de la [[Ribera del Duero]]: situada en la cuenca del [[río Duero]], al sur de la provincia de Burgos. Su capital es [[Aranda de Duero]]. Una subcomarca de la Ribera del Duero es el [[Valle del Esgueva]]. Cuenta con 8 [[Entidad Local Menor|entidades locales menores]]. Tiene una población de 50.324 a 1 de enero de 2024 según los datos del INE.
+
+== Gobierno y administración provincial ==
+{{AP|Diputación Provincial de Burgos}}
+[[Archivo:Burgos - Diputación Provincial 2.jpg|miniatura|[[Diputación Provincial de Burgos]] ]]
+
+Actualmente la [[Diputación Provincial de Burgos|Diputación Provincial]] está gobernada por el [[Partido Popular]]. La composición del Pleno tras las [[Elecciones municipales de España de 2019|elecciones municipales de 2019]] fue la siguiente: El [[Partido Socialista Obrero Español|PSOE]] 11 representantes, el [[PP]] 10 diputados, [[Ciudadanos (España)|Ciudadanos]] obtuvo 3 representantes y [[Vox (partido político)|Vox]] consiguió 1 representante<ref>{{Cita web |url=https://resultados.eleccioneslocaleseuropeas19.es/MUN2019/i/es/mun2019_diputaciones.pdf |título=Resultados Diputaciones Provinciales Elecciones Municipales 2019. Ministerio del Interior |fechaacceso=2 de julio de 2019 |fechaarchivo=2 de julio de 2019 |urlarchivo=https://web.archive.org/web/20190702180053/https://resultados.eleccioneslocaleseuropeas19.es/MUN2019/i/es/mun2019_diputaciones.pdf |deadurl=yes}}</ref> El presidente actual de la Diputación Provincial de Burgos es César Rico Ruiz.
+
+La circunscripción electoral de Burgos elige cuatro [[diputado]]s al [[Congreso de los Diputados de España|Congreso]]. Tras las [[Elecciones generales de España de noviembre de 2019|elecciones generales de noviembre de 2019]] la provincia obtuvo dos diputados del PSOE y dos del PP.<ref>[https://resultados.10noviembre2019.es/Congreso/Total-nacional/Castilla-y-Leon/Burgos/30/es Elecciones Generales Noviembre 2019. Congreso de los Diputados. Circunscripción de Burgos. Ministerio del Interior]</ref> Por su parte, en los mismos comicios se eligieron los cuatro representantes en el [[Senado de España|Senado]], siendo en este caso dos [[senador]]es socialistas y dos ''populares''.<ref>[https://resultados.10noviembre2019.es/Senado/Total-nacional/Castilla-y-Leon/Burgos/33/es Elecciones Generales Noviembre 2019. Senado. Circunscripción de Burgos. Ministerio del Interior]</ref>
+
+En las [[Cortes de Castilla y León]], la provincia de Burgos tiene derecho a once procuradores. Después de las [[Elecciones a las Cortes de Castilla y León de 2019|elecciones autonómicas de 2019]] los representantes burgaleses fueron cinco del PSOE, tres del PP, dos de Ciudadanos y uno de Podemos.<ref>[http://servicios.jcyl.es/prea/busquedaAvanzadaAction.html Servicio de Información Electoral. Elecciones a Cortes de Castilla y León. Mayo de 2019. Junta de Castilla y León]</ref> Por dicha circunscripción salió elegido el candidato ganador de las elecciones, [[Luis Tudanca]] (PSOE).
+
+Otro ente político relevante en la provincia es la [[Gobierno de España|Subdelegación del Gobierno]] en Burgos, cargo ocupado en 2019 por Pedro de la Fuente Fernández, militante socialista.
+
+Por otro lado, las alcaldías de los cinco mayores municipios están regentadas de la siguiente manera:
+
+{{lista de columnas|2|
+* En Burgos es alcalde [[Daniel de la Rosa|Daniel de la Rosa Villahoz]] (PSOE).
+* En Miranda de Ebro es alcaldesa [[Aitana Hernando Ruíz]] (PSOE).
+* En Aranda de Duero es alcaldesa [[Raquel González Benito]] (PP).
+* En Briviesca es alcalde Álvaro Morales Álvarez (PSOE).
+* En Medina de Pomar es alcalde Isaac Angulo Gutiérrez (PSOE).
+}}
+
+En el [[enclave de Treviño|enclave burgalés de Treviño]], rodeado por [[Álava]], el municipio de [[Condado de Treviño]] está gobernado por el [[PNV]] y el de [[La Puebla de Arganzón]] por [[EH Bildu]], únicos ayuntamientos con partidos radicados en el [[País Vasco]] al frente de las respectivas alcaldías.
+
+== Demografía ==
+[[Archivo:Arquitectura Tradicional 1.JPG|miniatura|[[Espinosa de los Monteros]] ]]
+
+Según los últimos datos recogidos en el [[Instituto Nacional de Estadística (España)|INE]] (2024), la provincia de Burgos tiene una superficie de {{Nts|14292}}&nbsp;km² y una población de {{Nts|359740}} personas,<ref name="INE"/> resultando una densidad de 25&nbsp;hab/km², similar a la densidad de la comunidad autónoma de 25,42&nbsp;hab/km² y muy inferior a los 95,04&nbsp;hab/km² de España. La provincia se sitúa como la tercera más poblada de Castilla y León. Presenta un escaso dinamismo demográfico. En el conjunto nacional, la provincia se encuentra en el puesto 36.<ref>[[Anexo:Provincias de España por población]]</ref>
+
+La población está repartida en 371 municipios (INE 2024). La distribución de la población burgalesa no es uniforme, distinguiéndose tres áreas especialmente pobladas que son a su vez las más dinámicas demográficamente: las áreas de [[Aranda de Duero]], de [[Burgos]] y de [[Miranda de Ebro]], que aglutinan conjuntamente más del 65 % de la población provincial, un porcentaje que tiende a aumentarse por el mayor dinamismo de estas áreas frente al resto de la provincia.
+
+El principal problema demográfico de la provincia es el medio rural, ya que mientras que los grandes núcleos de población se mantienen estables o mantienen un crecimiento paulatino, el campo y las zonas rurales están en plena despoblación. Burgos es la provincia española con mayor número de municipios, sin embargo, la mayoría de ellos no alcanzan los 1000&nbsp;habitantes.
+
+;Reseña histórica
+[[Archivo:Variación de la población española entre 1900 y 2000.png|miniatura|[[Demografía de España|Variación de la población española]] entre 1900 y 2000]]
+
+En el censo de 1900, la [[población de hecho]] en la provincia era de {{Nts|338828}}&nbsp;habitantes.<ref>[http://www.ine.es/inebaseweb/pdfDispacher.do?td=69558&ext=.pdf Censo del INE en 1900 en la provincia de Burgos.]</ref> En 1950, la provincia de Burgos alcanzó los {{Nts|397048}}&nbsp;habitantes, la máxima población nunca registrada.<ref>{{Cita web |título=Población de la provincia de Burgos |año=1991 |editorial=igme |url=http://www.igme.es/Internet/web_aguas/igme/publica/libros1_HR/libro74/pdf/lib74/in_02.pdf |fechaacceso=febrero de 2010 |urlarchivo=https://web.archive.org/web/20100329201830/http://www.igme.es/Internet/web_aguas/igme/publica/libros1_HR/libro74/pdf/lib74/in_02.pdf |fechaarchivo=29 de marzo de 2010}}</ref> A partir de esta fecha, la población disminuyó notablemente hasta que en la década de 1990 se bajó de los {{Nts|350000}}&nbsp;habitantes, cifra que no se recuperaría hasta 2002. En el año 2009 se rebasaron los {{Nts|375000}}&nbsp;habitantes, algo que no ocurría desde la década de 1960.
+
+{{Gráfica de evolución|tipo=demográfica|anchura=850|color_12=blue|nombre=la provincia de Burgos|posición=centro|1900|338828|1910|346694|1920|336472|1930|355299|1940|378580|1950|397048|1960|380791|1970|358075|1981|362825|1991|355646|2001|349810|2011|375657|2018|356119|notas=<small>
+{{leyenda|#88c2cc|[[Población de derecho]] (1900-1991) o [[población de derecho|población residente]] (2001) según los censos de población del [[Instituto Nacional de Estadística (España)|INE]].<ref>[http://www.ine.es/jaxiBD/tabla.do?per=12&type=db&divi=DPOH&idtab=11 Datos obtenidos del INE.] {{Wayback|url=http://www.ine.es/jaxiBD/tabla.do?per=12&type=db&divi=DPOH&idtab=11 |date=20101116130809}}</ref>}}
+{{leyenda|#115cc3|Población según el [[padrón municipal]] de 2011 del [[Instituto Nacional de Estadística (España)|INE]].}}</small>
+}}
+
+<center>
+{| class="wikitable"
+|+Evolución demográfica
+! 2000!! 2001!! 2002!! 2003!! 2004!! 2005!! 2006!! 2007!! 2008!! 2009!! 2010!! 2011!! 2013 !! 2019
+|-
+|{{Nts|347240}}||{{Nts|349810}}|| {{Nts|352723}}||{{Nts|355205}}||{{Nts|356437}}||{{Nts|361021}}||{{Nts|363874}}||{{Nts|365972}}||{{Nts|373672}}||{{Nts|375563}}||{{Nts|374826}}||{{Nts|375657}}||{{Nts|371248}}||{{Nts|356958}}
+|}
+</center>
+
+<gallery mode="packed" heights="300" style="margin:0;">
+Burgos Poblacion-2018.png|Población por municipio en 2018
+Burgos Densidad-2018.png|Densidad de población por municipio en 2018
+Burgos Crecimiento 1998-2008.png|Crecimiento de la población entre 1998 y 2008
+Burgos Crecimiento 2008-2018.png|Crecimiento de la población entre 2008 y 2018
+</gallery>
+
+=== Movimientos migratorios ===
+En 2015, la población de la provincia de Burgos se situaba en {{Nts|364002}}&nbsp;habitantes de los cuales {{Nts|32007}} son extranjeros, o lo que es lo mismo, el 8,57 % de la población. Esta cifra asciende en ciudades como [[Miranda de Ebro]], donde la población extranjera conforma el 10,8 %,<ref>{{Cita web |título=La población extranjera que reside en Miranda llega a las 5400 personas, el 11% de los {{Nts|40060}}&nbsp;habs. censados que tiene la ciudad |año=2008 |edición=14 de marzo |editorial=Siete Semanal |url=http://www.sietesemanal.com/actualidad/698.php |fechaacceso=2008 |urlarchivo=https://web.archive.org/web/20111122153929/http://www.sietesemanal.com/actualidad/698.php |fechaarchivo=22 de noviembre de 2011}}</ref> o [[Briviesca]], donde se alcanza el 23 %.<ref>[http://www.diariodeburgos.es/noticia.cfm/Briviesca/20090515/poblacion/crece/2/casi/cuarto/son/extranjeros/40/paises/4141A67D-1A64-968D-59B8587F1D25840C Noticia del Diario de Burgos de 15 de mayo de 2009.]</ref> La provincia se encuentra en retroceso poblacional.
+
+== Economía ==
+
+El [[PIB]] total de la provincia de Burgos se cifra, a datos provisionales del 2007, en 9616 millones de [[euro]]s, con especial incidencia del sector servicios sobre el total.<ref>[http://www.ine.es/daco/daco42/cre00/dacocre.htm Contabilidad Regional de España. INE (2007).]</ref>
+
+{| class="wikitable" style="text-align:left; margin: auto 16px 16px auto; float:left;" 
+|+PIB por sectores
+! Sector económico
+! Miles de euros
+|-
+| Agricultura, ganadería y pesca
+| {{Nts|534280}}
+|-
+| Energía
+| {{Nts|222905}}
+|-
+| Industria
+| {{Nts|2286773}}
+|-
+| Construcción
+| {{Nts|824040}}
+|-
+| Servicios
+| {{Nts|4753807}}
+|-
+| Impuestos
+| {{Nts|994751}}
+|-
+! Total
+! {{Nts|9616556}}
+|}
+
+=== Sector primario ===
+[[Archivo:Ovejas en el Arlanza.jpg|miniatura|Ovejas y pastos en la provincia]]
+
+La provincia de Burgos cuenta con {{Nts|1101579}}&nbsp;ha dedicadas a algún tipo de labor relacionada con el [[sector primario]].<ref name="ECO1">{{Cita web |url=http://internotes.cajaespana.es/pubweb/decyle.nsf/PorMunicipios/113789415E8E145BC1256E0000351212/$File/09.PDF?OpenElement |título=Datos Económicos y Municipales de España |fechaacceso=28 de julio de 2010 |autor=[[Caja España]] |urlarchivo=https://web.archive.org/web/20100618032455/http://internotes.cajaespana.es/pubweb/decyle.nsf/PorMunicipios/113789415E8E145BC1256E0000351212/$File/09.PDF?OpenElement |fechaarchivo=18 de junio de 2010}}</ref> De ellas, la mayoría se destinan a [[pastos]], con {{Nts|701860}}&nbsp;ha,<ref name="ECO1"/> De ellas, la mayoría se destinan a cultivos herbáceos, con {{Nts|488261}}&nbsp;ha,<ref name="ECO1"/> aunque también son importantes las superficies destinadas a pastos, con {{Nts|382569}}&nbsp;ha<ref name="ECO1"/> y a la plantación de especies forestales, con {{Nts|155201}}.<ref name="ECO1"/> Completan el campo burgalés, entre otros, los espacios no agrícolas, con {{Nts|62085}}&nbsp;ha.<ref name="ECO1"/> Esto la convierte en la provincia más cerealística de España.<ref>{{Cita web |url=http://www.diariodeburgos.es/noticia.cfm/Local/20110605/cosecha/cereal/adelanta/llegara/sur/burgos/finales/mes/9FC4629E-E634-EBC5-680DE6C0F197C709 |título=La cosecha del cereal se adelanta y llegará al sur de Burgos a finales de mes |autor=Diario de Burgos}}</ref>
+[[Archivo:Viñedos Bodega Viña Sastre - Hermanos Sastre Ribera del Duero4.JPG|miniatura|Cepas de una bodega con D.O. Ribera del Duero]]
+En cuanto al impacto económico que el sector primario tiene sobre la economía burgalesa, este cuenta con 149 empresas que emplean a 779 personas.<ref name="ECO1"/> Es decir, el sector primario representa el 1,26 % de las empresas burgalesas.
+
+La ganadería también representa una parte importante del sector primario provincial. En la localidad de [[Valmala (Burgos)|Valmala]] se encuentra la única granja de bueyes [[wagyu]] de España.<ref>{{Cita web |url=http://fueradeserie.expansion.com/2011/09/02/gastroteca/1314956479.html |título=El mejor Kobe se cría en Burgos |editorial=Expansión |año=2011}}</ref>
+
+;Productos protegidos
+
+Finalmente, parte de la actividad del sector primario burgalés se encuentra bajo algún tipo de protección, ya sea [[denominación de origen]], indicación geográfica o marca de garantía. Las denominaciones de origen presentes en la provincia de Burgos son [[Carne de Ávila]], [[Carne de las Merindades]], [[Lechazo de Castilla y León]], [[Cereza de las Caderechas]], [[Arlanza (vino)|Vino de calidad del Arlanza]], [[Ribera del Duero (vino)|Vino de la Ribera del Duero]] y [[Rioja (vino)|Vino de Rioja]].<ref name="ECO1"/><ref>{{Cita web |url=http://www.patrimonio-gastronomico.com/carnes_c.shtml?idboletin=122&idarticulo=2372&idseccion=538 |título=Carnes de calidad de Castilla y León: Carne de las Merindades |fechaacceso=25 de abril de 2009 |autor=Junta de Castilla y León}}</ref><ref>{{Cita web |url=http://canales.nortecastilla.es/agroalimentos/marcas/cerezacaderechas.php |título=Productos agroalimentarios de Castilla y León: M. G. Cereza de las Caderechas |fechaacceso=25 de abril de 2009 |autor=El Norte de Castilla |urlarchivo=https://web.archive.org/web/20081230040744/http://canales.nortecastilla.es/agroalimentos/marcas/cerezacaderechas.php |fechaarchivo=30 de diciembre de 2008}}</ref>
+
+=== Sector secundario ===
+La provincia posee una industria diversificada, concentrada en su mayor parte en exportaciones a [[Europa]]. En ella, destacan los sectores farmacéutico, automoción y agroalimentación.<ref>{{Cita web |url=http://www.diariodeburgos.es/noticia.cfm/Local/20110724/mucho/mas/automocion/7D6D27CA-91F4-7A3B-772247A39320BBA6?ar=2 |título=Mucho más que automoción |autor=Diario de Burgos}}</ref>
+
+[[Archivo:Miranda de Ebro - Polígono Industrial Ircio, Aciturri Aeroengines Ircio 3.jpg|miniatura|Industria aeronáutica Aciturri Aeroengines Ircio en [[Miranda de Ebro]] ]]
+[[Archivo:Fábrica de Michelin en Aranda de Duero. Junta de Castilla y León. 2016.jpg|miniatura|Fábrica de Michelín en [[Aranda de Duero|Aranda]] ]]
+
+En 1884 se instaló en la provincia la primera fábrica resinera de España, en la localidad de [[Hontoria del Pinar]].<ref>{{Cita web |título=Los resineros vuelven al monte |año=2012 |editorial=Diario de Burgos |url=http://www.diariodeburgos.es/noticia/Z74F78113-A57C-A15A-204384A2F3B0508A/20121202/resineros/vuelven/monte}}</ref>
+
+Cuenta con un total de 25 millones de metros cuadrados de suelo industrial.<ref>{{Cita web |título=Burgos tiene 25 millones de metros de suelo industrial, un tercio vacíos |año=2011 |editorial=Diario de Burgos |url=http://www.diariodeburgos.es/noticia/Z3B1D1493-F014-0F0F-A5CC1E7E31886484/20111204/burgos/tiene/25/millones/metros/suelo/industrial/tercio/vacios}}</ref> En la localidad de [[Cerezo de Río Tirón]], se encuentra la fábrica de sulfato con mayor producción del mundo.<ref>{{Cita web |título=Pueblos y Fronteras |año=2011 |editorial=RTVCyL |url=http://www.youtube.com/watch?v=6lp0fHomZdw&feature=player_embedded |urlarchivo=https://web.archive.org/web/20140424204104/http://www.youtube.com/watch?v=6lp0fHomZdw&feature=player_embedded |fechaarchivo=24 de abril de 2014 |fechaacceso=2 de octubre de 2011 |deadurl=}}{{cbignore}}</ref>
+
+=== Sector terciario ===
+
+==== Construcción ====
+A pesar de ser una provincia donde predominan el sector agroalimentario e industrial, también existen algunas grandes empresas dentro del sector de la construcción, entre las que destacan el Grupo Pantersa y dentro del sector auxiliar de la construcción: Artepref del Grupo Gerardo de la Calle.<ref>{{Cita web |enlaceautor=Castilla y León Económica |título=Ranking 2009 de las 5000 mayores empresas de Castilla y León - |año=2010 |url=http://www.castillayleoneconomica.es/ranking.html |fechaacceso=2010 |urlarchivo=https://web.archive.org/web/20100831105824/http://www.castillayleoneconomica.es/ranking.html |fechaarchivo=31 de agosto de 2010}}</ref>
+
+==== Sector energético ====
+
+{| class="wikitable" style="text-align:center; margin: auto 16px 16px auto; float:left;" 
+! Fuente energética
+! 2002
+! %
+! 2003
+! %
+! Variación %
+|-
+|align=left| [[Incineradora de residuos sólidos orgánicos|Tratamiento de residuos]]
+| 0
+| 0
+| {{Nts|41382}}
+| 0,79
+| ---
+|-
+|align=left| [[Energía fotovoltaica|Fotovoltaica]]
+| 5,63
+| 0,001
+| {{Nts|10105}}
+| 0,2
+| ---
+|-
+|align=left| [[Hidroeléctrica]]
+| {{Nts|108343}}
+| 2,12
+| {{Nts|153018}}
+| 2,92
+| 41,23
+|-
+|align=left| [[Energía eólica|Eólica]]
+| {{Nts|305600}}
+| 5,98
+| {{Nts|411499}}
+| 7,87
+| 34,65
+|-
+|align=left| [[Gas]]
+| {{Nts|702177}}
+| 13,74
+| {{Nts|881847}}
+| 16,86
+| 25,59
+|-
+|align=left| [[Central nuclear|Nuclear]]
+| {{Nts|3995000}}
+| 78,16
+| {{Nts|3742000}}
+| 71,54
+| -6,33
+|-
+! Total
+! {{Nts|5111126}}
+! 100
+! {{Nts|5229846}}
+! 100
+! 2,32
+|}
+La potencia de generación eléctrica total instalada en la provincia de Burgos a 31 de diciembre de 2003, incluyendo autoproductores, era de 964&nbsp;[[Vatio#Megavatio|MW]], aproximadamente un 8,5 % superior a la del año 2002. Destaca la entrada en servicio en el año de [[Parques eólicos de Burgos|parques eólicos]] así como la entrada en funcionamiento de dos plantas de tratamiento de residuos, en este caso de purines, para la producción de energía. Cabe comentar el incremento en un 22 % con respecto al año 2002 de la potencia instalada en [[cogeneración]]. Este incremento es, en parte debido, a la transposición en España de Directivas Europeas para el al fomento de las [[energías renovables]] y la cogeneración.
+
+==== Banca ====
+[[Archivo:Oña - 012 (36692288046).jpg|miniatura|[[Monasterio de San Salvador de Oña]], donde se desarrollaron [[Las Edades del Hombre]] 2012]]
+
+La provincia de Burgos, y en concreto la capital, tradicionalmente acogía las sedes de dos [[Caja de ahorros|cajas de ahorros]]: [[Caja de Burgos]], integrada en el grupo [[Banca Cívica]] y absorbida por [[CaixaBank]], y [[Caja Círculo]], perteneciente a [[Caja3]] adquirida por [[Ibercaja Banco]]. En la actualidad solo cuenta con una [[cooperativa de ahorro y crédito]] ([[Caja Rural|Caja Rural de Burgos]]).
+
+La primera sucursal del Banco de Santander abierta fuera de Cantabria se situó en [[Espinosa de los Monteros]] a principios del {{siglo|XX||s}}.
+
+==== Turismo ====
+
+Gracias a su privilegiada localización y a sus recursos patrimoniales y paisajísticos, la provincia se sitúa a la cabeza en recepción de turistas de la comunidad, especialmente durante los meses de verano. En agosto de 2013 fue la provincia más visitada de Castilla y León, recibiendo un 50 % más de viajeros que otras provincias como [[Provincia de Salamanca|Salamanca]].<ref>{{Cita web |título=Burgos fue la provincia más visitada de la región en agosto |año=2013 |editorial=Diario de Burgos |url=http://www.diariodeburgos.es/noticia/Z32CF545A-CEC5-A791-4E87C47F03268E19/20130920/burgos/fue/provincia/mas/visitada/region/agosto}}</ref>
+
+En 2009, la provincia recibió un total de {{Nts|698499}} visitantes, registrándose {{Nts|1114584}} pernoctaciones, con una estancia media de 1,6 días.<ref>{{Cita web |título=Coyuntura Turística Hotelera |año=2009 |editorial=INE |url=http://www.ine.es/daco/daco42/prechote/cth1209.pdf |fechaacceso=septiembre de 2010}}</ref>
+
+Durante los últimos años, se ha producido un aumento de la oferta hostelera, que ofrecían en 2011 un total de 9339 plazas hoteleras.<ref>{{Cita web |título=Aumenta la ocupación hotelera de Burgos en mayo |año=2011 |editorial=Hostelería - Burgos |url=http://www.hosteleriaburgos.es/actualidad/noticias-hosteleria/135-aumenta-la-ocupacion-hotelera-en-burgos-durante-el-mes-de-mayo |fechaacceso=6 de julio de 2011 |urlarchivo=https://web.archive.org/web/20110915133029/http://www.hosteleriaburgos.es/actualidad/noticias-hosteleria/135-aumenta-la-ocupacion-hotelera-en-burgos-durante-el-mes-de-mayo |fechaarchivo=15 de septiembre de 2011}}</ref>
+
+== Servicios ==
+=== Transporte ===
+Gracias a su ubicación geográfica, la provincia de Burgos es un nodo fundamental para el tráfico procedente o con destino del interior de la [[península ibérica]] y [[Francia]]. De este modo, en la provincia concurren los ejes de la [[A-1]] y la [[A-231]], principales viales de acceso a Madrid/Francia y León respectivamente, situándose el cruce de estas dos vías en [[Burgos]], en el centro de la provincia. Desde el cierre al tráfico comercial del [[ferrocarril Madrid-Burgos]],<ref>{{Cita web |url=http://www.periodicolaribera.com/2015/01/un-nuevo-paso-en-la-agonia-del-directo-madrid-burgos/ |título=Copia archivada |fechaacceso=7 de septiembre de 2015 |fechaarchivo=4 de marzo de 2016 |urlarchivo=https://web.archive.org/web/20160304084109/http://www.periodicolaribera.com/2015/01/un-nuevo-paso-en-la-agonia-del-directo-madrid-burgos/ |deadurl=yes }}</ref> la provincia no posee red ferroviaria propia, sino que queda configurada como un ramal de paso que comunica [[Bilbao]] con [[Madrid]] a través de [[Valladolid]]. En lo referente al transporte aéreo, la provincia cuenta con un aeropuerto en la capital que mantiene vuelos nacionales.<ref name="AEN">{{Cita web |url=http://www.aena.es/csee/Satellite?pagename=Home |título=Aeropuertos españoles y navegación aérea |editor=[[Aena]] |fechaacceso=16 de julio de 2010 |urlarchivo=https://web.archive.org/web/20100718170056/http://www.aena.es/csee/Satellite?pagename=Home |fechaarchivo=18 de julio de 2010}}</ref>
+
+==== Red de carreteras ====
+Por la provincia discurren numerosas carreteras nacionales, autovías y autopistas que unen el territorio con otros de la región y del país. La red de carreteras de la provincia se encuentra gestionada por el [[Gobierno de España|Estado]], la [[Junta de Castilla y León|Junta]] y la [[Diputación Provincial de Burgos|Diputación]].
+<center>
+{| class=wikitable
+|+'''[[Anexo:Red de Carreteras Europeas|Carreteras europeas]]
+|-
+! Identificador
+! Desde - Hasta
+! Pasa
+|-
+| {{Identificador carretera española|tipo=europea|id=E-05|link=Ruta europea E05}}
+| [[Greenock]] - [[Algeciras]]
+| {{Identificador carretera española|tipo=autovía|id=A-1|link=A-1}} [[Aranda de Duero]], [[Burgos]], {{Identificador carretera española|tipo=autopista|id=AP-1|link=Autopista del Norte}} [[Miranda de Ebro]]
+|-
+| {{Identificador carretera española|tipo=europea|id=E-80|link=Ruta europea E80}}
+| [[Lisboa]] - [[Gürbulak]]
+| {{Identificador carretera española|tipo=autovía|id=A-62|link=A-62}} [[Burgos]], {{Identificador carretera española|tipo=autopista|id=AP-1|link=Autopista del Norte}} [[Miranda de Ebro]]
+|}</center>
+<center>
+{| class=wikitable
+|+'''Autovías y autopistas en funcionamiento
+|-
+!
+! Nombre
+! Desde - Hasta
+! Ciudades burgalesas a su paso
+|-
+|
+| {{Identificador carretera española|tipo=autovía|id=A-1|link=Autovía del Norte}} [[Autovía del Norte]]
+| [[Madrid]] - [[Irún]]
+| [[Aranda de Duero]], [[Lerma (Burgos)|Lerma]], [[Burgos]]
+|-
+| 
+| {{Identificador carretera española|tipo=autopista|id=AP-1|link=Autopista del Norte}} [[Autopista del Norte]]
+| [[Burgos]] - [[Armiñón]]
+| [[Briviesca]], [[Miranda de Ebro]]
+|-
+|
+| {{Identificador carretera española|tipo=autovía|id=A-12|link=Autovía del Camino}} [[Autovía del Camino]]
+| [[Pamplona]] - [[Burgos]]
+|-
+|
+| {{Identificador carretera española|tipo=autovía|id=A-62|link=Autovía de Castilla}} [[Autovía de Castilla]]
+| [[Burgos]] - [[Portugal]]
+|-
+| [[Archivo:peaje.png|20px]]
+| {{Identificador carretera española|tipo=autopista|id=AP-68|link=Autopista Vasco-Aragonesa}} [[Autopista Vasco-Aragonesa]]
+| [[Bilbao]] - [[Zaragoza]]
+| [[Miranda de Ebro]]
+|-
+|
+| {{Identificador carretera española|tipo=autovía|id=A-231|link=Autovía Camino de Santiago}} [[Autovía Camino de Santiago]]
+| [[Burgos]] - [[León (España)|León]]
+| [[Melgar de Fernamental]]
+|-
+|
+| {{Identificador carretera española|tipo=autovía|id=BU-11|link=auto}} [[BU-11|Ronda I]]
+|colspan=2| Acceso Sur a la ciudad de [[Burgos]]
+|-
+|
+| {{Identificador carretera española|tipo=autovía|id=BU-30|link=auto}} [[BU-30|Ronda II]]
+|colspan=2| Circunvalación de [[Burgos]]
+|}</center>
+<center>
+{| class=wikitable
+|+'''Carreteras nacionales
+|-
+! Nombre
+! Desde - Hasta
+! Localidades burgalesas más pobladas a su paso
+|-
+| {{Identificador carretera española|tipo=nacional|id=N-I|link=N-I}}
+| [[Madrid]] - [[Irún]]
+| [[Aranda de Duero]], [[Lerma (Burgos)|Lerma]], [[Burgos]], [[Briviesca]], [[Miranda de Ebro]]
+|-
+| {{Identificador carretera española|tipo=nacional|id=N-120|link=auto}}
+| [[Logroño]] - [[Vigo]]
+| [[Belorado]], [[Burgos]]
+|-
+| {{Identificador carretera española|tipo=nacional|id=N-232|link=auto}}
+| [[Vinaroz]] - {{Identificador carretera española|tipo=nacional|id=N-623|link=auto}} [[Santander (España)|Santander]]
+| [[Pancorbo]], [[Cornudilla]], [[Oña]], [[Quintana de Valdivielso]]
+|-
+| {{Identificador carretera española|tipo=nacional|id=N-234|link=auto}}
+| [[Sagunto]] - [[Burgos]]
+| [[Salas de los Infantes]]
+|-
+| {{Identificador carretera española|tipo=nacional|id=N-623|link=auto}}
+| [[Burgos]] - [[Santander (España)|Santander]]
+| [[Quintanilla Sobresierra]], [[Cilleruelo de Bezana]]
+|-
+| {{Identificador carretera española|tipo=nacional|id=N-627|link=auto}}
+| [[Burgos]] - [[Aguilar de Campoo]]
+| [[Quintana del Pino]], [[Fuencaliente de Lucio]]
+|-
+| {{Identificador carretera española|tipo=nacional|id=N-629|link=auto}}
+| [[Oña]] - [[Laredo (Cantabria)|Laredo]]
+| [[Medina de Pomar]], [[Villasante]]
+|}</center>
+
+==== Ferrocarril ====
+[[Archivo:Miranda de Ebro - Acceso a la estación de tren.jpg|miniatura|[[Estación de ferrocarril de Miranda de Ebro|Estación de Miranda de Ebro]] ]]
+
+La provincia cuenta con cuatro estaciones de ferrocarril importantes: la [[Estación de Burgos Rosa Manzano|estación de Burgos]], la [[Estación de ferrocarril de Miranda de Ebro|estación de Miranda de Ebro]], la de [[Estación de Briviesca|Briviesca]] y la de [[Aranda de Duero]] (fuera de servicio hasta nuevo aviso). La primera de ellas se ubica en la línea [[Madrid]]-[[Irún]], que conecta con Madrid a través de [[Valladolid]] y la línea del [[ferrocarril directo Madrid-Burgos]] por Aranda. En la segunda estación se une la ya mencionada línea Madrid-Irún con la de [[Castejón (Navarra)|Castejón]]-[[Bilbao]].
+
+La [[estación de Aranda de Duero]], tiempo atrás importante núcleo ferroviario de vertebración norte-sur de la provincia, ha visto mermada su actividad en los últimos años, debido al hundimiento de un túnel en Somosierra que impide la circulación desde o hacia Madrid y que la empresa pública [[Adif]] ha decidido de momento no arreglar ni restablecer el tráfico, hasta nueva decisión.{{Cita requerida}} Esta situación ha dado lugar a manifestaciones y críticas escritas por parte de ciudadanos, empresas, ayuntamientos y plataformas de defensa del ferrocarril, tanto de las zonas afectadas como del puerto de Bilbao.{{Cita requerida}} Ahora esta línea se dedica casi exclusivamente a uso industrial para algunas empresas de la zona en el trayecto a Burgos.
+
+Existe otra línea ferroviaria que une Bilbao con León atravesando el norte de la provincia ([[Valle de Mena]], [[Merindad de Montija]], [[Espinosa de los Monteros]], [[Merindad de Sotoscueva]], [[Merindad de Valdeporres]], [[Valle de Valdebezana]] y [[Arija]]). Su primer tramo, [[Espinosa de los Monteros]]-[[Valmaseda]], se inauguró en 1892.
+
+==== Avión ====
+{{AP|Aeropuerto de Burgos}}
+[[Archivo:Aero Burgos 2.jpg|miniatura|[[Aeropuerto de Burgos|Aeropuerto de Burgos-Villafría]] ]]
+
+La provincia cuenta con un aeropuerto. El [[aeropuerto de Burgos]], que entró en servicio en 1999, está situado en el término municipal de [[Villafría de Burgos]], a cuatro kilómetros de la capital provincial, aprovechando las instalaciones de la base militar de Villafría. Tras varias ampliaciones, el aeropuerto cuenta con una pista de 2100 metros de longitud y en 2008 se amplió su capacidad operativa mediante la construcción de una nueva área terminal y dotándolo de mayor superficie actual de la plataforma. Se incorporó a la red de aeropuertos de [[AENA]] en octubre de 2000.
+
+En la actualidad mantiene dos vuelos a la semana a [[Barcelona]].<ref>{{Cita web |url=http://www.finanzas.com/noticias/empresas/20150629/estudian-sancion-para-leon-3177251.html |título=Copia archivada |fechaacceso=10 de septiembre de 2015 |urlarchivo=https://web.archive.org/web/20160411040937/http://www.finanzas.com/noticias/empresas/20150629/estudian-sancion-para-leon-3177251.html |fechaarchivo=11 de abril de 2016}}</ref>
+
+=== Educación ===
+[[Archivo:Fac empresariales.jpg|miniatura|Facultad de Empresariales de la [[Universidad de Burgos]] ]]
+
+En la capital provincial tienen su sede la [[Universidad de Burgos]], la [[Universidad Isabel I]], la [[Facultad de Teología del Norte de España]] y la [[Universidad Nacional de Educación a Distancia|UNED]]. Está última también posee sedes en [[Aranda de Duero]] y en [[Miranda de Ebro]].
+
+La Universidad de Burgos es una universidad pública que tiene como distrito la provincia de Burgos. Tiene su sede en el [[Hospital del Rey (Burgos)|Hospital del Rey]], situado junto al [[Camino de Santiago]] a su paso por Burgos, y fue fundado por [[Alfonso VIII]] en 1195. Fue creada en 1994 como escisión de la [[Universidad de Valladolid]], a partir del campus que esta tenía en la capital. Es la más joven de las cuatro universidades públicas de la dependiente de la [[Junta de Castilla y León]], la más pequeña en número de alumnos.
+
+La [[Universidad Isabel I]], es la primera universidad de carácter privado que ofrece educación en línea de Castilla y León.
+
+Además existen una veintena de institutos de enseñanza secundaria (IES) y centros específicos de formación profesional (CEFP) repartidos por la provincia.<ref>[http://www.educa.jcyl.es/dpburgos/es/informacion-especifica-dp-burgos/temas/webs-centros-docentes/centros-educacion-secundaria Centros de enseñanza de la provincia de Burgos]</ref>
+
+=== Sanidad ===
+[[Archivo:Burgos - Hospital Universitario 1.jpg|miniatura|[[Hospital Universitario de Burgos]] ]]
+
+El sistema sanitario en la provincia incluye siete hospitales (con una capacidad de 1499 plazas), 37 centros de salud y 647 consultorios locales.<ref name="HOSP">{{Cita web |url=http://www.msc.es/ciudadanos/prestaciones/centrosServiciosSNS/hospitales/busquedaCA/listadoHospitalesProvincia.jsp?prov=9 |título=Catálogo de centros de atención primaria y hospitales de la provincia de Burgos |fechaacceso=17 de agosto de 2010 |autor=[[Ministerio de Sanidad y Política Social de España]] |urlarchivo=https://web.archive.org/web/20100307162525/http://www.msc.es/ciudadanos/prestaciones/centrosServiciosSNS/hospitales/busquedaCA/listadoHospitalesProvincia.jsp?prov=9 |fechaarchivo=7 de marzo de 2010}}</ref> A nivel público, de cuya gestión se encarga el [[Sacyl]], la provincia se divide en 37 zonas básicas de salud.<ref name="SAL">{{Cita web |url=http://www.salud.jcyl.es/sanidad/cm/ciudadanos/tkContent?idContent=711606&locale=es_ES&textOnly=false |título=Consulta por Áreas y Zonas Básicas de Salud |fechaacceso=17 de agosto de 2010 |autor=[[Junta de Castilla y León]]}}</ref> Entre los principales centros hospitalarios de titularidad pública de la provincia de Burgos, destaca el [[Hospital Universitario de Burgos]], HUBU, en la capital, que ha sustituido a tres hospitales, entre ellos el antiguo hospital provincial Divino Valles. En las dos mayores ciudades de la provincia tras la capital existen estos hospitales: el [[Hospital Santiago Apóstol (Miranda de Ebro)|Hospital Santiago Apóstol]] de [[Miranda de Ebro]]; y el [[Hospital Santos Reyes]] de [[Aranda de Duero]].
+
+A nivel privado, la provincia dispone de otros centros hospitalarios:<ref name="HOSP"/> en [[Aranda de Duero]] está el Hospital Residencia Asistida de la Luz, con 46 camas; y en [[Burgos]] capital están el Hospital San Juan de Dios, con 155 camas, y el Hospital Recoletas, con 113 camas. Además, hay tres [[Ambulancia|centros móviles]] de asistencia sanitaria, 20 centros polivalentes, 113 consultas médicas y 192 [[farmacia]]s.<ref name="SAL"/> Por último, [[Cruz Roja Española]] dispone de una red de 12 asambleas locales por toda la provincia a través de las cuales lleva a cabo sus distintos programas sociales.<ref>{{Cita web |url=http://www.cruzroja.es/portal/page?_pageid=567,12313100&_dad=portal30&_schema=PORTAL30&P_CENT=14626 |título=Red territorial |fechaacceso=17 de agosto de 2010 |autor=[[Cruz Roja Española]]}}</ref>
+
+== Cultura ==
+[[Archivo:Caleruega - Convento de los Dominicos 3.jpg|miniatura|[[Monasterio de Santo Domingo (Caleruega)|Monasterio de Santo Domingo]] de [[Caleruega]], en la [[Ribera del Duero]] ]]
+[[Archivo:Covarrubias PM 73955 E.jpg|miniatura|[[Covarrubias]] ]]
+=== Patrimonio artístico ===
+La provincia cuenta con tres bienes [[Patrimonio de la Humanidad]], situándose en la cabeza de la lista en España, solo igualada por las provincias de [[provincia de Madrid|Madrid]] y [[Provincia de Barcelona|Barcelona]].
+
+[[Archivo:Burgos - Cartuja de Miraflores.jpg|miniatura|[[Cartuja de Miraflores]] ]]
+[[Archivo:CastilloFríasDesdeElPueblo.jpg|miniatura|Conjunto artístico de [[Frías (Burgos)|Frías]] ]]
+
+;Patrimonio de la humanidad
+{{lista de columnas|2|
+* [[Catedral de Burgos]]
+* [[Camino de Santiago]]
+* [[Sierra de Atapuerca]]
+}}
+;Histórico/arqueológicos
+{{lista de columnas|2|
+* Ciudad romana de [[Clunia]]
+* [[Románico del Esgueva]]
+* Salinas romanas de [[Poza de la Sal]]
+* Yacimiento arqueológico de [[la Ulaña]] 
+* Huellas de dinosaurio de [[Salas de los Infantes]]
+}}
+;Arquitectura religiosa
+{{AP|Categoría:Iglesias de la provincia de Burgos}}
+[[Archivo:Sto Dom de Sil-0.JPG|miniatura|[[Monasterio de Santo Domingo de Silos]], en el municipio homónimo ]]
+{{lista de columnas|2|
+* [[Monasterio de Santo Domingo de Silos]]
+* [[Cartuja de Miraflores]], en Burgos
+* [[Monasterio de Santa María la Real de Las Huelgas]], en Burgos
+* [[Iglesia de San Gil Abad (Burgos)|Iglesia de San Gil]], en Burgos
+* [[Iglesia del Espíritu Santo (Miranda de Ebro)|Iglesia del Espíritu Santo]], en Miranda de Ebro
+* [[Iglesia de los Sagrados Corazones (Miranda de Ebro)|Iglesia de los Sagrados Corazones]], en Miranda de Ebro
+* [[Iglesia de Santa María la Real (Aranda de Duero)|Iglesia de Santa María la Real]], en Aranda de Duero
+* [[Monasterio de Santa María de La Vid]], en la Ribera del Duero
+* [[Iglesia de Santa Cecilia (Espinosa de los Monteros)|Iglesia del Santa Cecilia]], en [[Espinosa de los Monteros]]
+* [[Iglesia de San Nicolás (Espinosa de los Monteros)|Iglesia de San Nicolás]], en [[Espinosa de los Monteros]]
+* [[Iglesia de Nuestra Señora de Berrueza|Iglesia de Santa María de Berrueza]], en [[Espinosa de los Monteros]]
+* [[Ermita de Nuestra Señora de la Oliva (Escóbados de Abajo)|Ermita de Nuestra Señora de la Oliva]] en la provincia de [[Los Altos (Burgos)|Los Altos]]
+* [[Iglesia de la Asunción (San Vicente del Valle)|Iglesia de la Asunción]], en [[San Vicente del Valle]]
+* Iglesia de La Asunción de Nuestra Señora en Melgar de Fernamental.<ref>{{Cita web |título=La Diputación edita 1000 trípticos para promocionar la iglesia visigótica |año=2014 |editorial=Diario de Burgos |url=http://www.diariodeburgos.es/noticia/Z04DFBA21-C4D5-7FE7-FAF9AD2CFA28113B/20140317/diputacion/edita/1000/tripticos/promocionar/iglesia/visigotica}}</ref>
+* [[Iglesia de San Cosme y San Damián (Medinilla de la Dehesa)]]
+}}
+;Arquitectura civil
+{{lista de columnas|2|
+* [[Arco de Santa María]], en Burgos
+* [[Puente de Barbadillo del Mercado]]
+* [[Puente de Carlos III]], en Miranda de Ebro
+* [[Palacio de Chiloeches (Espinosa de los Monteros)|Palacio de los Marqueses de Chiloeches]], en Espinosa de los Monteros
+* [[Palacio de los Cuevas Velasco|Palacio de los Marqueses de las Cuevas]], en Espinosa de los Monteros
+* Palacio de los [[Marqueses de Legarda]], en Espinosa de los Monteros
+* [[Palacio de los Fernández-Villa (Espinosa de los Monteros)|Palacio de los Fernández-Villa]], en Espinosa de los Monteros
+* [[Torre de Cantimflor|Torre de Cantimplor]], en Espinosa de los Monteros
+* [[Torre Ilustre (Espinosa de los Monteros)|Torre Ilustre]], en Espinosa de los Monteros
+* Torre de los Vivanco, en Espinosa de los Monteros
+* [[Torre de los Azulejos]], en Espinosa de los Monteros
+* [[Palacio de los Condes de Miranda]], en Peñaranda de Duero.
+}}
+;Documentación histórica
+
+En la localidad de [[Santo Domingo de Silos (Burgos)|Santo Domingo de Silos]] se encuentra el papel más antiguo en un códice que hay en Europa.<ref>{{Cita web |título=Eco contemplará en Silos los códices que menciona en ‘El nombre de la rosa’ |año=2013 |editorial=El Correo de Burgos |url=http://www.elcorreodeburgos.com/noticias/2013-05-18/eco-contemplara-en-silos-los-codices-que-menciona-en-el-nombre-de-la-rosa}}</ref>
+
+;Otros
+* Cascos históricos y arquitectura popular de las ciudades de [[Burgos]], [[Espinosa de los Monteros]], [[Santo Domingo de Silos (Burgos)|Santo Domingo de Silos]], [[Covarrubias]], [[Lerma (Burgos)|Lerma]], [[Peñaranda de Duero]],, [[Orbaneja del Castillo]], [[Frías (Burgos)|Frías]], [[Oña (Burgos)|Oña]] o [[Villarcayo]], entre otras.
+{{lista de columnas|2|
+* [[Bodegas subterráneas de Aranda de Duero|Bodegas subterráneas]] de [[Aranda de Duero]]
+* [[Monumento natural de Monte Santiago]]
+* Monumento natural [[Ojo Guareña]]
+* Montes de Espinosa
+* [[Campo petrolífero de Ayoluengo|Yacimiento petrolífero]] de [[Sargentes de la Lora]], declarado bien de interés cultural con categoría de conjunto etnológico.
+* Arquitectura popular de los Valles Pasiegos [[Espinosa de los Monteros]]
+* [[Colegio público Padre Manjón]]
+}}
+
+<gallery mode="packed" heights="100" style="margin:0;">
+SalinasPoza.jpg|Salinas de [[Poza de la Sal]]
+Enciso-dinosaur-footprint-detail.jpg|Icnita en [[Salas de los Infantes]]
+CartulariosValpuesta.jpg|[[Cartularios de Valpuesta]]
+Ojo Guareña, julio de 2008 (2).jpg|[[Ojo Guareña]]
+</gallery>
+
+=== Camino de Santiago ===
+[[Archivo:Reino de Navarra Sancho VII. STG.png|miniatura|Reinos de Navarra y Castilla, 1200. Caminos a Santiago-calzadas romanas]]
+[[Archivo:Antigua iglesia de San Esteban de Castrojeriz--Hospedería de peregrinos.JPG|miniatura|Albergue de peregrinos en [[Castrojeriz]], comarca de [[Odra-Pisuerga]] ]]
+
+Por la provincia de Burgos transcurren dos rutas muy importantes del [[Camino de Santiago]]. La más conocida y populosa, que es la del [[Camino de Santiago Francés]], llega a la ciudad de Burgos desde [[La Rioja (España)|La Rioja]], tras recorrer algunos municipios de la provincia como [[Redecilla del Camino]], [[Belorado]], [[Villafranca Montes de Oca]], [[San Juan de Ortega]] o [[Atapuerca (Burgos)|Atapuerca]]. A su vez entra en La Rioja desde Navarra, transcurriendo por villas de peso en el camino como [[Puente la Reina]]. Desde Burgos toma dirección a [[Santiago de Compostela]] por [[Castrojeriz]].
+
+La otra ruta, conocida como Ruta de Bayona o [[Ruta Jacobea Vasca]], viene desde Francia a través de la localidad guipuzcoana de [[Irún]], atraviesa la provincia de [[Guipúzcoa]] a través del [[Túnel de San Adrián]] y enlaza con la calzada romana XXXIV [[Ab Asturica Burdigalam]] que viene desde [[Pamplona]] pasando por [[Huarte-Araquil]], a la altura de [[San Millán (Álava)|San Millán]] / [[Salvatierra (Álava)|Salvatierra]], conocida en la Edad Media como [[Vía Aquitania]], por el flujo de peregrinos que llegaban desde esa región, origen del [[Camino de Santiago francés|Camino&nbsp;Francés]] y pasando por [[Vitoria]] llega a la ciudad de [[Miranda de Ebro]]. Más tarde recorre el desfiladero de [[Pancorbo]], transcurre por [[La Bureba]], incluyendo [[Briviesca]] donde desemboca en Burgos, siguiendo su camino por la ya mencionada ruta del Camino francés hasta [[Tardajos]] y seguir bien por la popular ruta calixtina por [[Castrojeriz]] o por la Vía Aquitania hasta [[Carrión de los Condes]].
+
+El «Camino Antiguo», primigenio Camino de Santiago, atravesaba el norte de la provincia utilizando la principal vía de comunicación romana que unía [[Castro Urdiales]] con [[Reinosa]], cruzando el [[Valle de Mena]], [[Merindad de Montija]], [[Espinosa de los Monteros]], [[Merindad de Sotoscueva]], [[Merindad de Valdeporres]] y el [[Valle de Valdebezana]]
+
+=== Museos ===
+{{AP|Categoría:Museos de la provincia de Burgos}}
+
+;Museo de Burgos
+El [[Museo de Burgos]], antiguamente conocido como Museo Arqueológico Provincial, tiene sus dependencias en dos palacios contiguos del {{siglo|XVI||s}}, la Casa de Miranda y la Casa de Íñigo Angulo, formando una manzana entre las calles Calera y Miranda. Las colecciones del Museo tienen una procedencia exclusivamente burgalesa, por origen o destino, y muestran la evolución histórica y cultural de la provincia.
+
+[[Archivo:MEH Frontal.JPG|miniatura|[[Museo de la Evolución Humana]] ]]
+[[Archivo:Medina de Pomar - Alcazar de los Condestables 2.jpg|miniatura|[[Alcázar de los Condestables de Castilla|Castillo de los Velasco]], sede del [[Museo Histórico de las Merindades]] ]]
+[[Archivo:Sargentes de la Lora - Museo del Petróleo 01.jpg|miniatura|Museo del Petróleo, en la localidad de [[Sargentes de la Lora]] ]]
+
+;Museo de la Evolución Humana
+El [[Museo de la Evolución Humana]] está llamado a ser el museo más importante sobre la [[evolución humana]] en el mundo.<ref>{{Cita web |título=Museo de Telas Medievales de Burgos |año=2009 |ubicación=Burgos, España |editorial=El Comercio Digital |url=http://www.elcomerciodigital.com/gijon/20090714/cultura/atapuerca-proyecto-importante-evolucion-20090714.html |fechaacceso=diciembre de 2009}}</ref> En él se exponen los hallazgos del yacimiento de la [[sierra de Atapuerca]].
+
+Fue inaugurado el día 13 de julio de 2010 por la [[reina Sofía]]. El entorno incluye el [[CENIEH]], Centro Nacional de Investigación sobre la Evolución Humana, ya en funcionamiento, además del futuro [[Auditorio y Palacio de Congresos de Burgos|Auditorio y Palacio de Congresos]] de Burgos que será inaugurado el primer trimestre de 2011.
+
+;Museo del Petróleo
+
+Se encuentra situado en la localidad de [[Sargentes de la Lora]]. Fue inaugurado en el año 2015, poco después de cumplirse cincuenta años del descubrimiento de la existencia de petróleo en la comarca de [[La Lora]]. En la actualidad, sigue extrayéndose petróleo a un ritmo de unos 130 barriles diarios. Además del museo, pueden visitarse varios pozos con sus respectivos caballos de extracción.
+;Museo de Telas Medievales de Burgos
+
+El [[Museo de Telas Medievales de Burgos]], situado en el [[Monasterio de Santa María la Real de Las Huelgas|Monasterio de las Huelgas Reales]] de Burgos, es un museo que alberga indumentaria civil medieval femenina, masculina e infantil de los siglos {{versalita|xi}}, {{versalita|xii}}, y {{versalita|xiii}}. Aunque el conjunto de piezas encontradas está formado por unos 300 elementos, la exposición está formada por 51 piezas sobre las que se ha realizado una exhaustiva tarea de restauración y limpieza. Una de las piezas que más llamativas y de gran valor histórico es el pendón de Las Navas de Tolosa. El buen estado de conservación de los tejidos, atribuido a la alta calidad de la seda, ha permitido su conservación, convirtiéndose en la colección más importante del mundo de estas características.<ref>{{Cita web |título=Museo de Telas Medievales de Burgos |año=2009 |ubicación=Burgos, España |editorial=ABC |url=http://www.abc.es/hemeroteca/historico-11-01-2008/abc/CastillaLeon/el-museo-de-telas-medievales-de-burgos-presenta-su-ampliacion_1641551793926.html |fechaacceso=diciembre de 2009}}</ref>
+
+;Museo de los Monteros del Rey
+
+Creado en el año 2006 con motivo de la celebración del milenario de los Monteros de Espinosa, la [[Guardia Real]] más antigua del mundo. Estos guardianes reales tenían que ser obligatoriamente naturales ellos, sus padres y sus abuelos de la linajuda villa de [[Espinosa de los Monteros]], por esa razón Espinosa es tras la ciudad de [[Burgos]] la población con más monumentos catalogados de la provincia.
+
+;Museo del Ferrocarril de Aranda de Duero
+
+Inaugurado en 1998 y siendo sus fundadores Francisco Andrés Vicente, Francisco Javier Calcedo Antoraz y Francisco Javier Cebrecos Martín, el [[Museo del Ferrocarril de Aranda de Duero|Museo del Ferrocarril]] recoge en sus entrañas el legado ferroviario vivido tanto en Aranda como en la comarca ante el olvido al que las instituciones han relegado a la zona. Desde ese año está gestionado por la ASAAT (Asociación Arandina de Amigos del Tren).
+
+=== Puentes ===
+[[Archivo:Arch carved by the Nela River, Puentedey, Orbaneja del Castillo, Province of Burgos, Spain.jpg|miniatura|[[Puentedey]] ]]
+Dentro de la provincia de Burgos encontramos una gran riqueza en variedad de puentes.
+
+Estos son algunos de ellos: [[Puente de la Pesquera de Ebro|Puente de la Pesquera del Ebro]], [[Puente de Bessón]], [[Puente de Castilla]], [[Puente de San Pablo (Burgos)|Puente de San Pablo]], [[Puente de Santa María]]...
+
+=== Fiestas populares ===
+{{AP|Fiestas de Interés Turístico Nacional (España)}}
+[[Archivo:DanzantesDeFuentelcésped2.jpg|miniatura|[[Danzas de palos y de cintas]], en la localidad de [[Fuentelcésped]] ]]
+[[Archivo:El-colacho-frente-a-la-cofradia-del-santisimo-sacramento.jpg|miniatura|[[El Colacho]] ]]
+;El Colacho
+{{AP|El Colacho}}
+Se celebra el domingo del Corpus en [[Castrillo de Murcia]]. Es una fiesta de la [[Iglesia católica]] destinada a celebrar la [[Eucaristía]]. Su principal finalidad es proclamar y aumentar la fe de la Iglesia en Jesucristo presente en el Santísimo Sacramento.
+
+;Romería de Las Nieves.
+Se celebra el 5 de agosto y es la romería más importante de la zona norte de Burgos. Se celebra en la localidad de [[Las Machorras]], en el municipio de [[Espinosa de los Monteros]]. En ella tienen lugar unas danzas típicas de un posible origen prerromano, además de lo que se denomina como «Echar el verso» en el que los propios danzantes y «el Bobo» cuentan, con una entonación particular, las noticias acaecidas en el pueblo durante el año. Acude mucha gente de las provincias de Burgos, Cantabria, Vizcaya, Zaragoza y Madrid.
+
+;[[Fiestas de San Juan del Monte]]
+En [[Fiesta movible|fecha variable]], se celebra el fin de semana anterior al lunes de [[Pentecostés]] en [[Miranda de Ebro]]. Declaradas fiestas de interés turístico nacional, desde 2015. Su origen se remonta a la Edad Media y es considerada actualmente como la mayor romería del norte español.
+
+[[Archivo:Ermita San Juan.JPG|miniatura|izquierda|[[Fiestas de San Juan del Monte]], [[Miranda de Ebro]] ]]
+;Sampedros
+Fiestas en honor de San Pedro y San Pablo: 29 al 6 de julio en [[Burgos]].
+
+;Fiestas patronales de Aranda de Duero
+Conocidas como fiestas de la [[Virgen de las Viñas]]. Con 9 días de duración, se suceden alrededor de la segunda semana de septiembre, iniciándose con el llamado [[Cañonazo]]. El día de la [[Virgen de las Viñas]] es el domingo siguiente al 8 de septiembre (Natividad de Nuestra Señora).
+
+;Romería de San Bernabé
+En la [[Merindad de Sotoscueva]], junto a la histórica Villa de [[Espinosa de los Monteros]], se celebra el sábado más próximo al 11 de junio una romería tradicional con la concurrencia de mucha gente de las provincias cercanas. Tiene lugar en el entorno de la [[cueva de San Bernabe]] ([[Ojo Guareña]])
+
+=== Eventos culturales ===
+[[Archivo:Demandaflok-explanada-conciertos.jpg|miniatura|[[Demandafolk]] ]]
+[[Archivo:Concierto Second Sonorama 2014 2.JPG|miniatura|Concierto sorpresa de [[Second (banda)|Second]] en la plaza del Trigo en [[Sonorama 2014]] ]]
+Uno de los eventos culturales más importantes de la provincia de Burgos es el [[Ebrovisión|Festival de Ebrovisión]], un festival de [[música independiente]] que se celebra en [[Miranda de Ebro]] desde el año 2001 congregando a más de {{Nts|10000}} asistentes.<ref>{{enlace roto|1={{Cita web |título=¿La mejor edición de Ebrovisión hasta la fecha? |año=2009 |edición=20 de septiembre |ubicación=Valladolid |editorial=El Norte de Castilla |url=http://www.nortecastilla.es/ocio/mejor-edicion-ebrovision-hasta-200909201256.html |fechaacceso=2009}} |2=http://www.nortecastilla.es/ocio/mejor-edicion-ebrovision-hasta-200909201256.html |bot=InternetArchiveBot}}</ref> Algunas de las bandas que han participado en este evento son [[Fangoria]], [[Ocean Colour Scene]], [[Vetusta Morla]], [[Sidonie]], [[The Raveonettes]], [[Los Planetas (banda)|Los Planetas]], [[Mando Diao]], entre otras. Es organizado por la Asociación Cultural Rafael Izquierdo de Miranda de Ebro. La revista [[Mondosonoro]] lo catalogó en 2010 como el tercer mejor festival de España.<ref name="mejorfesti1">{{Cita web |apellido=Ortiz |nombre=Cristina |título=Ebrovisión, tercer mejor festival español para la revista musical Mondosonoro |año=2010 |edición=10 de febrero |lugar=Miranda de Ebro |editorial=El Correo |url=http://www.elcorreo.com/alava/v/20100210/miranda/ebrovision-tercer-mejor-festival-20100210.html |fechaacceso=10 de febrero de 2010}}</ref><ref name="mejorfesti2">{{enlace roto|1={{Cita web |nombre=Organización |título=EBROVISION, Tercer Mejor Festival Español |año=2010 |edición=febrero |lugar=Miranda de Ebro |editorial=Ebrovisión.com |url=http://www.ebrovision.com/blog/?p=345 |fechaacceso=10 de febrero de 2010}} |2=http://www.ebrovision.com/blog/?p=345 |bot=InternetArchiveBot}}</ref> Sin embargo el festival más relevante y multitudinario de la provincia es el [[Sonorama]] (desde 2008 ''Sonorama-Ribera''). Otro festival de música independiente principalmente pero que va dando acogida desde 2022 también a otros estilos de música, como estilos urbanos. Se celebra en la localidad burgalesa de [[Aranda de Duero]] desde 1998. Considerado como el festival más importante del interior de España,{{Cita requerida}} el número de visitantes ha ido creciendo conforme lo hacía su historia y reputación, entre otras características por los conciertos gratuitos durante el día en el centro de la ciudad y el ambiente amable del público que acude a este festival. Está organizado por la asociación cultural, y sin ánimo de lucro, Art de Troya, a mediados de agosto de cada año. En 2010 pasaron por [[Sonorama]] más de 30 000 personas, superando las previsiones, y ha crecido en público cada año hasta la actualidad.{{Cita requerida}} Desde 2023 la Junta de Castilla y León ensaya en este festival el protocolo de seguridad para grandes eventos de toda la comunidad.{{Cita requerida}}
+
+=== Gastronomía ===
+{{VT|Gastronomía de la provincia de Burgos}}
+[[Archivo:Morcilla de Aranda Frita - Morcilla de Burgos.JPG|miniatura|[[Morcilla de Burgos]] frita, en su variedad de [[Aranda de Duero]] y rodeada de sus ingredientes]]
+La gastronomía de la provincia burgalesa es muy variada debido a su gran extensión territorial. El norte de la provincia, la zona más montañosa, está influenciada por la cocina pasiega y cántabra, mientras que al este, la [[Gastronomía de La Rioja (España)|gastronomía riojana]] se funde con la burgalesa. La zona de la [[Ribera del Duero]] se ve más influenciada por la cocina netamente [[Gastronomía de Castilla y León|castellana]], con el [[lechazo|lechazo asado]] ([[asado]]) como plato principal, mientras que en la comarca del Ebro, se funden tanto la gastronomía castellana, como la vasca y la riojana, donde destaca la [[caza]] y el pescado. Los platos más típicos de la zona interior son la llamada [[Olla podrida]], las [[Phaseolus vulgaris|alubias]] de Ibeas o los [[Caparrón pinto|caparrones]] de Belorado.
+
+[[Archivo:Lechazo Asado - Cordero Asado Asador Rafael Corrales Aranda de Duero.JPG|miniatura|Lechazo asado en el [[horno de leña]] del [[Rafael Corrales (restaurante)|Rafael Corrales]], [[Aranda de Duero]] ]]
+
+Aunque sin duda el plato más característico de la provincia es la [[morcilla de Burgos]], un embutido sin carne, relleno principalmente con [[cebolla]], [[sangre (gastronomía)|sangre]], [[manteca de cerdo|manteca]] y [[arroz]], a la que se añaden otros condimentos como el [[pimentón de la Vera|pimentón]]. En algunas zonas del norte de la provincia, realizan una variedad de morcilla más delgada que la tradicional que se llama [[delgadilla]]. Otro producto típico es el [[queso de Burgos]], un tipo de [[queso fresco]]. También el queso de [[Sasamón]] es un producto característico. El [[goshúa]] o el [[hojaldre]] son dos ejemplos de la variedad gastronómica en postres de la provincia.
+
+El [[vino]] es otro de los productos de gran tradición en la provincia de Burgos, y además en el territorio existen numerosos caldos con [[Denominación de origen]] entre los que destacan los de [[denominación de Origen Ribera del Duero|Ribera del Duero]] (elegida mejor región vitivinícola del mundo<ref>{{Cita web |título=La Ribera de Duero, elegida mejor región vitivinícola del mundo |año=2012 |editorial=20 minutos |url=http://www.20minutos.es/noticia/1686208/0/ribera-duero/mejor-region/mundo/}}</ref>), [[denominación de Origen Arlanza|Arlanza]] y [[Denominación de Origen Calificada Rioja|Rioja]], teniendo Castilla y León la única bodega con esta última denominación en la provincia de Burgos en [[El Ternero|El Ternero (Miranda de Ebro)]]. Otra bebida típica de algunas zonas es el [[zurracapote]].
+
+La provincia, y en especial en la [[Ribera del Duero]], cuenta con otro plato típico de gran tradición como el cordero asado. [[Aranda de Duero]] es sede de la [[Indicación Geográfica]] Protegida [[Lechazo de Castilla y León#La I.G.P.|Lechazo de Castilla y León]].
+
+Tienen mucha fama en la zona de [[Espinosa de los Monteros]] los productos de repostería como los sobaos, las quesadas y las italianas.
+
+=== Deporte ===
+
+La provincia alberga diversas entidades y eventos deportivos. Entre ellos, destaca el Cross de Atapuerca, seleccionado en 2012 como el mejor de España.<ref>{{Cita web |título=Atapuerca, el mejor cross de España |año=2012 |editorial=Diario de Burgos |url=http://www.diariodeburgos.es/noticia/Z08D4AF87-FF33-F3EE-EF3A9BCD1EF8124E/20120425/atapuerca/mejor/cross/espa%C3%B1a}}</ref>
+
+==== Ciclismo ====
+[[Archivo:Vuelta a Burgos - 2006 - Peloton en Miranda.JPG|miniatura|[[Vuelta a Burgos]] a su paso por [[Miranda de Ebro]] ]]
+
+El acontecimiento deportivo que engloba a toda la provincia por excelencia es la [[Vuelta a Burgos]]. Se trata de una competición ciclista por etapas de una duración inferior a una semana que se disputa en la provincia de Burgos durante el mes de agosto. Está inscrita en el programa [[UCI Europe Tour]].
+
+Se fundó en los años 1940, pero no fue hasta la década de los 80 en que se estandarizó, primero como competición abierta entre 1981 y 1986, y luego como carrera profesional desde 1987. Después de unos años clasificada entre las mejores vueltas (con la máxima catalogación dentro de las carreras de una semana), a partir de la creación de los [[Circuitos Continentales UCI]] en 2005 fue introducida en el [[UCI Europe Tour]], justo un punto inferior de las consideradas [[UCI ProTour]], a pesar de mantener su calificación de 2.HC. Actualmente está organizada por la [[Diputación Provincial de Burgos]].
+
+==== Balonmano ====
+Este deporte también tiene equipos burgaleses en competición. El [[Club Balonmano Villa de Aranda]], equipo de la ciudad ([[Aranda de Duero]]) milita en la más alta categoría nacional, la liga [[ASOBAL]].
+
+En la segunda división encontramos a un equipo de la capital, el Club Balonmano Ciudad de Burgos, equipo que se ha fundado en 2013.
+
+==== Fútbol ====
+[[Archivo:General Anduva.jpg|miniatura|[[Estadio municipal de Anduva]], campo del [[Club Deportivo Mirandés]] ]]
+
+La provincia está representada en fútbol por varios equipos que representan a las ciudades de mayor tamaño. Los clubes que se encuentran en la categoría más alta de la provincia son el [[Burgos Club de Fútbol]], fundado en 1922 y refundado en 1994, anfitrión en el estadio de [[Estadio Municipal de El Plantío|El Plantío]] ([[Burgos]]) y el [[Club Deportivo Mirandés]], que compiten en la [[Segunda División Española|Liga Adelante]], la categoría de plata del fútbol profesional. Fue fundado en 1927 y disputa sus encuentros en el [[Estadio Municipal de Anduva|Anduva]] ([[Miranda de Ebro]]).
+
+En [[Segunda División B de España|Segunda división B]] encontramos a: la [[Arandina Club de Fútbol]], fundada en 1987 y que disputa sus encuentros en [[Estadio Municipal El Montecillo|El Montecillo]] ([[Aranda de Duero]])
+
+En [[tercera división española|tercera división]] son varios los equipos de la provincia que militan, al filial del [[Burgos Club de Fútbol]], el Burgos CF Promesas. También encontramos al filial del [[Club Deportivo Mirandés]] el [[Club Deportivo Mirandés B|C.D. Mirandés B]].
+
+Una categoría más abajo, en [[Primera División Regional Aficionados de Castilla y León|primera división regional aficionados]] encontramos nada menos que siete equipos que compiten en el Grupo A de dicha división: [[Real Burgos Club de Fútbol]], Arandina B, CF Briviesca, [[Burgos Club de Fútbol "B"|Burgos CF B]], [[Racing Lermeño]], Villarcayo Nela y CP Salas.
+
+==== Baloncesto ====
+[[Archivo:Coliseumburgos.jpg|miniatura|[[Coliseum Burgos]] donde juega el [[Club Baloncesto Miraflores]] ]]
+
+El baloncesto tenía su representante en liga profesional al [[Club Baloncesto Atapuerca|Ford Burgos]], el equipo de la ciudad de Burgos que milita en la [[Liga Española de Baloncesto|LEB Oro]] desde la temporada 2006/07. Disputa sus partidos en el polideportivo El Plantío y en la temporada 2010/11 jugó por segundo año consecutivo la final de la eliminatoria de ascenso a [[Liga ACB]], máxima categoría en España.
+
+Al no poder el [[Club Baloncesto Atapuerca|Ford Burgos]] ascender el equipo se disolvió y se creó el [[Club Baloncesto Miraflores|CB Miraflores]] que tras dos temporadas en LEB Oro ascendió a la [[Liga ACB]] quedando en el puesto 13.
+
+<ref>[https://web.archive.org/web/20110908050211/http://www.radioarlanzon.com/modules.php?name=news El Autocid se queda sin el ascenso a ACB]</ref>
+
+En baloncesto femenino destaca el [[Club Baloncesto Ciudad de Burgos]], que compite bajo el nombre de Arranz Jopisa Burgos. Fue fundado en 1996 y en la temporada 2011/2012 milita en la [[Liga Femenina de Baloncesto de España|Liga Femenina]].<ref>{{Cita web |url=http://www.ciudaddeburgos.net/ |título=Web del Ciudad de Burgos |fechaacceso=30 de agosto de 2011 |urlarchivo=https://web.archive.org/web/20110816071718/http://www.ciudaddeburgos.net/ |fechaarchivo=16 de agosto de 2011}}</ref>
+
+==== Voleibol ====
+[[Archivo:Balonmano Artepref Villa de Aranda - Almoradi.jpg|miniatura|Partido del [[BM Villa de Aranda|Balonmano Artepref Villa de Aranda]], en [[División de Honor B de balonmano]] ]]
+
+La provincia de Burgos cuenta con un equipo en [[Superliga femenina de voleibol (España)|Superliga femenina española]]. Se trata del [[Club Voleibol Diego Porcelos]] de la ciudad de Burgos. En su palmarés constan cuatro subcampeonatos de la [[Copa de la Reina de voleibol (España)|Copa de la Reina]] (2001, 2002, 2003 y 2010). Su campo de juego se encuentra en el polideportivo municipal de El Plantío.
+
+Otro club de voleibol relevante en la provincia es el [[Club Vóley Miranda]] de [[Miranda de Ebro]]. Durante la campaña 2010/11 milita en segunda división autonómica de Castilla y León. En 2010, tras conseguir el ascenso a [[Superliga femenina de voleibol (España)|Superliga Femenina]], la máxima categoría en España, la falta de patrocinadores imposibilitó al club continuar en la élite profesional. En su palmarés consta un subtítulo liguero de [[Superliga 2 femenina de voleibol (España)|Superliga 2]] (2010), una [[Copa de la Princesa de voleibol (España)|Copa de la Princesa]] (2009) y dos subcampeonatos de Copa (2008 y 2010). Su campo de juego se encuentra en el Pabellón Multifuncional de Bayas.
+
+== Personas destacadas ==
+{{AP|Categoría:Personas de la provincia de Burgos}}
+
+== Véase también ==
+{{Portal|Burgos}}
+{{lista de columnas|2|
+* [[Anexo:Municipios de la provincia de Burgos|Municipios de la provincia de Burgos]]
+* [[Alfarería en la provincia de Burgos]]
+* [[Antonio José Mencía]]
+}}
+
+== Referencias ==
+{{listaref|3}}
+
+== Bibliografía ==
+* {{Cita libro |apellido= Moreno Gallo |nombre= Miguel Ángel |título= Burgos, el paisaje |año= 2006 |editorial= Editorial Cajacírculo. Burgos |ISBN =84-89805-18-0 |url=https://dialnet.unirioja.es/servlet/libro?codigo=637576}}
+* {{Cita libro |apellido= Marcos Saiz |nombre= F. Javier |título= La Sierra de Atapuerca y el Valle del Arlanzón. Patrones de asentamiento prehistóricos |año= 2006 |editorial= Editorial Dossoles. Burgos |ISBN = 9788496606289 |url=https://dialnet.unirioja.es/servlet/libro?codigo=264088}}
+* {{Cita libro |apellido= Marcos Saiz |nombre= F. Javier |título= La Prehistoria Reciente del entorno de la Sierra de Atapuerca (Burgos, España) |año= 2016 |editorial= Editorial British Archaeological Reports (Oxford, U.K.), BAR International Series 2798 |ISBN = 9781407315195 |url= https://dialnet.unirioja.es/servlet/libro?codigo=663925}}
+
+== Enlaces externos ==
+{{commonscat|Province of Burgos|la provincia de Burgos}}
+* [http://www.burgos.es/ Diputación Provincial de Burgos]
+
+{{control de autoridades}}
+[[Categoría:Provincia de Burgos| ]]

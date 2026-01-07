@@ -1,0 +1,76 @@
+{{Ficha de taxón
+| name = ''Bougainvillea''
+| image = A bougainvillea plant (Bougainvillea speciosa); flowering st Wellcome V0044424.jpg
+| image_caption es una gran  flor medicinal= ''[[Bougainvillea spectabilis]]''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| ordo = [[Caryophyllales]]
+| familia = [[Nyctaginaceae]]
+| tribus = [[Bougainvilleeae]]
+| genus = '''Bougainvillea'''
+| genus_authority = [[Comm.]] ex [[Juss.]], 1789
+| subdivision_ranks = Especies
+| subdivision = *''[[Bougainvillea berberidifolia]]'' [[Heimerl]]	
+*''[[Bougainvillea buttiana]]'' [[Holttum]] & [[Standl.]]	
+*''[[Bougainvillea campanulata]]'' Heimerl	
+*''[[Bougainvillea glabra]]'' [[Choisy]]
+*''[[Bougainvillea herzogiana]]'' Heimerl
+*''[[Bougainvillea infesta]]'' [[Griseb.]]	
+*''[[Bougainvillea lehmanniana]]'' Heimerl	
+*''[[Bougainvillea lehmannii]]'' Heimerl	
+*''[[Bougainvillea modesta]]'' Heimerl	
+*''[[Bougainvillea pachyphylla]]'' Heimerl ex [[Standl.]]	
+*''[[Bougainvillea peruviana]]'' [[Bonpl.]]	
+*''[[Bougainvillea pomacea]]'' Choisy	
+*''[[Bougainvillea praecox]]'' Griseb.	
+*''[[Bougainvillea spectabilis]]'' [[Willd.]]	
+*''[[Bougainvillea spinosa]]'' ([[Cav.]]) Heimerl	
+*''[[Bougainvillea stipitata]]'' Griseb.	
+*''[[Bougainvillea trollii]]'' Heimerl<ref name = TPL>[http://www.theplantlist.org/browse/A/Nyctaginaceae/Bougainvillea/ ''Bougainvillea'' en The Plant List]</ref>
+}}
+[[Archivo:Buganvilia rosa.jpg|miniaturadeimagen|Bugambilia del [[Estado de Morelos]], [[México]] con dos flores abiertas y bráctea rosa.]]
+[[Archivo:Buganvilias del Parque Cantera.jpg|miniaturadeimagen|Bugambilias en el Parque Cantera de la [[Ciudad de México]].]]
+
+El género '''''Bougainvillea''''', conocido popularmente como '''veranera''', '''papelillo''', '''trinitaria''', '''buganvilla''', '''buganvilia''',<ref name="#1">{{cita DLE|buganvilla|fechaacceso=2019-02-25}}</ref>'''bugambilia''',<ref name=":0">{{Cita web|url=https://dem.colmex.mx/Ver/bugambilia|título=bugambilia {{!}} Diccionario del español de México|fechaacceso=2021-12-03|sitioweb=dem.colmex.mx}}</ref> '''Santa Rita''' es un género de la familia [[Nyctaginaceae]], con 18 especies aceptadas de las 35 descritas.<ref name = TPL/> Es nativo de los [[bosques tropicales]] húmedos de toda  [[América del Sur]], principalmente de los situados en áreas de [[Brasil]], [[Perú]], [[Paraguay]], [[Bolivia]], el norte de [[Argentina]]<ref>[http://www.tropicalcoast.net/es/bougainvillea/  Bougainvillea]</ref> y [[Venezuela]], [[Uruguay]], ampliamente cultivado en regiones tropicales y subtropicales.<ref name="flora">{{cita web|url=http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=104374|título=''Bougainvillea''|fechaacceso=2020-11-27|sitioweb=Floras.org|idioma=en}}</ref>
+
+== Descripción ==
+Son [[arbustos]] o árboles pequeños, algunos [[planta trepadora|trepadores]] [[planta perenne|perennes]] en las zonas increíblemente lluviosas durante todo el año, o bien [[caducifolio]]s en las de estación seca; de entre 1 hasta 12 m de altura. Se sujetan en otras plantas usando sus afiladas púas que tienen la punta cubierta de una sustancia [[cera|cerosa]] negra. Las [[hoja]]s son alternas, simples y de forma ovalado-acuminada de 4-12 cm de largo y 2-6 cm de ancho. Las [[flor]]es, [[hermafrodita]]s, son axilares, conspicuas, tubulares, con 5-6 lóbulos cortos, generalmente blancas, organizadas en grupos de 3, cada una insertada en una [[bráctea]] persistente de aspecto papiráceo y habitualmente vivamente coloreada de blanco, amarillo, rosado, magenta, morado, rojo, anaranjado, verde o café. El número de [[estambre]]s varía de 5 a 10; con [[filamento (botánica)|filamentos]] cortos y soldados en la base. El [[ovario (botánica)|ovario]] es fusiforme, glabro o pubescente, con [[estilo (botánica)|estilo]] lateral corto. El [[fruto]] es un [[aquenio]] pentámero estrecho, fusiforme o cilíndrico.<ref name="flora"/>
+[[Archivo:Bugambilia IIE.jpg|miniaturadeimagen|Bugambilias trepando en árboles]]
+Son sensibles a heladas o vientos fríos, pasando a estado de latencia y botando hojas y flores. Por lo anterior, sus macetas deben ser protegidas de estas inclemencias.
+
+== Propiedades == 
+{{referencias|t=20151214014145|botánica}}
+Esta planta recibe un amplio uso medicinal tradicional en los estados del centro y sur del territorio mexicano, principalmente en casos de infecciones respiratorias como tos, asma, bronquitis y gripe. Para su tratamiento son empleadas las flores o brácteas, así como su preparación la cual se administra en forma oral.<ref>{{Cita web|url=https://www.mexicodesconocido.com.mx/buganvilia-propiedades-medicinales.html|título=La buganvilia y sus propiedades medicinales|fechaacceso=2024-01-18}}</ref>
+
+Se afirma que la bougainvillea también sirve como un buen tratamiento para la piel ya que sus propiedades antisépticas ayudan a prevenir el acné y las descamaciones.
+
+== Taxonomía ==
+''Bougainvillea'': nombre genérico otorgado por [[Philibert Commerson]] (1727-1773) en honor de [[Louis Antoine de Bougainville]] (1729-1811), el marino y explorador francés que introdujo la planta en [[Europa]] desde [[Brasil]], y de quien era el botánico que le acompañó en su expedición alrededor del mundo de 1766 a 1769. Su publicación fue obra de [[Antoine Laurent de Jussieu]] en su ''[[Genera Plantarum (Jussieu)]]'', 91, en 1789.<ref>[http://www.calflora.net/botanicalnames/pageBL-BY.html En Nombres Botánicos]</ref><ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/22500248 |título= ''Bougainvillea''|fechaacceso=2013-02-12 |obra=  Tropicos.org. [[Jardín Botánico de Misuri]]}}</ref> La [[especie tipo]] es: ''[[Bougainvillea spectabilis]]'' [[Willd.]]
+
+== Nombre común ==
+
+*'''Trinitaria''' ([[Colombia]], [[Cuba]], [[Nicaragua]], [[Panamá]], [[Puerto Rico]], [[República Dominicana]] y [[Venezuela]]) 
+*'''Buganvilla''' ([[España]] y [[Perú]]) 
+*'''Bugambilia''' ([[Guatemala]], [[Ecuador]], [[Chile]], [[Cuba]] y [[México]])<ref name="#1"/><ref name=":0" />
+*'''Curazao''' (región paisa de [[Colombia]]) 
+*'''Papelillo''' (zona norte del [[Perú]])
+*'''Napoleón''' ([[Honduras]] [[Panamá]]) 
+*'''Veranera''' ([[El Salvador]], [[Ecuador]], [[Costa Rica]], [[Nicaragua]], [[Panamá]] y [[Colombia]]) 
+*'''Brisa y Santa Rita''' ([[Argentina]], [[Bolivia]], [[Paraguay]] y [[Uruguay]])
+*'''Siempreviva''' ([[Colombia]])
+[[Archivo:Bougainvillea Santa Rita.jpg|alt=Ejemplar de Bougainvillea en la ciudad de Turdera|miniaturadeimagen|Ejemplar de Bougainvillea en la ciudad de [[Turdera]].]]
+*'''Salia''' (Amxóchitl, [[Zacatecas]], [[México]])
+*'''Primavera''' ([[Brasil]])
+
+== Referencias ==
+{{listaref}}
+{{Control de autoridades}}
+[[Categoría:Trepadoras]]
+[[Categoría:Bougainvillea| ]]
+[[Categoría:Géneros epónimos]]
+[[Categoría:Plantas]]
+[[Categoría:Plantas ornamentales]]
+[[Categoría:Plantas medicinales]]
+[[Categoría:Plantas descritas en 1789]]
+[[Categoría:Plantas descritas por Jussieu]]

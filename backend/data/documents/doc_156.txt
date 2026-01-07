@@ -1,0 +1,107 @@
+{{otros usos}}
+{{Ficha de taxón
+| name = Acacia
+| image = Acacia dealbata.jpg
+| image_caption = [[Acacia dealbata|Mimosa]] (''[[Acacia dealbata]]'') en flor.
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| ordo = [[Fabales]]
+| familia = [[Fabaceae]]
+| subfamilia = [[Mimosoideae]]
+| tribus = [[Acacieae]]
+| genus = '''Acacia'''
+| genus_authority = [[Mill.]], 1754
+| subdivision_ranks = [[Especies]]
+| subdivision = Unas 1400 especies, con 970 de ''Acacia stricto sensu''<br>
+[[Anexo:Especies de Acacia|listado de especies]]
+| synonyms = *''Acaciella'' Britton & Rose
+*''Delaportea'' Thorel ex Gagnep.
+*''Mariosousa'' Seigler & Ebinger
+*''Nimiria'' Prain ex Craib
+*''Racosperma'' Mart.
+*''Senegalia'' Raf.<ref>USDA, ARS, National Genetic Resources Program. Germplasm Resources Information Network - (GRIN) [Base de Datos en Línea]. National Germplasm Resources Laboratory, Beltsville, Maryland. URL: http://www.ars-grin.gov/cgi-bin/npgs/html/genus.pl?26 (29 de julio de 2014)</ref>
+}}
+[[Archivo:Acacia Negev.JPG|thumb|Una acacia en el desierto de Makhtesh Gadol, [[Negev]], [[Israel]].]]
+[[Archivo:Acacia drepanolobium MHNT.BOT.2011.3.97.jpg|thumb|''Acacia drepanolobium''.]]
+[[Archivo:Acacia sp. MHNT.BOT.2009.13.18.jpg|thumb|''Acacia sp.'']]
+
+'''''Acacia''''' es un [[genus|género]] de [[árbol]]es de la familia [[Fabaceae]]. Se conoce con el nombre común de [[Anexo:Especies de Acacia|«acacia»]] muchos árboles leguminosos de este género y también de otros géneros.
+
+Existen unas 1400 especies aceptadas, de las más de 3000 descritas en el mundo.<ref name="TPL">[http://www.theplantlist.org/1.1/browse/A/Leguminosae/Acacia/ ''Acacia'' en The Plant List, vers. 1, 1, 2013]</ref><ref name=":0">{{Cita libro|título=Botanica : the illustrated A-Z of over 10,000 garden plants.|url=https://www.worldcat.org/oclc/225336347|editorial=Random House Australia|fecha=2004|fechaacceso=2022-06-17|isbn=978-3-8480-0287-0|oclc=225336347}}</ref> Unas 970 pertenecen al género ''Acacia stricto sensu'', de las cuales 950 proceden de [[Australia]].
+
+== Descripción ==
+Son árboles o arbustos, espinosos o inermes, caducifolios o perennifolios con ramas alternas, inermes o espinosas.<ref name=":0" /> Tienen hojas pulvinuladas, estipuladas o no, pecioladas, uni o bi paripinnadas, o reducidas a filodios; las estípulas son libres entre sí, fugaces o muy desarrolladas y transformadas en espinas; el raquis muestra frecuentemente glándulas, más o menos anulares, situadas en la base de las pinnas y los folíolos son de margen entero.
+
+Las inflorescencias se organizan en glomérulos cilíndricos o globosos, con numerosas flores, frecuentemente agrupadas en inflorescencias racemosas complejas (conflorescencias). Las flores son actinomorfas, sin hipanto, hermafroditas o unisexuales, y de color amarillo. Los sépalos, en número de 4-5, están soldados en la base y más o menos obtusos. Los 4-5 pétalos son más largos que los sépalos, agudos, soldados en la base para formar un tubo. El androceo está compuesto por numerosos estambres, libres entre sí y con filamentos estaminales muy largos, cilíndricos, glabros; las anteras son ovoideas, con o sin glándulas. El ovario es sentado o pediculado, glabro o pubescente, con varios rudimentos seminales uniseriados o pluriseriados y con un estilo más o menos cilíndrico de estigma húmedo y embudado.
+
+El fruto, sentado o pediculado, es seco, dehiscente o indehiscente, de aplanado a subcilíndrico, generalmente con varias semillas más o menos discoidales, frecuentemente con funículo persistente, muy desarrollado y algo carnoso (arilo).<ref name = FLIB>[http://www.floraiberica.es/floraiberica/texto/pdfs/07_01%20Acacia.pdf ''Acacia'' en Flora Ibérica, RJB/CSIC, Madrid]</ref> Mide de 7 a 10 metros de altura.
+
+== Distribución y hábitat ==
+Género muy extendido en las [[región tropical|regiones tropicales]] y [[subtropical]]es del mundo. La mayor diversidad de especies se encuentra en [[África]] y [[Australia]]. En general, las [[especie]]s de [[Oceanía]] se representan como la parte dominante de la [[vegetación]], especialmente en las [[zona árida|zonas áridas]] y semiáridas.
+
+== Historia ==
+Entre los antiguos, la acacia era tenida como [[Vegetal|planta]] maravillosa, por sus propiedades curativas y era considerada de suma eficacia para ahuyentar la mala suerte. En [[Antiguo Egipto|Egipto]], era muy conocido este árbol y sus naturales lo empleaban para la construcción de [[embarcación|embarcaciones]], [[estatua]]s y [[mueble]]s. Entre los [[hebreos]], se le cita con el nombre de ''madera de setim''<ref>{{Biblia|Exodo|25:10|Éxodo}}</ref> y según los libros santos, en la construcción del [[tabernáculo]] la única madera que se empleó fue la ''Acacia seyal''.<ref>{{Biblia|Exodo|26:15|Éxodo}}</ref><ref>Diccionario enciclopédico popular ilustrado Salvat. En el año de(1906-1914)</ref>
+
+== Especies reactivas ==
+Algunas especies de acacias poseen un sistema de defensa que algunos biólogos consideran como único en el reino vegetal. En los conglomerados donde cada individuo se encuentra en contacto cercano con otro, si este es abordado por un depredador de su follaje, la planta reacciona químicamente liberando sustancias que son de transferencia aérea y llegan a las otras plantas «dando la alarma»; de inmediato el resto de los ejemplares del conglomerado comienzan a segregar en sus hojas una sustancia tóxica —estas cambian de color oscureciéndose— que es dañina en el contacto e ingestión y hasta mortal para el depredador animal (que puede ser por ejemplo un gran mamífero como una jirafa, aunque se han dado casos en que se produjeron intoxicaciones de mascotas).
+
+Esta reacción es temporal, aun así debe seleccionarse apropiadamente la especie de acacia en el ámbito de la jardinería, a fines de evitar estos efectos sobre animales y personas.
+
+== Taxonomía ==
+El género fue descrito por [[Philip Miller]] y publicado en ''[[The Gardeners Dictionary]]'', Abridged, Fourth Edition, vol. 1 en 1754.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40003076 |título= ''Acacia''|fechaacceso=5 de agosto de 2012 |formato= |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> La [[especie tipo]] es ''[[Acacia scorpioides]]'' (L.) W. Wight.
+
+=== Etimología ===
+* ''Acacia'': nombre genérico derivado del [[idioma griego|griego]] ακακία (''akakia''), que fue otorgado por el [[botánico]] [[Grecia|Griego]] [[Dioscórides|Pedanius Dioscorides]] (90-40&nbsp;[[antes de Cristo|a.&nbsp;C.]]) para el árbol medicinal ''[[Acacia nilotica|A. nilotica]]'' en su libro ''[[De materia Medica]]'' (''Acerca de la materia medicinal'').<ref>{{cita web |url=http://www.kew.org/plants-fungi/Acacia-nilotica.htm |título=''Acacia nilotica'' (acacia) |obra=Plants & Fungi |editorial=Royal Botanic Gardens, Kew |fechaacceso=28 de enero de 2010 |urlarchivo=https://web.archive.org/web/20100112043913/http://www.kew.org/plants-fungi/Acacia-nilotica.htm |fechaarchivo=12 de enero de 2010 |deadurl=no }}</ref> El nombre deriva de la palabra [[idioma griego|griega]], ακις (''akis'' ‘espinas’).<ref>{{cita libro |url=http://books.google.com/?id=esMPU5DHEGgC |nombre=Umberto |apellido=Quattrocchi |título=CRC World Dictionary of Plant Names |volumen=1 A-C |año=2000 |editorial=CRC Press |isbn=978-0-8493-2675-2 |página=6}}</ref> Las espinas se encuentran en las especies de acacias africanas,<ref name=":0" /> ya que las australianas normalmente carecen de ellas.
+
+=== Clasificación taxonómica ===
+Varios y recientes análisis [[Clado|cladísticos]] han demostrado que el [[Genus|género]] ''Acacia'' no es [[monofilético]]. Mientras que el subgénero ''Acacia'' (ahora ''[[Vachellia]]'') y el subgénero ''[[Phyllodineae]]'' son monofiléticos, el subgénero ''[[Aculeiferum]]'' no lo es. Este subgénero está formado por tres [[clado]]s. Por lo tanto, el género ''Acacia'' no se mantiene como una sola entidad, sino que el género se divide en otros cinco géneros diferentes: ''Acacia'' [[Especie|s.s.p.]], ''Vachellia'', ''[[Senegalia]]'', ''[[Acaciella]]'' y ''[[Mariosousa]]''. La especie de nuevo tipo de ''Acacia'' se ha convertido en ''Acacia penninervis''.
+
+El género fue previamente tipificado como la especie africana ''Acacia scorpioides'' (L.) W.F. Wright, un [[Sinonimia (biología)|sinónimo]] de ''Acacia nilotica'' (L.) Delile. Bajo la tipificación original, el nombre ''Acacia'' permanecería con el grupo de especies actualmente reconocidas con el ''genus'' ''Vachellia''. Orchard y Maslin<ref>A. E. Orchard y B. R. Maslin, 2003. ''(1584) Proposal to conserve the name Acacia (Leguminosae: Mimosoideae) with a conserved type.'' Taxon 52(2): 362-363.</ref> propusieron una retipificación del género ''Acacia'' con la especie ''Acacia penninervis'' Sieber ex DC., una especie australiana que es un miembro del [[clado]] más amplio dentro de ''Acacia'', un grupo principalmente australiano anteriormente reconocido como ''Acacia'' subgénero ''Phyllodinae'', sobre la base de que esto da como resultado los menores cambios en la nomenclatura. Aunque esta propuesta obtuvo un fuerte rechazo en algunos autores,<ref>M. Luckow, C. Hughes, B. Schrire, P. Winter, C. Fagg, R. Fortunato, J. Hurter, L. Rico, F. J. Breteler, A. Bruneau, M. Caccavari, L. Craven, M. Crisp, A. Delgado S., S. Demissew, J. J. Doyle, R. Grether, S.Harris, P. S. Herendeen, H. M. Hernández, A. M. Hirsch, R. Jobson, B. B. Klitgaard, J.-N. Labat, M. Lock, B. MacKinder, B. Pfeil, B. B. Simpson, G. F. Smith, M. Sousa S., J. Timberlake, J. G. van der Maesen, A. E. Van Wyk, P. Vorster, C. K. Willis, J. J. Wieringa and M. F. Wojciechowski, 2005. ''Acacia: The Case against Moving the Type to Australia.'' Taxon 54(2): 513-519.</ref> fue aceptada el 16 de julio de 2005 por el XVII [[Congreso Internacional de Botánica]] en [[Viena]], [[Austria]].<ref name="Acacia break-up">{{cita web|url=http://www.worldwidewattle.com/infogallery/nameissue/|título=Acacia name issue |fechaacceso=1 de enero de 2009|editorial=World Wide Wattle|año=2005|obra=Break-up of the genus Acacia}}</ref> y confirmado en el de [[Melbourne]] en el 2011.<ref>[http://worldwidewattle.com/infogallery/nameissue/ ''Acacia'' name issue - XVII International Botanical Congress in Melbourne, Australia, 7-2011 en World Wide Wattle, 2013]</ref> En consecuencia, el nombre ''Acacia'' se conserva para 948 especies australianas, 7 en las [[Anexo:Islas del Pacífico|islas del Pacífico]], 1 o 2 en [[Madagascar]] y 10 en [[Asia]] tropical. Las que están fuera de Australia se dividen entre los géneros ''Acaciella'', ''Mariosousa'', ''Senegalia'', y ''Vachellia''. No obstante, muchas referencias a estos árboles en guías y libros de botánica aún retienen los nombres tradicionales de ''Acacia'' aunque no sean australianas, y se las considera denominaciones «previas a la ruptura».<ref>[http://www.tandfonline.com/doi/pdf/10.1080/00359191003652066 Carruthers J. & Robin L., Taxonomic imperialism in the battles for ''Acacia'', Identity and science in South Africa and Australia, Transactions of the Royal Society of South Africa, 65:1, P. 48-64, 2010]</ref><ref>H. David Clarke, David S. Seigler, and John E. Ebinger (2009) Taxonomic revision of the ''Vachellia acuifera'' species group (Fabaceae: Mimosoideae) in the Caribbean. ''Systematic Botany'', 34(1):84-101.</ref><ref>[https://www.rbgsyd.nsw.gov.au/__data/assets/pdf_file/0005/75119/Tel11Kod233.pdf Kodela P.G. & Wilson P.G., New combinations in the genus ''Vachellia'' (Fabaceae: Mimosoideae) from Australia, Telopea, 11(2), P. 233-244, Royal Botanic Gardens and Domain Trust, 2006] {{Wayback|url=https://www.rbgsyd.nsw.gov.au/__data/assets/pdf_file/0005/75119/Tel11Kod233.pdf |date=20110329194242 }}</ref><ref>[http://docserver.ingentaconnect.com/deliver/connect/iapt/00400262/v52n2/s31.pdf?expires=1443474568&id=82843776&titleid=6069&accname=Guest+User&checksum=8115BF9D0179086548E9F445ED78CFC2 Orchard, A. E. & Maslin, B.R., Proposal to conserve the name Acacia (Leguminosae: Mimosoideae) with a conserved type, Taxon, Volume 52, Nº 2, 2003, p. 362-363(]</ref><ref>{{Cita web |url=http://worldwidewattle.com/infogallery/taxonomy/nomen-class.pdf |título=Maslin B. R., Orchard A. E. & West J. G., Nomenclatural and classification history of ''Acacia'' (Leguminosae: Mimosoideae), and the implications of generic subdivision, WorldWideWattle, 2003 |fechaacceso=29 de septiembre de 2015 |urlarchivo=https://web.archive.org/web/20150309103257/http://worldwidewattle.com/infogallery/taxonomy/nomen-class.pdf |fechaarchivo=9 de marzo de 2015 }}</ref><ref>[http://www.biodiversitylibrary.org/item/46895#page/3/mode/1up Seigler D.S. & Ebinger J.E., New combinations in the genus ''Vachellia'' (Fabaceae, Mimosoidea) from the New World, Phytologia, 87(3), p. 140, 2005.]</ref> Dicho grupo extra-australiano es originario de [[Sudamérica]], las [[Antillas]] y [[África]].<ref>Kyalangalilwa, B, JS Boatwright JS; BH Daru BH; O Maurin O & M van der Bank (2013) "Phylogenetic position and revised classification of ''Acacia s.l.'' (Fabaceae: Mimosoideae) in Africa, including new combinations in ''Vachellia'' and ''Senegalia''"; ''Botanical Journal of the Linnean Society'' '''172''' (4): 500-523.</ref><ref>Clarke, H.D.; Seigler D.S. &  Ebinger JE,(2009), "Taxonomic Revision of the'' Vachellia acuifera ''Species Group (Fabaceae: Mimosoideae) in the Caribbean"; ''Systematic Botany'' '''34''' (1): 84–101.</ref>
+
+== Especies aceptadas ==
+{{AP|Anexo:Especies de Acacia}}
+
+Las especies más cultivadas son:
+* ''[[Acacia armata]]'', utilizada para setos, [[foliolo]]s de color verdeoscuro, con espinas, flores solitarias amarillas. No más de cuatro metros.
+* ''[[Acacia baileyana]]'', crecimiento rápido, aunque de vida corta. Ramas colgantes, [[inflorescencia]]s en racimos. No más de seis metros.
+* ''[[Acacia dealbata]]'', ampliamente cultivada como una planta ornamental en las regiones templadas del mundo, crece hasta los treinta metros de alto.
+* ''[[Acacia longifolia]]'', crecimiento rápido, hasta siete metros, muy tolerante a la cal. [[Filodio]]s coriáceos.
+* ''[[Acacia mucronata]]'', muy resistente, filodios muy estrechos.
+* ''[[Acacia verticillata]]'', arbusto denso, hasta seis metros, con filodios punzantes, en [[verticilo]]s.
+
+==Falsas acacias, y/o especies similares ==
+
+Dentro de las especie similares denominada "acacias", destacan las llamadas «falsas acacias», compuestas por ''[[Gleditsia triacanthos]]'', ''[[Robinia pseudoacacia]]'' y ''[[Sophora japonica]]''; las cuáles son plantadas en numerosas ciudades del mundo para adornar calles y parques.
+
+Aunque menos similares, igualmente suelen ser confundida con los algarrobos (''[[Ceratonia]]'' y ''[[Prosopis]]''), producto de sus vainas y en menor medida por su follaje.
+
+== Véase también ==
+
+* ''[[Acacia sensu lato]]''
+
+== Referencias ==
+{{listaref|2}}
+
+== Bibliografía ==
+# Bailey, L. H. & E. Z. Bailey. 1976. Hortus Third i–xiv, 1–1290. MacMillan, New York.
+# Forzza, R. C. & et al. 2010. 2010 Lista de espécies Flora do Brasil. https://web.archive.org/web/20150906080403/http://floradobrasil.jbrj.gov.br/2010/.
+# Idárraga-Piedrahíta, A., R. D. C. Ortiz,  R. Callejas Posada & M. Merello. 2011. Flora de Antioquia. Catálogo de las Plantas Vasculares, vol. 2. Listado de las Plantas Vasculares del Departamento de Antioquia. Pp. 1-939.
+# Molina Rosito, A. 1975. Enumeración de las plantas de Honduras. Ceiba 19(1): 1–118.
+# Nasir, E. & S. I. Ali (eds). 1980-2005. Fl. Pakistan Univ. of Karachi, Karachi.
+# Stevens, W. D., C. Ulloa Ulloa, A. Pool & O. M. Montiel. 2001. Flora de Nicaragua. Monogr. Syst. Bot. Missouri Bot. Gard. 85: i–xlii,.
+# Zamora Villalobos, N. 2010. Fabaceae. En: Manual de Plantas de Costa Rica. Vol. 5. B.E. Hammel, M.H. Grayum, C. Herrera & N. Zamora (eds.). Monogr. Syst. Bot. Missouri Bot. Gard. 119: 395–775.
+General:
+# Brummitt, R. K. 2004. Report of the Committee for Spermatophyta: 55. Proposal 1584 on Acacia. Taxon 53(3): 826–829.
+# Flora of China Editorial Committee. 2010. Fl. China 10: 1–642. Science Press & Missouri Botanical Garden Press, Beijing & St. Louis.
+# Orchard, A. E. & B. R. Maslin. 2003. (1584) Proposal to conserve the name Acacia (Leguminosae: Mimosoideae) with a conserved type. Taxon 52: 362–363.
+
+== Enlaces externos ==
+
+* [http://www.arbolesibericos.es/genero/acacia Acacia en Árboles Ibéricos]
+
+{{Control de autoridades}}
+[[Categoría:Árboles y arbustos]]
+[[Categoría:Acacia| ]]
+[[Categoría:Plantas descritas por Miller]]
+[[Categoría:Plantas descritas en 1754]]

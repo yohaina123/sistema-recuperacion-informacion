@@ -1,0 +1,40 @@
+__NOTOC__
+
+='''[[Lógica]] (11)'''=
+
+==1101 Aplicaciones de la Lógica==
+
+==1102 [[Lógica deductiva]]==
+:01 [[Analogía]]
+:02 [[Álgebra de Boole]]
+:03 [[Lógica formal]]
+:04 [[Lenguaje formal|Lenguajes formales]]
+:05 [[Sistema formal|Sistemas formales]]
+:06 Fundamentos de [[matemáticas]]
+:07 Generalización
+:08 [[Lógica matemática]]
+:09 [[Lógica modal]]
+:10 [[Teoría de modelos]]
+:11 [[Teoría_de_la_demostración|Teoría de pruebas]]
+:12 [[Cálculo proposicional]]
+:13 [[Función_recursiva|Funciones recursivas]]
+:14 [[Lógica simbólica]]
+:15 Teoría de [[lenguaje formal|lenguajes formal]]es
+:99 Otras (especificar)
+
+==1103 [[Lógica General]]==
+
+==1104 [[Lógica inductiva]]==
+:01 [[Inducción]]
+:02 [[Intuición|Intuicionismo]]
+:03 [[Probabilidad]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/12 Matemáticas#1208 Probabilidad (ver 1104.03)|1208]])''
+:99 Otras (especificar)
+
+==1105 [[Metodología]]==
+:01 [[Método científico]]
+:99 Otras (especificar)
+
+==1199 Otras especialidades relativas a la lógica==
+{{VT|clasificación Unesco|clasificación Unesco 4 dígitos|clasificación Unesco 6 dígitos}}
+
+[[Categoría:Wikipedia:Clasificación Unesco de 6 dígitos|11]]

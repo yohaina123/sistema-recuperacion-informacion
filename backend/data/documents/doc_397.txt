@@ -1,0 +1,19 @@
+{{Otros usos|código}}
+Con un código de un [[bit]] podemos representar 2<sup>1</sup>=2 combinaciones. Para representar los diez dígitos (0-9) y las 26 letras minúsculas necesitamos como mínimo 6 [[bit]]s (2<sup>5</sup>=32, 2<sup>6</sup>=64 combinaciones). Si además se quieren representar las letras mayúsculas y otros símbolos de utilidad necesitaremos un mayor número de bits. En general con el término de carácter o '''código alfanumérico''' se incluyen: 
+
+*Las letras: a-z y A-Z.
+*Los números: del 0 al 9 
+*Los símbolos: @ ! # $ + - * / = % ( ) [ ] etc.
+*Los caracteres de control: <[[Retorno de carro|CR]]>, <[[Salto de línea|LF]]>, etc. 
+
+La información que la [[Computadora electrónica|computadora]] debe procesar está formada por letras, números y símbolos especiales. 
+
+Los [[Computadora electrónica|ordenadores]] trabajan con [[voltio|voltajes]] fijos que se representan con los números 0 y 1 que forman la base de un [[sistema binario]]. Con la presencia o ausencia de tensión eléctrica no solo se pueden representar números sino los estados de una variable lógica Con un conjunto de variables lógicas se puede definir cualquier sistema lógico.
+
+==Véase también==
+*[[código prefijo]]
+
+
+{{ORDENAR:Codigo alfanumerico}}
+{{Control de autoridades}}
+[[Categoría:Teoría de la información]]

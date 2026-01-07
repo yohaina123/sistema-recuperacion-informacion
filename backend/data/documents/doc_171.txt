@@ -1,0 +1,513 @@
+{{otros usos}}
+{{No confundir|Astrología}}
+
+[[Archivo:Pillars of Creation (NIRCam Image).jpg|miniatura|Imagen de los [[Pilares de la Creación]] tomada por el [[telescopio espacial James Webb]] en un rango de longitudes de onda próximo al [[Radiación infrarroja|infrarrojo]].]]
+[[Archivo:TwoWorldsOneSun.jpg|miniaturadeimagen|300px|Comparación entre  un [[atardecer]] en la [[Tierra]] en [[Marsella]], [[Francia]] y un atardecer en [[Marte (planeta)|Marte]] capturado por el [[Mars rover]] de la misión [[Curiosity]] en el [[Gale (cráter)|cráter de Gale]].]]
+[[Archivo:Earth Rises Over Lunar Horizon (AS11-44-6553).jpg|thumb|La Tierra vista desde la Luna durante la misión [[Apolo 11]] en la región del ''[[Mare Smythii]]''.]]
+
+La '''astronomía''' (del [[Griego antiguo|griego]] ''άστρον'' [ástron] 'estrella' y ''νομία'' [nomía] 'normas', 'leyes de las estrellas')<ref>{{Cita DRAE|astronomía}}</ref> es la [[ciencia natural]] que estudia los [[Objeto astronómico|cuerpos celestes]] del [[universo]], incluidos las [[estrella]]s, los [[planetas]], sus [[satélites naturales]], los [[asteroides]], [[cometa]]s y [[meteoroide]]s, la [[materia interestelar]], las [[nebulosas]], la [[materia oscura]], las [[galaxias]] y demás; por lo que también estudia los fenómenos astronómicos ligados a ellos, como las [[supernova]]s, los [[cuásar]]es, los [[púlsar]]es, la [[radiación cósmica de fondo]], los [[agujeros negros]], entre otros, así como las [[ley científica|leyes naturales]] que las rigen. La astronomía, asimismo, abarca el estudio del [[origen del universo|origen]],  desarrollo y [[destino final del universo]] en su conjunto mediante la [[cosmología]], y se relaciona con la [[física]] a través de la [[astrofísica]], la [[química]] con la [[astroquímica]] y la [[biología]] con la [[astrobiología]].
+
+Su registro y la investigación de su origen viene a partir de la información que llega de ellos a través de la [[radiación electromagnética]] o de cualquier otro medio. La mayoría de la información usada por los astrónomos es recogida por la [[Teledetección|detección remota]], aunque se ha conseguido reproducir, en algunos casos, en laboratorios, la ejecución de fenómenos celestes, como, por ejemplo, la química molecular del [[medio interestelar]]. Es una de las pocas ciencias en las que los [[Astronomía amateur|aficionados]] aún pueden desempeñar un papel activo, especialmente sobre el descubrimiento y seguimiento de fenómenos como curvas de [[luz]] de [[estrella]]s variables, descubrimiento de [[asteroide]]s y [[cometa]]s, etc.
+
+La astronomía ha estado ligada al ser humano desde la antigüedad y todas las civilizaciones han tenido contacto con esta ciencia. Personajes como [[Aristóteles]], [[Tales de Mileto]], [[Anaxágoras]], [[Aristarco de Samos]], [[Hiparco de Nicea]], [[Claudio Ptolomeo]], [[Hipatia de Alejandría]], [[Nicolás Copérnico]], [[Tycho Brahe]], [[Johannes Kepler]], [[Galileo Galilei]], [[Christiaan Huygens]] o [[Edmund Halley]] han sido algunos de sus cultivadores. La metodología científica de este campo empezó a desarrollarse a mediados del {{siglo|XVII||s}}. Un factor clave fue la introducción del [[telescopio]] por [[Galileo Galilei]], que permitió examinar el cielo de la noche más detalladamente. El tratamiento matemático de la Astronomía comenzó con el desarrollo de la [[mecánica celeste]] y con las leyes de [[gravitación]] por [[Isaac Newton]], aunque ya había sido puesto en marcha por el trabajo anterior de astrónomos como [[Johannes Kepler]]. Hacia el {{siglo|XIX||s}}, la astronomía se había desarrollado como una ciencia formal, con la introducción de instrumentos tales como el [[espectroscopio]] y la [[fotografía]], que permitieron la continua mejora de telescopios y la creación de observatorios profesionales.<ref>{{Cita web|url=https://peru21.pe/opinion/coronavirus-en-peru-astronomia-en-cuarentena-noticia/|título=Astronomía en cuarentena|fechaacceso=26 de abril de 2020|apellido=Peru21|nombre=Redacción|fecha=25 de abril de 2020|sitioweb=Peru21|idioma=es}}</ref>
+
+== Etimología ==
+
+La palabra '''astronomía''' proviene del latín ''{{lang|la|astrŏnŏmīa}}'' ([[Alfabeto Fonético Internacional|[as.tro̞n.o̞mˈia]]]) y esta del griego {{lang|el|ἀστρονομία}} (astronomia; [[Alfabeto Fonético Internacional|[as.tron.omˈia]]]).<ref name=etimologia01/> Está compuesta por las palabras {{lang|el|άστρον}} (astron; [[Alfabeto Fonético Internacional|[ˈas.tron]]]) 'estrellas', que a su vez viene de {{lang|el|ἀστῆρ}} (aster; [[Alfabeto Fonético Internacional|[asˈtɛːɾ]]]) 'estrella', 'constelación', y {{lang|el|νόμος}} (nomos; [[Alfabeto Fonético Internacional|[ˈno.mos]]]), 'norma', 'orden'.<ref name=etimologia01/>
+
+El [[lexema]] {{lang|el|ἀστῆρ}} (aster; [[Alfabeto Fonético Internacional|[ˈasˈtɛːɾ]]]) está vinculado con las raíces [[Idioma protoindoeuropeo|protoindoeuropeas]] *ster~/*~stel (sust.) 'estrella'<ref name=etimologia02/> presente en la palabra castiza «estrella» que llega desde la latina «stella». También puede vérsele en: [[astrología]], [[asteroide]], [[asterisco]], y muchas otras.
+
+El lexema ~{{lang|el|νομία}} (nomia; [[Alfabeto Fonético Internacional|[noˈmiaː]]] 'regulación', 'legislación'; viene de {{lang|el|νέμω}} (nemo; [[Alfabeto Fonético Internacional|[ˈne.mɔː]]]) 'contar', 'asignar', 'tomar', 'distribuir', 'repartir según las normas' y está vinculado a la raíz [[Idioma indoeuropeo|indoeuropea]] *nem~ 'contar', 'asignar', 'tomar', distribuir'; más el lexema ~{{lang|el|ία}} (ia; [[Alfabeto Fonético Internacional|[ˈi.a]]]) 'acción', 'cualidad'. Puede vérsela en: [[dasonomía]], [[macrotaxonomía]], [[tafonomía]] y [[taxonomía]].<ref name=etimologia03/>
+
+[[Etimología|Etimológicamente]] hablando la astronomía es la ciencia que trata de la magnitud, medida y movimiento de los cuerpos celestes.<ref name=etimologia04/>
+
+== Historia ==
+
+{{Extracto|Historia de la astronomía}}
+
+=== Revolución científica ===
+
+{{AP|Revolución científica}}
+
+[[Archivo:Warsaw2oh.jpg|thumb|Detalle de un monumento dedicado a Copérnico en Varsovia.]]
+
+Durante siglos, la visión geocéntrica que consistía en que el [[Sol]] y otros [[planeta]]s giraban alrededor de la [[Tierra]] no se cuestionó. Esta visión era lo que para nuestros sentidos se observaba. En el [[Renacimiento]], [[Nicolás Copérnico]] propuso el [[Teoría heliocéntrica|modelo heliocéntrico]] del [[sistema solar]]. Su trabajo ''[[De Revolutionibus Orbium Coelestium]]'' fue defendido, divulgado y corregido por [[Galileo Galilei]] y [[Johannes Kepler]], autor de ''[[Harmonices Mundi]]'', en el cual se desarrolla por primera vez la ''[[Leyes de Kepler|tercera ley del movimiento planetario]]''.
+
+Galileo añadió la novedad del uso del telescopio para mejorar sus observaciones. La disponibilidad de datos observacionales precisos llevó a indagar en teorías que explicasen el comportamiento observado (véase su obra ''[[Sidereus Nuncius]]''). Al principio solo se obtuvieron reglas ''[[Ad hoc]]'', como las [[Leyes de Kepler|leyes del movimiento planetario de Kepler]], descubiertas a principios del {{siglo|XVII||s}}. Fue [[Isaac Newton]] quien extendió hacia los cuerpos celestes las teorías de la [[gravedad]] terrestre y conformando la [[ley de gravitación universal]],<ref>{{Cita web|url=https://www.fisicalab.com/apartado/ley-gravitacion-universal|título=Ley de gravitación universal}}</ref> inventando así la [[mecánica celeste]], con lo que explicó el movimiento de los planetas y consiguiendo unir el vacío entre las leyes de Kepler y la dinámica de Galileo. Esto también supuso la primera unificación de la astronomía y la física (véase [[Astrofísica]]).
+
+Tras la publicación de los ''[[Philosophiae Naturalis Principia Mathematica|Principios Matemáticos]]'' de Isaac Newton (que también desarrolló el [[telescopio reflector]]), se transformó la [[navegación marítima]]. A partir de 1670 aproximadamente, utilizando instrumentos modernos para medir la latitud y la longitud geográficas y los mejores relojes disponibles, se ubicó cada lugar de la Tierra en un planisferio o mapa, calculando para ello su latitud y su longitud. La determinación de la latitud fue fácil, pero la determinación de la longitud fue mucho más delicada, por su acoplamiento con la hora local. Los requerimientos de la navegación supusieron un empuje para el desarrollo progresivo de observaciones astronómicas e instrumentos más precisos, constituyendo una base de datos creciente para los científicos.
+
+[[Archivo:Evolucion Universo CMB Timeline300 no WMAP.jpg|thumb|374x374px|Ilustración de la teoría del "[[Big Bang]]" o primera gran explosión y de la evolución esquemática del universo desde entonces.|alt=]]
+
+Durante los siglos {{siglo|XVIII}} al {{siglo|XIX}}, se presenta el [[problema de los tres cuerpos]], donde [[Leonhard Euler|Euler]], [[Alexis Claude Clairaut|Clairaut]] y [[Jean le Rond d'Alembert|D'Alembert]] llevan predicciones más precisas sobre los movimientos de la luna y los planetas. Este trabajo es perfeccionado por [[Joseph Louis Lagrange|Lagrange]] y [[Pierre Simon Laplace|Laplace]], permitiendo estimar las masas de los planetas y lunas a partir de sus perturbaciones.<ref>Forbes, 1909, págs. 74-76</ref>
+
+=== Nueva astronomía ===
+
+A finales del {{siglo|XIX||s}} se descubrió que, al descomponer la luz del Sol, se podían observar multitud de [[Espectroscopia|líneas de espectro]] (regiones en las que había poca o ninguna luz). Experimentos con gases calientes mostraron que las mismas líneas podían ser observadas en el espectro de los gases, líneas específicas correspondientes a diferentes [[Elemento químico|elementos químicos]]. De esta manera se demostró que los elementos químicos en el Sol (mayoritariamente [[hidrógeno]]) podían encontrarse igualmente en la Tierra. De hecho, el [[helio]] fue descubierto primero en el espectro del Sol y solo más tarde se encontró en la Tierra, de ahí su nombre.
+
+Se descubrió que las estrellas eran objetos muy lejanos y con el [[espectroscopio]] se demostró que eran similares al Sol, pero con una amplia gama de temperaturas, masas y tamaños. La existencia de la [[Vía Láctea]] como un grupo separado de estrellas no se demostró sino hasta el {{siglo|XX||s}}, junto con la existencia de galaxias externas y, poco después, la [[Teoría del Big Bang|expansión del universo]], observada en el efecto del [[corrimiento al rojo]]. La astronomía moderna también ha descubierto una variedad de objetos exóticos como los [[cuásar]]es, [[púlsar]]es, [[radiogalaxia]]s, [[agujeros negros]], [[Estrella de neutrones|estrellas de neutrones]], y ha utilizado estas observaciones para desarrollar teorías físicas que describen estos objetos. La [[cosmología]] hizo grandes avances durante el {{siglo|XX||s}}, con el modelo del [[Big Bang]] fuertemente apoyado por la evidencia proporcionada por la astronomía y la física, como la [[radiación de fondo de microondas]], la [[ley de Hubble]] y la abundancia cosmológica de los elementos químicos.
+
+Durante el {{siglo|XX||s}}, la [[Espectrómetro|espectrometría]] avanzó, en particular como resultado del nacimiento de la [[física cuántica]], necesaria para comprender las observaciones astronómicas y experimentales.
+
+== Astronomía observacional ==
+
+{{AP|Astronomía observacional}}
+
+=== Estudio de la orientación por las estrellas ===
+{{AP|Astronomía de posición|Historia de la navegación astronómica|Coordenadas celestes}}
+{{imagen múltiple
+|posición_tabla = right
+|dirección = vertical
+| foto1 = Ursa major star name.png  
+| foto2 = Ursa Minor constellation map.svg
+| texto = La [[Osa Mayor]] (arriba) y la [[Osa Menor]] (abajo) son [[constelacion]]es tradicionalmente utilizadas como [[punto de referencia|puntos de referencia]] celeste para la [[orientación]] tanto marítima como terrestre.
+}}
+
+[[Archivo:Orion Belt 2009-01-29.jpg|miniaturadeimagen|El [[Cinturón de Orión]] a 1,500 años luz constituido de izquierda a derecha por las estrellas [[Alnitak]], [[Alnilam]] y [[Mintaka]] en la [[Constelación de Orión]] es la más reconocible del cielo nocturno en todo el mundo, por lo que también ha sido usada para la orientación. En la esquina inferior izquierda se puede apreciar la [[Nebulosa de la Flama]] y la [[Nebulosa Cabeza de Caballo]] entre algunas otras.]]
+
+Para ubicarse en el cielo, se agruparon las estrellas que se ven desde la Tierra en [[Constelación|constelaciones]]. Así, continuamente se desarrollan mapas (cilíndricos o cenitales) con su propia [[Convenciones sobre nomenclatura astronómica|nomenclatura astronómica]] para localizar las estrellas conocidas y agregar los últimos descubrimientos.<ref>{{Cita web|url=https://www.fayerwayer.com/2020/04/astronomia-estrella-mas-grande-conocida/|título=La estrella mas grande}}</ref>
+
+Aparte de [[Orientación|orientarse]] en la Tierra a través de las estrellas, la astronomía estudia el movimiento de los objetos en la [[esfera celeste]], para ello se utilizan diversos sistemas de [[coordenadas astronómicas]]. Estos toman como referencia parejas de círculos máximos distintos midiendo así determinados [[ángulo]]s respecto a estos planos fundamentales. Estos sistemas son principalmente:
+
+* '''Sistema altacimutal'''<ref>{{Cita web|url=https://www.astromia.com/glosario/altacimutal.htm |título=glosario: Altacimutal |sitioweb=astromia.com}},</ref> u '''horizontal''' que toma como referencias el horizonte celeste y el [[meridiano]] del lugar.
+* '''Sistemas horario y ecuatorial''', que tienen de referencia el ecuador celeste, pero el primer sistema adopta como segundo círculo de referencia el meridiano del lugar mientras que el segundo se refiere al círculo horario (círculo que pasa por los polos celestes).
+* '''[[Eclíptica|Sistema eclíptico]]''', que se utiliza normalmente para describir el movimiento de los planetas y calcular los eclipses; los círculos de referencia son la eclíptica y el círculo de longitud que pasa por los [[polos de la eclíptica]] y el punto γ.
+* '''Sistema galáctico''', se utiliza en estadística estelar para describir movimientos y posiciones de cuerpos galácticos. Los círculos principales son la intersección del plano ecuatorial galáctico con la esfera celeste y el círculo máximo que pasa por los polos de la Vía Láctea y el ápice del Sol (punto de la esfera celeste donde se dirige el movimiento solar).
+
+[[Archivo:Solar annular eclipse of January 15, 2010 in Jinan, China.jpg|miniaturadeimagen|200px|[[Eclipse solar|Eclipse anular]] del Sol]]
+La '''astronomía de posición''' es la rama más antigua de esta ciencia. Describe el movimiento de los astros, planetas, satélites y fenómenos como los [[eclipse]]s y [[Tránsito astronómico|tránsitos]] de los planetas por el disco del Sol. Para estudiar el movimiento de los planetas se introduce el [[movimiento medio diario]] que es lo que avanzaría en la órbita cada día suponiendo movimiento uniforme. La '''astronomía de posición''' también estudia el [[movimiento diurno]] y el [[movimiento anual]] del Sol. Son tareas fundamentales de la misma la determinación de la hora y para la [[Navegación marítima|navegación]] el cálculo de las [[coordenadas geográficas]]. Para la determinación del tiempo se usa el ''[[tiempo de efemérides]]'' o también el ''[[tiempo solar medio]]'' que está relacionado con el tiempo local. El tiempo local en [[Meridiano de Greenwich|Greenwich]] se conoce como [[Tiempo Universal Coordinado|Tiempo Universal]].
+
+La distancia a la que están los astros de la Tierra en el de [[universo]] se mide en [[Unidad astronómica|unidades astronómicas]], [[Año luz|años luz]] o [[pársec]]s. Conociendo el movimiento propio de las estrellas, es decir lo que se mueve cada siglo sobre la bóveda celeste se puede predecir la situación aproximada de las estrellas en el futuro y calcular su ubicación en el pasado viendo como evolucionan con el tiempo la forma de las [[Constelación|constelaciones]].<ref>{{Cita web |url=https://www.youtube.com/watch?v=SO4PFN_ON8w |urlarchivo=https://web.archive.org/web/20210322050001/https://www.youtube.com/watch?v=SO4PFN_ON8w |fechaarchivo=22 de marzo de 2021 |título=Reconocer constelaciones |fechaacceso=26 de abril de 2020 |deadurl= }}{{cbignore}}</ref>
+
+=== Instrumentos de observación ===
+
+[[Archivo:Télescope Sky Watcher.JPG|thumb|200px|Con un pequeño telescopio pueden realizarse grandes observaciones. El campo amateur es amplio y cuenta con muchos seguidores.|alt=]]
+
+[[Archivo:Galileo-sustermans.jpg|thumb|200px|[[Galileo Galilei]] observó gracias a su [[telescopio]] cuatro lunas del planeta [[Júpiter (planeta)|Júpiter]], un gran descubrimiento que chocaba diametralmente con los postulados tradicionalistas de la Iglesia católica de la época.]]
+
+{{AP|Observatorio astronómico}}
+
+Para observar la bóveda celeste y las constelaciones más conocidas no hará falta ningún instrumento, para observar cometas o algunas nebulosas solo serán necesarios unos prismáticos, los grandes planetas se ven [[Planeta a simple vista|a simple vista]]; pero para observar detalles de los discos de los planetas del sistema solar o sus satélites mayores bastará con un telescopio simple. Si se quiere observar con profundidad y exactitud determinadas características de los astros, se requieren instrumentos que necesitan de la precisión y tecnología de los últimos avances científicos.
+
+==== Astronomía visible ====
+
+{{AP|Astronomía visible|Telescopio}}
+
+El telescopio fue el primer instrumento de observación del cielo. Aunque su invención se le atribuye a [[Hans Lippershey]], el primero en utilizar este invento para la astronomía fue [[Galileo Galilei]] quien decidió construirse él mismo uno. Desde aquel momento, los avances en este instrumento han sido muy grandes como mejores lentes y sistemas avanzados de posicionamiento.
+
+Actualmente, el telescopio más grande del mundo se llama [[Very Large Telescope]] y se encuentra en el [[observatorio Paranal]], al norte de [[Chile]]. Consiste en cuatro telescopios ópticos reflectores que se conjugan para realizar observaciones de gran resolución.
+
+==== Astronomía del espectro electromagnético o radioastronomía ====
+
+{{AP|Radioastronomía|Radiotelescopio}}
+
+[[Archivo:USA.NM.VeryLargeArray.02.jpg|thumb|El [[Very Large Array]]. Como muchos otros telescopios, este es un [[interferómetro|array interferométrico]] formado por muchos radiotelescopios más pequeños.]]
+
+Se han aplicado diversos conocimientos de la física, las matemáticas y de la química a la astronomía. Estos avances han permitido observar las estrellas con muy diversos métodos. La información es recibida principalmente de la detección y el análisis de la [[radiación electromagnética]] ([[luz]], [[infrarrojo]]s, [[ondas de radio]]), pero también se puede obtener información de los [[rayos cósmicos]], [[neutrino]]s y [[Meteoro (astronomía)|meteoros]].
+
+Estos datos ofrecen información muy importante sobre los astros, su composición química, temperatura, velocidad en el espacio, movimiento propio, distancia desde la Tierra y pueden plantear hipótesis sobre su formación, desarrollo estelar y fin.
+
+El análisis desde la Tierra de las radiaciones (infrarrojos, rayos{{esd}}X, rayos gamma, etc.) no solo resulta obstaculizado por la absorción atmosférica, sino que el problema principal, vigente también en el vacío, consiste en distinguir la señal recogida del «ruido de fondo», es decir, de la enorme emisión infrarroja producida por la Tierra o por los propios instrumentos. Cualquier objeto que no se halle a {{unidad|0|K}} (-273,15&nbsp;°C) emite señales electromagnéticas y, por ello, todo lo que rodea a los instrumentos produce radiaciones de «fondo». Hasta los propios telescopios irradian señales. Realizar una termografía de un cuerpo celeste sin medir el calor al que se halla sometido el instrumento resulta muy difícil: además de utilizar película fotográfica especial, los instrumentos son sometidos a una refrigeración continua con helio o hidrógeno líquido.
+
+La radioastronomía se basa en la observación por medio de los radiotelescopios, unos instrumentos con forma de antena que recogen y registran las ondas de radio o [[radiación electromagnética]] emitidas por los distintos objetos celestes.
+
+Estas ondas de radio, al ser procesadas ofrecen un espectro analizable del objeto que las emite. La radioastronomía ha permitido un importante incremento del conocimiento astronómico, particularmente con el descubrimiento de muchas clases de nuevos objetos, incluyendo los [[púlsar]]es (o [[Magnetar|magnétares]]), [[cuásar]]es, las denominadas [[Galaxia activa|galaxias activas]], [[radiogalaxia]]s y [[Blazar|blázares]]. Esto se debe a que la radiación electromagnética permite «ver» cosas que no son posibles de detectar en la astronomía óptica. Tales objetos representan algunos de los procesos físicos más extremos y energéticos en el [[universo]].
+
+Este método de observación está en constante desarrollo, ya que queda mucho por avanzar en esta tecnología.
+
+===== Astronomía infrarroja =====
+
+{{Extracto|Astronomía infrarroja|marcador=sí}}
+
+===== Astronomía ultravioleta =====
+
+{{AP|Astronomía ultravioleta|Espectroscopia ultravioleta-visible}}
+
+[[Archivo:Saturn's A Ring From the Inside Out.jpg|thumb|200px|Imagen que ofrece una observación ultravioleta de los [[anillos de Saturno]]. Esta reveladora imagen fue obtenida por la sonda [[Cassini-Huygens]].|alt=]]
+
+La astronomía ultravioleta basa su actividad en la detección y estudio de la [[radiación ultravioleta]] que emiten los cuerpos celestes. Este campo de estudio cubre todos los campos de la astronomía. Las observaciones realizadas mediante este método son muy precisas y han realizado avances significativos en cuanto al descubrimiento de la composición de la [[materia interestelar]] e intergaláctica, el de la periferia de las estrellas, la evolución en las interacciones de los sistemas de [[Estrella binaria|estrellas dobles]] y las propiedades físicas de los cuásares y de otros sistemas estelares activos. En las observaciones realizadas con el satélite artificial [[International Ultraviolet Explorer|Explorador Internacional Ultravioleta]], los estudiosos descubrieron que la Vía Láctea está envuelta por un aura de gas con elevada temperatura. Este aparato midió asimismo el espectro ultravioleta de una [[supernova]] que nació en la [[Gran Nube de Magallanes]] en 1987. Este espectro fue usado por primera vez para observar a la estrella precursora de una supernova.
+
+===== Astronomía de rayos X =====
+
+[[Archivo:M87 jet.jpg|thumb|200px|La [[Galaxia elíptica M87]] emite señales electromagnéticas en todos los espectros conocidos.]]
+
+{{AP|Astronomía de rayos-X|Radiografía}}
+
+Se cree que la emisión de [[rayos x]] procede de fuentes que contienen materia a elevadísimas temperaturas, en general en objetos cuyos [[átomo]]s o [[Electrón|electrones]] tienen una gran energía. El descubrimiento de la primera fuente de rayos x procedente del espacio en 1962 se convirtió en una sorpresa. Esa fuente denominada ''Scorpio X-1'' está situada en la constelación de Escorpio en dirección al centro de la [[Vía Láctea]]. Por este descubrimiento [[Riccardo Giacconi]] obtuvo el Premio Nobel de Física en 2002.
+
+===== Astronomía de rayos gamma =====
+
+{{AP|Astronomía de rayos gamma|Espectroscopia de rayos gamma}}
+
+[[Archivo:Nasa swift satellite.jpg|thumb|El observatorio espacial [[Swift]] está específicamente diseñado para percibir señales gamma del universo y sirve de herramienta para intentar clarificar los fenómenos observados.|alt=]]
+
+Los [[rayos gamma]] son radiaciones emitidas por objetos celestes que se encuentran en un proceso energético extremadamente violento. Algunos astros despiden ''brotes de rayos gamma'' o también llamados [[BRG]]s. Se trata de los fenómenos físicos más luminosos del universo produciendo una gran cantidad de energía en haces breves de rayos que pueden durar desde unos segundos hasta unas pocas horas. La explicación de estos fenómenos es aún objeto de controversia.
+
+Los fenómenos emisores de rayos gamma son frecuentemente explosiones de [[supernovas]], su estudio también intenta clarificar el origen de la primera explosión del universo o ''big bang''.
+
+El [[Observatorio de Rayos Gamma Compton]] —ya inexistente— fue el segundo de los llamados ''grandes observatorios espaciales'' (detrás del [[telescopio espacial Hubble]]) y fue el primer observatorio a gran escala de estos fenómenos. Ha sido reemplazado recientemente por el satélite [[Telescopio Fermi|Fermi]]. El observatorio orbital [[INTEGRAL]] observa el cielo en el rango de los rayos gamma blandos o rayos X duros.
+
+A energías por encima de unas decenas de [[Electronvoltio|GeV]], los rayos gamma solo se pueden observar desde el suelo usando los llamados [[Telescopio Cherenkov|telescopios Cherenkov]] como [[Telescopio MAGIC|MAGIC]]. A estas energías el universo también puede estudiarse usando partículas distintas a los fotones, tales como los [[rayos cósmicos]] o los [[neutrinos]]. Es el campo conocido como [[Física de Astropartículas]].
+
+== Astronomía teórica ==
+
+Los astrónomos teóricos utilizan una gran variedad de herramientas como modelos matemáticos analíticos y simulaciones numéricas por ordenador. Cada uno tiene sus ventajas. Los modelos matemáticos analíticos de un proceso por lo general, son mejores porque llegan al corazón del problema y explican mejor lo que está sucediendo. Los métodos numéricos, pueden revelar la existencia de fenómenos y efectos que de otra manera no se verían.<ref>H. Roth, ''A Slowly Contracting or Expanding Fluid Sphere and its Stability'', ''Phys. Rev.'' ('''39''', p;525–529, 1932)</ref><ref>A.S. Eddington, ''Internal Constitution of the Stars''</ref>
+
+Los teóricos de la astronomía ponen su esfuerzo en crear modelos teóricos e imaginar las consecuencias observacionales de estos modelos. Esto ayuda a los observadores a buscar datos que puedan refutar un modelo o permitan elegir entre varios modelos alternativos o incluso contradictorios.
+
+Los teóricos, también intentan generar o modificar modelos para conseguir nuevos datos. En el caso de una inconsistencia, la tendencia general es tratar de hacer modificaciones mínimas al modelo para que se corresponda con los datos. En algunos casos, una gran cantidad de datos inconsistentes a través del tiempo puede llevar al abandono total de un modelo.
+
+Los temas estudiados por astrónomos teóricos incluyen: [[dinámica estelar]] y [[evolución estelar]]; [[formación y evolución de las galaxias]]; origen de los [[Rayo cósmico|rayos cósmicos]]; [[relatividad general]] y [[cosmología física]], incluyendo [[teoría de cuerdas]].
+
+=== Mecánica celeste ===
+
+{{Extracto|Mecánica celeste|marcador=sí}}
+
+=== Astrofísica ===
+
+{{Extracto|Astrofísica|marcador=sí}}
+
+=== Estudio de los objetos celestes ===
+
+==== El sistema solar desde la astronomía ====
+
+[[Archivo:Solar sys.jpg|thumb|Posición figurada de los planetas y el Sol en el sistema solar, separados por planetas interiores y exteriores.]]
+{{AP|Sistema solar|El sistema solar|Formación y evolución del sistema solar}}
+{{VT|Anexo:Cronología del descubrimiento de los planetas del sistema solar y sus satélites naturales|l1=Cronología del descubrimiento de los planetas del sistema solar y sus satélites naturales}}
+
+El estudio del [[universo]] o [[cosmos]] y más concretamente del [[sistema solar]] ha planteado una serie de interrogantes y cuestiones, por ejemplo cómo y cuándo se formó el sistema, por qué y cuándo desaparecerá el Sol, por qué hay diferencias físicas entre los planetas, etc.
+
+Es difícil precisar el origen del sistema solar. Los científicos creen que puede situarse hace unos {{ma|4600}}, cuando una inmensa [[Nebulosa protosolar|nube de gas y polvo]] empezó a contraerse probablemente, debido a la explosión de una [[supernova]] cercana. Alcanzada una densidad mínima ya se autocontrajo a causa de la fuerza de la [[gravedad]] y comenzó a girar a gran [[Velocidad de la gravedad|velocidad]], por conservación de su momento cinético, al igual que cuando una patinadora repliega los brazos sobre sí misma gira más rápido. La mayor parte de la materia se acumuló en el centro. La presión era tan elevada que los átomos comenzaron a fusionarse, liberando energía y formando una estrella. También había muchas colisiones. Millones de objetos se acercaban y se unían o chocaban con violencia y se partían en trozos. Algunos cuerpos pequeños (planetesimales) iban aumentando su masa mediante colisiones y al crecer, aumentaban su gravedad y recogían más materiales con el paso del tiempo (acreción). Los encuentros constructivos predominaron y, en solo {{ma|100}}, adquirió un aspecto semejante al actual. Después cada cuerpo continuó su propia evolución.
+
+===== Astronomía del Sol =====
+
+[[Archivo:Polarlicht.jpg|thumb|Uno de los fenómenos más desconcertantes e impactantes que se puede observar en la Tierra son las [[Aurora polar|auroras boreales]]. Fueron misterio hasta hace poco, pero recientemente han sido explicadas gracias al estudio de la astronomía del Sol.|alt=]]
+
+{{AP|Sol}}
+
+El Sol es la estrella que, por el efecto gravitacional de [[Masa solar|su masa]], domina el sistema planetario que incluye a la Tierra. Es el elemento más importante en nuestro sistema y el objeto más grande, que contiene aproximadamente el 98{{esd}}% de la masa total del sistema solar. Mediante la radiación de su energía electromagnética, aporta directa o indirectamente toda la energía que mantiene la vida en la Tierra. Saliendo del Sol, y esparciéndose por todo el sistema solar en forma de espiral tenemos al conocido como [[viento solar]] que es un flujo de partículas, fundamentalmente protones y neutrones. La interacción de estas partículas con los polos magnéticos de los planetas y con la [[atmósfera]] genera las [[Aurora polar|auroras polares]] ''boreales'' o australes. Todas estas partículas y radiaciones son absorbidas por la atmósfera. La ausencia de auroras durante el [[mínimo de Maunder]] se achaca a la falta de actividad del Sol.
+
+A causa de su proximidad a la Tierra y como es una estrella típica, el Sol es un recurso extraordinario para el estudio de los fenómenos estelares. No se ha estudiado ninguna otra estrella con tanto detalle. La estrella más cercana al Sol, [[Próxima Centauri]], está a 4,2 años luz.
+
+El Sol (todo el sistema solar) gira alrededor del centro de la Vía Láctea, nuestra galaxia. Da una vuelta cada {{ma|225}}. Ahora se mueve hacia la constelación de Hércules a 19&nbsp;km/s. Actualmente el Sol se estudia desde satélites, como el [[SOHO|Observatorio Heliosférico y Solar (SOHO)]], dotados de instrumentos que permiten apreciar aspectos que, hasta ahora, no se habían podido estudiar. Además de la observación con telescopios convencionales, se utilizan: el [[coronógrafo]], que analiza la ''corona solar'', el ''telescopio ultravioleta extremo'', capaz de detectar el campo magnético, y los ''radiotelescopios'', que detectan diversos tipos de radiación que resultan imperceptibles para el ojo humano.
+
+El Sol es una de las 200&nbsp;000 millones a 400&nbsp;000 millones de estrellas de nuestra galaxia. Es una enana amarilla corriente, que está a 8,5 minutos-luz de la Tierra y es de media edad. Con 1,4 millones de kilómetros de diámetro, contiene el 99,8 por ciento de la masa de nuestro sistema solar, la cual se consume a un ritmo de 600 millones de toneladas de hidrógeno por segundo, produciendo 596 millones de toneladas de helio. Convirtiendo así 4 millones de toneladas en energía según la ecuación E=mc². Además, el Sol es similar a una [[bomba de hidrógeno]] por la colosal fusión nuclear de hidrógeno que mantiene en su núcleo y la gran cantidad de energía que emite cada segundo. El equilibrio que mantiene su tamaño es la contraposición entre su gravedad y la expulsión continua de energía. También es una estrella de tercera generación. El [[protio]], el isótopo de hidrógeno más abundante de la naturaleza, con su núcleo solamente compuesto por un protón, es además el combustible que alimenta las fusiones nucleares en el corazón de las estrellas gracias a cuya ingente energía emitida las estrellas brillan incluyendo a nuestro sol.
+
+La parte visible del Sol está a 6000&nbsp;°C y la [[Corona (astronomía)|corona]], más alejada, a {{unidad|2000000|°C}}. Estudiando al Sol en el ultravioleta se llegó a la conclusión de que el calentamiento de la corona se debe a la gran actividad magnética del Sol. Los límites del sistema solar vienen dados por el fin de su influencia o [[heliosfera]], delimitada por un área denominada [[Frente de choque de terminación]] o [[Heliopausa]].
+
+===== Historia de la observación del Sol =====
+
+[[Archivo:Sun920607.jpg|thumb|Imagen en la que pueden apreciarse las [[Mancha solar|manchas solares.]]]]
+
+{{AP|Formación y evolución del sistema solar}}
+
+El estudio del Sol se inicia con [[Galileo Galilei]] de quien se dice que se quedó ciego por observar los [[eclipse]]s. Hace más de cien años se descubre la [[espectroscopia]] que permite descomponer la luz en sus longitudes de onda, gracias a esto se puede conocer la composición química, densidad, temperatura, situación los gases de su superficie, etc. En los años 50 ya se conocía la física básica del Sol, es decir, su composición gaseosa, la temperatura elevada de la corona, la importancia de los campos magnéticos en la actividad solar y su ciclo magnético de 22 años.
+
+Las primeras mediciones de la [[radiación solar]] se hicieron desde globos hace un siglo y después fueron aviones y dirigibles para mejorar las mediciones con aparatos radioastronómicos. En 1914, C. Abbot envió un globo para medir la [[constante solar]] (cantidad de radiación proveniente del sol por centímetro cuadrado por segundo). En 1946 el cohete V-2 militar ascendió a 55&nbsp;km con un espectrógrafo solar a bordo; este fotografió al Sol en longitudes de onda ultravioletas. En 1948 (diez años antes de la fundación de la NASA) ya se fotografió al Sol en rayos{{esd}}X. Algunos cohetes fotografiaron ráfagas solares en 1956 en un pico de actividad solar.
+
+En 1960 se lanza la primera sonda solar denominada [[Solrad]]. Esta sonda monitoreó al sol en rayos x y ultravioletas, en una longitud de onda muy interesante que muestra las emisiones de hidrógeno; este rango de longitud de onda se conoce como [[Serie de Lyman|línea Lyman α]]. Posteriormente se lanzaron ocho observatorios solares denominados ''[[OSO]]''. El ''OSO 1'' fue lanzado en 1962. Los ''OSO'' apuntaron constantemente hacia el Sol durante 17 años y con ellos se experimentaron nuevas técnicas de transmisión fotográfica a la Tierra.
+
+El mayor observatorio solar ha sido el [[Skylab]]. Estuvo en órbita durante nueve meses en 1973 y principios de 1974. Observó al Sol en rayos{{esd}}g, X, ultravioleta y visible, y obtuvo la mayor cantidad de datos (y los mejor organizados) que hayamos logrado jamás para un objeto celeste.
+
+En 1974 y 1976 las [[sondas Helios]] A y B se acercaron mucho al Sol para medir las condiciones del viento solar. No llevaron cámaras.<ref>{{Cita web|url=https://planetario.malargue.gov.ar/2016/04/13/772/|título=Sondas Helios|fechaacceso=4 de octubre de 2020|fechaarchivo=23 de octubre de 2020|urlarchivo=https://web.archive.org/web/20201023052815/https://planetario.malargue.gov.ar/2016/04/13/772/|deadurl=yes}}</ref>
+
+En 1980 se lanzó la sonda [[Solar Max]], para estudiar al Sol en un pico de actividad. Tuvo una avería y los astronautas del ''[[Transbordador espacial Columbia|Columbia]]'' realizaron una complicada reparación.
+
+===== Manchas solares =====
+
+[[George Ellery Hale]] descubrió en 1908 que las [[Mancha solar|manchas solares]] (áreas más frías de la [[fotosfera]]) presentan campos magnéticos fuertes. Estas manchas solares se suelen dar en parejas, con las dos manchas con campos magnéticos que señalan sentidos opuestos. El ciclo de las manchas solares, en el que la cantidad de manchas solares varía de menos a más y vuelve a disminuir al cabo de unos 11 años, se conoce desde principios del {{siglo|XVIII||s}}. Sin embargo, el complejo modelo magnético asociado con el ciclo solar solo se comprobó tras el descubrimiento del campo magnético del Sol.
+
+===== El fin del Sol: ¿el fin de la vida humana? =====
+
+En el núcleo del Sol hay hidrógeno suficiente para durar otros {{ma|4500}}, es decir, se calcula que está en plenitud, en la mitad de su vida. Tal como se desprende de la observación de otros astros parecidos, cuando se gaste este hidrógeno combustible, el Sol cambiará: según se vayan expandiendo las capas exteriores hasta el tamaño actual de la órbita de la Tierra, el Sol se convertirá en una [[gigante roja]], algo más fría que hoy, pero 10&nbsp;000 veces más brillante a causa de su enorme tamaño. Sin embargo, la Tierra no se consumirá porque se moverá en espiral hacia afuera, como consecuencia de la pérdida de masa del Sol. El Sol seguirá siendo una gigante roja, con reacciones nucleares de combustión de helio en el centro, durante solo {{ma|500}}. No tiene suficiente masa para atravesar sucesivos ciclos de combustión nuclear o un cataclismo en forma de explosión, como les ocurre a algunas estrellas. Después de la etapa de gigante roja, se encogerá hasta ser una [[enana blanca]], aproximadamente del tamaño de la Tierra, y se enfriará poco a poco durante varios millones de años.
+
+===== Astronomía de los planetas, satélites y otros objetos del sistema solar =====
+
+[[Archivo:Moon Dedal crater.jpg|thumb|Astronomía lunar: el cráter mayor es el Dédalo, fotografiado por la tripulación del [[Apolo 11]] mientras orbitaba la [[Luna]] en 1969. Ubicado cerca del centro de la cara oculta de la luna, tiene un diámetro de alrededor de 93 kilómetros.]]
+
+[[Archivo:Comet P1 McNaught04 - 23-01-07.jpg|thumb|Vista que presentó el [[cometa McNaught]] a su paso próximo a la Tierra en enero de 2007.]]
+
+Una de las cosas más fáciles de observar desde la Tierra y con un telescopio simple son los objetos de nuestro propio sistema solar y sus fenómenos, que están muy cerca en comparación de estrellas y galaxias. De ahí que el aficionado siempre tenga a estos objetos en sus preferencias de observación.
+
+Los [[eclipse]]s y los [[Tránsito astronómico|tránsitos astronómicos]] han ayudado a medir las dimensiones del sistema solar.
+
+Dependiendo de la distancia de un planeta al Sol, tomando la Tierra como observatorio de base, los planetas se dividen en dos grandes grupos: [[Planeta interior|planetas interiores]] y [[Planeta exterior|planetas exteriores]]. Entre estos planetas encontramos que cada uno presenta condiciones singulares: la curiosa geología de [[Mercurio (planeta)|Mercurio]], los movimientos retrógrados de algunos como [[Venus (planeta)|Venus]], la vida en la [[Tierra]], la curiosa red de antiguos ríos de [[Marte (planeta)|Marte]], el gran tamaño y los vientos de la [[atmósfera de Júpiter]], los anillos de [[Saturno (planeta)|Saturno]], el eje de rotación inclinado de [[Urano (planeta)|Urano]] o la extraña [[atmósfera de Neptuno]], etc. Algunos de estos planetas cuentan con satélites que también tienen singularidades; de entre estos, el más estudiado ha sido la [[Luna]], el único satélite de la Tierra, dada su cercanía y simplicidad de observación, conformándose una [[historia de la observación lunar]]. En la Luna hallamos claramente el llamado [[bombardeo intenso tardío]], que fue común a casi todos los planetas y satélites, creando en algunos de ellos abruptas superficies salpicadas de impactos.
+
+Los llamados [[Planeta terrestre|planetas terrestres]] presentan similitudes con la Tierra, aumentando su [[habitabilidad planetaria]], es decir, su potencial posibilidad habitable para los seres vivos. Así se delimita la [[ecósfera]], un área del sistema solar que es propicia para la vida.
+
+Más lejos de Neptuno encontramos otros ''[[planetoide]]s'' como por ejemplo el hasta hace poco considerado planeta [[Plutón (planeta enano)|Plutón]], la morfología y naturaleza de este ''planeta menor'' llevó a los astrónomos a cambiarlo de categoría en la llamada ''[[redefinición de planeta de 2006]]'' aunque posea un satélite compañero, [[Caronte (satélite)|Caronte]]. Estos [[Planeta enano|planetas enanos]], por su tamaño no pueden ser considerados planetas como tales, pero presentan similitudes con estos, siendo más grandes que los [[asteroide]]s. Algunos son: [[Eris (planeta enano)|Eris]], [[(90377) Sedna|Sedna]] o [[1998 WW31]], este último singularmente binario y de los denominados ''[[cubewano]]s''. A todo este compendio de planetoides se les denomina coloquialmente ''objetos o planetas transneptunianos''.<ref>{{Cita web|url=http://www.circuloastronomico.cl/planetas/tno.html|título=Objetos transneptunianos}}</ref> También existen hipótesis sobre un [[planeta X]] que vendría a explicar algunas incógnitas, como la [[ley de Titius-Bode]] o la concentración de objetos celestes en el [[acantilado de Kuiper]].
+
+Entre los planetas Marte y Júpiter encontramos una concentración inusual de [[asteroides]] conformando una órbita alrededor del sol denominada ''[[cinturón de asteroides]]''.
+
+En órbitas dispares y heteromorfas se encuentran los [[cometa]]s, que subliman su materia al contacto con el viento solar, formando ''colas'' de apariencia luminosa; se estudiaron en sus efímeros pasos por las cercanías de la Tierra los cometas [[Cometa McNaught|McNaught]] o el [[Cometa Halley|Halley]]. Mención especial tienen los cometas [[Cometa Shoemaker-Levy 9|Shoemaker-Levy 9]] que terminó estrellándose contra Júpiter o el [[109P/Swift-Tuttle]], cuyos restos provocan las [[Lluvia de meteoros|lluvias de estrellas]] conocidas como [[Perseidas]] o ''lágrimas de San Lorenzo''. Estos cuerpos celestes se concentran en lugares como el [[cinturón de Kuiper]], el denominado [[disco disperso]] o la [[nube de Oort]] y se les llama en general [[Cuerpo menor del sistema solar|cuerpos menores del sistema solar]].
+
+En el sistema solar también existe una amplísima red de partículas, meteoroides de diverso tamaño y naturaleza, y ''polvo'' que en mayor o menor medida se hallan sometidos al influjo del ''[[efecto Poynting-Robertson]]'' que los hace derivar irremediablemente hacia el Sol.
+
+==== Astronomía de los fenómenos gravitatorios ====
+
+{{AP|Gravedad|Agujero negro|Materia oscura}}
+
+El [[campo gravitatorio]] del Sol es el responsable de que los planetas giren en torno a este. El influjo de los campos gravitatorios de las estrellas dentro de una galaxia se denomina [[marea galáctica]].
+
+Tal como demostró [[Einstein]]  en su obra ''[[Relatividad general]]'', la gravedad deforma la geometría del [[espacio-tiempo]], es decir, la [[masa gravitacional]] de los cuerpos celestes deforma el espacio, que se ''curva''. Este efecto provoca distorsiones en las observaciones del cielo por efecto de los campos gravitatorios, haciendo que se observen juntas galaxias que están muy lejos unas de otras. Esto se debe a que existe materia que no podemos ver que altera la gravedad. A estas masas se las denominó [[materia oscura]].
+
+Encontrar [[materia oscura]] no es fácil, ya que no brilla ni refleja la luz, así que los astrónomos se apoyan en la gravedad, que puede curvar la luz de estrellas distantes cuando hay suficiente masa presente, muy parecido a cómo una lente distorsiona una imagen tras ella, de ahí el término ''[[lente gravitacional]]'' o ''[[anillo de Einstein]]''. Gracias a las leyes de la [[física]], conocer cuánta luz se curva dice a los astrónomos cuánta masa hay. Cartografiando las ''huellas'' de la gravedad, se pueden crear imágenes de cómo está distribuida la materia oscura en un determinado lugar del espacio. A veces se presentan [[Anomalía gravitatoria|anomalías gravitatorias]] que impiden realizar estos estudios con exactitud, como las [[Onda gravitacional|ondas gravitacionales]] provocadas por objetos masivos muy acelerados.
+
+Los [[agujeros negros]] son singularidades de alta concentración de masa que curva el espacio, cuando estas acumulaciones masivas son producidas por estrellas le les denomina [[agujero negro estelar]]; esta curva espacial es tan pronunciada que todo lo que se acerca a su perímetro es absorbido por este, incluso la luz (de ahí el nombre). El agujero negro [[Q0906+6930]] es uno de los más masivos de los observados. Varios modelos teóricos, como por ejemplo el ''[[agujero negro de Schwarzschild]]'', aportan soluciones a los planteamientos de Einstein.
+
+==== Astronomía cercana y lejana ====
+
+[[Archivo:Andromeda galaxy.jpg|thumb|Un caso particular lo hallamos en ''Andrómeda'' que dado su grandísimo tamaño y luminiscencia es posible apreciarla luminosa a simple vista. Llega a nosotros con una asombrosa nitidez a pesar de la enorme distancia que nos separa de ella: dos millones y medio de años luz; es decir, si sucede cualquier cosa en dicha galaxia, tardaremos dos millones y medio de años en percibirlo, o dicho de otro modo, lo que vemos ahora de ella es lo que sucedió hace dos millones quinientos mil años.]]
+
+{{AP|Astronomía galáctica|Astronomía extragaláctica}}
+
+La astronomía cercana abarca la [[Astronomía galáctica|exploración de nuestra galaxia]], por tanto comprende también la [[exploración del sistema solar]]. No obstante, el estudio de las [[estrella]]s determina si estas pertenecen o no a [[Vía láctea|nuestra galaxia]]. El estudio de su [[clasificación estelar]] determinará, entre otras variables, si el objeto celeste estudiado es «cercano» o «lejano».
+
+Tal como hemos visto hasta ahora, en el sistema solar encontramos diversos objetos ''(v. El Sistema Solar desde la astronomía)'' y nuestro sistema solar forma parte de una galaxia que es la [[Vía Láctea]]. Nuestra galaxia se compone de miles de millones de objetos celestes que giran en espiral desde un centro muy denso donde se mezclan varios tipos de estrellas, otros ''sistemas solares'', [[Nube interestelar|nubes interestelares]] o nebulosas, etc. y encontramos objetos como [[IK Pegasi]], [[Tau Ceti]] o [[Gliese 581]] que son ''soles'' cada uno con determinadas propiedades diferentes.
+
+La estrella más cercana a nuestro sistema solar es [[Próxima Centauri]] que se encuentra a 4,2 [[Año luz|años luz]]. Esto significa que la luz procedente de dicha estrella tarda 4,2 años en llegar a ser percibida en La Tierra desde que es emitida.
+
+Estos ''soles'' o estrellas forman parte de numerosas [[Constelación|constelaciones]] que son formadas por ''estrellas fijas'' aunque la diferencia de sus velocidades de deriva dentro de nuestra galaxia les haga variar sus posiciones levemente a lo largo del tiempo, por ejemplo la [[Estrella Polar]]. Estas ''estrellas fijas'' pueden ser o no de nuestra galaxia.
+
+La astronomía lejana comprende el estudio de los objetos visibles fuera de nuestra galaxia, donde encontramos otras galaxias que contienen, como la nuestra, miles de millones de estrellas a su vez. Las galaxias pueden no ser visibles dependiendo de si su centro de gravedad absorbe la materia (v. [[agujero negro]]), son demasiado [[Galaxia enana|pequeñas]] o simplemente son [[Galaxia oscura|galaxias oscuras]] cuya materia no tiene luminosidad. Las galaxias a su vez derivan alejándose unas de otras cada vez más, lo que apoya la hipótesis de que nuestro universo actualmente se expande.
+
+Las galaxias más cercanas a la nuestra (aproximadamente 30) son denominadas ''el [[grupo local]]''. Entre estas galaxias se encuentran algunas muy grandes como [[Galaxia de Andrómeda|Andrómeda]], nuestra Vía Láctea y la [[galaxia del Triángulo]].
+
+Cada galaxia tiene propiedades diferentes, predomino de diferentes elementos químicos y formas ([[Galaxia espiral|espirales]], [[Galaxia elíptica|elípticas]], [[Galaxia irregular|irregulares]], [[Galaxia anular|anulares]], [[Galaxia lenticular|lenticulares]], en forma de [[Galaxia Remolino|remolino]], o incluso con forma [[Galaxia espiral barrada|espiral barrada]] entre otras más sofisticadas como [[Galaxia del Cigarro|cigarros]], [[Galaxia del Girasol|girasoles]], [[Galaxia del Sombrero|sombreros]], etc.).
+
+==== Cosmología ====
+
+{{AP|Cosmología|Cosmología física}}
+
+La '''cosmología''' en rasgos generales estudia la historia del universo desde su nacimiento. Hay numerosos campos de estudio de esta rama de la astronomía. Varias investigaciones conforman la cosmología actual, con sus postulados, hipótesis e incógnitas.
+
+La '''cosmología física''' comprende el estudio del origen, la evolución y el destino del universo utilizando los modelos terrenos de la [[física]]. La cosmología física se desarrolló como ciencia durante la primera mitad del {{siglo|XX||s}} como consecuencia de diversos acontecimientos y descubrimientos encadenados durante dicho período.
+
+* [[Principio cosmológico]]
+* [[Constante cosmológica]]
+
+===== Formación y evolución de las estrellas =====
+
+{{AP|Formación estelar|Formación y evolución de las galaxias|Evolución estelar}}
+
+[[Archivo:Ant Nebula.jpg|thumb|Astronomía estelar, Evolución estelar: La nebulosa de hormiga (Mz3). La expulsión de gas de una estrella moribunda en el centro muestra patrones simétricos diferentes de los patrones caóticos esperados de una explosión ordinaria.]]
+
+* [[Corrimiento al rojo]]
+* [[Fuerzas fundamentales]]
+* [[Aceleración de la expansión del universo]]
+* [[Inestabilidad de Jeans]]
+* [[Interacción nuclear fuerte]]
+
+=== Astronáutica ===
+
+{{AP|Astronáutica}}
+
+* [[Asistencia gravitatoria]]
+
+==== Expediciones espaciales ====
+
+* [[Pioneer 10]] y [[Anomalía de las Pioneer]]
+
+== Hipótesis destacadas ==
+
+* [[Aceleración de la expansión del universo]]
+* [[Hipótesis Némesis]]
+* [[Colonización de Mercurio]]
+* [[Teoría del Big Bang]] y la [[Nucleosíntesis primordial]]
+* [[Teoría del Estado Estacionario]]
+* [[Expansión cósmica en escala]]
+* [[Ambiplasma]]
+* [[Inflación cósmica]]
+* [[Forma del universo]]
+* [[Destino último del universo]]
+
+== Apéndices ==
+
+=== Apéndice I - Astrónomos relevantes en la Historia ===
+
+{{AP|Astrónomo}}
+
+A lo largo de la historia de toda la humanidad ha habido diferentes puntos de vista con respecto a la forma, conformación, comportamiento y movimiento de la Tierra, hasta llegar al punto en el que vivimos hoy en día. Actualmente hay una serie de teorías que han sido comprobadas científicamente y por lo tanto fueron aceptadas por los científicos de todo el mundo. Pero para llegar hasta este punto, tuvo que pasar mucho tiempo, durante el cual coexistieron varias teorías diferentes, unas más aceptadas que otras. A continuación se mencionan algunas de las aportaciones más sobresalientes realizadas a la Astronomía.
+
+{| class="wikitable"
+|-
+| [[Archivo:Illustrerad Verldshistoria band I Ill 107.jpg|80px]] || [[Tales de Mileto]] || ca. {{Siglo|VII|a|s}} || • Concibió la redondez de la Tierra. <br> • | Teorizó que la Tierra era una esfera cubierta por una superficie redonda que giraba alrededor de esta (así explicaba la noche) y que tenía algunos agujeros por los cuales se observaba, aún en la oscuridad nocturna, un poco de la luz exterior a la tierra; la que él llamo «fuego eterno».
+|-
+| || Discípulos de [[Pitágoras]] || ca. {{Siglo|V|a|s}} || • Sostuvieron que el planeta era [[Esfera|esférico]] y que se movía en el [[Espacio exterior|espacio]].<br> •  Tenían evidencia de nueve movimientos circulares; los de las estrellas fijas, los de los 5 planetas, los de la Tierra, la Luna y el Sol.
+|-
+| [[Archivo:Head Platon Glyptothek Munich 548.jpg|80px]] ||  [[Platón]] || 427-{{AC|347}} || •  Dedujo que la [[Tierra]] era redonda basándose en la sombra de esta sobre la [[Luna]] durante un [[eclipse lunar]].<br> •  Concibió a la [[Tierra]] inmóvil y como centro del [[universo]].
+|-
+| [[Archivo:Aristotle Altemps Inv8575.jpg|80px]] || [[Aristóteles]] || 384-{{AC|322}} || • Sostenía que la Tierra era inmóvil y, además era el centro del universo.
+|-
+| [[Archivo:Aristarchos von Samos (Denkmal).jpeg|80px]] || [[Aristarco de Samos]] || 310-{{AC|230}} || •  Sostenía que la [[Tierra]] giraba, que se movía y no era el centro del [[universo]], proponiendo así el primer modelo heliocéntrico. Además determinó la distancia [[Tierra]]-[[Luna]] y la distancia [[Tierra]]-[[Sol]].
+|-
+| [[Archivo:Eratosthene.01.png|80px]] || [[Eratóstenes]] || 276-{{AC|194}} || •  Su contribución fue el cálculo de la circunferencia terrestre.
+|-
+| || [[Hiparco de Nicea]] || {{AC|150}} ||  • Observó y calculó que la [[Tierra]] era [[Esfera|esférica]] y estaba fija.<br>  •  El [[Sol]], la [[Luna]] y los [[planeta]]s giraban alrededor de su propio punto.
+|-
+| || [[Posidonio de Apamea]] || 135-{{AC|31}} || •  Observó que las mareas se relacionaban con las [[Fase lunar|fases de la Luna]].
+|-
+| [[Archivo:Claudius Ptolemaeus.jpg|80px]] || [[Claudio Ptolomeo]] || Año 140 || •  Elaboró una enciclopedia astronómica llamada [[Almagesto]].
+|-
+| [[Archivo:Nicolaus Copernicus 1598 (116109572) (cropped).jpg|80px]] || [[Nicolás Copérnico]] || 1473-1543 || •  Consideró al [[sol]] en el centro de todas las órbitas planetarias.
+|-
+| [[Archivo:Galileo.arp.300pix.jpg|80px]] || [[Galileo Galilei]] || 1564-1642 || • Con su telescopio observó que [[Júpiter (planeta)|Júpiter]] tenía cuatro lunas que lo circundaban.<br> • Observó las [[fases de Venus]] y montañas en la [[Luna]].<br> •  Apoyó la teoría de [[Nicolás Copérnico|Copérnico]].
+|-
+| [[Archivo:JKepler.png|80px]] || [[Johannes Kepler]] || 1571-1630 || • Demostró que los [[planeta]]s no siguen una [[órbita circular]], sino [[Elipse|elíptica]] respecto del [[Sol]] en un foco del elipse derivando de esto en su primera ley.<br>• La segunda ley de Kepler en la cual afirma que los planetas se mueven más rápidamente cuando se acercan al Sol que cuando están en los extremos de las órbitas.<br> • En la tercera ley de Kepler establece que los [[cuadrado]]s de los tiempos que tardan los planetas en recorrer su órbita son proporcionales al [[Cubo (matemática)|cubo]] de su distancia media al Sol.
+|-
+| [[Archivo:Portrait of Sir Isaac Newton, 1689.jpg|80px]] || [[Isaac Newton]] || 1642-1727 || • Estableció la ley de la [[Gravedad|Gravitación Universal]]: «Las fuerzas que mantienen a los [[planeta]]s en sus [[órbita]]s deben ser recíprocas a los [[cuadrado]]s de sus distancias a los centros respecto a los cuales gira».<br />• Estableció el estudio de la [[gravedad]] de los cuerpos.<br> • Probó que el [[Sol]] con su séquito de [[planeta]]s viaja hacia la [[Cygnus (constelación)|constelación del Cisne]].
+|-
+| [[Archivo:Einstein 1921 portrait2.jpg|80px]] || [[Albert Einstein]] || 1879-1955 || • Desarrolló su [[Teoría de la Relatividad]].
+|}
+
+La tabla se puede ampliar con, entre otros:
+{{lista de columnas|4|
+* [[Henrietta Swan Leavitt]]
+* [[Hipatia]]
+* [[Gerard Kuiper]]
+* [[Edwin Hubble]]
+* [[Milton Humason]]
+* [[Harlow Shapley]]
+* [[Alexander Friedmann]]
+* [[Vesto Slipher]]
+* [[Georges Édouard Lemaître]]
+* [[Herman Bondi]], [[Thomas Gold]] y [[Fred Hoyle]]
+* [[George Gamow]]
+* [[Vera Rubin]]
+}}
+
+=== Apéndice II - Ramas de la astronomía ===
+
+[[Archivo:Dust.devil.mars.arp.750pix.jpg|thumb|right|250px|Astronomía planetaria o Ciencias planetarias: un fenómeno similar a un tornado en [[Marte (planeta)|Marte]]. Fotografiado por el [[Mars Global Surveyor]], la línea larga y oscura está formada por un vórtice de la atmósfera marciana. El fenómeno toca la superficie (mancha negra) y asciende por la orilla del cráter. Las vetas a la derecha son dunas de arena del fondo del cráter.]]
+
+Debido a la amplitud de su objeto de estudio la Astronomía se divide en cuatro grandes ramas, que no están completamente separadas entre sí:
+
+* '''[[Astronomía de posición]]'''. Tiene por objeto situar en la [[esfera celeste]] la posición de los astros midiendo determinados [[ángulo]]s respecto a unos planos fundamentales, utilizando para ello diferentes [[Coordenadas celestes|sistemas de coordenadas astronómicas]]. Es la rama más antigua de esta ciencia. Describe el movimiento de los astros, planetas, satélites y fenómenos como los [[eclipse]]s y [[Tránsito astronómico|tránsitos]] de los planetas por el disco del Sol. También estudia el [[movimiento diurno]] y el [[movimiento anual]] del Sol y las estrellas. Incluye la descripción de cada uno de los planetas, asteroides y satélites del sistema solar. Son tareas fundamentales de la misma la determinación de la hora y la determinación para la [[navegación]] de las [[coordenadas geográficas]].
+* '''[[Mecánica celeste]]'''. Tiene por objeto interpretar los movimientos de la astronomía de posición, en el ámbito de la parte de la física conocida como [[mecánica]], generalmente la [[Mecánica clásica|newtoniana]] ([[Gravedad|Ley de la Gravitación Universal]] de [[Isaac Newton]]). Estudia el movimiento de los planetas alrededor del Sol, de sus satélites, el cálculo de las [[órbita]]s de [[cometa]]s y [[asteroide]]s. El estudio del movimiento de la Luna alrededor de la Tierra fue por su complejidad muy importante para el desarrollo de la ciencia. El movimiento extraño de [[Urano (planeta)|Urano]], causado por las perturbaciones de un planeta hasta entonces desconocido, permitió a [[Urbain Le Verrier|Le Verrier]] y [[John Couch Adams|Adams]] descubrir sobre el papel al planeta [[Neptuno (planeta)|Neptuno]]. El descubrimiento de una pequeña desviación en el avance del [[perihelio]] de [[Mercurio (planeta)|Mercurio]] se atribuyó inicialmente a un planeta cercano al Sol hasta que Einstein la explicó con su [[Teoría de la Relatividad]].
+* '''[[Astrofísica]]'''. Es una parte moderna de la astronomía que estudia los astros como cuerpos de la física estudiando su composición, estructura y evolución. Solo fue posible su inicio en el {{siglo|XIX||s}} cuando gracias a los [[Espectroscopia|espectros]] se pudo averiguar la composición física de las estrellas. Las ramas de la física implicadas en el estudio son la [[física nuclear]] (generación de la energía en el interior de las estrellas) y la física de la relatividad. A densidades elevadas el plasma se transforma en [[materia degenerada]]; esto lleva a algunas de sus partículas a adquirir altas velocidades que deberán estar limitadas por la [[velocidad de la luz]], lo cual afectará a sus condiciones de degeneración. Asimismo, en las cercanías de los objetos muy masivos, [[Estrella de neutrones|estrellas de neutrones]] o [[agujeros negros]], la materia que cae se acelera a velocidades relativistas emitiendo radiación intensa y formando potentes [[Jet (astronomía)|chorros de materia]].
+* '''[[Cosmología]]'''. Es la rama de la astronomía que estudia los orígenes, estructura, evolución y nacimiento del [[universo]] en su conjunto.
+
+=== Apéndice III - Campos de estudio de la astronomía ===
+
+==== Campos de estudio principales ====
+
+[[Archivo:grav.lens1.arp.750pix.jpg|thumb|250px|Astronomía extragaláctica: [[lente gravitacional]]. Esta imagen muestra varios objetos azules con forma de anillo, los cuales son imágenes múltiples de la misma galaxia, duplicados por el efecto de lente gravitacional del grupo de galaxias amarillas en el centro de la fotografía. La lente es producida por el [[campo gravitacional]] del grupo que curva la luz aumentando y distorsionando la imagen de objetos más distantes.]]
+
+* '''[[Astrometría]]'''. Estudio de la posición de los objetos en el cielo y su cambio de posición. Define el sistema de coordenadas utilizado y la cinemática de los objetos en nuestra galaxia.
+* '''[[Astrofísica]]'''. Estudio de la física del universo, incluyendo las propiedades de objetos astronómicos ([[luminosidad]], [[densidad]], [[temperatura]], [[composición química]]).
+* '''[[Cosmología]]'''. Estudio del origen del universo y su evolución. El estudio de la cosmología es la máxima expresión de la astrofísica teórica.
+* '''[[Formación y evolución de las galaxias]]'''. Estudio de la formación de galaxias y su evolución.
+* '''[[Astronomía galáctica]]'''. Estudio de la estructura y componentes de nuestra galaxia y de otras.
+* '''[[Astronomía extragaláctica]]'''. Estudio de objetos fuera de la [[Vía Láctea]].
+* '''[[Astrofísica estelar|Astronomía estelar]]'''. Estudio de las estrellas, su nacimiento, evolución y muerte.
+* '''[[Evolución estelar]]'''. Estudio de la evolución de las estrellas desde su formación hasta su muerte como un despojo estelar.
+* '''[[Formación estelar]]'''. Estudio de las condiciones y procesos que llevan a la formación de estrellas en el interior de nubes de gas.
+* '''[[Ciencias planetarias]]'''. Estudio de los planetas del [[sistema solar]] y de los [[planetas extrasolares]].
+* '''[[Astrobiología]]'''. Estudio de la aparición y evolución de sistemas biológicos en el universo.
+
+==== Otros campos de estudio ====
+
+* '''[[Arqueoastronomía]]'''
+* '''[[Astroquímica]]'''
+* '''[[Astrodinámica]]'''
+* '''[[Astronáutica]]'''
+
+==== Campos de la astronomía por la parte del espectro utilizado ====
+
+Atendiendo a la longitud de onda de la [[radiación electromagnética]] con la que se observa el cuerpo celeste la astronomía se divide en:
+
+* '''[[Astronomía óptica]]''', cuando la observación utiliza exclusivamente la luz en las longitudes de onda que pueden ser detectadas por el ojo humano, o muy cerca de ellas (alrededor de 400-800 [[nm]]). Es la rama más antigua.
+* '''[[Radioastronomía]]'''. Para la observación utiliza radiación con longitudes de onda de [[mm]] a [[Centímetro|cm]], similar a la usada en radiodifusión. La astronomía óptica y de radio puede realizarse usando observatorios terrestres porque la atmósfera es transparente en esas longitudes de onda.
+* '''[[Astronomía infrarroja]]'''. Utiliza detectores de luz infrarroja (longitudes de onda más largas que la correspondiente al rojo). La luz infrarroja es fácilmente absorbida por el [[vapor de agua]], así que los observatorios de infrarrojos deben establecerse en lugares altos y secos.
+* '''[[Astronomía de alta energía]]'''. Incluye la astronomía de [[rayos X]], astronomía de [[rayos gamma]] y [[astronomía ultravioleta]], así como el estudio de los [[neutrino]]s y los [[rayos cósmicos]]. Las observaciones se pueden hacer únicamente desde [[Globo aerostático|globos aerostáticos]] u [[Observatorio espacial|observatorios espaciales]].
+
+=== Apéndice IV - Organizaciones de exploración espacial más relevantes ===
+
+* [[NASA]]
+* [[ESA]]
+* [[Sociedad Planetaria]]
+* [[SpaceX]]
+
+== Véase también ==
+
+{{portal}}
+
+* [[Anexo:Cronología de la astronomía]]
+
+{{lista de columnas|3|
+* [[Astrobiología]]
+* [[Astrodinámica]]
+* [[Astronáutica]]
+* [[Astrónomo]]
+* [[Astronomía amateur]]
+* [[Astronomía estelar]]
+* [[Astronomía extragaláctica]]
+* [[Astronomía galáctica]]
+* [[Astronomía ultravioleta]]
+* [[Cielo nocturno]]
+* [[Cosmología]]
+* [[Estrella]]
+* [[Formación estelar]]
+* [[Formación y evolución de las galaxias]]
+* [[Galaxia]]
+* [[Gran Historia]]
+* [[Historia de la astronomía]]
+* Instrumentos astronómicos
+** [[Telescopio]]
+** [[Observatorio]]
+** [[Observatorio espacial]]
+* [[Anexo:Lista de estrellas cercanas a la Tierra|Lista de estrellas cercanas a la Tierra]]
+* [[Nebulosa]]
+* [[Objeto astronómico]]
+* [[Planetario]]
+* [[Simbología astronómica]]
+* [[Sistema Solar]]
+* [[Universo]]
+}}
+
+== Referencias ==
+{{Listaref|2|refs=<ref name="etimologia01">1). {{Cita libro |apellidos={{Versalitas|de Echegaray}} |nombre=Don Eduardo |título=Diccionario general etimológico de la lengua española |url=https://archive.org/stream/diccionariogener01echeuoft#page/520/mode/2up |fechaacceso=31 de enero de 2017 |año=1887 |editorial=Faquineto |apellido-editor=Faquineto |nombre-editor=José María |ubicación=Madrid |volumen=Tomo I |página=520 |formato=Resurso en línea}}
+2). {{cita web  |url = http://etimologias.dechile.net/?astronomi.a |título = Etimología de astronomía |fechaacceso = 31 de enero de 2017 |autor = {{Versalitas|Anders}}, Valentín et ál. |fecha = Sin fecha}}</ref>
+
+<ref name="etimologia02">1). {{Cita libro |apellidos={{Versalitas|de Echegaray}} |nombre=Don Eduardo |título=Diccionario general etimológico de la lengua española |url=https://archive.org/stream/diccionariogener01echeuoft#page/520/mode/2up |fechaacceso=31 de enero de 2017 |año=1887 |editorial=Faquineto |apellido-editor=Faquineto |nombre-editor=José María |ubicación=Madrid |volumen=Tomo I |página=520 |formato=Resurso en línea }}
+2). {{cita web  |url = http://dicciomed.eusal.es/lexema/estrella  |título = astro-  |fechaacceso = 11 de noviembre de 2014  |fecha = Sin fecha  |editorial = Ediciones Universidad de Salamanca  |urlarchivo = https://web.archive.org/web/20160304094320/http://dicciomed.eusal.es/lexema/estrella  |fechaarchivo = 4 de marzo de 2016  }}
+3). {{cita web  |url = http://etimologias.dechile.net/?astronomi.a |título = Etimología de astronomía |fechaacceso = 31 de enero de 2017 |autor = {{Versalitas|Anders}}, Valentín et ál. |fecha = Sin fecha }}</ref>
+
+<ref name="etimologia03">1). {{Cita libro |apellidos={{Versalitas|de Echegaray}} |nombre=Don Eduardo |título=Diccionario general etimológico de la lengua española |url=https://archive.org/stream/diccionariogener01echeuoft#page/520/mode/2up |fechaacceso=31 de enero de 2017 |año=1887 |editorial=Faquineto |apellido-editor=Faquineto |nombre-editor=José María |ubicación=Madrid |volumen=Tomo I |página=520 |formato=Resurso en línea }}
+2). {{cita web |url = http://dicciomed.eusal.es/lexema/regulacion-legislacion |título = -nomíā |fechaacceso = 31 de enero de 2017 |fecha = Sin fecha |editorial = Ediciones Universidad de Salamanca |urlarchivo = https://web.archive.org/web/20160803081103/http://dicciomed.eusal.es/lexema/regulacion-legislacion |fechaarchivo = 3 de agosto de 2016 }}
+3). {{cita web |url = http://etimologias.dechile.net/?astronomi.a |título = Etimología de astronomía |fechaacceso = 31 de enero de 2017 |autor = {{Versalitas|Anders}}, Valentín et ál. |fecha = Sin fecha }}</ref>
+
+<ref name="etimologia04">{{Cita libro |apellidos={{Versalitas|de Echegaray}} |nombre=Don Eduardo |título=Diccionario general etimológico de la lengua española |url=https://archive.org/stream/diccionariogener01echeuoft#page/520/mode/2up |fechaacceso=31 de enero de 2017 |año=1887 |editorial=Faquineto |apellido-editor=Faquineto |nombre-editor=José María |ubicación=Madrid |volumen=Tomo I |página=520 |formato=Resurso en línea}}</ref>
+}}
+
+== Bibliografía ==
+
+Por orden alfabético del título de las obras:
+
+* Astronomía, José Luis Comellas. Editorial Rialp (1983).
+* Claroscuro del universo, Mariano Moles Villamate. CSIC (2007). [http://libros.csic.es/product_info.php?products_id=105]
+* Cosmos, Carl Sagan. Editorial Planeta (1980).
+* Curso de Astronomía general, Bakulin, Kononóvich y Moroz. Editorial MIR (1987).
+* De Saturno a Plutón, Isaac Asimov. Alianza Editorial (1984).
+* El cometa Halley, José Luis Comellas y Manuel Cruz. Aula Abierta Salvat, Salvat Editores (1985).
+* El mundo de los planetas, Wulff Heintz. Ediciones Iberoamericanas (1968).
+* El nuevo Sistema Solar, varios autores. Libros de "Investigación y Ciencia". Editorial Prensa Científica (1982).
+* Guía de las Estrellas y los Planetas, Patrick Moore. Ediciones Folio (1982).
+* Historia del Telescopio, Isaac Asimov. Alianza Editorial (1986).
+* Introducción a la Astrofotografía, José García García. Equipo Sirius.
+* La exploración de Marte, José Luis Sérsic. Editorial Labor (1976).
+* Objetivo universo, Alejandro Feinstein, Horacio Tignanelli. Ediciones Colihue (1996).
+* Planetas del Sistema Solar, Mijail Márov. Editorial MIR (1985).
+* Sol, lunas y planetas. ''Erhard Keppler''. (Ed. Salvat Editores, Biblioteca Científica Salvat, 1986).
+* Un viaje al Cosmos en 52 semanas, Antxón Alberdi y Silbia López de Lacalle. CSIC (2007). [http://libros.csic.es/product_info.php?cPath=77&products_id=103].
+
+== Enlaces externos ==
+
+{{wikisource|Categoría:Astronomía|Astronomía|preposición=sobre}}
+{{wikcionario|astronomía}}
+{{Wikinoticias|Categoría:Astronomía}}
+{{wikiquote}}
+* [http://www.iau.org/ Unión Astronómica Internacional (''International Astronomical Union'')] {{en idioma|en}}.
+
+{{Control de autoridades}}
+[[Categoría:Astronomía| ]]

@@ -1,0 +1,475 @@
+{{Artículo destacado}}
+{{Ficha de templo
+| imagen = 20060626-León San Isidoro.jpg
+| tipo = [[Basílica menor|Basílica]]
+| advocación = [[Isidoro de Sevilla|San Isidoro]]
+| país = {{ESP}}
+| tipo_división_administrativa = Comunidad
+| división_administrativa = {{ESP|CL}}
+| ciudad = [[León (España)|León]]
+| culto = [[Iglesia católica]]
+| diócesis = [[Diócesis de León|León]]
+| orden = [[Clero secular]]
+| construcción = Siglos {{siglo|XI}}-{{siglo|XII}}
+| fundador = 
+| estilo = [[arte románico|Románico]]
+| catalogación = 
+| web = https://museosanisidorodeleon.com/
+| id = no
+| año_inscripción = <!-- Ya abajo. No borrar este mensaje -->
+| ficha_hija = {{Ficha de bien de interés cultural
+| integrada = si
+| id = RI-51-0000098
+| año_inscripción = 9 de febrero de 1910
+}}
+}}
+La '''Real Colegiata Basílica de San Isidoro''' o, simplemente, '''San Isidoro de León''' es un templo cristiano ubicado en la ciudad de [[León (España)|León]], en [[España]].<!-- <ref group="lower-alpha">Una [[colegiata]] es un templo en que hay, o hubo en su tiempo, una comunidad de [[Canónigo (eclesiástico)|canónigos]] regulares de [[Agustín de Hipona|San Agustín]] presidida por un [[abad]]. Basílica Menor es una dignidad otorgada por un [[papa]] que conlleva ciertos privilegios y ciertas obligaciones.</ref> --> Es uno de los conjuntos arquitectónicos de [[estilo románico]] más destacados de España, por su historia, arquitectura, escultura, y por los objetos suntuarios románicos que se han podido conservar. Presenta la particularidad de tener un [[Panteón de los Reyes de León|Panteón Real]] ubicado a los pies de la iglesia, con pintura mural románica y [[capitel]]es originales, todo lo cual hace que sea pieza única del mundo románico de la época. El conjunto fue construido y engrandecido durante los siglos {{siglo|XI||n}} y {{siglo|XII||n}}.
+
+En su origen fue un [[monasterio]] dedicado a [[Pelayo (mártir)|San Pelayo]], aunque se supone que anteriormente se asentaba en sus cimientos un [[templo romano]]. Con el traslado de los restos de [[Isidoro de Sevilla|san Isidoro]], obispo de Sevilla, ''Doctor de las Españas'' a León, se cambió la titularidad del templo.
+
+El edificio de la iglesia conserva algunos vestigios románicos de la primera construcción de [[Fernando I de León|Fernando I]] y [[Sancha Alfónsez de León|Sancha]]. El Panteón y las dos puertas de su fachada sur, llamadas Puerta del Cordero y Puerta del Perdón, más la Puerta Norte o Capitular, son las primeras manifestaciones del arte románico en los territorios leoneses. Con el transcurso del tiempo se hicieron modificaciones y añadidos góticos, renacentistas y barrocos.
+
+Es [[Bien de interés cultural (España)|Monumento Histórico Artístico]] desde el 9 de febrero de 1910.<ref>[https://www.mecd.gob.es/bienes/buscarDetalleBienesInmuebles.do?brscgi_DOCN=000015371&brscgi_BCSID=a489b69c&language=es&prev_layout=bienesInmueblesResultado&layout=bienesInmueblesResultado Ficha en la página web del Ministerio de cultura]</ref><ref group="lower-alpha">Todos estos datos se pueden constatar en la bibliografía presentada, fácil de manejar al ser capítulos dentro de una obra general.</ref>
+
+== Contexto histórico-artístico ==
+[[Archivo:Concil Toled.jpg|miniatura|[[Recaredo]] y obispos. Concilio III de Toledo, año 589. Códice Vigilano, fol. 145, [[Real Biblioteca de San Lorenzo de El Escorial|Biblioteca de El Escorial]] ]]
+A comienzos del {{siglo|XI||s}}, en el [[Reino de León]] se seguían conservando los edificios con tradición y cultura hispanas, sin modificar, mientras que en el [[Condado de Barcelona]] y algunas partes de Europa había entrado ya con fuerza el arte románico, acompañado del nuevo [[rito romano]] conjuntamente con el [[canto gregoriano]], impulsados desde Roma. En las regiones leonesas la [[Iglesia católica]] practicaba, sin embargo, la [[liturgia hispánica]] que se había gestado y definido en los [[Concilio de Toledo|Concilios de Toledo]]. Lo mismo sucedía en los monasterios, cuyos monjes seguían las reglas de los padres de la Iglesia hispanogoda, aun cuando todos ellos, clérigos y monjes, reconocían la autoridad del papa en Roma y se sentían tan cristianos como el resto de Europa.{{sfn|Bango Torviso|1994|p=17}} También los monasterios iban a cambiar pues lo que se pretendía era seguir en todos ellos la Regla de San Benito.{{sfn|Bango Torviso|1994|p=20}}
+
+El hecho de que el Reino de León estuviera inmerso en las luchas de la [[Reconquista]], condicionaba un tanto la forma de pensar y de actuar, y esto se extendía de manera práctica al arte de la construcción y de la ornamentación, que se mantuvo fiel al pasado y al recuerdo de sus antepasados próximos: los [[visigodo]]s.{{sfn|Bango Torviso|1994|p=18}}
+
+== Historia y evolución del edificio ==
+La iglesia y monasterio de lo que hoy se conoce como basílica de San Isidoro tuvo sus orígenes hacia el año 956, un solar aledaño a la [[Murallas de León|muralla romana]] de la [[Legio VII Gemina]], por la parte del noroeste. Toda la parte occidental del edificio está adosada y superpuesta a ella. Se conservan en buen estado por este ángulo del noroeste bastantes metros de dicha fortaleza. También se han podido detectar bajo los edificios de la Colegiata, y tras las obras de restauración, importantes vestigios romanos: gruesos muros de [[ladrillo]], [[alcantarillado|alcantarillas]], [[cerámica]], [[tégula]]s, atarjeas de [[letrina]]s (conducto por donde las aguas de la casa van al sumidero), con el sello de la Legio VII.{{sfn|Viñayo González|2002|p=534}}
+
+Del periodo visigodo no queda ni un resto y del periodo árabe, tampoco, ni de los primeros tiempos de la [[Reconquista]]. Las primeras referencias en crónicas y documentos aparecen a mediados del {{siglo|X||s}}, dando noticia de las iglesias de San Juan y San Pelayo, que por estas fechas empiezan a desarrollarse.{{sfn|Viñayo González|2002|p=534 para toda la sección}}
+
+El rey [[Sancho I de León]] (Sancho ''el Craso'') quiso que se edificara esta iglesia. A lo largo de los siglos y hasta llegar al {{siglo|XXI||s}} fue transformándose física y espiritualmente sufriendo épocas de gran esplendor y épocas de auténtica decadencia. He aquí las distintas fases por las que pasó; son fases con mucha carga histórica en las que se hizo notar en gran medida la influencia de los sucesivos reyes y su entorno familiar.
+
+=== La iglesia de Sancho I ''el Craso'' ===
+[[Archivo:Pelagiusofcordoba.jpg|miniatura|Pelayo. Su biografía dice que murió martirizado defendiendo su virginidad]]
+Reinando Sancho I (llamado el Craso, hijo de [[Ramiro II de León|Ramiro II]]) aparecen en el año 956 las primeras noticias documentadas sobre este edificio.{{Refn|group=lower-alpha|Sancho I reinó por primera vez entre 956 y 958 y por segunda vez tras de Ordoño IV entre 960 y 966. Murió envenenado a manos del conde de Galicia Gonzalo Menéndez.{{Refn|{{Cita libro|apellidos={{v|Rodríguez Fernández}} |nombre= Justiniano |título= Sancho I y Ordoño IV, reyes de León |página=103|año=1987 |editorial=Consejo Superior de Investigaciones Científicas |ubicación= Madrid|isbn=84-00-06510-7}}{{cita libro|apellido={{v|Martínez Díez}}|nombre=Gonzalo |enlaceautor=Gonzalo Martínez Díez|título=El Condado de Castilla (711-1038): la historia frente a la leyenda |volumen =Tomo I |páginas= 435-435|editorial= Junta de Castilla y León. Consejería de Cultura y Turismo y Marcial Pons Historia|año=2005|ubicación=Valladolid |isbn = 84-9718-275-8}}}}}} La intención de este rey fue construir un templo para albergar las reliquias de [[Pelayo (mártir)|Pelayo]], el niño martirizado en [[Córdoba (España)|Córdoba]] en el año 925, cuya fama se extendió pronto por toda la cristiandad europea. Hizo las gestiones oportunas con la [[Califato de Córdoba|corte cordobesa]] (de la que había sido huésped) para el traslado del cuerpo, pero no vio realizado su empeño porque fue asesinado antes.
+
+Su hermana [[Elvira Ramírez]] (monja y regente de su sobrino [[Ramiro III de León|Ramiro III]]) junto con [[Teresa Ansúrez]], la reina madre, viuda de Sancho I, consiguieron realizar el proyecto, así que los restos de Pelayo fueron trasladados desde Córdoba a León. Pelayo fue un niño cristiano, prisionero en Córdoba en tiempos de [[Abderramán III]]. Su biografía dice que murió martirizado defendiendo su virginidad. Su fama y admiración se extendió pronto por el mundo cristiano de Europa.{{sfn|Viñayo González|2007|p=7}}{{sfn|Viñayo González|2002|p=534}} En [[Turingia]] la monja alemana benedictina [[Hrotsvita]] le dedicó un poema:
+
+{{cita|''Incliti Pelagi Martir fortisimi Christi<br />
+''Et bone regnantis miles per secula regis<br />
+''Respice Hrotsvitham miti pietate misellam…''
+|}}
+Elvira Ramírez era monja en [[Iglesia de San Salvador de Palat del Rey|San Salvador de Palat del Rey]], un monasterio fundado por su padre el rey Ramiro II, construido junto a su palacio, exclusivo para mujeres de la realeza. Elvira y su comunidad se mudaron al nuevo templo de San Pelayo, aquel que se acababa de construir para recibir las reliquias del mártir. Fue levantado este templo junto a otro pequeño y muy antiguo (conocido como ''el antiquísimo'') que estaba dedicado a [[san Juan Bautista]].{{refn|group=lower-alpha|Este templo de San Juan Bautista fue fundado probablemente a mediados del {{siglo|IX||s}}, en tiempos de Ordoño I (850-866) sobre el solar donde se encontraba un templo romano dedicado a Mercurio. Se supone que sería un templo pequeño, de estilo asturiano, siguiendo los esquemas utilizados en aquel siglo.{{sfn|Llamazares|1989|p=12}}}} Elvira y la comunidad trasladada sirvieron tanto en un templo como en el otro.{{sfn|Viñayo González|2007|p=7}}
+
+La vida de esta comunidad monástica duró tan solo veinte años en este lugar. En el reinado de [[Bermudo II de León|Bermudo II]] ''el Gotoso'' (982-999), León sufrió el ataque y devastación de [[Almanzor]] (en el 988), quedando arrasadas las dos pequeñas iglesias, San Juan Bautista y San Pelayo. Por entonces la primera abadesa Elvira ya había muerto, sucediéndola Teresa Ansúrez, la reina viuda que, al tener noticia de las inminentes [[aceifa]]s de Almanzor, se ocupó (junto con la comunidad) de llevarse el cuerpo de Pelayo a la ciudad de [[Oviedo]] para preservar las reliquias.{{sfn|Viñayo González|2007|p=8}}
+{{VT|Monasterio de San Pelayo (Oviedo)}}
+
+==== Infantado de San Pelayo ====
+{{AP|Infantado de San Pelayo}}
+El ''[[Infantado]]'' fue una célebre institución medieval de mediados del {{siglo|X||s}}, establecida a favor de las infantas solteras que vivían como religiosas en los monasterios; dichas infantas llegaron a regir gran cantidad de cenobios, aportando como [[dote]] poblados y propiedades varias.
+
+Estas infantas solteras leonesas ostentaron el título de ''Dominas'' o ''Abadesas''. El Infantado de León tuvo su comienzo en el [[Iglesia de San Salvador de Palat del Rey|monasterio de Palat del Rey]], creado por el rey Ramiro II para su hija [[Elvira Ramírez|Elvira]]. Al trasladarse la comunidad de Palat del Rey al monasterio de San Pelayo (todavía no se llamaba San Isidoro), la institución tomó el nombre de Infantado de San Pelayo. Una comunidad de canónigos atendía a las monjas en calidad de capellanes, siempre bajo la autoridad de la ''abadesa'' o ''domina''.{{sfn|Viñayo González|2007|p=7}}
+
+También a mediados del {{siglo|X||s}} se instituyó en [[Covarrubias]] el Infantado (o Infantazgo) de Covarrubias, para las infantas de la realeza y para las hijas de los condes de Castilla que ostentaban igualmente el título de ''Infantas''.<ref>{{v|Gómez Oña}}, Francisco Javier (párroco abad de Covarrubias) Covarrubias, cuna de Castilla. Edita el autor, 1983. Depósito legal: VI. 129-1983</ref>
+{{VT|Infantazgo de Covarrubias}}
+
+=== La iglesia de Alfonso V ''el Noble'' ===
+
+[[Alfonso V de León|Alfonso V]] (el de los Buenos Fueros), rey leonés desde 999 a 1028, tras el paso devastador de Almanzor por la ciudad de León mandó reconstruir muchos edificios, entre ellos el monasterio de San Pelayo y la iglesia de San Juan Bautista.{{refn|group=lower-alpha|El profesor Bango Torviso numera de forma arqueológica el edificio a partir de esta construcción a la que llama ''San Isidoro de León I''.{{sfn|Bango Torviso|1994|p=63}}}}
+
+Fue construida esta iglesia con materiales pobres (según dice el cronista obispo [[Lucas de Tuy]], ''ex luto et latere'' es decir, de tapial y ladrillo), con planta tradicional, un testero tripartito, recto, y con dos cementerios para la gente de alto rango: uno a la cabecera para obispos y algunos reyes que yacían en León, sobre el que construyó un altar a [[Martín de Tours]]; otro a los pies (''in occidentali parte''), como un [[atrio]] sin cubrir, dedicado a enterramiento regio, donde puso los cuerpos de sus padres [[Bermudo II de León|Bermudo II]] y [[Elvira García]], y donde él mismo fue enterrado. Sobre su tumba hay un [[epitafio]] que dice que edificó la iglesia de San Juan de barro y ladrillos. Esta es la iglesia que se conoce como ''iglesia antigua'' y que debió ser de proporciones muy pequeñas.{{sfn|Viñayo González|1972|p=34}}
+
+Lucas de Tuy, llamado el ''Tudense'',<ref>Cita mostrada por Antonio Viñayo en ''San Isidoro de León. Panteón de Reyes'', p.7 y en ''Enciclopedia del Románico en Castilla y León'', p.37 y 53; este autor la extrajo del ''Chronicon mundi'' de Lucas de Tuy.</ref> dice:
+
+{{cita|Fizo también la iglesia de Sant Juan Baptista en esa çibdad de cal y ladrillo, y cogió todos los huesos de todos los reyes y obispos que eran en essa çibdad y enterroles en esa iglesia.|}}
+Se reorganizó de nuevo la comunidad de monjas y la comunidad de canónigos, todos bajo el mandato de la nueva abadesa [[Teresa Ansúrez]]. En 1028 viajó hasta Oviedo para vivir definitivamente en el monasterio de San Pelayo de esta ciudad asturiana y estar cerca de las reliquias del mártir. Allí murió y fue enterrada.
+
+=== La iglesia románica de Fernando I y su esposa Sancha ===
+[[Archivo:Ferda1Leon Sancha.jpg|miniatura|Miniatura medieval que representa al rey Fernando I el Magno y a su esposa, la reina Sancha Alfónsez de León]]
+[[Sancha Alfónsez de León]], hija de [[Alfonso V de León|Alfonso V]], fue abadesa del monasterio de San Pelayo desde muy joven. Junto con su esposo [[Fernando I de León|Fernando]] fueron reyes de León desde 1037. Sancha influyó notablemente en el rey Fernando para llevar a cabo una edificación en piedra de la iglesia de San Juan Bautista, convenciéndole además para que su enterramiento tuviera lugar en este templo y no en el [[Monasterio de San Pedro de Arlanza|Monasterio de Arlanza]], ni en el [[Monasterio de San Salvador de Oña|Monasterio de Oña]], dos posibilidades que el rey barajaba. El proyecto se llevó a cabo mandando derribar la humilde iglesia anterior de Alfonso V y construyendo en su lugar un templo con buena piedra labrada, según se hace saber en las crónicas.{{refn|group=lower-alpha|Este edificio es el que el profesor Bango Torviso distingue como San Isidoro de León II.{{sfn|Bango Torviso|1994|p=63}}}} No fue un templo grande y abierto a los fieles sino una pequeña iglesia palatina para uso de sus mecenas Fernando y Sancha, que vivían en su palacio ubicado junto al monasterio dúplice (con una comunidad de monjas y otra de canónigos como ya se ha explicado).<ref>{{v|Martin}}, Therese, ''Queen as King: Politics and Architectural Propaganda in Twelfth-Century Spain'', Leiden, 2006.</ref>
+
+Reconstruyeron también el espacio dedicado a [[Panteón de los Reyes de León|Panteón de Reyes]]. Así consta en la lápida de consagración y así lo atestigua el cronista de la época conocido con el nombre de [[Historia Silense|Silense]] que fue además clérigo de San Isidoro. En el cementerio de los pies de la iglesia (el actual Panteón de Reyes) fueron enterrados estos reyes fundadores: Fernando, Sancha y tres de sus hijos: [[Urraca de Zamora|Urraca]], [[Elvira de Toro|Elvira]] y [[García de Galicia|García]]. Está también el [[cenotafio]] del último conde de Castilla, [[García Fernández]]. El epitafio de Fernando I muerto en 1065 dice así:
+{{cita|''Fecit ecclesiam hanc lapideam qui olim fuit lutea.|}}
+Para engrandecer la iglesia y según costumbre de la época era necesario contar con importantes reliquias, por lo que hicieron traer en 1062 desde Sevilla el cuerpo de [[Isidoro de Sevilla|San Isidoro]] y desde el monasterio de Arlanza las reliquias de San Vicente de Ávila que se guardaban allí a raíz de las razias de Almanzor. Contaban también desde antiguo con la mandíbula que se decía era de San Juan Bautista.<ref name="Arquitectura 1894">Biblioteca del Resumen de Arquitectura. Basílica de San Vicente en Ávila, septiembre de 1894. E.M. Repullés y Vargas. Estudios preliminares de J.L. Gutiérrez Robledo
+Edición facsímil. Consejo de Fábrica de San Vicente 1997</ref>
+
+El 21 de diciembre de 1063 se consagró esta nueva iglesia bajo la advocación de San Isidoro, ofreciendo una solemne ceremonia, y los monarcas dotaron al lugar de un importante ajuar sacro, que desde el punto de vista del arte constituye una verdadera joya del románico de aquellos tiempos. Desde esta consagración la dedicación del templo fue en exclusiva a San Isidoro.{{Refn|group=lower-alpha|Consagrada por Fernando y Sancha el mismo año en que Ramiro I dictaba las condiciones para levantar la nueva catedral de Jaca.{{Refn|{{Cita libro|apellidos={{v|Pijoán}} |nombre=José |enlaceautor= José Pijoán |título=Historia general del arte. El arte románico: siglos {{Siglo|XI}} y {{Siglo|XII}} |otros=Colección Summa Artis|volumen= Vol. IX|año=1962|editorial=Espasa Calpe |ubicación= Madrid|oclc=715956942}}}}}}
+
+Los reyes mantuvieron una absoluta protección al templo, acudiendo a él en todas las ocasiones propicias. Los cronistas escriben incluso sobre las emocionantes escenas de Fernando I acudiendo al templo en los momentos finales de su vida.{{sfn|Bango Torviso|1994}} La dotaron de reliquias insignes y de objetos de [[orfebrería]] y la enriquecieron con tesoros, al igual que enriquecieron al monasterio con un vasto patrimonio.
+
+==== El edificio románico ====
+Esta fue la primera iglesia románica que se levantó en el Reino de León siguiendo las modernas corrientes de este estilo.{{sfn|Viñayo González|1994|p=539}}
+
+El edificio románico de Fernando I y Sancha era de dimensiones reducidas: 16 metros de largo, con tres naves, la central de tres metros de ancho y cerca de 2 metros las laterales. De gran altura: doce metros la central, siete las laterales. La cabecera era tripartita con testeros rectos y escalonados cubiertos con [[bóveda de medio cañón]]. No tenía [[Crucero (arquitectura)|crucero]].
+
+[[Archivo:Isidoro Leon puerta a los pies iglesia lou.JPG|miniatura|Puerta de entrada desde el templo al espacio del Panteón que fue cegada a comienzos del {{siglo|XII||s}} con motivo de las nuevas obras de ampliación]]
+Edificaron el panteón regio a los pies, al que se accedía desde el interior de la iglesia a través de una puerta que todavía existe y que está condenada. Sus muros —según consta por las excavaciones— estaban alineados con los de las naves de la iglesia. Fue un espacio cerrado, con dos alturas, la de abajo para enterramiento y la de arriba dedicada a tribuna real.
+
+De esta fase de construcción perviven en el {{siglo|XXI||s}}: el Panteón, una portada o puerta con capiteles esculpidos que está en la planta superior del Panteón, entre los actuales Archivo y Tesoro, la Tribuna real, los dos pórticos adosados y los dos primeros cuerpos de la torre. También los muros norte y occidental, que fueron incorporados a la siguiente edificación de Urraca ''la Zamorana''. En 1908 el conservador y arquitecto [[Juan Nepomuceno Torbado]], al hacer unas restauraciones, puso al descubierto la planta antigua y los cimientos de esta iglesia; años más tarde, en los trabajos de [[solado]] de 1971 pudo contemplarse de nuevo el trazado de dicha planta y su estudio corrió a cargo del Instituto Arqueológico Alemán de Madrid, cuyas excavaciones fueron dirigidas por el profesor Williams.{{sfn|Viñayo González|1995}}
+
+=== Restauración y ampliación de la infanta Urraca ===
+[[Archivo:Doña Urraca de Zamora.png|miniatura|izquierda|Doña Urraca, Reina de Zamora, según un grabado de la revista ''Zamora Ilustrada'' de 1882]]
+La iglesia de [[Urraca de Zamora|Urraca ''la Zamorana'']] es el edificio del {{siglo|XII||s}} que se puede ver todavía en el {{siglo|XXI||s}}. Las tres puertas del románico pleno, puerta del Cordero, Puerta del Perdón y Puerta Norte, fueron hechas en este espacio de tiempo. También hizo cambios en el Panteón real, una estancia que ya existía cerrada y como cementerio en tiempos de sus padres.{{sfn|Viñayo González|2002|p=561}}
+
+La infanta Urraca Fernández de Zamora, soltera, era también dómina del ''Infantado de San Pelayo'' y ostentaba el señorío de los monasterios del reino cuya cabeza era el de San Isidoro de León.{{sfn|Pijoán|1962|p=113}} A la muerte de su madre Sancha en 1067 heredó el patrocinio y mantenimiento del templo. Mandó hacer muchas obras de ampliación y así consta en su epitafio de 1101:{{sfn|Viñayo González|2002|p=556}}
+{{cita|Ordenó agrandar su iglesia y la enriqueció con numerosos presentes. (''Ampliavit ecclesiam Istam'')|}}
+A partir de estas reformas empezó a conocerse el templo como ''iglesia nueva''. La infanta Urraca mandó hacer la decoración pictórica del Panteón y donó muchos más tesoros entre los que se conserva el célebre [[Cáliz de doña Urraca|Cáliz]].
+[[Archivo:San Isidoro Planta.jpg|miniatura|Planta de la colegiata. Actualmente ha perdido la cabecera, sustituida por una gótica. A los pies de la iglesia puede verse el espacio que sirvió de Panteón de los Reyes del reino de León]]No logró ver terminadas las obras que por el contrario concluyeron Alfonso VII y la hermana de este, Sancha, también dómina del Infantado.
+
+Se desconoce el nombre del arquitecto que realizó estas obras. La ampliación fue hecha sobre todo por la parte meridional y oriental, doblando las dimensiones y añadiendo el brazo del crucero. Se inició con la construcción de una nueva cabecera unos metros más hacia el este sin destruir la obra de Fernando y Sancha, avanzando hacia los pies donde se encontraban con el límite del panteón y las galerías al oeste y al norte. Al llegar a la cabecera de la ''iglesia antigua'' y al proyectar su destrucción, respetaron los muros norte y occidente, lo que condicionó la anchura de las naves laterales que tuvieron que ser más estrechas que la extensión de los nuevos ábsides. Se pararon las obras durante unos años a la altura de las ventanas de la nave mayor, sin que se conozcan muy bien las razones.{{sfn|Viñayo González|2002|p=556}}
+
+Entrado el {{siglo|XII||s}} se reanudaron las obras dirigidas esta vez por el arquitecto [[Pedro Deustamben]] que también había trabajado antes de la muerte de la Infanta Urraca. Es de suponer que las naves se iban a cubrir con techumbre de madera, pero este nuevo arquitecto optó por rematar la nave central, elevada a gran altura, con una bóveda de cañón y le proporcionó luz directa con ventanales.<ref>Bango Torviso Op.cit. Arqueológicamente, este edificio sería ''San Isidoro de León III''.</ref> En general las obras realizadas por este arquitecto fueron de una gran audacia sin resultados demasiados satisfactorios, cuyas consecuencias fueron: deformación de todo lo construido, hendidura a lo largo de la bóveda alta, inclinación de los muros hacia fuera y amenaza de ruina. Todos estos defectos no se manifestaron desde el principio sino que fueron acentuándose y corrigiéndose a través de los siglos, hasta llegar a las obras del {{siglo|XXI||s}} en que tuvo lugar una importante y definitiva restauración.{{sfn|Viñayo González|2002|p=557}}
+
+=== Alfonso VII y su hermana Sancha. Fin de las obras. ===
+[[Alfonso VII]] y su hermana [[Sancha Raimúndez]], dómina del Infantado de San Pelayo, ambos hijos de [[Urraca I de León|Urraca]] y [[Raimundo de Borgoña]], concluyeron las obras iniciadas por su tía abuela Urraca y consagraron la iglesia solemnemente el seis de marzo de 1149.{{refn|group=lower-alpha|Es la iglesia que Bango Torviso nombraría como ''San Isidoro de León IV''.{{sfn|Bango Torviso|1994|p=63}}}}{{sfn|Enríquez de Salamanca|1990|pp=50 y ss}}
+
+La infanta Sancha restauró la vida monástica y ella misma profesó en el monasterio. En la localidad leonesa de [[Carbajal de la Legua]] existía una comunidad de [[canónigos regulares de san Agustín]]. La infanta Sancha en 1148 quiso que dicha comunidad se trasladara a León para ponerse al frente del monasterio al mismo tiempo que la comunidad de monjas era enviada a Carbajal; es decir, se hizo una permuta. Fue en esta nueva etapa cuando el monasterio se elevó a la categoría de abadía dependiente directamente de Roma.{{sfn|Viñayo González|2002|p=541}}
+
+=== La iglesia en tiempos de Fernando II ===
+[[Fernando II de León|Fernando II]], rey desde 1157 a 1188, segundo hijo de Alfonso VII, fundador de las órdenes militares de [[Orden de Santiago|Santiago]] y [[Orden de Alcántara|Alcántara]], consiguió del papa [[Alejandro III (papa)|Alejandro III]] que se nombrase al monasterio y su iglesia como dignidad de abadía, con una serie de privilegios entre los que se encontraba la exención de toda jurisdicción episcopal bajo el título de ''Hija predilecta de la Iglesia Romana''. En esta nueva categoría tuvo como primer abad a Menendo que la dirigió desde 1156 a 1167. En total pasaron por la abadía 66 abades, hasta su final en marzo de 2003.{{refn|group=lower-alpha|Los abades llevaron el título de benditos y mitrados hasta 1832.{{sfn|Viñayo González|2007|p=8}}}}
+
+=== Reformas de los siglos {{Siglo|XV}} y {{Siglo|XVI}} ===
+
+Además de las grandes reformas hechas durante el periodo románico, el complejo arquitectónico de San Isidoro sufrió obras parciales, modificaciones mandadas hacer por diversos personajes para su propia gloria y conveniencia en unos casos o para la mejora general en otros. En el {{siglo|XV||s}} el abad Simón Álvarez mandó empotrar la tribuna gótica entre las tres primeras arcadas de la nave.
+
+El padre Juan de Cusanza (alias Juan de León)<!-- <ref group="lower-alpha">Precursor del Humanismo en el monasterio de San Isidoro.</ref> --> mandó construir la capilla gótica de San Martín y mandó derribar la capilla mayor románica para construir la actual, cuyos trabajos comenzaron en 1513 a cargo del arquitecto [[Juan de Badajoz el Viejo]].{{sfn|Ribera Blanco|1995|p=314}} [[Pedro Suárez de Quiñones]], comendador de San Isidoro y gobernador de la provincia transformó la sala capitular para construir su propia capilla fúnebre.
+
+En 1534 el propio Capítulo de la colegiata transformó la tribuna real adornándola con pinturas murales para convertirla en nueva sala capitular. Ese mismo año [[Juan de Badajoz el Mozo]] demolió los palacios reales románicos y en su lugar construyó la biblioteca con la primera bóveda elíptica del Renacimiento español, para cuyo acceso diseñó una puerta renacentista que comunicó con la antigua tribuna románica transformada en sala capitular.{{sfn|Enríquez de Salamanca|1990}}
+
+El arzobispo Fonseca, Juan Rodríguez, que fue abad de San Isidoro desde 1519 a 1524, mandó construir el claustro gótico —que fue llamado claustro de Fonseca—, emparedando tras un muro la antigua galería románica del {{siglo|XI||s}}. En 1574 el arquitecto [[Juan Ribero de Rada]] hizo la escalera prioral del claustro, uno de los mejores ejemplos del clasicismo español.{{sfn|Ribera Blanco|1995|p=314}}
+
+=== Siglos {{Siglo|XIX}} y {{Siglo|XX}} ===
+[[Archivo:1872, An architect's note-book in Spain, principally illustrating the domestic architecture of that country, plate 08, León, Church of San Isidro (cropped).jpg|miniatura|Torre de la iglesia en 1869]]
+El {{siglo|XIX||s}} fue el peor en la historia de este edificio. En los primeros años sufrió la ocupación de las tropas francesas con la subsiguiente expoliación. Las estancias y capillas se convirtieron en cuartel, pajar y cuadras. Cuando llegó la hora de la retirada, las tropas incendiaron la iglesia. Años después llegó la [[desamortización de Mendizábal]] (1835) y como consecuencia hubo nuevos expolios y saqueos. Se suprimió la comunidad, que fue restablecida el 25 de mayo de 1851 por el [[concordato]] y la [[bula]] ''Inter Plurima'' del papa [[Pío IX]]. Pero la restauración y la puesta en marcha no tuvieron lugar hasta 1894, con los arquitectos Lazar y Torbado, cuyo trabajo duró hasta 1920. En 1936 el complejo volvió a albergar tropas militares. Pasada la [[guerra civil española]], obtuvo en 1942 el título de ''[[Basílica menor]]'' concedido por [[Pío XII]].{{sfn|Viñayo González|1972|p=40}}[[Archivo:Façana de la basílica de San Isidoro de León (cropped).jpeg|miniatura|Fachada de la basílica de San Isidoro de León, poco después de su restauración|izquierda]]
+
+En 1956 no solo había un serio deterioro físico sino también en lo que respecta a la comunidad religiosa. La decadencia del Cabildo Regular a mediados del {{siglo|XX||s}} fue tal que la institución estuvo a punto de desaparecer. Solo quedaban el abad y tres canónigos ancianos, en estado de pobreza total y sin esperanza de renovación con nuevas vocaciones.{{sfn|Viñayo González|2007|p=13}} El obispo de León, Luis Almarcha se hizo cargo de la situación enviando una delegación a Roma ante el papa Pío XII, para explicar los hechos y recibir alguna solución. Tras un concienzudo estudio de las condiciones expuestas surgió la propuesta de secularizar el Cabildo Regular de San Isidoro, transformándolo en Instituto Secular y así se hizo el 6 de marzo de 1956, separando además los cargos de abad y prior. El cargo de abad se quedaría como presidente del Cabildo secularizado y el cargo de prior como superior trienal de la Comunidad. Al mismo tiempo, el obispo de la diócesis asumió cargos especiales siendo nombrado superior mayor del Cabildo Regular. Otros canónigos serían los encargados de restaurar y mantener el culto en la Basílica de San Isidoro, interrumpido desde hacía años.{{sfn|Viñayo González|1972|p=40}}
+
+== Descripción del edificio ==
+[[Archivo:San Isidoro 3.jpg|miniatura|San Isidoro de León, vista nocturna]]
+El edificio actual tiene tres [[nave (arquitectura)|naves]] y [[planta de cruz latina]]. El [[ábside]] central es del {{siglo|XVI||s}}, hispano-flamenco; sustituyó al románico, cuya planta puede verse porque, a raíz de las excavaciones, se dejó una marca trazada en el suelo de la capilla mayor. Los ábsides laterales son románicos con [[Bóveda#Bóveda de horno|bóveda de horno]]. A pesar de las ampliaciones y reconstrucciones de la época de la infanta Urraca y el arquitecto Deustamben, el resultado final es armonioso. Las modificaciones tuvieron que adaptarse al anterior edificio de Fernando y Sancha, por lo que sus ábsides no tienen la misma anchura ni el mismo eje que las naves.
+
+La nave central es de gran altura y está cubierta con [[bóveda de cañón]] (como el tramo recto del ábside y el crucero) mientras que las laterales tienen [[bóveda de arista]]. Los arcos de separación de las naves tienen un peralte muy acusado; los del [[crucero (arquitectura)|crucero]] son polilobulados, detalle de supervivencia de la época [[arte mozárabe|mozárabe]].{{sfn|Pijoán|1962}}
+<gallery mode="packed">
+Archivo:Nave lateral izquierda de la Colegiata de San Isidoro de León.JPG|Nave lateral
+Archivo:Bóveda de hornito.jpg|Ábside lateral románico con bóveda de horno
+Archivo:Arco peraltado1.jpg|Arco peraltado
+Archivo:Arco lobulado.jpg|Arco lobulado del crucero</gallery>
+
+=== Exterior del edificio ===
+[[Archivo:Dos portadas románicas de la iglesia de San Isidoro de León. Ciudad de León, España, Spain.jpg|miniatura|Dos portadas románicas]]
+Solo se pueden ver desde fuera la fachada meridional y el ábside meridional. El resto del edificio está rodeado por otras construcciones y la parte de poniente está oculta por la muralla (a excepción de la torre). Desde el exterior se aprecian las tres alturas de las naves. La cornisa de la nave central es [[ajedrezado|ajedrezada]] y se apoya en [[modillón|modillones]] de influencia mozárabe.
+Las dos portadas románicas corresponden a esta fachada. La más antigua es la del Cordero y la más moderna, la del Perdón. Son dos ejemplos del románico pleno, lo más antiguo que se construyó en el reino de León.{{sfn|Enríquez de Salamanca|1990|pp=50 y ss}}
+
+==== Puerta del Cordero ====
+Está dividida en dos cuerpos: el superior compuesto por peineta barroca y rematado con ''San Isidoro a caballo''.
+
+[[Archivo:Isidoro Leon puerta del Cordero lou.JPG|miniatura|Puerta del Cordero]]
+En la portada propiamente dicha hay dos [[arquivolta]]s de medio punto con [[moldura]]s de [[Moldura#Baquetón|baquetón]] sobre [[columna (arquitectura)|columnas]]. Una tercera arquivolta [[dovela]]da descansa sobre [[jamba]]s, rodeada de moldura ajedrezada. Entre las arquivoltas hay tres molduras con roleos y palmetas. Las columnas están acodilladas y tienen [[basa]]s áticas sobre [[plinto]]s muy altos (que no son los originales). Los [[capitel]]es presentan figuras humanas con garras en lugar de pies y manos, personajes alados, en cuclillas y entre vegetales.{{sfn|Enríquez de Salamanca|1990|p=53}}
+
+==== Tímpano del Cordero ====
+[[Archivo:Isidoro Leon timpano puerta Cordero lou.JPG|miniatura|izquierda|Tímpano de la Puerta del Cordero]]
+Es el primer [[tímpano (arquitectura)|tímpano]] conocido del Reino de León, conteniendo diversas escenas.{{sfn|Viñayo González|2002|p=561}} Pertenece al románico pleno del {{siglo|XI||s}}. Está esculpido en [[mármol]] blanco y se apoya en jambas que están rematadas por cabezas de [[carnero]].
+
+Se representa el [[Isaac#Sacrificio de Isaac|Sacrificio de Isaac]] con el [[cordero místico]] sujeto por dos ángeles, y a ambos lados otros dos ángeles portadores de los símbolos de la [[Pasión de Cristo]]. En la Hispania mozárabe era muy común representar la escena del sacrificio de Isaac en lugar de Cristo crucificado.{{sfn|Pijoán|1962|p=115}} A la derecha se ve a [[Sara]] en la puerta de la tienda y los dos sirvientes que tomó [[Abraham]] como compañía, uno montado a caballo y otro que se descalza respetuosamente porque va a pisar un lugar sagrado. [[Isaac]] está también descalzo y pueden verse sus sandalias en el suelo.{{sfn|Pijoán|1962|p=115}}
+[[Archivo:Isidoro Leon timpano puerta Cordero Dextera Domini lou.jpg|miniatura|Dextera Domini]]
+Abraham, también descalzo, escucha la voz que llega desde el cielo, simbolizada en la “[[Dextera Domini]]”. El cordero del sacrificio está en un matorral y detrás de él hay un ángel que habla. Es una representación que concuerda con el texto del [[Génesis]], exceptuando la figura de Sara. En el lado de la izquierda hay otras dos figuras del Génesis: [[Ismael]] y su madre [[Agar]]. Ismael está representado como tirador de arco:
+{{cita|Y Dios estaba con el muchacho; y creció, y habitó en el desierto, y fue tirador de arco. (Génesis 21:20)|}}
+Estas representaciones de Ismael con Agar solo se dan en la Hispania del {{siglo|XI||s}}.{{sfn|Pijoán|1962|p=115}}
+
+Todo el [[relieve (arte)|relieve]] está ejecutado en piedra procedente de la región. En las [[enjuta]]s del arco hay relieves y figuras en mármol reutilizadas que tal vez procedan de la iglesia de Fernando y Sancha. No corresponden al espacio en que están colocadas y hay en ellas incoherencia y desorden. Se cree que estuvieron dispuestas de otra manera y que al restaurar la puerta se movieron olvidando su primitivo lugar. Por eso la estatua del mártir Pelayo tiene un libro que correspondería a la estatua de San Isidoro, a cuyo costado se implantó un verdugo con el cuchillo, correspondiente en realidad a Pelayo. San Isidoro tiene junto a la cabeza la inscripción '''Isidorus'''. En el museo de San Marcos hay otra estatua compañera de esta que corresponde a San Vicente de Ávila, cuyas reliquias se trajeron también en 1063.<ref name="Arquitectura 1894"/>
+Por encima de San Isidoro se ven los relieves de [[David]] y cinco músicos, más un violinista dentro de círculos concéntricos. Sobre Pelayo hay otro violinista igual, más un tamborilero.{{sfn|Enríquez de Salamanca|1990|p=53}}
+
+Por encima de estos personajes hay un [[friso]] interrumpido por la rosca externa de la arquivolta que representa los símbolos del [[zodiaco]] ordenado de derecha a izquierda. Fueron identificados con sus nombres, unas inscripciones con caracteres de la segunda mitad del {{siglo|XI||s}} de las que aún quedan algunas fuera de lugar. También estos relieves fueron aprovechados de la iglesia anterior.{{sfn|Enríquez de Salamanca|1990|p=53}}
+<gallery mode="packed">
+Archivo:Isidoro Leon puerta Cordero escultura de san Isidoro lou.JPG|Estatua de San Isidoro a cuyo costado se implantó un verdugo con el cuchillo, correspondiente en realidad a Pelayo
+Archivo:Isidoro Leon puerta Cordero David musicos zodiaco lou.JPG|Relieves de David y cinco músicos más un violinista dentro de círculos concéntricos. Sobre estos personajes hay un friso interrumpido por la rosca externa de la arquivolta que representa los símbolos del [[zodiaco]]
+Archivo:Isidoro Leon puerta Cordero musicos zodiaco lou.JPG|Violinista más un tamborilero. Continuación del Zodiaco
+Archivo:Isidoro Leon puerta Cordero escultura Pelayo lou.JPG|Estatua del mártir Pelayo en la enjuta, a la derecha
+Archivo:Detalle portada lateral de S, Isidoro.jpg|Segundo cuerpo de la portada con un gran escudo y San Isidoro a caballo</gallery>
+
+Esta portada tiene un segundo cuerpo a modo de peineta levantado en el {{siglo|XVIII||s}}, obra de los artistas de apellido Valladolid. Contiene el escudo real y lo remata ''San Isidoro a caballo'', siguiendo la leyenda del estandarte real de Baeza (o [[pendón de Baeza]]) que se exhibe en el museo.
+
+==== Puerta del Perdón ====
+[[Archivo:Isidoro Leon fachada sur puerta Perdon lou.jpg|miniatura|Puerta del Perdón]]
+Se llama así porque era la puerta por donde entraban los [[peregrino]]s que iban haciendo el [[Camino de Santiago]], para conseguir en esta iglesia las [[indulgencia]]s correspondientes y el perdón de los pecados.{{sfn|Enríquez de Salamanca|1990|p=55}}
+
+Se abre en la fachada sur del crucero. Pertenece a la época del románico pleno, y sus relieves están atribuidos al [[maestro Esteban]], que trabajó en las catedrales de [[Catedral de Santa María la Real de Pamplona|Pamplona]] y de [[Catedral de Santiago de Compostela|Santiago de Compostela]]. Su ejecución es posterior a la Puerta del Cordero. El maestro Esteban esculpió por primera vez una serie de temas evangélicos que serían reproducidos después en la portada de la catedral de Compostela, en la [[catedral de Santa María de Pamplona]] y [[catedral de Toulouse|en la de Toulouse]].{{sfn|Enríquez de Salamanca|1990|p=55}}
+
+Una cornisa ajedrezada divide esta fachada en dos cuerpos. En el cuerpo superior hay tres grandes [[arco de medio punto|arcos de medio punto]], siendo ciegos los dos laterales. Las columnas del centro son geminadas y sus basas son áticas, de garras. El ventanal central está cerrado por una reja románica. El cuerpo inferior está ocupado por la portada propiamente dicha.{{sfn|Viñayo González|2002|p=563}}
+<gallery mode="packed">
+Archivo:Isidoro Leon fachada sur reja romanica lou.JPG|El ventanal central está cerrado por una reja románica
+Archivo:Isidoro Leon fachada sur segundo cuerpo lou.JPG|Una cornisa ajedrezada divide esta fachada en dos cuerpos</gallery>
+
+==== Tímpano del Perdón ====
+[[Archivo:Isidoro Leon fachada sur timpano puerta Perdon lou.JPG|miniatura|Tímpano de la puerta del Perdón]]
+El tímpano está dividido en tres dovelas que muestran tres relieves diferentes con temas que ya están lejos de toda influencia mozárabe y que artistas anteriores nunca se atrevieron a tratar.{{sfn|Pijoán|1962|p=118}} Sin embargo en las [[enjuta]]s sí se muestra una reminiscencia mozárabe, no por el tema sino por la posición que se da a las esculturas de San Pedro y San Pablo; a San Pablo se le concede el lugar de la derecha (izquierda del espectador, derecha de la puerta), el preferente, costumbre muy hispánica que también puede verse en Silos. San Pablo en aquella época era muy venerado en España donde todavía se seguía la liturgia hispánica o mozárabe.{{sfn|Pijoán|1962|p=118}} (Véase foto de sección anterior).
+
+Las tres escenas son: ''Ascensión'', ''Descendimiento'' y ''Sepulcro vacío que contemplan las tres Marías''. Las arquivoltas son de moldura en bocel, muy peraltadas, con columnas acodilladas. Todo está rodeado de una moldura ajedrezada. El [[dintel]] se apoya sobre cabezas de león y de perro.
+
+La escena de la izquierda, la ''Ascensión de Cristo'', llama mucho la atención por la forma en que está tratado el tema, ya que parece que Cristo es ayudado o empujado hacia los cielos por los dos ángeles. Por el [[Nimbo (iconografía)|nimbo]] de Cristo se ve la inscripción:
+{{cita|''Ascendo ad patrem mevm et patrem vestrvm|}}
+En el centro se representa la escena del ''Descendimiento'', de gran realismo, acompañada por dos ángeles turiferarios (que portan incensarios) sobre el brazo horizontal de la cruz.
+[[Archivo:02 Torres del Rio Iglesia Santo Sepulcro Ni.jpg|miniatura|[[Torres del Río]]. Capitel con el tema del sepulcro vacío]]
+A la derecha se ven a las [[tres Marías]] ante el sepulcro vacío cobijado en un arco románico peraltado. Un ángel desarrolla grandes alas que resguardan todo el conjunto.
+
+Estos temas expresados por el maestro Esteban fueron muy extendidos por los escultores del Camino de Santiago, que a su regreso lo llevaron a Francia en una cronología posterior.{{sfn|Llamazares|1989|p=20}}{{Refn|group=lower-alpha|En la localidad de [[Torres del Río]], en el Camino de Santiago navarro, pueden contemplarse las escenas del Descendimiento y del sepulcro vacío con las tres mujeres, muy parecidas a estas. Se hallan en los capiteles del arco que da paso al ábside.{{Refn|{{cita libro |apellidos ={{v|Martínez de Aguirre}}|nombre=Javier|apellidos2={{v|Gil Cornet}}|nombre2=Leopoldo|enlaceautor=|título =Torres del Río. Iglesia del Santo Sepulcro|año=|editorial =Gobierno de Navarra. Colección Panorama número 34|ubicación =Navarra|p=62|isbn=84-235-2722-0}}}}}}
+
+==== Puerta norte o Capitular ====
+Se hizo en la parte septentrional del crucero. En el {{siglo|XII||s}} daba paso a la sala capitular en el claustro. Más tarde al convertirse esta sala en capilla de los Quiñones se clausuró por la parte de la iglesia y se dejó la puerta sin uso y solo visible desde dicha capilla. Es semejante a la del Cordero, pero con el tímpano liso, que en otro tiempo estuvo pintado y que en su origen estaría esculpido como las otras dos puertas. Consta de dos arquivoltas de medio punto cuyos arcos tienen moldura de [[moldura#Baquetón|baquetón]], que descansan sobre columnas de [[fuste]] monolítico. Tanto en la rosca exterior como en la interior lleva ornamentación de ajedrezado al estilo de [[Jaca]] y de [[Frómista]].{{sfn|Viñayo González|2002|p=564}}
+
+Son de destacar los capiteles, en especial el que representa a una mujer desnuda, agachada seguida por otra mujer también desnuda que lleva una serpiente en la mano. En el mismo capitel hay otra serpiente mordisqueando a un hombre vestido. Además de llamar la atención por el simbolismo que encierra, se trata de un perfecto trabajo de escultor clasicista y [[Naturalismo (arte)|naturalista]] que puede verse en algunos capiteles de Jaca y de Frómista. Se atribuye el trabajo al escultor Leodegarius, conocido como el ''maestro de las serpientes''.{{sfn|Enríquez de Salamanca|1990}}
+
+=== Interior del edificio ===
+[[Archivo:Isidoro Leon cupula capilla mayor lou.JPG|miniatura|Bóveda de la capilla mayor]]
+El interior sorprende al visitante por su intensa luminosidad debido a la gran cantidad de amplios ventanales de la nave central y del crucero sur. Posee una rica decoración en impostas de ajedrezado, motivo que se ve tanto en paramentos rectos como curvos. También los capiteles son ricos y numerosos.{{sfn|Enríquez de Salamanca|1990|p=57}}
+
+==== Capilla Mayor ====
+La Capilla Mayor data del {{siglo|XVI||s}}, y su arquitectura se atribuye a [[Juan de Badajoz el Viejo]]. El padre Juan de Cusanza (alias Juan de León) encargó las obras en el año 1513, sustituyendo la antigua capilla románica de la infanta Urraca por la actual gótica. En 1971 se hizo una labor de limpieza y de restauración del suelo, que se hallaba muy deteriorado. Con ese motivo salieron otra vez a la vista los cimientos de la planta románica que el arquitecto Torbado había descubierto en su labor de excavación, y siguiendo su trazado se hizo un dibujo en el suelo para que se pudiese ver fácilmente. La capilla está cubierta por [[bóveda de crucería]] con terceletes.
+
+[[Archivo:Interior de la Colegiata de San Isidoro de León.jpg|miniatura|izquierda|Nave central y retablo mayor]]
+El retablo de factura aún gótica procede de la parroquia de [[Pozuelo de la Orden]] (Valladolid) y fue trasladado a San Isidoro en 1920, año en que esta localidad pertenecía al [[obispado de León]]. Fue labrado entre 1525 y 1530, contando con la participación en las labores de talla y ensamblado de un maestro llamado Giralte, quizá [[Giralte de Bruselas]], y consta de veinticuatro tablas de pintura, atribuidas por [[Chandler Rathfon Post|Chandler R. Post]] a un [[Maestro de Pozuelo]], cabeza de serie de un amplio número de obras cuyo centro geográfico se sitúa en la ciudad zamorana de [[Toro (Zamora)|Toro]].<ref>{{Cita publicación |apellidos={{v|Caamaño Martínez}} |nombre=Jesús María |título=En torno al Maestro de Pozuelo |año=1964 |publicación=Boletín del Seminario de Estudios de Arte y Arqueología: BSAA |volumen=30 |issn=0210-9573 |página=103| url=https://dialnet.unirioja.es/descarga/articulo/2711610.pdf}}</ref>{{sfn|Parrado del Olmo|1998|p=255-256}} La documentación hallada posteriormente ha permitido precisar que los trabajos de pintura se repartieron entre [[Lorenzo de Ávila]], seguidor de [[Juan de Borgoña]] y afincado en Toro, a quien se podría identificar con el Maestro de Pozuelo creado por Post, y dos pintores vecinos de Valladolid: [[Antonio Vázquez (pintor)|Antonio Vázquez]], también seguidor de Borgoña, y [[Andrés de Melgar]], oficial de [[Alonso Berruguete]], a quien por tal motivo se atribuyen algunas de las tablas más avanzadas estilísticamente.{{sfn|Parrado del Olmo|1998|p=259}}
+
+La [[custodia]] es de [[plata]], del artista M. García Crespo, y guarda la [[hostia]] consagrada expuesta día y noche por privilegio papal muy antiguo, que comparte con la [[catedral de Lugo]]. Bajo la custodia y en lugar preferente se halla la urna [[Neoclasicismo|neoclásica]] que conserva los restos de San Isidoro, obra que el platero leonés [[Antonio Rebollo (platero)|Antonio Rebollo]] realizó en 1847.
+{{clear}}
+
+==== Capilla de la Trinidad o de Santo Martino ====
+[[Archivo:Retablo de Santo Martino--San Isidoro de León.JPG|miniatura|Retablo de la capilla del Santo Martino]]
+El canónigo isidoriano Santo Martino mandó construir hacia 1191 detrás del ábside norte una capilla destinada a guardar el depósito de reliquias acumuladas a lo largo de sus viajes y que sirviera también como cementerio común de los canónigos.{{sfn|Ribera Blanco|1995|p=313}} La capilla era pequeña, de planta rectangular y cabecera semicircular, y construida con materiales muy pobres con aparejo de ladrillo. Se llamó capilla de la Santísima Trinidad. Se hizo una portada de medio punto en el muro norte.{{sfn|Viñayo González|2002|p=565}}
+
+En el {{siglo|XVI||s}} se transformó esta capilla en estilo [[Gótico isabelino|hispano-flamenco]], pasando a llamarse capilla de Santo Martino. El retablo es del {{siglo|XVII||s}}, del tracista y ensamblador [[Pedro Margotedo]], y lleva la imagen del titular. Allí se encuentra la urna con los restos del santo.{{sfn|Viñayo González|2007|p=88}}
+
+==== Coro ====
+El [[coro alto]] a los pies es de la primera mitad del {{siglo|XV||s}} —estilo gótico—, de tiempos del abad Simón Álvarez, cuyo escudo de armas está en una de las claves.{{sfn|Ribera Blanco|1995|p=313}}
+
+== Otras dependencias ==
+=== Panteón real ===
+{{AP|Panteón de los Reyes de León}}
+[[Archivo:Leon (San Isidoro, panteón).jpg|miniatura|izquierda|Panteón Real. El tema pictórico corresponde a la segunda mitad del {{siglo|XII||s}}]]
+El origen data de los tiempos del rey Alfonso V el Noble que tras el paso de Almanzor hizo levantar de nuevo la iglesia con pobres materiales y la dotó de dos cementerios, uno en la cabecera y otro en los pies (''in occidentali parte''), como un atrio sin cubrir, dedicándolo a enterramiento regio; allí depositó los cuerpos de sus padres Bermudo II y Elvira. Fernando I y Sancha reconstruyeron también este panteón, siendo ellos mismos enterrados en él. Así consta en la lápida de consagración y así lo atestigua el cronista de la época conocido con el nombre de [[Historia Silense|Silense]] que fue además clérigo de San Isidoro. La historiografía moderna atribuye el resultado final (que se contempla en el presente) a la infanta Urraca la Zamorana, hija de Fernando I y Sancha.{{sfn|Viñayo González|1995|p=7}}
+
+Fue un espacio cuadrado delimitado por el muro occidental de la iglesia que tenía una puerta de entrada al templo que fue cegada a comienzos del {{Siglo|XII||s}} con motivo de las nuevas obras de ampliación. Se abrió en compensación otra puerta en el ángulo sur oriental. Este espacio estuvo cerrado por el sur con un muro medianero con los palacios reales. La cámara tiene poca altura lo que le da un falso aspecto de cripta sin serlo. Cuando se cerró la primitiva puerta de acceso al templo quedó una zona que se convirtió en altar dedicado a [[Santa Catalina de Alejandría]] y toda la estancia tomó el nombre de capilla de Santa Catalina. En la documentación de la época puede verse este nombre, alternando con Capilla de los Reyes.{{sfn|Viñayo González|1995|p=8}}
+
+Es un cuadrilátero dividido en seis tramos mediante columnas centrales. La estructura es abovedada y está recubierta de pinturas. El tema pictórico corresponde a la segunda mitad del {{siglo|XII||s}}; sobre fondo blanco se recorta en trazos negros toda la temática y se rellenan los fondos con ocres, amarillos, rojos y grisáceos.
+
+Son muy importantes los capiteles. Los hay con tema vegetal de tradición hispánica mientras que los historiados de tema simbólico parecen de influencia foránea. Son significativos los temas bíblicos pues fueron una primicia del románico.
+
+=== Tribuna ===
+Según la tradición, la tribuna real era un palco para uso exclusivo de la reina Sancha, esposa del rey Fernando. En el {{siglo|XII||s}} fue reformada, convirtiéndose en dependencia del palacio de la infanta Sancha Raimúndez, y más tarde, a finales de ese mismo siglo, el canónigo isidoriano Santo Martino la convirtió en capilla de Santa Cruz, y allí tuvo su propio escritorio de trabajo. En el {{siglo|XVI||s}} pasó a ser sala capitular, y desde 1962 alberga el museo de orfebrería, siendo también conocida como Cámara de doña Sancha.{{sfn|Viñayo González|2002|p=555}}
+
+El espacio está situado sobre el Panteón más el pórtico occidental, compartiendo sus muros y comunicado con ellos por una escalera de caracol. Consta de dos cuerpos rectangulares cubiertos por bóveda de cañón. En el muro oriental (que es el occidental de la iglesia) hay una portada de arco de medio punto doblado y ligeramente peraltado, que se apea sobre parejas de columnas con capiteles historiados. Su vano está cerrado, y en su lugar se erigió un altar. En el {{siglo|XVI||s}} fue convertida esta estancia en sala capitular, cuando en la sala capitular antigua se estableció la capilla de la familia Quiñones. Las pinturas murales que todavía quedan son de esta época. Desde 1982 es sede del museo o Tesoro Capitular, con piezas románicas muy valiosas.{{sfn|Viñayo González|2007|p=40-41}}
+
+=== Museo ===
+[[Archivo:Cáliz de Doña-Urraca.jpg|miniatura|[[Cáliz de doña Urraca]]. Basílica de San Isidoro de León]]
+El museo llamado también ''tesoro'' está situado en la tribuna descrita anteriormente. También se exhiben objetos en las distintas capillas del claustro procesional. Algunos de estos tesoros fueron encargos de los reyes Fernando y Sancha para engrandecer la iglesia que ellos habían mandado construir. La dotaron de un importante ajuar litúrgico, aunque muchas de estas obras de arte se perdieron en los avatares sufridos a través de los siglos y otras se encuentra custodiadas en museos ajenos a la Colegiata.{{sfn|Viñayo González|2002|p=565}} Algunas de estas piezas son:{{sfn|Viñayo González|1969|p=32}}
+
+* [[Arqueta de San Isidoro]]. Forrada con chapas de plata y realizada hacia 1065. Durante 900 años guardó el cuerpo del santo. Fue muy deteriorada en 1808.
+* [[Arca de los Marfiles (San Isidoro de León)|Arca de los marfiles]]. Allí se guardaron los restos de Pelayo y de San Juan Bautista. Datada del año 1059. En madera, con 25 marfiles incrustados.
+* [[Portapaz de San Isidoro de León|Portapaz de marfil]].
+* Marfil escandinavo. Representa un dragón replegado sobre sí mismo. Obra del {{siglo|X||s}}.
+* [[Cáliz de doña Urraca]] de 1100.
+* Arca de los esmaltes con representación de la crucifixión y pantocrátor.
+* Colección de telas: Dos estolas del {{siglo|XII||s}}, 1197 y 1198, tejidas por [[Leonor de Plantagenet]]. Fragmentos de telas persas y árabes. [[Terno]]s renacentistas.
+* Lignum Crucis, ostensorios y [[relicario]]s.
+* Cruz de altar de [[Enrique de Arfe]].
+* Tríptico renacentista con la representación de la Anunciación, Visitación, Adoración de los Reyes y Calvario. En los batientes está el tema de las [[Úrsula (santa)|Once Mil Vírgenes]], y el de la aparición de la Virgen a [[Bernardo de Claraval|San Bernardo]]. Obra atribuida a [[Rodríguez Solís]].
+* [[Pendón de Baeza]], del {{siglo|XIV||s}}.<ref name="pendon">{{Cita publicación |apellidos={{v|Montaner Frutos}} |nombre=Alberto|enlaceautor=Alberto Montaner Frutos |título=El pendón de san Isidoro o de Baeza: sustento legendario y constitución emblemática |año=2009 |publicación= Emblemata|número= 15|issn=1137-1056 |páginas=29-70| url=http://ifc.dpz.es/recursos/publicaciones/29/55/03montaner.pdf}}</ref> Es una de las piezas más importantes del museo. La tradición cuenta que fue bordado en el propio campo del sitio de la batalla de [[Baeza]] (aunque tal batalla no existió, pues la plaza se rindió por capitulación pactada).<ref name="pendon"/> Representa a San Isidoro a caballo con espada y cruz, como se apareció en el [[campo de batalla]]. Tema relacionado con las representaciones de esta época de Santiago y [[Millán (santo)|San Millán]]. Fondo carmesí, con las armas de León y Castilla. Tiene honores de capitán general.
+<!-- <gallery mode="packed">
+Archivo:Arqueta de plata de San Isidoro de León.jpg|[[Arqueta de San Isidoro]].
+Archivo:Lignum Crucis. Basílica de San Isidoro de León.jpg|Lignum Crucis. Principios del {{siglo|XVI||s}}.
+Archivo:Portapaz de marfil. Basílica de San Isidoro de León.jpg|[[Portapaz de San Isidoro de León|Portapaz de marfil]].
+Archivo:Cruz procesional de Enrique de Arfe. Basílica de San Isidoro de León.jpg|Cruz procesional de [[Enrique de Arfe]].</gallery> -->
+
+=== Galería ===
+{{VT|Arte románico en Castilla y León #Pórticos y galerías porticadas}}
+[[Archivo:Galería del claustro de San Isidoro--2.JPG|miniatura|izquierda|Galería románica]]
+También se conoce este espacio como [[atrio]] o porche. Esta galería corresponde a la época de Fernando y Sancha, {{siglo|XI||s}}, y fue añadida por el norte y por occidente del Panteón, de manera que el ala occidental quedó empotrada entre el espacio del Panteón y la muralla, mientras que el ala norte se extendió a lo largo del Panteón por su muro norte y siguió hasta el primer tramo de la iglesia, formando así un ángulo. En el {{siglo|XII||s}} se amplió hasta encontrarse con el saliente del crucero.
+
+Los antecedentes de una galería semejante se encuentran en [[San Salvador de Valdediós|Valdediós]] y [[Monasterio de San Miguel de Escalada|Escalada]] (finales del {{siglo|IX||s}} y primeros del {{siglo|X||n}}).{{sfn|Viñayo González|1995|p=8}} Se puede considerar este espacio como el primer ejemplo románico de cuantas galerías de este tipo fueron construidas después, sobre todo en tierras sorianas y segovianas aun cuando existen dos diferencias importantes entre la galería en ele ('''L''') de San Isidoro de León y las que fueron construidas después a lo largo de la geografía románica, en que se puede apreciar que en la mayoría de los casos se dispusieron en el muro sur de la iglesia y no se cubrieron con bóvedas, sino con techumbre de madera.{{sfn|Enríquez de Salamanca|1990}}
+
+Cuando en el primer cuarto del {{siglo|XVI||s}} el abad Fonseca mandó construir el claustro de ladrillo (el llamado ''claustro de Fonseca'' o ''claustro procesional'' o ''claustro principal''), esta galería fue tabicada y ocultada por su parte norte con un muro de ladrillo bastante grueso en el que se abrieron unos vanos a la altura de lo que podría ser un segundo piso. Este muro se elevaba de manera que tapaba también la fachada norte de la iglesia, con sus modillones correspondientes.
+Hacia los años 20 del {{siglo|XX||s}} la galería fue descubierta por el arquitecto Torbado y en 1960 el arquitecto [[Luis Menéndez-Pidal y Álvarez|Luis Menéndez-Pidal]] la recuperó. Al mismo tiempo, la parte occidental de la galería fue también tabicada dando paso a un espacio llamado Capilla de los Arcos. En el {{siglo|XXI||s}} este espacio se conoce como Panteón de Infantes, y a él fueron trasladados algunos enterramientos de infantes reales y miembros de la nobleza leonesa.
+
+En las obras de restauración de los años 60 del {{siglo|XX||s}} se derribó el muro de ladrillo quedando al descubierto bastantes elementos románicos, entre otros la cornisa de canecillos figurando cabezas de lobos, fustes varios y capiteles. Hubo elementos encontrados formando parte del relleno del muro. En el Museo Arqueológico de León se habían guardado en algún momento seis capiteles que fueron devueltos para colocarlos en su sitio original. Otros capiteles se labraron de nueva factura, imitando a los románicos y se señalaron con una '''R'''. Otra restauración importante fue la bóveda que se rehízo con piedra de toba, como había sido hecha la original.
+
+=== Archivo - Biblioteca ===
+[[Archivo:Isidoro Leon cupula biblioteca lou.JPG|miniatura|La cúpula central es ovalada y en sus [[pechina]]s hay cuatro medallones con las figuras de los evangelistas]]
+Es un edificio independiente construido a finales del {{siglo|XVI||s}} por [[Juan de Badajoz el Mozo]], que consta de dos plantas, ubicadas sobre el techo del recinto que ocupa el vestíbulo de entrada. Se puede acceder a este espacio desde la escalera de caracol, construida a un costado del Panteón o desde el claustro alto. La planta primera es rectangular, dividida en tres tramos, con bóvedas estrelladas y con altorrelieves y ventanales renacentistas. La cúpula central es ovalada y en sus [[pechina]]s hay cuatro medallones con las figuras de los evangelistas. Por debajo del arranque de la bóveda se ve una [[imposta]] donde se escribió con letras doradas una serie de elogios destinados a San Isidoro.{{sfn|Viñayo González|2007|p=67}}
+
+[[Archivo:Sanctio (Meister der Bibel von León von 960) 001.jpg|miniatura|izquierda|[[Codex biblicus legionensis|Biblia del año 960]], mozárabe, del presbítero Sancho miniaturas de Florencio, escrita en el Monasterio de Valeránica]]
+El archivo contiene volúmenes entre los que puede destacarse 300 [[incunable]]s, libros raros, 800 documentos en [[pergamino]], 150 [[códice]]s y tesoros de documentos hispánicos. Entre todas estas obras pueden destacarse algunas de las más curiosas o importantes:<ref>[https://bibliotecadigital.jcyl.es/es/catalogo_imagenes/grupo.cmd?path=10069342 Catálogo de los incunables y libros antiguos raros y curiosos]</ref>
+* [[Codex biblicus legionensis|Biblia del {{Siglo|X||s}}]] (del 960) mozárabe, del presbítero Sancho con miniaturas de Florencio, escrita en el [[Monasterio de Valeránica]] —o Berlangas y Baralangas— (Burgos).
+* Códice ''Morales de Job'' (n.º 1 de su Catálogo), escrito por el monje Baltario en 951.
+* Tres tomos de una Biblia románica del {{siglo|XII||s}}.
+* Dos tomos de la obra del Santo Martino, {{siglo|XII||s}} donde se recogen los tratados para la edificación moral de los canónigos. Son ediciones con ornamentación muy rica cuyas miniaturas se distinguen por los colores y perfección del dibujo.
+* ''[[Chronicon Mundi]]'', del Tudense, {{siglo|XV||s}}.
+La segunda planta está dedicada a taller de restauración bibliográfica y laboratorio fotográfico, además de tener la vivienda para el archivero y el secretario.
+
+==== Restauración de 1960 ====
+La sala se encontraba bastante ruinosa después del paso de las tropas de Napoleón más los destrozos a raíz de la Desamortización. Se habían perdido las estanterías y los remates que eran estatuillas de alabastro con cartelas donde estaba escrita la ''letanía isidoriana'': «Doctor de las Españas, Espejo de la iglesia, Estrella esplendente, Doctor fiel, Legislador de los hispanos, Padre de los clérigos, Lirio de la Iglesia, Esplendor de los sacerdotes, Lucero rutilante, Fulgor de la justicia.» Estas figuras perdidas fueron sustituidas por tallas de madera de nogal, añadiendo la letanía. Se hicieron estanterías de acero forradas de nogal y con rejillas doradas. Se puso suelo nuevo de mármol rojo, vigas nuevas, restauración de ventanales y vidrieras y se doró la imposta que recorre los muros. Se separó el vestíbulo de entrada con una verja del rejero toledano [[Julio Pascual]]. En el exterior se restauró la balaustrada gótica de piedra que rodea el edificio añadiendo elementos para el desagüe.{{sfn|Viñayo González|2007|p=67}}
+
+=== Claustro ===
+{{AP|Claustro de la basílica de San Isidoro de León}}
+[[Archivo:Vista del claustro de San Isidoro de León.JPG|miniatura|Vista de un ángulo del claustro]]
+El claustro principal se construyó en el {{siglo|XI||s}} aprovechando el pórtico o galería del Panteón alargándola hasta dar con el crucero. Fue el claustro románico más antiguo conocido en España del que solo se conserva la parte descrita de la galería.{{sfn|Llamazares|1989|p=30}} El resto del patio son crujías con bóvedas de nervios del {{siglo|XVI||s}} mandado hacer por el abad Fonseca. En aquella reforma quedó cegada la galería con un muro de ladrillo que fue demolido a mediados del {{siglo|XX||s}} en las reformas llevadas a cabo por el arquitecto Luis Menéndez Pidal. Fue entonces cuando quedó la galería románica al descubierto, con sus canecillos, arcos y capiteles.
+
+A partir del {{siglo|XVI||s}} las distintas capillas del claustro se dedicaron a capillas mortuorias de las familias que tomaban el patronazgo. Después ocurrieron muchos avatares e incluso hubo destrucción pero con la restauración y restablecimiento de los últimos tiempos esas estancias han vuelto a tomar relevancia y han recuperado el título con el que se las conocía. Muchas de ellas albergan parte del museo de la Basílica y otras están dedicadas a otros servicios intelectuales como el antiguo refectorio que es hoy sede de la Cátedra de San Isidoro.
+
+La segunda planta es obra barroca realizada por los arquitectos Compostizo, Pablo de Valladolid y Santiago Velasco.
+
+Existe un segundo claustro, barroco de 1735, mandado construir por el abad Manuel Rubio Salinas.{{sfn|Ribera Blanco|1995|p=314}}
+
+=== Torre ===
+[[Archivo:Leon-spain-san-isidoro-basilica-tower.jpg|miniatura|izquierda|Torre románica]]
+La llamada Torre del Gallo, situada a los pies de la iglesia, es obra del {{siglo|XII||s}}.{{sfn|Ribera Blanco|1995|p=313}} Es de planta cuadrada y eje oblicuo respecto al eje de la iglesia; forma parte de la muralla romana de manera que el primer cuerpo rodea un cubo de la misma. En época de Fernando I los dos primeros cuerpos tuvieron misión defensiva. En el segundo cuerpo hay una estancia con bóveda de cañón y un arco fajón que se apoya sobre columnas. Se accede a este cuerpo por la ronda de la muralla. Tiene claridad gracias a unos pequeños vanos en aspillera.
+
+El tercer piso se eleva a partir de una imposta biselada. Tiene una sala abovedada con tres ventanas en cada cara de las cuales solo está abierta la del medio. El cuarto cuerpo es el de campanas, con dos vanos en cada cara, de triple arco de medio punto sobre dos parejas de columnas. Una de las campanas antiguas con fecha de 1086 se conserva en el museo. Se corona la torre con chapitel de pizarra moderno y una veleta que es el gallo famoso, símbolo de la ciudad de León. Es pieza muy antigua que fue estudiada hace poco por profesionales [[arqueología|arqueólogos]], [[Palinología|palinólogos]], [[Entomología|entomólogos]] y [[Paleografía|paleógrafos]].
+
+La torre tuvo que ser restaurada en la segunda mitad del {{siglo|XX||s}} bajo la dirección del arquitecto [[Luis Menéndez-Pidal y Álvarez|Menéndez Pidal]] y reparada y consolidada con nuevas técnicas a principios del {{siglo|XXI||s}}. El segundo piso se dedicó a cámara del Tesoro.
+{{clear}}
+
+==== El gallo-veleta ====
+[[Archivo:Leon Colegiata San Isidoro torre romanica gallo al fondo 02 by-dpc.JPG|miniatura|El gallo-veleta de la torre]]
+{{AP|Gallo-veleta de la basílica de San Isidoro de León}}
+
+El gallo-veleta de la torre de San Isidoro fue durante siglos el símbolo más preciado de la ciudad de León. Hizo siempre las funciones de veleta sin presentar ningún problema. Se le miraba a distancia y no se conocía su historia ni el por qué ni cuándo llegó a la torre. En los primeros años del {{siglo|XXI||s}}, al hacer la profunda restauración de la torre se desmontó esta pieza con la intención de llevar a cabo una limpieza, pero al observar lo sorprendente que era el objeto se reservó para poder estudiarlo a fondo. En su lugar se subió una copia que es la que prevalece. Se ha datado como del {{siglo|VI||s}} o {{siglo|VII||n}} con inscripciones árabes sin descifrar y de procedencia persa-sasánida.{{sfn|Viñayo González|2007|p=65}}
+
+== La colegiata en el {{siglo|XXI||s}} ==
+La colegiata se muestra en el {{siglo|XXI||s}} en todo su esplendor, tanto físico como espiritual. La iglesia ha recobrado sus funciones como tal y todas las demás dependencias abiertas al público están restauradas y perfectamente cuidadas.{{sfn|Viñayo González|2007|pp=35 y 87 a 118}} Goza además de una notable vida intelectual.{{sfn|Viñayo González|2007|p=121}}
+
+El recinto perteneciente a la basílica es mucho más extenso de lo que el observador puede ver desde la plaza de San Isidoro. Existen una serie de edificaciones, algunas muy antiguas que a raíz de las reformas fueron recuperadas para su utilización. Con este fin se rehabilitó el edificio del {{siglo|XVI||s}} que se encuentra fuera del claustro —con ventanas a la calle del Sacramento— para residencia de canónigos que hasta la fecha andaban dispersos por otras dependencias.{{sfn|Viñayo González|2007|p=27}} Se acomodaron las dos plantas del ala este del segundo claustro para residencia de las religiosas Discípulas de Jesús donde además abrieron un colegio de Enseñanza Primaria.{{sfn|Viñayo González|2007|p=30}} Para la Escuela Superior de Arte Sacro se restauraron unas ruinas pertenecientes al antiguo palacio abacial.{{sfn|Viñayo González|2007|p=31}} La Escuela Taller tuvo también su lugar reservado en los bajos del segundo claustro y la huerta contigua.{{sfn|Viñayo González|2007|p=33}}
+
+== Véase también ==
+* [[Anexo:Archivos de España]]
+*[[Colegiata]]
+
+== Notas ==
+{{listaref|group=lower-alpha}}
+
+== Referencias ==
+{{listaref|2}}
+
+== Bibliografía ==
+{{refcomienza}}
+* {{cita enciclopedia
+|apellidos={{v|Bango Torviso}}
+|nombre=Isidro G.
+|enlaceautor=Isidro Bango Torviso
+|enciclopedia=Historia del Arte de Castilla y León.
+|volumen=II
+|título=Arte Románico
+|editorial=Ámbito Ediciones
+|ubicación=Valladolid
+|año=1994
+|isbn=84-8183-002-X}}
+* {{Cita libro
+ |nombre=Cayetano
+|apellidos={{v|Enríquez de Salamanca}}
+ |enlaceautor=Cayetano Enríquez de Salamanca
+ |título=Rutas del románico en la provincia de León
+ |url=https://archive.org/details/rutasdelromanico0000enri
+|editorial=Cayetano Enríquez de Salamanca
+ |isbn=84-404-6957-8
+ |año=1990}}
+* {{Cita libro
+|apellidos={{v|Llamazares}}
+ |nombre=Fernando
+ |título=Guía de León
+ |editorial=Lancia
+ |año=1989
+ |isbn=84-86205-19-0}}
+* {{Cita publicación
+|apellidos={{v|Parrado del Olmo}}
+ |nombre=Jesús María
+ |url=http://dialnet.unirioja.es/servlet/articulo?codigo=67625
+ |título=Andrés de Melgar en el retablo de Pozuelo de la Orden. Las relaciones entre pintores en el medio castellano del primer tercio del {{Siglo|XVI||s}}
+ |publicación=Boletín del Seminario de Estudios de Arte y Arqueología: BSAA
+ |formato=pdf
+ |año=1998
+ |páginas=255-276, tomo 64
+|issn=0210-9573}}
+* {{cita enciclopedia
+|enlaceautor=José Pijoán
+|apellidos={{v|Pijoán}}
+|nombre=José
+|enlaceautor=José Pijoán
+|enciclopedia=Historia general del arte
+|volumen=IX
+|colección=Summa Artis
+|título=El arte románico siglos {{Siglo|XI}} y {{Siglo|XII}}
+|editorial=[[Espasa Calpe]]
+|año=1962
+|ubicación=Madrid}}
+* {{Cita libro
+|apellidos={{v|Prieto Prieto}}
+ |nombre=Alfonso
+ |título=El reino de León hace mil años más o menos
+ |editorial=Universidad de León
+ |isbn=84-7719-360-6
+ |año=1993}}
+* {{cita enciclopedia
+|nombre=Javier
+|apellidos={{v|Ribera Blanco}}
+|enciclopedia=Catálogo monumental de Castilla y León. Bienes inmuebles declarados
+|volumen=I
+|editorial=Junta de Castilla y León
+|año=1995
+|isbn=84-7846-433-6}}
+* {{Cita libro
+|apellidos={{v|Viñayo González}}
+ |nombre=Antonio
+ |enlaceautor=Antonio Viñayo
+ |título=L'ancien Royaume de Léon Roman
+|otros=trad. Norbert Vaillant
+ |serie=Colección La nuit des temps
+ |idioma=francés|año=1972
+ |ref=harv
+}}
+* {{Cita libro
+|apellidos={{v|Viñayo González}}
+ |nombre=Antonio
+ |enlaceautor=Antonio Viñayo
+ |título=Real Colegiata de San Isidoro de León. Al filo de medio siglo de restauraciones 1956-2003
+ |editorial=Editorial Isidoriana
+ |ubicación=León
+ |año=2007
+ |isbn=9788474970159}}
+* {{cita enciclopedia
+|apellidos={{v|Viñayo González}}
+|nombre=Antonio
+|enlaceautor=Antonio Viñayo
+|enciclopedia=Enciclopedia del Románico en Castilla y León. León, 2002
+|volumen=V
+|editorial=Fundación de Santa María la Real. Centro de Estudios del Románico
+|ubicación=Aguilar de Campoo
+|año=2002
+|isbn=978-84-89483-77-4}}
+* {{Cita libro
+|apellidos={{v|Viñayo González}}
+ |nombre=Antonio
+ |enlaceautor=Antonio Viñayo
+ |título=San Isidoro de León. Panteón de Reyes. Albores románicos: arquitectura, escultura, pintura
+ |serie=Colección Esplendores del Arte
+ |editorial=Edilesa
+ |año=1995
+ |isbn=84-8012-111-4}}
+* {{Cita libro
+|apellidos={{v|Viñayo González}}
+ |nombre=Antonio
+ |enlaceautor=Antonio Viñayo
+ |título=Leon Roman
+|otros = trad. Domínguez Norbert Vaillant
+ |serie=Colección La nuit des temps
+ |año=1972
+ |idioma=francés|id= Depósito legal 1080-1-72}}
+*{{Cita libro
+|apellidos={{v|Viñayo González}}
+ |nombre=Antonio
+ |enlaceautor=Antonio Viñayo
+ |título=León
+ |editorial=Everest
+ |ubicación=León
+ |año=1969}}
+{{reftermina}}
+
+== Enlaces externos ==
+{{commonscat}}
+* {{oficial|https://basilicasanisidoro.com/}}
+* {{Cita web|url=https://www.museosanisidorodeleon.com/ |título=La capilla sixtina del arte románico |sitioweb=Museo de San Isidoro, Real Colegiata }}
+
+{{Control de autoridades}}
+[[Categoría:Real Basílica Colegiata de San Isidoro de León| ]]

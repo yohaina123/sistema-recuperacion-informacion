@@ -1,0 +1,85 @@
+{{Ficha de taxón
+| name = Capparaceae
+| image = Crateva religiosa.jpg
+| image_caption = ''[[Crateva religiosa]]''
+| image_width = 265px
+| regnum = [[Plantae]]
+| divisio  = [[Magnoliophyta]] 
+| classis  = [[Magnoliopsida]] 
+| ordo = [[Brassicales]]   
+| familia = '''Capparaceae''' o '''Capparidaceae'''
+| familia_authority = [[Juss.]], 1789 ''nom. cons.'' 
+| subdivision_ranks = Géneros
+| subdivision = Ver texto
+| synonyms =
+*Capparidaceae
+}}
+
+Las '''Capparaceae''' o '''Capparidaceae''' son una [[Familia (biología)|familia]] de [[árbol]]es o [[arbusto]]s del orden [[brassicales]]. Anteriormente la familia se dividió en 2 sub famillas, [[Capparoideae]] y [[Cleomoideae]], que hoy día ya no están aceptadas. En su lugar se elevó las Cleomoideae al rango de familia: las [[Cleomaceae]].<ref name = FNA>[http://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=10158 Capparidaceae en Flora of North America]</ref>
+
+Unas 420 especies y taxones infraespecíficos aceptados, de los 1650 descritos, en países cálidos.<ref name = TPL/>
+
+== Descripción ==
+Son matojos, [[arbusto]]s, o [[árbol]]es, siempreverdes o [[caducifolio]]s, generalmente no espinosos, glabros o con pubescencia de [[tricoma]]s o escamas. Los tallos son erectos, poco o muy ramificados. Las hojas son alternas y dispuestas en 2 filas organizadas espiralmente, palmati compuestas. Sus [[estípula]]s, escamosas or ausentes, son cáducas. Tienen [[peciolo]]s  con espinas, su inervación es pinada y sus bordes enteros. Las [[inflorescencia]]s, habitualmente [[racimo]]s - a veces [[corimbo]]s o bien flores solitarias, son axilares o terminales, sin [[bráctea]]s. Las flores son bisexuales - aunque puedan parecer unisexuales en algunos casos, [[actinomorfa]]s o ligeramente [[zigomorfa]]s. Tienen 4 [[sépalo]] generalmente persistentes, e igual número de [[pétalo]]s fijados directamente al [[receptáculo]]. Hay de 6 hasta 250 [[estambre]]s; un [[Ovario (botánica)|ovario]] uni-carpelar, bi-locular de [[placentación parietal]] con un [[Estilo (botánica)|estilo]] de un [[Estigma (botánica)|estigma]] sin lóbulos, recto, corto y espeso. Los frutos son [[Cápsula (fruto)|cápsula]]s o [[baya]]s, indehiscentes o dehiscentes por 2 válvulas. Las [[simiente]]s van de 8-32 hasta muchísimas, generalmente de color pardo o marrón, ocasionalmente verdes. Pueden tener [[arilo]] o no.<ref name = FNA/>
+
+== Tribus ==
+* Cappareae,  [[DC.]], 1824
+* Maerueae, [[Baill.]], 1871
+* Cadabeae, [[Horan.]], 1847
+* Apophylleae, [[F.Muell.]], 1857<ref>[http://taxonomicon.taxonomy.nl/TaxonTree.aspx?id=6827&tree=0.1 The Taxonomicon]</ref>
+
+== Géneros ==
+{|
+|-valign=top
+|
+* ''[[Acome]]'' (1 sp.)
+* ''[[Anisocapparis]]'' (1 sp.)
+* ''[[Apophyllum]]'' (1 sp.)
+* ''[[Bachmannia]]'' (1 sp.)
+* ''[[Belencita]]'' (1 sp.)
+* ''[[Borthwickia]]'' (1 sp.)
+* ''[[Boscia]]'' (32 ssp.)
+* ''[[Buchholzia]]'' (2 ssp.)
+* ''[[Cadaba]]'' (29 ssp.)
+|
+* ''[[Capparis]]'' (225 ssp.)
+* ''[[Capparicordis]]''  (3 ssp.)
+* ''[[Capparidastrum]]'' (22 ssp.)
+* ''[[Cladostemon]]'' (1 sp.)
+* ''[[Cleoserrata]]'' (2ssp.)
+* ''[[Crataeva]]'' (1 sp.)
+* ''[[Crateva]]'' (14 ssp.)
+* ''[[Cynophalla]]''
+* ''[[Dipterygium]]'' (1 sp.)
+|
+* ''[[Dhofaria]]'' (1 sp.)
+* ''[[Euadenia]]'' (3 ssp.)
+* ''[[Forchhammeria]]'' (13 ssp.)
+* ''[[Hypselandra]]'' (1 sp.)
+* ''[[Maerua]]'' (16 ssp.)
+* ''[[Morisonia]]'' (2 ssp.)
+* ''[[Neocalyptrocalyx]]'' (1 sp.)
+* ''[[Neothorelia]]'' - Sin resolver
+* ''[[Oceanopapaver]]'' - Sin resolver
+|
+* ''[[Podandrogyne]]'' (13 sp.)
+* ''[[Poilanedora]]'' (13 ssp.)
+* ''[[Puccionia]]'' - Sin resolver
+* ''[[Ritchiea]]'' (13 ssp.)
+* ''[[Steriphoma]]'' (5 ssp.)
+* ''[[Stixis]]'' (4 ssp.)
+* ''[[Thilachium]]'' (3 ssp.)
+* ''[[Tirania]]'' - Sin resolver
+|}
+
+El número de especies entre paréntesis corresponde a las especies aceptadas.<ref name = TPL>[http://www.theplantlist.org/ The Plant List ''p.p.max'']</ref>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{commonscat|Capparaceae}}
+{{wikispecies|Capparaceae}}
+
+{{Control de autoridades}}
+[[Categoría:Capparaceae| ]]

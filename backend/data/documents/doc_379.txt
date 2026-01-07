@@ -1,0 +1,72 @@
+{{esd}}{{Ficha de taxón
+| name = ''Cortaderia''
+| image = Cortaderia selloana1.jpg 
+| image_caption = ''Cortaderia selloana''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Danthonioideae]] 
+| tribus = [[Danthonieae]]
+| subtribus = 
+| alliance = 
+| genus = '''Cortaderia'''
+| genus_authority =  [[Stapf]]
+| subdivision_ranks = [[Especies]]
+| subdivision = <center>Ver texto.</center>
+| synonyms =
+* ''Moorea'' [[Lem.]]<ref name = Poa /> 
+}}
+[[File:Starr-091209-0420-Cortaderia selloana-flower plumes-Kula-Maui (24898666241).jpg|thumb|''Cortaderia selloana''.]]
+'''''Cortaderia''''' es un [[género (biología)|género]] con 25 a 35{{esd}}species de plantas [[herbácea]]s y [[Planta perenne|perennes]] de la familia de las [[poáceas]].<ref name=Poa>(en inglés) {{cita web |url=http://delta-intkey.com/grass/www/cortader.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=26 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World |urlarchivo=https://web.archive.org/web/20071118011421/http://delta-intkey.com/grass/www/cortader.htm |fechaarchivo=18 de noviembre de 2007 }}</ref> Se distribuyen por [[Sudamérica]] (15-20{{esd}}especies), [[Nueva Zelanda]] (4{{esd}}especies) y [[Nueva Guinea]] (una especie).<ref>[http://www.theplantlist.org/browse/A/Poaceae/Cortaderia/ en PlantList]</ref>
+
+== Especies == 
+
+* ''[[Cortaderia araucana]]'' <small>Stapf</small> - Chile, Argentina
+* ''[[Cortaderia atacamensis]]'' <small>(Phil.) Pilg.</small> - Chile, Argentina, Bolivia
+* ''[[Cortaderia bifida]]'' <small>Pilg.</small> - Costa Rica, Panamá, Venezuela, Colombia, Ecuador, Perú, Bolivia
+* ''[[Cortaderia boliviensis]]'' <small>M.Lyle</small> - Bolivia
+* ''[[Cortaderia columbiana]]'' <small>(Pilg.) Pilg.</small> - Venezuela, Colombia
+* ''[[Cortaderia hapalotricha]]'' <small>(Pilg.) Conert</small> - Costa Rica, Panamá, Venezuela, Colombia, Ecuador, Perú, Bolivia
+* ''[[Cortaderia hieronymi]]'' <small>(Kuntze) N.P.Barker & H.P.Linder</small> - Bolivia, Perú, Argentina
+* ''[[Cortaderia jubata]]''  <small>(Lemoine ex Carrière) Stapf</small>   
+* ''[[Cortaderia modesta]]'' <small>(Döll) Hack. ex Dusén</small> - sur de Brasil
+* ''[[Cortaderia nitida]]'' <small>(Kunth) Pilg.</small> - Costa Rica, Venezuela, Colombia, Ecuador, Perú
+* ''[[Cortaderia peruviana]]'' <small>(Hitchc.) N.P.Barker & H.P.Linder</small> - Ecuador, Perú, Bolivia
+* ''[[Cortaderia pilosa]]'' <small>(d'Urv.) Hack.</small> - Chile, Argentina, [[Islas Malvinas]]
+* ''[[Cortaderia planifolia]]'' <small>Swallen</small> - Colombia, Perú
+* ''[[Cortaderia pungens]]'' <small>Swallen</small> - Colombia, Perú, Venezuela
+* ''[[Cortaderia roraimensis]]'' <small>(N.E.Br.) Pilg.</small> - Guyana, Venezuela, Colombia 
+* ''[[Cortaderia rudiuscula]]'' <small>Stapf</small> - Andes chilenos, Argentina, Perú, Bolivia
+* ''[[Cortaderia selloana]]'' <small>(Schult. & Schult.f.) Asch. & Graebn.</small> 
+* ''[[Cortaderia sericantha]]'' <small>(Steud.) Hitchc.</small> - Colombia, Perú
+* ''[[Cortaderia speciosa]]'' <small>(Nees) Stapf</small> - Chile, Argentina, Bolivia
+* ''[[Cortaderia vaginata]]'' <small>Swallen</small> - sur de Brasil
+
+=== Cultivo ===
+Las especies de ''Cortaderia'' pueden medir de 1,5-3,5{{esd}}m de altura, con inflorescencias blancas y violáceas, semejantes a un plumero. Se utilizan frecuentemente como [[planta ornamental]]. 
+
+El [[nombre común]] '''cortaderia''', estrictamente referido a ''C. selloana'', se aplica con frecuencia a todas las especies del género (y a veces, incorrectamente, para ''[[Erianthus]]'' y ''[[Saccharum ravennae]]'').
+
+Algunas especies, notablemente ''C. selloana'', ''C. jubata'' y ''C. rudiuscula'', se han convertido en [[especie invasora|especies invasoras]] en áreas de Nueva Zelanda, costas de [[California]], [[Hawái]]. En esas áreas, y en cualquier lugar con [[clima mediterráneo]], debería evitarse la siembra de especies de ''Cortaderia''.
+
+== Etimología ==
+El nombre del género ''Cortaderia'' proviene del castellano "para cortar", debido a las hojas con bordes filosos aserrados.{{cr}}
+
+== Citología ==
+El [[cromosoma|número cromosómico]] básico del género es x = 9, con números cromosómicos somáticos de 2n = 36, 72, 90 y 108, ya que hay especies [[diploide]]s y una serie [[poliploide]]. Cromosomas relativamente "pequeños".<ref name = Poa/>
+
+== Carácter invasor en España ==
+Debido a su potencial colonizador y constituir una amenaza grave para las especies autóctonas, los [[hábitats]] o los [[ecosistemas]], todas las especies y subespecies del género ''Cortaderia'' han sido incluidas en el [[Anexo:Especies del Catálogo Español de Especies Exóticas Invasoras|Catálogo Español de Especies Exóticas Invasoras]], regulado por el Real Decreto 630/2013, de 2 de agosto, estando prohibida en [[España]] su introducción en el [[medio natural]], posesión, transporte, tráfico y comercio.<ref name=rd2013>{{Cita web|url=https://www.boe.es/buscar/act.php?id=BOE-A-2013-8565 |título=Real Decreto 630/2013, de 2 de agosto, por el que se regula el Catálogo español de especies exóticas invasoras. |publicación=[[Boletín Oficial del Estado]]}}</ref>
+
+== Referencias ==
+{{listaref}} 
+
+== Enlaces externos ==
+
+* {{en}} [http://www.kew.org/data/grasses-db/www/gen00150.htm Grassbase - The World Online Grass Flora]
+
+{{Control de autoridades}}
+[[Categoría:Cortaderia| ]]

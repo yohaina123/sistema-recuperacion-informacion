@@ -1,0 +1,240 @@
+__NOTOC__
+
+=[[Ciencias de la Vida]] (24)=
+
+==2401 Biología Animal ([[Zoología]])==
+:01 [[Anatomía]] animal ''(ver 3109.01)''
+:02 [[Comportamiento]] animal
+:03 [[Comunicación]] animal
+:04 [[Citología]] animal
+:05 [[Desarrollo]] animal
+:06 [[Ecología]] animal
+:07 [[Embriología]] animal
+:08 [[Genética]] animal ''(ver 3109.02)''
+:09 [[Crecimiento]] animal
+:10 [[Histología]] animal
+:11 [[Patología]] animal ''(ver 3109.07)''
+:12 [[Parasitología]] animal
+:13 [[Fisiología]] animal
+:14 [[Taxonomía]] animal
+::-1 [[Bioquímica]]
+::-2 Invertebrados no insectos
+::-3 Insectos
+::-4 Peces
+:15 Zoología general
+:16 [[Herpetología]]
+:17 [[Invertebrados]]
+:18 Estudio de los [[mamíferos]]
+::-1 [[Ungulados]]
+:19 Zoología marina ''(ver 2510.05)''
+:20 [[Ornitología]]
+:21 [[Primates]] ''(ver 2402.11 y 2402.12)''
+:22 [[Protozoología]]
+:23 [[Vertebrados]]
+:90 [[Ictiología]]
+:91 [[Invertebrados]] no insectos
+:99 Otras (especificar)
+
+==2402 [[Antropología]] (Física) ''(ver 51)''==
+:01 Archivos antropológicos
+:02 [[Antropogenética]] ''(ver 2409.03)''
+:03 [[Antropometría]] y [[antropología]] [[forense]]
+:04 Composición del cuerpo
+:05 Constitución del cuerpo
+:06 [[Etnología]]
+:07 Antropología médica
+:08 [[Hábitos]] alimenticios
+:09 [[Osteología]]
+:10 [[Biología]] de poblaciones ''(ver 5206.04)''
+:11 [[Comportamiento]] de los primates ''(ver 240l.2l)''
+:12 [[Somatología]] de los primates ''(ver 240l.2l)''
+:13 Biología [[racial]] ''(ver 5906.04 y 6310.06)''
+:14 Desarrollo [[somático]]
+:15 Envejecimiento somático
+:99 Otras (especificar)
+
+==2403 [[Bioquímica]] ''(ver 2302)''==
+
+==2404 [[Biomatemáticas]]==
+:01 [[Bioestadística]]
+:99 Otras (especificar)
+
+==2405 [[Biometría]]==
+
+==2406 [[Biofísica]]==
+:01 Bioacústica
+:02 Bioelectricidad
+:03 Bioingeniería
+:04 Biomecánica
+:05 Bioóptica
+:06 Física médica
+:99 Otras (especificar)
+
+==2407 [[Biología Celular]]==
+:01 Cultivo celular
+:02 [[Citogenética]]
+:03 [[Morfología (biología)|Morfología]] celular
+:04 [[Citología]]
+:05 Cultivo de tejidos
+:99 Otras (especificar)
+
+==2408 [[Etología]]==
+:01 Animal
+:02 Humana ''(ver 6106 y 6114)''
+:03 Insectos ''(ver 2413)''
+:99 Otras (especificar) 
+
+==2409 [[Genética]] ''(ver 2407.02, 2410.07 y 3201.02)''==
+:01 [[Embriología]]
+:02 [[Ingeniería genética]]
+:03 Genética de poblaciones ''(ver 2402.02 y 5206.08)''
+:90 Citogenética animal
+:91 Genética del desarrollo
+:92 Genética molecular de plantas
+:93 Genética molecular
+::-1 Síntesis de oligonucleótidos 
+:94 Genética molecular de levaduras
+:99 Otras (especificar) 
+
+==2410 [[Biología Humana]] ''(ver 32)''==
+:01 [[Grupo sanguíneo]]
+:02 Anatomía humana
+:03 Citología humana
+:04 Desarrollo humano
+:05 Ecología humana
+:06 Embriología humana
+:07 Genética humana
+:08 Histología humana
+:09 Neuroanatomía humana
+:10 Fisiología humana ''(ver 2411)''
+:11 Órganos sensoriales
+:12 Anatomía sistemática
+:13 Anatomía topográfica
+:99 Otras (especificar)
+
+==2411 [[Fisiología Humana]] ''(ver 2410.10)''==
+:01 Fisiología del comportamiento
+:02 Anestesiología
+:03 Fisiología cardiovascular
+:04 Fisiología endocrina
+:05 Fisiología ambiental
+:06 Fisiología del ejercicio
+:07 Fisiología gastrointestinal
+:08 [[Metabolismo]] humano
+:09 Regulación de la temperatura humana
+:10 Fisiología de muscular
+:11 Neurofisiología
+:12 Fisiología del sistema nervioso central
+:13 Fisiología de la audición
+:14 Fisiología del lenguaje ''(ver 5701.10)''
+:15 Fisiología de la visión ''(ver 2209.24)''
+:16 Fisiología de la reproducción
+:17 Fisiología de la respiración
+:18 Fisiología del movimiento
+:99 Otras (especificar)
+
+==2412 [[Inmunología]] ''(ver 2302.16, 3109.03, 3207.10 y 3208.05)''==
+:01 [[Antígeno]]s
+:02 [[Anticuerpo]]s
+:03 [[Reacción antígeno-anticuerpo]]
+:04 Formación de anticuerpos
+:05 Hipersensibilidad
+:06 Inmunización
+:07 Inmunoquímica ''(ver 2302.16)''
+:08 Transplante de órganos
+:09 Anticuerpos de tejidos
+:10 Vacunas
+:99 Otras (especificar)
+
+==2413 [[Entomología]] (Biología de Insectos) ''(ver 2408.03 y 3101.07)''))==
+:01 Entomología general
+:02 Desarrollo de los insectos ''(ver 3308.03)''
+:03 Ecología de los insectos
+:04 Morfología de los insectos
+:05 Fisiología de los insectos
+:06 Taxonomía de los insectos
+:90 Endocrinología de insectos
+:99 Otras (especificar)
+
+==2414 [[Microbiología]] ''(ver 3109.05, 3201.03 y 3302.03)''==
+:01 [[Antibiótico]]s ''(ver 3302.01)''
+:02 Fisiología bacteriana
+:03 Metabolismo bacteriano
+:04 [[Bacteriología]]
+:05 [[Bacteriófago]]s
+:06 [[Hongo]]s ''(ver 3108.05)''
+:07 Metabolismo microbiano
+:08 Procesos microbianos ''(ver 3302.03)''
+:09 [[Moho]]s
+:10 [[Micología]] ([[levadura]]s)
+:90 Degradación de residuos vegetales
+:99 Otras (especificar)
+
+==2415 [[Biología Molecular]] ''(ver 2302.21)''==
+:01 Biología molecular de microorganismos
+:02 Biología molecular de plantas 
+
+==2416 [[Paleontología]]==
+:01 Paleontología animal
+:02 Paleontología de los invertebrados
+:03 [[Palinología]]
+:04 Paleontología de las plantas ''(ver 2417.10)''
+:05 Paleontología de los vertebrados
+:99 Otras (especificar)
+
+==2417 [[Botánica]] (Biología Vegetal) ''(ver 3103)''==
+:01 Briología
+:02 Dendrología
+:03 Botánica general
+:04 [[Limnología]]
+:05 Biología marina ''(ver 2510.04 y 05)''
+:06 [[Micología]] (setas)
+:07 [[Algología]] (ficología)
+:08 Fitobiología
+:09 Fitopatología ''(ver 3108)''
+:10 Paleobotánica ''(ver 2416.04)''
+:11 Anatomía vegetal
+:12 Citología vegetal
+:13 [[Ecología]] vegetal
+:14 Genética vegetal
+:15 Desarrollo vegetal ''(ver 3101.10)''
+:16 Histología vegetal
+:17 Nutrición vegetal
+:18 Parasitología vegetal
+:19 Fisiología vegetal
+:20 Taxonomía vegetal
+::-1 Plantas vasculares
+:21 [[Pteridología]]
+:90 Fijación y movilización biológica de nutrientes
+:91 Fijación biológica del [[nitrógeno]]
+:92 Fisiología de la maduración
+:93 Recursos fitogenéticos
+:99 Otras (especificar)
+
+==2418 [[Radiobiología]] ''(ver 3201.12, 3204.01 y 3207.15)''==
+
+==2419 [[Simbiosis]]==
+
+==2420 [[Virología]] ''(ver 3108.09 y 3109.11)''==
+:01 Arbovirus
+:02 Bacteriófagos ''(ver 2414.05)''
+:03 Virus dermotrópicos'
+:04 Enterovirus
+:05 Virus neurotrópicos
+:06 Virus pantrópicos
+:07 Virus pustulosos
+:08 Vlrus resplratorlos
+:09 Virus viscerotrópicos
+:91 Virología animal
+:99 Otras (especificar)
+
+==2490 [[Neurociencias]]==
+:01 Neurofisiología
+:02 Neuroquímica
+:03 Neurobiologia molecular
+
+==2499 Otras especialidades biológicas==
+
+'''Véase también:''' [[Clasificación Unesco]], [[Clasificación Unesco 4 dígitos]] y [[Clasificación Unesco 6 dígitos]]
+
+[[Categoría:Wikipedia:Clasificación Unesco de 6 dígitos|24]]

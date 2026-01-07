@@ -1,0 +1,165 @@
+{{otros usos|Avena sativa|la avena común}}
+{{Ficha de taxón
+| name = ''Avena''
+| image = Avena-sativa.jpg
+| image_width = 240px
+| image_caption = ''Avena sativa''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| ordo = [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Pooideae]]
+| tribus = [[Aveneae]]
+| genus = '''''Avena'''''
+| genus_authority = [[L.]], 1753
+| subdivision_ranks = [[Especie]]s
+| subdivision = <center>Ver texto</center>
+| synonyms = * ''Anelytrum'' [[Hack.]]
+* ''Preissia'' [[Opiz]]<ref name = Poa/>
+}}
+
+'''''Avena''''' es un [[género (biología)|género]] de [[Vegetal|planta]]s de la familia de las [[poácea]]s,<ref name = Poa>{{cita web |url=http://delta-intkey.com/grass/www/avena.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World |fechaarchivo=20 de agosto de 2009 |urlarchivo=https://web.archive.org/web/20090820162235/http://delta-intkey.com/grass/www/avena.htm |deadurl=yes }}</ref> utilizada como [[alimento]] y como [[pasto (ganadería)|forraje]].
+
+Si bien en épocas tempranas la avena no tuvo la importancia del [[trigo]] o la [[cebada]], en [[Asia Central]] se cultivaba en buena cantidad, aunque se la consideraba una mala hierba. En búsquedas arqueológicas se encontraron pruebas del uso de la avena en [[Europa Central]] en la [[Edad de Bronce]]. También se hallaron granos de este cereal en excavaciones egipcias, aunque no se pudo probar que fuera cultivada.
+
+La avena puede contener [[gluten]].<ref name=Biesiekierski2017 />
+
+== Descripción ==
+Es una planta [[herbácea]] anual, perteneciente a la familia de las [[poaceae]]. Las especies más cultivadas son ''[[Avena sativa]]'' y ''[[Avena byzantina]]'', en ese orden.
+
+Es rica en [[proteína]]s de alto valor biológico, [[grasa]]s y un gran número de [[vitamina]]s y [[mineral]]es. Es el cereal con mayor proporción de [[grasa vegetal]], un 54&nbsp;% de grasas no saturadas y un 46&nbsp;% de [[ácido linoleico]]. También contiene [[Hidrato de carbono|hidratos de carbono]] de fácil absorción, además de [[calcio]], [[zinc]], [[cobre]], [[Fósforo (elemento)|fósforo]], [[hierro]], [[magnesio]], [[potasio]], [[sodio]]; vitaminas [[Vitamina B1|B1]], [[Vitamina B2|B2]], [[Vitamina B3|B3]], [[Vitamina B6|B6]] y [[Vitamina E|E]]. Además, contiene una buena cantidad de [[Fibra alimentaria|fibras]], que no son nutrientes pero contribuyen al buen funcionamiento [[Intestino|intestinal]]. La avena puede reducir los niveles de colesterol.<ref>{{Cita publicación|url=https://www.frontiersin.org/articles/10.3389/fnut.2019.00171/full|título=The Cholesterol-Lowering Effect of Oats and Oat Beta Glucan: Modes of Action and Potential Role of Bile Acids and the Microbiome|apellidos=Joyce|nombre=Susan A.|apellidos2=Kamil|nombre2=Alison|fecha=2019|publicación=Frontiers in Nutrition|volumen=6|fechaacceso=2021-02-09|idioma=inglés|issn=2296-861X|doi=10.3389/fnut.2019.00171|apellidos3=Fleige|nombre3=Lisa|apellidos4=Gahan|nombre4=Cormac G. M.}}</ref> 
+
+Es una planta de [[Raíz (botánica)|raíces]] reticulares, potentes y más abundantes que en el resto de los [[cereal]]es. Su [[tallo]] es grueso y recto con poca resistencia al vuelco, su longitud puede variar de 50 cm a un metro y medio. Sus hojas son planas y alargadas, con un [[limbo foliar|limbo]] estrecho y largo de color verde oscuro. Sus flores se presentan en [[espiga]]s de dos o tres de ellas.
+
+Es una planta que tiene menor resistencia al frío que la cebada y el trigo. Se la siembra a principios de la [[primavera]], para ser cosechada a fines del [[verano]]. Es exigente en agua por su alto coeficiente de transpiración, aunque el exceso puede perjudicarla. Es muy sensible a la sequía, sobre todo en el período de formación del grano.
+
+Debido a que el sistema reticular de la avena es más profundo, puede aprovechar mejor los [[nutriente]]s del suelo, por lo que requiere de menor cantidad de [[fertilizante]]s para su desarrollo.
+
+=== Gluten ===
+La avena contiene proteínas similares a la [[gliadina]] del trigo, denominadas aveninas, que son capaces de provocar reacción en una parte de personas [[celiaquía|celíacas]].<ref name=Biesiekierski2017>{{cita publicación
+|autor=Biesiekierski JR
+|título=What is gluten?
+|publicación=J Gastroenterol Hepatol
+|año= 2017
+|volumen= 32 Suppl 1
+|páginas= 78–81
+|pmid=28244676
+|doi=10.1111/jgh.13703
+|url= http://onlinelibrary.wiley.com/doi/10.1111/jgh.13703/full
+|tipo= Revisión
+|cita= Similar proteins to the gliadin found in wheat exist as secalin in rye, hordein in barley, and avenins in oats and are collectively referred to as “gluten.” Derivatives of these grains such as triticale and malt and other ancient wheat varieties such as spelt and kamut also contain gluten. The gluten found in all of these grains has been identified as the component capable of triggering the immune-mediated disorder, coeliac disease. ''(Existen proteínas similares a la gliadina que se encuentra en el trigo, como las secalinas en el centeno, las hordeínas en la cebada y las aveninas en la avena, y se denominan colectivamente “gluten.” Derivados de estos granos, tales como el triticale y la malta, y otras variedades de trigo antiguas, tales como la espelta y el kamut, también contienen gluten. El gluten encontrado en todos estos granos ha sido identificado como el componente capaz de desencadenar el trastorno mediado por el sistema inmunitario, la enfermedad celíaca)''}}</ref> A esto se suma que la avena frecuentemente está contaminada con otros cereales con gluten.<ref name=PenaginiDilillo2013 />
+
+«Avena pura» se refiere a avena sin contaminar con otros cereales con gluten.<ref name=CominoMoreno2015 /> Tradicionalmente se consideraba que el único problema con la avena era la contaminación con otros cereales con gluten, por lo que en muchos países está permitido desde hace tiempo el uso de «avena pura» en alimentos «sin gluten». 
+
+Estudios actuales demuestran que las distintas variedades de avena pura tienen distintos grados de toxicidad.<ref name=PenaginiDilillo2013>{{cita publicación
+|autor= Penagini F, Dilillo D, Meneghin F, Mameli C, Fabiano V, Zuccotti GV
+|título= Gluten-free diet in children: an approach to a nutritionally adequate and balanced diet
+|publicación= Nutrients
+|volumen= 5
+|número= 11
+|página= 4553-65
+|año= 18 Nov 18 2013
+|pmid= 24253052
+|pmc= 3847748
+|doi= 10.3390/nu5114553}}</ref><ref name=CominoMoreno2015>{{cita publicación
+|autores = Comino I, Moreno Mde L, Sousa C
+|título = Role of oats in celiac disease
+|publicación = World J Gastroenterol 
+|volumen = 21
+|número= 41
+|páginas= 11825–31
+|año= 7 Nov 2015
+|pmid = 26557006
+|pmc= 4631980
+|doi = 10.3748/wjg.v21.i41.11825
+|cita= It is necessary to consider that oats include many varieties, containing various amino acid sequences and showing different immunoreactivities associated with toxic prolamins. As a result, several studies have shown that the immunogenicity of oats varies depending on the cultivar consumed. Thus, it is essential to thoroughly study the variety of oats used in a food ingredient before including it in a gluten-free diet.}}</ref> Algunas parecen tener en teoría una baja toxicidad y algunos expertos opinan que podrían ser incluidas en la [[dieta sin gluten]], pero sería imprescindible especificar exactamente la variedad empleada.<ref name=CominoMoreno2015 />
+
+No se conoce el efecto a largo plazo en los celíacos del consumo de avena pura, por lo que aún no se pueden hacer recomendaciones firmes sobre si es o no posible la inclusión de «avena pura» en la dieta sin gluten.<ref name=DeSouzaDeschenes2016>{{cita publicación
+|autores=de Souza MC, Deschênes ME, Laurencelle S, Godet P, Roy CC, Djilali-Saiah I
+|título=Pure Oats as Part of the Canadian Gluten-Free Diet in Celiac Disease: The Need to Revisit the Issue.
+|publicación=Can J Gastroenterol Hepatol
+|año= 2016
+|volumen= 2016
+|página= 1576360
+|pmid=27446824
+|pmc=4904650
+|doi=10.1155/2016/1576360
+|tipo= Revisión }}</ref><ref name=HaboubiTaylor2006>{{cita publicación
+|autores=Haboubi NY, Taylor S, Jones S
+|título=Coeliac disease and oats: a systematic review
+|url=https://archive.org/details/sim_postgraduate-medical-journal_2006-10_82_972/page/672
+|publicación=Postgrad Med J
+|volumen=82
+|número=972
+|páginas=672–8
+|fecha=octubre de 2006
+|pmid=17068278
+|pmc=2653911
+|doi=10.1136/pgmj.2006.045443
+|tipo= Revisión sistemática}}</ref>
+
+== Producción ==
+Según los datos más recientes de la FAO (correspondientes a 2012) en cuanto a producción de cereales, la avena es el séptimo cereal más cosechado a nivel mundial con 21&nbsp;062&nbsp;972 toneladas y el quinto a nivel de España con 681&nbsp;200 toneladas.
+
+Según esos mismos datos, los cinco mayores productores de avena a nivel mundial son: Rusia (4 millones de toneladas), Canadá (2,7 millones de toneladas), Polonia (1,5 millones de toneladas), Australia (1,3 millones de toneladas) y Finlandia (1,1 millones de toneladas). España tiene 749&nbsp;700 en 2011 y está en el puesto 10.
+
+== Usos ==
+Este cereal se utiliza principalmente para la alimentación del [[ganado]], como [[pasto (ganadería)|planta forrajera]] y en menor cantidad para alimentación humana, aunque no es muy utilizada por estos, a pesar de sus propiedades energizantes. También es utilizada en la alimentación humana, principalmente en forma de [[Copos de avena|copos]].{{cr}}
+
+== Bebida de avena ==
+{{Artículo principal|Bebida de avena}}
+[[File:Oatmilk 1.jpg|thumb|Leche de avena]]
+
+Es un producto que se obtiene a partir de triturar los granos o copos de avena junto con agua. Se le suelen añadir otros ingredientes para endulzarla y hacer más gratificante su sabor.
+
+El agua de avena es una de las bebidas más conocidas y utilizadas que se preparan con este cereal. También se prepara en licuados en combinación con frutas o se puede preparar como [[leche vegetal|leche de avena]].
+
+Se ha producido la ''avenización'' en la gastronomía, al sustituir el uso de la leche animal por la bebida de avena, en especial para personas alérgicas o intolerantes a la leche, en los distintos platos y recetas.
+
+== Taxonomía ==
+El género fue descrito por [[Carlos Linneo]] y publicado en ''[[Species Plantarum]]'' 1: 79–81. 1753.<ref name="Trop">{{cita web|url=http://www.tropicos.org/Name/40023225|título=''Avena''|fechaacceso=14 de febrero de 2013|autor=|enlaceautor=|fecha=|idioma=|formato=|sitioweb=|editorial=|obra=Tropicos.org. [[Missouri Botanical Garden]]}}</ref> La [[especie tipo]] es: ''[[Avena fatua]]''.
+;Etimología
+'''''Avena''''': nombre genérico que deriva del [[idioma latín|latín]] ''avena'', "alimentación", y el nombre de la avena, ''[[Avena sativa]]''.<ref name = Poa/>
+
+== Especies ==
+
+{|
+|-valing=top
+|
+* ''[[Avena abyssinica]]''
+* ''[[Avena barbata]]''
+* ''[[Avena brevis]]''
+* ''[[Avena fatua]]''
+|
+* ''[[Avena maroccana]]''
+* ''[[Avena nuda]]''
+* ''[[Avena occidentalis]]''
+* ''[[Avena pubescens]]''
+|
+* ''[[Avena pratensis]]''
+* ''[[Avena sativa]]''
+* ''[[Avena sterilis]]''
+* ''[[Avena strigosa]]'' <small>Schreb.</small> - Afreita<ref>Colmeiro, Miguel: «Diccionario de los diversos nombres vulgares de muchas plantas usuales ó notables del antiguo y nuevo mundo», Madrid, 1871.</ref>
+|}
+
+==Véase también==
+* [[Grano integral]]
+* [[Copos de avena]]
+* [[Forraje]]
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+
+{{wikcionario|avena}}
+* [https://web.archive.org/web/20160305012653/http://www7.uc.cl/sw_educ/cultivos/cereales/avena.htm Etapas de crecimiento de la avena] Pontificia Universidad Católica de Chile
+* [https://www.youtube.com/watch?v=uW9VZqVv1aA&index=2&list=PL2A8aXe704V51qt1xBiH9sZ-AZaGAppK4 Vídeo: ¿Cómo hacer avena sin gluten en casa? Grupo de Trabajo sobre Enfermedad Celíaca]. Entrevista al Dr. [[Luis Rodrigo Sáez]].
+* [https://www.fen.org.es/storage/app/media/PUBLICACIONES%202017/INFORME%20AVENA_FEN_v2_2017__AvenaFEN2017_ok%201.pdf Documento de la Fundación Española de la Nutrición]
+
+{{control de autoridades}}
+[[Categoría:Cereales]]
+[[Categoría:Avena| ]]
+[[Categoría:Plantas descritas por Linnaeus]]
+[[Categoría:Plantas descritas en 1753]]

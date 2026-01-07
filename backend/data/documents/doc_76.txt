@@ -1,0 +1,54 @@
+{{Ficha de taxón
+| name = ''Airopsis tenella''
+| image = Airopsis tenella herbarium.jpg
+| image_caption = <small>[[herborización]] del [[Museo Nacional de Historia Natural de Francia|Muséum national d'histoire naturelle]], ''Airopsis globosa'' (Thore) Desv. sinónimo de ''Airopsis tenella'' Coss. & Durieu</small>
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Pooideae]]
+| tribus = [[Poeae]]
+| subtribus = [[Brizinae]]
+| genus = [[Airopsis]]
+| genus_authority = [[Desv.]]
+| species = '''''Airopsis tenella'''''
+| binomial_authority = ([[Cav.]]) [[Coss.]] & [[Durieu]] 
+| synonyms =
+* ''Aeropsis'' <small>[[Asch.]] & [[Graebn.]]</small>
+* ''Sphaerella'' <small>[[Bubani]]</small>
+}}
+
+'''''Airopsis tenella''''' es una planta [[herbácea]]s de la familia de las [[Poaceae|poáceas]].<ref>(en inglés) {{cita web |url=http://delta-intkey.com/grass/www/airopsis.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World |fechaarchivo=14 de octubre de 2008 |urlarchivo=https://web.archive.org/web/20081014003344/http://www.delta-intkey.com/grass/www/airopsis.htm |deadurl=yes }}</ref> 
+== Descripción ==
+Es una [[herbácea]] [[planta anual|anual]] muy fina. Tallos de 3–25 cm de altura. [[Hoja]]s no auriculadas. La parte extrema de la lámina inflada. Láminas lineales; angostas; de 1,5 [[mm]] de ancho; setácea; enrollada (convoluta); sin venación cruzada. Lígula con membrana; no truncada; de 1–2 mm de largo. Es una planta bisexual, con espigas bisexuales, y flores hermafroditas. [[Inflorescencia]] paniculada; abierta, o contraída; espatada. Espiguillas no secundarias; pediceladas (pedicelos clavados). 
+
+== Taxonomía ==
+''Airopsis tenella'' fue descrita por ([[Cav.]]) [[Coss.]] & [[Durieu]] y publicado en ''[[Exploration Scientifique de l'Algérie]]'' 2: 97. 1867.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/25504081 |título= ''Airopsis tenella''|fechaacceso=14 de febrero de 2013 |obra=  Tropicos.org. [[Jardín Botánico de Misuri]]}}</ref> 
+;Citología:
+Tiene una base [[cromosomática]], número, x = 4. 2n = 8. [[Diploide]]. 
+;Sinonimia:
+* ''Aeropsis tenella'' (Cav.) Asch. & Graebn. 
+* ''Agrostis tenella'' (Cav.) Poir. 
+* ''Aira globosa'' Thore	
+* ''Airopsis globosa'' (Thore) Desv.	
+* ''Briza globosa'' (Ten.) Mutel	
+* ''Milium tenellum'' Cav.	
+* ''Paspalum globosum'' (Thore) Raspail	
+* ''Sphaerella pumila'' Bubani<ref>[http://www.theplantlist.org/tpl/record/kew-391203 ''Airopsis tenella'' en Flora Vascular]</ref>
+
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+* [http://delta-intkey.com/grass/www/airopsis.htm Descripción de la sp. en delta-intkey] {{Wayback|url=http://delta-intkey.com/grass/www/airopsis.htm |date=20081014003344 }}
+* [https://web.archive.org/web/20081011013515/http://www.ars-grin.gov/cgi-bin/npgs/html/genus.pl?333 Descripción en ars-grin]
+* [https://web.archive.org/web/20130516175709/http://images.google.co.uk/images?q=Airopsis&safe=active Imágenes en Google]
+* [http://www.kew.org/data/grasses-db/www/gen00018.htm Grassbase - The World Online Grass Flora]
+{{control de autoridades}}
+[[Categoría:Brizinae]]
+[[Categoría:Plantas herbáceas]]
+[[Categoría:Flora de la cuenca mediterránea]]
+[[Categoría:Plantas descritas en 1867]]
+[[Categoría:Plantas descritas por Cavanilles]]
+[[Categoría:Plantas descritas por Cosson]]
+[[Categoría:Plantas descritas por Durieu]]

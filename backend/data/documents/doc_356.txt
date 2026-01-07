@@ -1,0 +1,22 @@
+{{Ficha de taxón
+| color = khaki
+| name = ''Colacium''
+| image = Algen I. (Schizophyceen, Flagellaten, Peridineen) (1910) (17950163265).jpg
+| image_caption = ''Colacium'' (16, 17 y 18)
+| regnum = [[Protista]]
+| unranked_phylum = [[Excavata]]
+| phylum = [[Euglenozoa]]
+| classis = [[Euglenoidea]]
+| ordo = [[Euglenales]]
+| familia = [[Euglenaceae]]
+| genus = '''''Colacium'''''
+| genus_authority = 
+}}
+
+'''''Colacium''''' es un [[género (biología)|género]] de [[alga]]s unicelulares coloniales y [[sésil]]es, perteneciente al grupo de los ''[[Euglénidos]]''. Durante la fase móvil las células tienen un flagelo que se reduce cuando pasan a la fase sésil. En esta fase, los [[Flagelo eucariota|flagelos]] permanecen ocultos en el reservorio. En la fase sésil dichos organismos se unen al sustrato mediante un tallo gelatinoso.<ref name="Adl2012">Adl, S.M. et al. (2012). [http://onlinelibrary.wiley.com/doi/10.1111/j.1550-7408.2012.00644.x/pdf The revised classification of eukaryotes]. Journal of Eukaryotic Microbiology, 59(5), 429-514</ref><ref>Marin, B., Palm, A., Klingberg, M., & Melkonian, M. (2003). Phylogeny and taxonomic revision of plastid-containing euglenophytes based on SSU rDNA sequence comparisons and synapomorphic signatures in the SSU rRNA secondary structure. Protist, 154(1), 99-145.</ref><ref>Kim, J. I., Linton, E. W., & Shin, W. (2015). [http://journal.frontiersin.org/article/10.3389/fevo.2015.00098/abstract Taxon-rich multigene phylogeny of photosynthetic euglenoids (Euglenophyceae)]. Frontiers in Ecology and Evolution, 3, 98.</ref>
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Euglenophyta]]

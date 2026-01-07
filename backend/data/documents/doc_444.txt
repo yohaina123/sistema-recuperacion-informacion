@@ -1,0 +1,62 @@
+{{Ficha de taxón
+| name = ''Chrysopogon''
+| image = Starr 040713-0036 Chrysopogon aciculatus.jpg
+| image_width = 250px
+| image_caption = ''Chrysopogon aciculatus''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Panicoideae]]
+| tribus = [[Andropogoneae]]
+| subtribus = [[Andropogoninae]]
+| alliance = 
+| genus = '''Chrysopogon'''
+| genus_authority =  [[Trin.]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = <center>Ver texto</center>
+| synonyms =
+* ''Centrophorum'' [[Trin.]]
+* ''Chalcoelytrum'' [[Lunell]]
+* ''Pollinia'' [[Spreng.]]
+* ''Raphis'' [[Lour.]]
+* ''Trianthium'' [[Desv.]]<ref name = Poa /> 
+}}
+
+'''''Chrysopogon''''' es un [[Genus|género]] de plantas [[herbácea]]s de la [[familia (biología)|familia]] de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/chrysopo.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=25 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario de las regiones [[zona intertropical|tropicales]] y [[subtropical]]es del globo.
+
+== Descripción ==
+Es una especie [[Planta perenne|perenne]] matojosa de hasta 80 cm de altura, que crece con una [[Precipitación (meteorología)|precipitación]] anual entre 300 y 1200 mm. Se considera una [[gramínea]] pratense útil y se ha utilizado para sobresiembra de las praderas naturales pobres. No debe pastarse durante el año de establecimiento. Apetecible y de bastante buen rendimiento.{{Añadir referencias}}
+== [[Etimología]] ==
+El nombre del género deriva del [[idioma griego|griego]] ''chrysos'' (de oro) y ''pogon'' (barba), aludiendo a pelos de color marrón dorado del callo de algunas especies.
+== [[Citología]] ==
+Número de la base del [[cromosoma]], x = 5 y 10. 2n = 20 y 40. Cromosomas "pequeños". 
+== Especies ==
+* ''[[Chrysopogon aciculatus]]'' (Retz.) Trin.
+* ''[[Chrysopogon aucheri]]'' (Boiss.) Stapf
+* ''[[Chrysopogon fallax]]'' S.T.Blake
+* ''[[Chrysopogon filipes]]'' (Benth.) Reeder
+* ''[[Chrysopogon fulvus]]'' (Spreng.) Chiov.
+* ''[[Chrysopogon gryllus]]'' (L.) Trin.
+* ''[[Chrysopogon hackelii]]'' (Hook.f.) C.E.C.Fisch.
+* ''[[Chrysopogon latifolius]]'' S.T.Blake
+* ''[[Chrysopogon nigritanus]]'' (Benth.) Veldkamp
+* ''[[Chrysopogon nodulibarbis]]'' (Steud.) Henrard
+* ''[[Chrysopogon nutans]]'' Benth.
+* ''[[Chrysopogon orientalis]]'' (Desv.) A.Camus
+* ''[[Chrysopogon pauciflorus]]'' (Chapman) Benth. ex Vasey
+* ''[[Chrysopogon plumulosus]]'' Hochst.
+* ''[[Chrysopogon serrulatus]]'' Trin.
+* ''[[Chrysopogon verticillatus]]'' (Roxb.) Trin. ex Steud.
+* ''[[Chrysopogon zizanioides]]'' (L.) Roberty
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+
+* {{en}} [http://www.kew.org/data/grasses-db/www/gen00134.htm Grassbase - The World Online Grass Flora]
+* [http://images.google.co.uk/images?q=Chrysopogon&safe=active Imágenes en Google]
+
+{{Control de autoridades}}
+[[Categoría:Chrysopogon| ]]

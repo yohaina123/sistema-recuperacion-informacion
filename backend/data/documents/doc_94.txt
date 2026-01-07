@@ -1,0 +1,46 @@
+{{Ficha de taxón
+| name = ''Arberella''
+| image = 
+| image_width =  
+| image_caption = 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Bambusoideae]]
+| tribus = [[Olyreae]]
+| subtribus = 
+| alliance = 
+| genus = Arberella
+| genus_authority = [[Soderstr.]] & [[C.E.Calderón]] 1979
+| subdivision_ranks = [[Especies]]
+| subdivision = 
+}}
+
+'''''Arberella''''' es un [[Genus|género]] de [[fanerógama]]s de la familia de las [[Poaceae|poáceas]].<ref name = Poa>{{cita web|url=http://delta-intkey.com/grass/www/arberell.htm|título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario del [[Caribe (zona)|Caribe]] y del centro de [[Brasil]] en el [[Amazonas (Brasil)|Amazonas]].
+== Etimología ==
+El nombre del género fue otorgado en honor de [[Agnes Robertson Arber]], eminente [[Morfología (biología)|morfóloga]] británica. 
+== Citología ==
+
+El [[cromosoma|número cromosómico]] básico del género es x = 11, con números cromosómicos somáticos de 2n = 22, [[diploide]].<ref name = Poa />
+
+== Especies ==
+* ''[[Arberella bahiensis]]''
+* ''[[Arberella costaricensis]]''
+* ''[[Arberella dressleri]]''
+* ''[[Arberella flaccida]]''
+* ''[[Arberella grayumii]]''
+* ''[[Arberella lancifolia]]''
+* ''[[Arberella venezuelae]]''
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.kew.org/data/grasses-db/www/gen00053.htm Grassbase - The World Online Grass Flora]
+* [http://images.google.co.uk/images?q=Arberella&safe=active Imágenes en Google]
+
+{{Control de autoridades}}
+[[Categoría:Arberella]]

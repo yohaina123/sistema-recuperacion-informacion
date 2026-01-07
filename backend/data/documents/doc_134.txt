@@ -1,0 +1,42 @@
+{{Otros usos|Acarreo (transporte)|para=el transporte de mercancías}}
+En [[aritmética]], el '''acarreo''' es el nombre utilizado para describir un recurso [[Mnemotecnia|mnemotécnico]] en una operación aritmética, principalmente en la operación [[suma]].
+
+Se usa cuando un [[Cifra (matemática)|dígito]] ha sido transferido de una columna de [[Cifra (matemática)|dígitos]] a otra columna de mayor potencia en un [[algoritmo]] de cálculo.<ref>{{cita web |autor=[[MathWorld]] |título=Carry |url=http://mathworld.wolfram.com/Carry.html |fechaacceso=7 de abril de 2013 |idioma=inglés}}</ref>
+
+;Ejemplo
+En el siguiente algoritmo escrito de [[suma]], el dígito 1 es el ''acarreo'':
+: <math>
+   \begin{array}{crr}
+        & { \color{Blue}1} &  \\
+        & 2 & 7 \\
+      + & 5 & 9 \\
+      \hline
+        & 8 & 6
+   \end{array}
+   \begin{array}{l}
+      { \color{Blue}\longleftarrow \; acarreo} \\
+      \longleftarrow \; 1^{\circ} \; sumando  \\
+      \longleftarrow \; 2^{\circ} \; sumando  \\
+      \longleftarrow \; Suma
+   \end{array}
+</math>
+
+; Explicación
+: Para escribir la suma de los [[número]]s 27 más 59, ordeno sus dígitos por columnas (decenas y unidades)
+: Primero sumo la columna de las unidades (7 + 9) y obtengo el número 16 (1 decena y 6 unidades). 
+: Escribo solo 6 debajo de la columna de unidades y ''acarreo'' (o ''me llevo'')<ref>{{Cita DRAE|llevar|llevar|definición=Reservar las decenas de una suma o multiplicación parcial para agregarlas a la suma o producto del orden superior inmediato.}}</ref> 1 decena a la columna siguiente: la columna de las decenas. 
+
+== En informática ==
+En referencia a un [[circuito digital]] como un [[sumador]], la palabra ''acarreo'' es usada de forma similar. En la mayoría de las [[computadora]]s, el acarreo del bit de mayor potencia de una operación aritmética (o el desplazamiento del último bit, en una operación de desplazamiento) es ubicado en un bit especial, llamado ''bit de acarreo'', el cual podrá ser usado como entrada de acarreo en una operación aritmética de precisión múltiple, o será usado para el control de ejecución de un [[programa informático]].<ref>{{cita web |autor=National Semiconductor Corporation |título=54LS283/DM54LS283/DM74LS283 4-Bit Binary Adders with Fast Carry |url=http://www.datasheetcatalog.org/datasheets/166/375566_DS.pdf |fecha=1995 |fechaacceso=7 de abril de 2013 |idioma=inglés}}</ref>
+
+El acarreo reserva es, en la [[suma]], la señal que marca el [[Desbordamiento aritmético|desbordamiento]] de la suma de dos [[número]]s y que se añade como 1 al valor de su izquierda.
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{wikcionario}}
+
+{{Control de autoridades}}
+[[Categoría:Aritmética computacional]]
+[[Categoría:Aritmética elemental]]

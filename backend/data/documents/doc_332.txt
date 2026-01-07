@@ -1,0 +1,24 @@
+{{Ficha de taxón
+| name = Cneoraceae
+| image = Cneorum tricoccon1.jpg
+| image_caption = ''[[Cneorum tricoccon]]''
+| image_width = 265px
+| regnum = [[Plantae]]
+| divisio  = [[Magnoliophyta]]
+| classis  = [[Magnoliopsida]]
+| ordo = [[Sapindales]]
+| familia = '''Cneoraceae'''
+| familia_authority = 
+| subdivision_ranks = Géneros
+| subdivision = 
+* [[Cneorum]]
+}}
+'''Cneoraceae''' es una familia de [[arbusto]]s con [[hojas alterna]]s, simples y enteras, coriáceas; [[flor]]es [[hermafrodita]]s actinomorfas, trímeras o tetrámeras, hipoginas, agrupadas en cimas; [[fruto]] drupáceo tricoco. Posee un solo género y unas tres especies en la región mediterránea occidental, [[Canarias]] y  [[Cuba]].
+
+* ''[[Cneorum]]''
+: ''[[Cneorum tricoccon]]'' L., olivillo.
+
+Los sistemas [[Sistema de clasificación APG II|APG II]] y [[Sistema de clasificación APG III|APG III]] han asignado estos géneros a la familia [[Rutaceae]].
+
+{{Control de autoridades}}
+[[Categoría:Cneoraceae| ]]

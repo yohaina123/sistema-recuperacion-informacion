@@ -1,0 +1,60 @@
+{{Ficha de persona
+| nombre = Asaph Hall
+| imagen = Professor Asaph Hall.jpg
+| conocido por = Descubridor de los 2 satélites de [[Marte (planeta)|Marte]]
+}}'''Asaph Hall''' ([[Goshen (Connecticut)|Goshen]], [[Connecticut]]; 15 de octubre de 1829-[[Annapolis]], [[Maryland]]; 22 de noviembre de 1907) fue un [[astrónomo]] [[Estados Unidos|estadounidense]].<ref name=Blunck>{{cita libro |last= Blunck |first=Jürgen |title= Solar System Moons: Discovery and Mythology|url=https://archive.org/details/solarsystemmoons00blun|url-access= registration |year=2009 |publisher=[[Springer Science+Business Media|Springer]] |isbn=978-3-540-68852-5 |oclc= |doi= |id= |page=[https://archive.org/details/solarsystemmoons00blun/page/n13 5]|chapter=The Satellites of Mars; Discovering and Naming the Satellites|quote= |ref=}}</ref> Descubridor en 1877 de los dos satélites de [[Marte (planeta)|Marte]] —[[Fobos (satélite)|Fobos]] y [[Deimos (satélite)|Deimos]]—,<ref>The Observatory (1877). ''[http://adsabs.harvard.edu/abs/1877Obs.....1..181. Notes. The Satellites of Mars]''. The Observatory '''1''': pp. 181-185.</ref><ref>Hall, A. (1877). ''[http://adsabs.harvard.edu/abs/1877AN.....91...11H Observations of the Satellites of Mars]''. Astronomische Nachrichten '''91''' (1): pp. 11-16.</ref><ref name=morlay>Morlay, T. A. (1989). ''[http://adsabs.harvard.edu/abs/1989A&AS...77..209M A catalogue of ground-based astrometric observations of the Martian satellites, 1877-1982]''. Astronomy and Astrophysics Supplement Series '''77''' (2): pp. 209-226.</ref> determinó las órbitas de numerosos [[satélite natural|satélites]], el movimiento de una serie de [[estrella binaria|estrellas binarias]], la rotación de [[Saturno (planeta)|Saturno]] y la masa de [[Marte (planeta)|Marte]] y de otros planetas.
+
+== Biografía ==
+Con una escasa formación académica, ya que a la muerte de su padre tuvo que trabajar como carpintero para ayudar a su madre, sus ansias de conocimiento y de estudiar el cielo le llevaron a prepararse por su propia cuenta. En 1857 entró a trabajar como ayudante del astrónomo [[William Cranch Bond]] en el Observatorio de Harvard ([[Harvard College Observatory]]): el sueldo que tenía era de doce dólares al mes.
+
+En 1856 contrajo matrimonio con [[Angeline Stickney]] (1830-1892), quien siempre le apoyó en su trabajo.
+
+Después de efectuar numerosas observaciones, aprender técnicas astronómicas y mejorar sus conocimientos, en 1863 fue nombrado director del [[Observatorio Naval de Washington]] (USNO), donde descubrió los dos [[satélites de Marte]] en agosto de 1877, [[Deimos (luna)|Deimos]] y [[Fobos (luna)|Fobos]], con el gran refractor de 66 cm de dicho observatorio, obra del óptico estadounidense [[Alvan Clark]]. Antes había descubierto el [[período de rotación]] de [[Saturno (planeta)|Saturno]]. En 1895 ocuparía el puesto de profesor de astronomía en la [[Universidad Harvard]].
+
+Uno de los mayores cráteres de [[Fobos (satélite)|Fobos]] se llama Hall en su honor; Stickney, bautizado así en honor de su esposa, es el mayor y más profundo del satélite.
+
+Tuvo cuatro hijos: Asaph Jr., Samuel, Angel y Percival; solo el primero ([[Asaph Hall Jr.]]) continuaría la tradición familiar haciéndose astrónomo y efectuando numerosos trabajos astronómicos; publicó gran cantidad de artículos y estudios celestes.
+
+== Publicaciones ==
+* ''Nebulae in the Pleiades'', (1886), [[Astronomische Nachrichten]], volume 114, p. 167.
+* ''Observations on Mars'', (1888), Astronomical Journal, vol. 8, iss. 181, p. 98-98.
+* ''Observations of Mars, 1892'', (1893), Astronomical Journal, vol. 12, iss. 288, p. 185-188.
+* ''The orbit of the satellite of Neptune'', (1898), Astronomical Journal, vol. 19, iss. 441, p. 65-66.
+* ''Motion of the perihelion of Mercury'', (1900), Astronomical Journal, vol. 20, iss. 479, p. 185-186.
+* ''The differential equations of disturbed elliptic motion'', (1906), Astronomical Journal, vol. 25, iss. 586, p. 77-79.
+
+==Reconocimientos==
+[[Archivo:Asaph Hall Gold Medal.jpg|thumb|right|[[Gold Medal of the Royal Astronomical Society|Medalla de Oro de la Royal Astronomical Society]] recibida por Hall]]
+* [[Premio Lalande]] de la [[Academia Francesa de Ciencias]] en 1878.
+* [[Gold Medal of the Royal Astronomical Society|Medalla de Oro de la Royal Astronomical Society]] en 1879.
+* Medalla de Arago en 1893.
+* Nombrado caballero de la [[Legión de Honor]] en 1896.<ref name=eichel>[http://articles.adsabs.harvard.edu/cgi-bin/nph-iarticle_query?bibcode=1908AN....177..127E&db_key=AST&page_ind=0&plate_select=NO&data_type=GIF&type=SCREEN_GIF&classic=YES  Asaph Hall obituary by W.S. Eichelberger, published in ''Astronomische Nachrichten'', 1908]</ref>
+
+== Eponimia ==
+* El [[Hall (cráter)|cráter lunar Hall]] lleva este nombre en su memoria.
+* Así mismo, el cráter Hall en la luna marciana [[Fobos (satélite)|Fobos]] le debe su nombre.<ref>{{cita web|url=http://nssdc.gsfc.nasa.gov/imgcat/html/object_page/vo1_252a63.html|título=Phobos - Viking 1 Orbiter|editorial=}}</ref>
+* El [[asteroide]] [[(2023) Asaph]] y [[(3299) Hall]] también fue nombrado en su honor.<ref name="JPL 21 3299">{{cita web |idioma=en |url=http://ssd.jpl.nasa.gov/sbdb.cgi?sstr=3299 |título=(3299) Hall
+|obra=Web de [[JPL]]}}</ref>
+
+== Referencias ==
+{{listaref}}
+
+== Fuente ==
+* ''Historia del Telescopio'', Isaac Asimov, Alianza Editorial (1986).
+* Buscador NASA ADS (trabajos, artículos y publicaciones)[http://adsabs.harvard.edu/abstract_service.html].
+
+== Véase también ==
+* [[Anexo:Astrónomos y astrofísicos notables]]
+
+== Enlaces externos ==
+{{Commonscat}}
+* [https://web.archive.org/web/20060929045135/http://www.harvardsquarelibrary.org/UIA%20Online/hallasaph.html Breve reseña sobre Asaph Hall] {{en}}
+
+{{NF|1829|1907|Hall, Asaph}}
+
+[[Categoría:Medalla Royal Astronomical Society]]
+[[Categoría:Astrónomos de Estados Unidos]]
+[[Categoría:Astrónomos del siglo XIX]]
+[[Categoría:Astrónomos del siglo XX]]
+[[Categoría:Premio Lalande]]
+[[Categoría:Graduados honorarios de la Universidad Yale]]

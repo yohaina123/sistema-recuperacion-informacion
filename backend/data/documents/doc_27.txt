@@ -1,0 +1,66 @@
+{{Ficha de aeronave
+ |nombre = Autogiro
+ |imagen =Cierva C.6, Madrid 2.jpg
+ |pie de foto = Autogiro [[Cierva C.6]].
+ |tipo = Aerodino de alas móviles
+ |fabricante = 
+ |diseñador = 
+ |primer vuelo = 
+ |introducido = 
+ |retirado = 
+ |estado = 
+ |usuario = 
+ |otros usuarios = 
+ |producción = 
+ |unidades construidas = 
+ |coste del programa = 
+ |coste unitario = 
+ |desarrollo del = 
+ |variantes con su propio artículo = 
+}}
+
+El '''autogiro''' o '''girocóptero''' es un [[aerodino]] de [[aeronave de alas giratorias|alas móviles]], es decir, en este caso, esta aeronave vuela como los [[avión|aviones]] pero su [[ala (aeronáutica)|ala]] es un [[rotor de helicóptero|rotor]] que gira por la acción del viento relativo que lo atraviesa de abajo arriba. Por ello, se puede considerar un híbrido entre el [[avión|aeroplano]] y el [[helicóptero]]: al igual que el aeroplano, su propulsión se realiza mediante una [[Hélice (dispositivo)|hélice]], pero, además de alas, tiene un rotor como el helicóptero. Este rotor no está conectado al [[motor]] de la aeronave, por lo que autogira, impulsado por el aire, generando así la fuerza de sustentación.<ref>{{cite book |title=A Dictionary of Aviation |url=https://archive.org/details/dictionaryofavia0000wrag |first=David W. |last=Wragg |isbn=9780850451634 |edition=first |publisher=Osprey |year=1973 |page=[https://archive.org/details/dictionaryofavia0000wrag/page/147 147]}}</ref> En el helicóptero, por el contrario, la propulsión y la sustentación se producen en el rotor, que sí está impulsado por el motor.<ref name  = "AlteaInc1994 "/><ref name="Leishman2006">{{cita Harvard|Leishman|2006|pp=20-23}}</ref>
+
+== Historia ==
+[[Archivo:SE-AFI cierva C-30.jpg|thumb|Autogiro Cierva C-30.]]
+[[Archivo:Pitcairn Autogiro NASA GPN-2000-001990.jpg|thumb|Autogiro Pitcairn.]]
+[[Archivo:Cierva-Duxford.JPG|thumb|[[Cierva C.30]] en el [[Museo Imperial de la Guerra]].]]
+El autogiro fue invención del ingeniero español [[Juan de la Cierva]], quien desarrolló el [[rotor de helicóptero|rotor articulado]] que más tarde usarían los helicópteros (aunque es pasivo, este sistema diseñado por Juan de la Cierva compensaba la diferencia de empuje del aire batido, cuando la pala va adelante, con el batido, cuando va atrás, que hacía volar tanto al autogiro como al helicóptero). En su primer vuelo, el autogiro logró recorrer 200 metros en 1917, y más tarde realizó el primer viaje entre aeródromos desde [[Getafe]] a [[Aeropuerto de Madrid-Cuatro Vientos|Cuatro Vientos]], en 1918. Hay que destacar que Juan de la Cierva nunca se interesó por los helicópteros, a los que consideraba demasiado complicados para volar y proclives a los accidentes.
+
+Los primeros modelos de autogiros fabricados por Juan de la Cierva disponían de unas pequeñas alas que hacían la función de alerones para controlar el alabeo. Posteriormente su inventor introdujo una articulación en la cabeza del rotor y le aplicó «mando directo» haciendo innecesarias las citadas alas. Así mismo, en los modelos más avanzados se podría transmitir fuerza del motor al rotor por medio de un prelanzador, acortando así la carrera de [[despegue]], hasta llegar al «despegue de salto», prácticamente vertical.<ref>{{Cita web|url=https://www.20minutos.es/noticia/3576456/0/recuperan-documentacion-autogiro-juan-cierva-codorniu-desaparecida-desde-1998/|título=Recuperan la documentación del autogiro de Juan de la Cierva y Codorníu desaparecida desde 1998|fechaacceso=1 de marzo de 2019|apellido=20Minutos|fecha=1 de marzo de 2019|sitioweb=20minutos.es - Últimas Noticias|idioma=es}}</ref> El primer prelanzador fue diseñado por [[Heraclio Alfaro Fournier]]. Un perfeccionamiento posterior fue el llamado ''rotor autodinámico'', introduciendo un ángulo respecto a la vertical en la articulación de arrastre, sistema que mantenía las palas del rotor en «paso fino» hasta que alcanzada una cierta velocidad y se desembragaba el motor, momento en el que las palas se desplazaban en arrastre aumentando bruscamente su [[ángulo de ataque]], y generando así la sustentación necesaria para el «despegue de salto».
+
+El nacimiento de los [[helicóptero]]s propició el declive de los autogiros hasta su práctica desaparición, aunque en tiempos más recientes ha habido un cierto resurgir entre la aviación deportiva, tanto por iniciativas comerciales como por aficionados que construyen sus propios autogiros. Igualmente se desarrollaron aparatos experimentales como el [[Wallis WA-116 Agile]], famoso por su participación en la película de [[James Bond]] de 1967 ''[[Sólo se vive dos veces (película)|Sólo se vive dos veces]]''.<ref>Apostolo (1984). p. 101.</ref>
+
+Tras varios años de trabajo en la [[Maestranza Aérea de Albacete]], el 15 de enero de 1998 voló de nuevo un autogiro [[Cierva C.30]]. Fue pilotado por el teniente coronel [[Fernando Iglesia Lachica|Fernando Iglesia ''Manix'']]. Después de un accidente en junio de 2000 fue entregado al [[Museo de Aeronáutica y Astronáutica|Museo del Aire]], ubicado en la [[Aeropuerto de Madrid-Cuatro Vientos|base aérea de Cuatro Vientos]] (Madrid).<ref>{{Cita web|url=https://www.aviationcorner.net/gallery_en.asp?aircraft_type=La%20Cierva%20C-30&aircraft_type_id=1106|título=Vuelve a volar el autogiro Cierva C.30|fechaacceso=20 de marzo de 2022|apellido=AviationCorner|fecha=18 de abril de 2010|sitioweb=AviationCorner|idioma=es}}</ref><ref>{{Cita web|url=https://fio.es/2016/03/07/recordando-a-manix/|título=El Ejército del Aire promocia la construcción de una réplica del autogiro La Cierva C30|fechaacceso=20 de marzo de 2022|apellido=|fecha=7 de marzo de 2016|sitioweb=Fundación Infante de Orleans|idioma=es}}</ref>
+
+== Autorrotación con motor parado ==
+En caso de una parada del motor en vuelo, el autogiro planea y comienza a descender lentamente, tal como cae la semilla de un  [[Acer pseudoplatanus|sicomoro]], que tiene una forma de hélice que hace que caiga'' suavemente'' del árbol en [[autorrotación]].<ref name  = "AlteaInc1994 ">{{cita Harvard|Ediciones Altea|2012|}}</ref> Cuanto más rápido lo haga, tanto más rápidamente giran las palas del rotor, almacenando energía y proporcionando mayor sustentación. También en un helicóptero se puede recurrir a la autorrotación para tomar tierra sin motor, pero el piloto tiene que actuar sobre el paso colectivo y colocar el rotor en régimen de autorrotación. En cambio, un autogiro vuela siempre en autorrotación. Cabe aclarar que para que las palas autorroten, el ángulo de ataque debe ser negativo.
+
+== Véase también ==
+* [[Aerosport|Feria Aerosport]]
+* [[Helicóptero]]
+* [[Juan de la Cierva]]
+* [[Pere de Son Gall]]
+* [[Historia de la aviación]]
+* [[Anexo:Cronología de la aviación]]
+* [[Ígor Sikorski]]
+* [[Girodino]]
+
+== Referencias ==
+{{listaref}}
+=== Bibliografía ===
+* {{cita libro | autor1 =  Ediciones Altea | autor2 =  Dorling Kindersley, Inc. | título =  Medios de transporte:  Automóviles, aviones, barcos,trenes|url=http://www.google.es/search?tbm=bks&hl=ca&q=%22Del+mismo+modo+que+la+vaina+de+un+sicomoro+cae+dando+vueltas+suavemente+al+suelo%22&btnG=|fechaacceso=3 de agosto de 2012|año=1994|editor=El País/Altea|isbn=9788486459598}}
+* {{cita libro|nombre=J. Gordon |apellido=Leishman|título=Principles of Helicopter Aerodynamics|url=http://books.google.es/books?id=nMV-TkaX-9cC&pg=PA20&lpg=PA20&dq=de+la+Cierva+rotating&source=bl&ots=CpbSfeXGbv&sig=DeGwPDcTfP12rSu0lsSQ8pCLZzE&hl=ca&sa=X&ei=9AwdUO7RMsqO0AXnqYFI&sqi=2&ved=0CDEQ6AEwAA#v=onepage&q=de%20la%20Cierva%20rotating&f=false|fechaacceso=4 de agosto de 2012|año=2006|editor=[[Cambridge University Press]]|isbn=978-0-521-85860-1}}
+
+== Enlaces externos ==
+{{commonscat|Autogyros}}
+{{Wikcionario}}
+* [https://web.archive.org/web/20100920023714/http://www.giroaventura.es/ Giroaventura], aventuras de un grupo de autogiros.
+* [http://www.pra.org/ Popular Rotorcraft Association.] {{Wayback|url=http://www.pra.org/ |date=20110207173218 }} Asociación de gente que construye y vuela autogiros y helicópteros {{en}}.
+* [http://taggart.glg.msu.edu/gyro/rb1.htm Rotorbyte] {{Wayback|url=http://taggart.glg.msu.edu/gyro/rb1.htm |date=20040815131218 }} {{en}}.
+{{control de autoridades}}
+[[Categoría:Aviación]]
+[[Categoría:Aeronaves por tipo]]
+[[Categoría:Autogiros| ]]
+[[Categoría:Vehículos de España]]
+[[Categoría:Inventos de España]]

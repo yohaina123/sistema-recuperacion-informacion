@@ -1,0 +1,53 @@
+[[Archivo:Dampfturbine Montage01.jpg|miniatura|El diseño de una [[turbina]] requiere de colaboración de ingenieros de diversas ramas. Los ingenieros de cada especialización deben tener conocimientos básicos de otras áreas afines, para así resolver problemas complejos y de disciplinas interrelacionadas.|alt=]]
+
+Las '''ciencia aplicadas''' aplican el [[método científico]] y el [[conocimiento científico]] de una o varias [[ramas de la ciencia]] para alcanzar objetivos prácticos. Abarca una amplia gama de disciplinas, como las subramas de [[ingeniería]] y [[medicina]]. A menudo se contrasta con la [[ciencia básica]], que se centra en el desarrollo de teorías y leyes científicas que explican y predicen fenómenos naturales o de otro tipo.<ref>{{Citation |last=Bunge |first=M. |title=Technology as Applied Science |date=1974 |url=https://doi.org/10.1007/978-94-010-2182-1_2 |work=Contributions to a Philosophy of Technology: Studies in the Structure of Thinking in the Technological Sciences |pages=19–39 |editor-last=Rapp |editor-first=Friedrich |place=Dordrecht |publisher=Springer Netherlands |language=en |doi=10.1007/978-94-010-2182-1_2 |isbn=978-94-010-2182-1 |s2cid=110332727 |access-date=7 February 2023 |url-access=subscription |archive-date=31 March 2021 |archive-url=https://web.archive.org/web/20210331144907/https://link.springer.com/chapter/10.1007%2F978-94-010-2182-1_2 }}</ref>
+Las ingenierías son vitales para el desarrollo de la [[tecnología]].
+
+Existen ciencias naturales aplicadas, así como ciencias formales y sociales aplicadas.<ref>{{Cite journal|last1=Roll-Hansen |first1=N. |date=2017 |title=A Historical Perspective on the Distinction Between Basic and Applied Science |journal=Journal for General Philosophy of Science Article |volume=48 |issue=4 | pages=535–551 |doi=10.1007/s10838-017-9362-3|url=https://doi.org/10.1007/s10838-017-9362-3|hdl=10852/65274 |hdl-access=free |url-access=subscription }}</ref> Algunos ejemplos de ciencias aplicadas incluyen la epidemiología genética, que aplica la estadística y la teoría de la probabilidad, y la psicología aplicada, que incluye la criminología..<ref>{{Cite journal|last1=Wertz |first1=J. |date=2018|title=Genetics and Crime: Integrating New Genomic Discoveries Into Psychological Research About Antisocial Behavior |journal=Psychological Science|volume=29 | number=5 | pages=791–803|doi=10.1177/0956797617744542|pmid=29513605 |pmc=5945301 }}</ref>
+
+Es decir la ciencia aplicada es un cuerpo de conocimiento en el que la investigación y el descubrimiento tienen su orientación directa a la práctica; esto son las ciencias que proporcionan el desarrollo de nuevas tecnologías, a saber: los algoritmos de acción para obtener el producto deseado.<ref>Словарь-справочник по философии для студентов лечебного, педиатрического и стоматологического факультетов. — Ставрополь: изд-во СтГМА. Т. Б. Сергеева. 2009. (en ruso)</ref> Aplicada es la disciplina científica que aplica el conocimiento científico existente para desarrollar sistemas más prácticos aplicados, como la tecnología o la invención.<ref>Доннелли, Джим. Donnelly, Jim. «Прикладная наука — невидимая революция?» (PDF). Фонд Наффилда. Журнал от 16 октября 2015. (en ruso)</ref>
+
+Su concepto opuesto es el de [[ciencia básica|ciencia fundamental]], la investigación científica que se realiza para aumentar el conocimiento, sin fin práctico inmediato.
+
+Las ciencias aplicadas son orientadas a la práctica del conocimiento obtenido en las ciencias fundamentales; estos conocimientos sirven directamente a las necesidades de la sociedad.<ref>Словарь практического психолога. — М.: АСТ, Харвест. С. Ю. Головин. 1998. (en ruso)</ref> Como resultado, proporciona una amplia gama de funcionamiento de las ciencias aplicadas. Debido al desarrollo de las disciplinas de las ciencias naturales en la ciencia fundamental, surge una colección de nuevos datos e información que permite ver, predecir y en algunos casos explicar y entender los fenómenos en el mundo, en particular, la ciencia aplicada puede aplicar la ciencia formal, como las estadísticas, las matemáticas y la medicina, lo que condujo a la formación de tales disciplinas como [[estadística aplicada]], [[Matemática aplicada|matemáticas aplicadas]], medicina aplicada, etc. Junto con esto, el curso de formación y desarrollo de áreas relacionadas de la ciencia aplicada fue históricamente determinado, como, por ejemplo, [[psicología aplicada]], [[ética aplicada]], [[biomecánica]] aplicada, hasta la educación preescolar aplicada.<ref>Белл, Жаклин; Доннелли, Джим Bell, Jacqueline; Donnelly, Jim (2007). Позиционирование прикладной науки в школах: неизвестность, возможности и риски применительно к реформе Учебного плана (Отчет). Лидсский университет. Центр Исследований в Образовании Науки & Математики. Архив от 3 октября 2011. (traducido al ruso de inglés)</ref>
+
+== Diferencia con las ciencias fundamentales ==
+Existe una división tradicional de las ciencias en [[ciencias fundamentales]] y ciencias aplicadas. Las ciencias fundamentales investigan las leyes fundamentales que rigen el comportamiento y la interacción de las estructuras básicas de la naturaleza. Las investigaciones de las ciencias fundamentales se encuentran al borde entre lo conocido y lo inesperado, y conducen al [[descubrimiento científico]].<ref>Основы научных исследований. Т. Е. Кокшарова, учебно-методическое пособие. (en ruso)</ref> Por contraste, las ciencias aplicadas aplican los resultados de las ciencias fundamentales a la solución de problemas sociales y prácticos.
+
+El propósito de la [[investigación fundamental]] es el conocimiento, es decir la representación objetiva y racional de la realidad, mientras que el propósito de la [[investigación aplicada]] es el conocimiento instrumental efectivo sobre un fragmento de realidad, diseñado para resolver un problema práctico específico.<ref>Основы научных исследований. Т. Е. Кокшарова - учебно-методическое пособие. Улан-Удэ: Изд-во ВСГТУ, 2007 г. (en ruso)</ref>
+
+Para la investigación fundamental la verdad del conocimiento sobre el mundo es el valor más alto; para la investigación aplicada el valor más alto es la efectividad tecnológica de la información sobre el mundo que no siempre coincide con su verdad, en el caso de la ciencia fundamental las perspectivas y el progreso de la investigación están determinados principalmente por la tarea de identificar e introducir racionalmente nuevas características del mundo, aún desconocidas. En la ciencia aplicada el curso de la investigación está determinado por la necesidad de resolver problemas tecnológicos específicos, por esta razón la novedad del conocimiento sobre el mundo en sí mismo aparece como un subproducto de la búsqueda de estas soluciones'''.''' El conocimiento obtenido en el marco de la investigación aplicada se fija, en primer lugar, como un medio para resolver un problema práctico local; el conocimiento a menudo se presenta en formas que no implican un uso cognitivo directo adicional, pero que tiene una aplicación práctica directa, por ejemplo, instrucción, metodología, receta tecnológica, etc.<ref>Пружинин Б. И. Прикладное и фундаментальное в этосе современной науки // Философия науки. Этос науки на рубеже веков. Вып. 11. М., 2005 (en ruso)</ref>
+
+== Ejemplos de ciencias aplicadas ==
+{{AP|Categoría:Ciencias aplicadas por disciplina}}
+
+=== Ingeniería ===
+{{Extracto|Ingeniería}}
+
+=== Medicina ===
+{{Extracto|Medicina}}
+
+=== Negocio ===
+La ciencia aplicada a los negocios se caracteriza claramente como la aplicación estratégica de métodos y conocimientos para abordar desafíos dentro del marco de las operaciones comerciales y la toma de decisiones. La reciente y profunda interrupción causada por la inteligencia artificial (IA) subraya la necesidad de reevaluar percepciones previas, especialmente en el contexto de su aplicación a la ciencia aplicada a los negocios. Conclusiones preliminares enfatizan la necesidad de investigaciones adicionales en territorios inexplorados, comúnmente conocidos como "greenfields", que aprovechen las capacidades de plataformas de IA de extremo a extremo. Este paisaje en evolución requiere un enfoque proactivo para comprender y maximizar el potencial de la IA en el ámbito de la ciencia aplicada a los negocios.
+
+== Grupos de ciencias aplicadas ==
+
+=== Ciencias de la salud ===
+{{Extracto|Ciencias de la salud}}
+
+=== Ciencias de la comunicación ===
+{{Extracto|Ciencias de la comunicación}}
+
+== Véase también ==
+
+* [[Ciencias formales]]
+* [[Ciencias naturales]]
+* [[Ciencias sociales]]
+* [[Ciencias humanas]]
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Ciencias aplicadas| ]]
+[[Categoría:Disciplinas aplicadas]]

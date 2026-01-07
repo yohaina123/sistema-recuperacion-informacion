@@ -1,0 +1,58 @@
+{{Ficha de taxón
+| name = ''Colpodium''
+| image = 
+| image_width = 240px
+| image_caption = 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Pooideae]]
+| tribus = [[Poeae]]
+| subtribus = [[Miliinae]]
+| alliance = 
+| genus = '''Colpodium'''
+| genus_authority = [[Trin.]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = <center>Ver texto.</center>
+| synonyms =
+* ''Paracolpodium'' [[Tsvel.]]
+* ''Keniochloa'' [[Melderis]]<ref name = Poa /> 
+
+}}
+'''''Colpodium''''' es un [[Genus|género]] de plantas [[herbácea]]s perteneciente a la [[familia (biología)|familia]] de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/colpodiu.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=26 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario del [[Hemisferio Norte]] templado a gran altitud. Comprende 70 [[especies]] descritas y de estas, solo 22 aceptadas.<ref>[http://www.theplantlist.org/tpl/search?q=Colpodium ''Colpodium'' en PlantList]</ref>
+== Taxonomía ==
+El género fue descrito por [[Carl Bernhard von Trinius]] y publicado en ''[[Fundamenta Agrostographiae]]'' 119, pl. 7. 1820.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40012458 |título= ''Colpodium''|fechaacceso=18 de enero de 2014 |obra=  Tropicos.org. [[Jardín Botánico de Misuri]]}}</ref> 
+;[[Citología]]:
+El [[cromosoma|número cromosómico]] básico del género es x = 2, con números cromosómicos somáticos de 2n = 4, o 8 (en ''Keniochloa'') O 28 (''C. Colchicum, Paracolpodium''), ya que hay especies [[diploide]]s y una serie [[poliploide]]. Cromosomas relativamente "grandes".<ref name = Poa/>
+;[[Etimología]]:
+'''''Colpodium''''': nombre genérico que deriva del [[idioma griego|griego]] ''kolpos'' (una bahía o golfo), refiriéndose a lemmas emarginados (?).<ref name = Poa /> 
+
+== [[Especies]] ==
+* ''[[Colpodium araraticum]]'' ([[Lipsky]]) [[Woronow]]
+* ''[[Colpodium filifolium]]'' [[Trin.]]
+* ''[[Colpodium fulvum]]'' ([[Lange]]) [[Polunin]]
+* ''[[Colpodium humile]]'' [[Griseb.]]
+* ''[[Colpodium latifolium]]'' [[R.Br.]]
+* ''[[Colpodium pendulinum]]'' Griseb.
+* ''[[Colpodium tuallichii]]'' ([[Hook.f.]])
+* ''[[Colpodium vahlianum]]'' ([[Liebm.]]) [[Lista de botánicos por la abreviatura del autor|Nevski]]
+* ''[[Colpodium variegatum]]'' [[Boiss.]] ex Griseb.
+* ''[[Colpodium versicolor]]'' ([[Christian von Steven|Steven]]) [[Schmalh.]]<ref>{{Cita web |url=http://www.ppp-index.de/pppindex.dll?MID=2756 |título=PPP-Index Lista completa |fechaacceso=26 de enero de 2010 |fechaarchivo=16 de septiembre de 2019 |urlarchivo=https://web.archive.org/web/20190916033328/http://www.ppp-index.de/pppindex.dll?MID=2756 |deadurl=yes }}</ref>
+== Véase también ==
+* [[Terminología descriptiva de las plantas]]
+* [[Anexo:Cronología de la botánica]]
+* [[Historia de la Botánica]]
+* [[poaceae#Descripción|Características de las poáceas]]
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+
+{{wikispecies}}
+* {{en}} [http://www.kew.org/data/grasses-db/www/gen00148.htm Grassbase - The World Online Grass Flora]
+* [http://images.google.co.uk/images?q=Colpodium&safe=active Imágenes en Google]
+
+{{Control de autoridades}}
+[[Categoría:Colpodium]]

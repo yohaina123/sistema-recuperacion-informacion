@@ -1,0 +1,73 @@
+{{Ficha de taxón
+| image= MW001-good 022-new.jpg
+| image_caption=Superficie de ''[[Sulfolobus]]'' mostrando [[flagelos arqueanos]].
+| color = darkgray
+| name = Thermoproteia
+| domain = [[Archaea]]
+| regnum = [[Thermoproteati]]
+| phylum = [[Thermoproteota]]
+| classis = '''Thermoproteia''' 
+| classis_authority = Rinke 2020
+| subdivision_ranks = [[orden (biología)|Órdenes]]
+| subdivision =
+* [[Gearchaeales]]
+* [[Thermoproteales]]
+* [[Sulfolobales]]
+* [[Marsarchaeales]]
+* [[Thermofilales]]
+| synonyms =
+* Thermoprotei, Reysenbach 2002
+* Sulfolobia, Cavalier-Smith 2020
+* Sulfobacteria, Cavalier-Smith 1986 
+}}
+
+'''Thermoproteia''' o '''Thermoprotei''' es una [[Clase (biología)|clase]] de [[arqueas]] del filo [[Thermoproteota]].<ref>GTDB database [https://gtdb.ecogenomic.org/tree?r=p__Thermoproteota Thermoproteota]</ref><ref>Christian Rinke, Maria Chuvochina, Aaron J. Mussig, Pierre-Alain Chaumeil, David W. Waite, William B Whitman, Donovan H. Parks, Philip Hugenholtz (2020). [https://www.biorxiv.org/content/10.1101/2020.03.01.972265v1.full A rank-normalized archaeal taxonomy based on genome phylogeny resolves widespread incomplete and uneven classifications]. Biorxiv.</ref> Estos organismos se tiñen en gram negativo y son morfológicamente diversos, con bastoncillos, [[coco]]s, células filamentosas y de formas extrañas.<ref name=Bergeys_2001>{{cite book | veditors = Garrity GM, Boone DR | title = Bergey's Manual of Systematic Bacteriology Volume 1: The Archaea and the Deeply Branching and Phototrophic Bacteria | edition = 2nd | publisher = Springer | year = 2001 | isbn = 978-0-387-98771-2 | url = https://archive.org/details/bergeysmanualofs00boon }}</ref>  
+
+== Sulfolobus ==
+Uno de los miembros mejor caracterizados de Thermoproteia es ''[[Sulfolobus solfataricus]]''. Este organismo se aisló originalmente de manantiales sulfúricos calentados geotérmicamente en [[Italia]] y crece a 80 °C y un pH de 2–4. Desde su caracterización inicial por Wolfram Zillig, un pionero en la investigación de [[termófilo]]s y arqueas, se han encontrado especies similares del mismo género en todo el mundo. A diferencia de la gran mayoría de los termófilos cultivados, ''[[Sulfolobus]]'' crece de forma [[aerobio|aeróbica]] y quimioorganotrófica (obteniendo su energía de fuentes orgánicas como los azúcares). Estos factores permiten un crecimiento mucho más fácil en condiciones de laboratorio que organismos anaerobios y han llevado a ''Sulfolobus'' a convertirse en un [[organismo modelo]] para el estudio de los [[hipertermófilo]]s y un gran grupo de [[virus]] diversos que se replican dentro de ellos.<ref name=Zillig_1980>{{cite journal |vauthors=Zillig W, Stetter KO, Wunderl S, Schulz W, Priess H, Scholz I | title = The Sulfolobus-"Caldariellard" group: Taxonomy on the basis of the structure of DNA-dependent RNA polymerases | journal = Arch. Microbiol. | year = 1980 | volume = 125 | issue = 3| pages = 259–269 | doi = 10.1007/BF00446886| s2cid = 5805400 }}</ref>
+
+== Reparación recombinante del daño en el ADN ==
+
+La irradiación de [[célula]]s de ''Sufolobus solfataricus'' con [[luz ultravioleta]] induce fuertemente la formación de [[pili]] tipo IV que luego pueden promover la agregación celular. Ajon et al. demostraron la agregación celular inducida por luz ultravioleta para mediar en el intercambio de marcadores cromosómicos intercelulares de alta frecuencia. Los [[Cultivo (microbiología)|cultivo]]s inducidos por luz ultravioleta tenían tasas de [[recombinación]] superiores a las de los cultivos no inducidos en hasta tres órdenes de magnitud. Las células de ''Sulfolobus solfataricus'' solo pueden agregarse con otros miembros de su propia especie. Frols et al. y Ajon et al. consideraron que el proceso de transferencia de ADN inducible por luz ultravioleta, seguido de la reparación por recombinación homóloga del ADN dañado, es un mecanismo importante para promover la integridad cromosómica. Este proceso de transferencia de ADN puede considerarse como una forma primitiva de interacción sexual.<ref name = Frols2008>Fröls S, Ajon M, Wagner M, Teichmann D, Zolghadr B, Folea M, Boekema EJ, Driessen AJ, Schleper C, Albers SV. UV-inducible cellular aggregation of the hyperthermophilic archaeon Sulfolobus solfataricus is mediated by pili formation. Mol Microbiol. 2008 Nov;70(4):938-52. doi: 10.1111/j.1365-2958.2008.06459.x. PMID: 18990182</ref><ref name = Ajon2011>Ajon M, Fröls S, van Wolferen M, Stoecker K, Teichmann D, Driessen AJ, Grogan DW, Albers SV, Schleper C. UV-inducible DNA exchange in hyperthermophilic archaea mediated by type IV pili. Mol Microbiol. 2011 Nov;82(4):807-17. doi: 10.1111/j.1365-2958.2011.07861.x. Epub 2011 Oct 18. PMID: 21999488</ref><ref>Fröls S, White MF, Schleper C. Reactions to UV damage in the model archaeon Sulfolobus solfataricus. Biochem Soc Trans. 2009 Feb;37(Pt 1):36-41. doi: 10.1042/BST0370036. PMID: 19143598</ref>
+
+== Especies marinas ==
+
+A partir de 1992 se publicaron datos que reportaban secuencias de [[gen]]es pertenecientes a Thermoproteia en ambientes marinos. Desde entonces, el análisis de los abundantes lípidos de las membranas de Thermoproteia extraídas del [[océano]] abierto se ha utilizado para determinar la concentración de estas "crenarchaea de baja temperatura". Según estas mediciones de sus [[lípido]]s característicos, se cree que la termoproteota es muy abundante y uno de los principales contribuyentes a la fijación de carbono. También se han encontrado [[Secuencia de ADN|secuencias de ADN]] de Thermoproteia en [[suelo]]s y ambientes de agua dulce, lo que sugiere que es ubicuo en la mayoría de los ambientes.<ref name=DeLong_1992>{{cite journal | author=DeLong EF | title=Archaea in coastal marine environments | journal=Proc Natl Acad Sci USA | year=1992 | pages=5685–9 | volume=89 | issue=12 | pmid=1608980 | doi=10.1073/pnas.89.12.5685 | pmc=49357|bibcode = 1992PNAS...89.5685D}}</ref><ref name=Barns_1996>{{cite journal |vauthors=Barns SM, Delwiche CF, Palmer JD, Pace NR | title=Perspectives on archaeal diversity, thermophily and monophyly from environmental rRNA sequences | journal=Proc Natl Acad Sci USA | year=1996 | pages=9188–93 | volume=93 | issue=17 | pmid=8799176  | doi=10.1073/pnas.93.17.9188 | pmc=38617|bibcode = 1996PNAS...93.9188B }}</ref>
+
+== Cladograma ==
+
+Una filogenia algo consensuada en el GTDB database y el Annotree es la siguiente:<ref>{{cite journal|last1=Mendler|first1=K|last2=Chen|first2=H|last3=Parks|first3=DH|last4=Hug|first4=LA|last5=Doxey|first5=AC|date=2019|title=AnnoTree: visualization and exploration of a functionally annotated microbial tree of life|journal=Nucleic Acids Research|volume=47|issue=9|pages=4442–4448|url=http://annotree.uwaterloo.ca/app/|doi=10.1093/nar/gkz246|pmid=31081040|pmc=6511854|fechaacceso=26 de julio de 2021|fechaarchivo=23 de abril de 2021|urlarchivo=https://web.archive.org/web/20210423133902/http://annotree.uwaterloo.ca/app/}}</ref><ref>{{cite web |title=GTDB release 05-RS95 |url=https://gtdb.ecogenomic.org/about#4%7C |website=[[Genome Taxonomy Database]]}}</ref>
+
+{{clade|style=font-size:90%;line-height:90%
+|label1='''Thermoproteia'''
+        |1={{Clade
+          |1={{Clade
+            |1=[[Thermofilales]]
+            |2=[[Thermoproteales]]
+             }}
+          |2={{Clade
+            |1=[[Gearchaeales]]
+            |2={{Clade
+              |1=[[Marsarchaeales]]
+              |2=[[Sulfolobales]]
+                 }}
+               }}
+             }}
+           }}
+
+== Véase también ==
+* [[Hipótesis del eocito]]
+* [[Thermoproteota]]
+
+== Enlaces externos ==
+{{wikispecies|Crenarchaeota}}
+* [http://tolweb.org/Crenarchaeota Crenarchaeota at the Tree of Life]
+* [https://web.archive.org/web/20060403094306/http://www.bact.wisc.edu/Microtextbook/index.php?name=Sections Crenarchaeota] from the University of Wisconsin Virtual Microbiology site.
+* [http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=28889 NCBI taxonomy page for Crenarchaeota]
+* [https://web.archive.org/web/20070407224446/http://www.bacterio.cict.fr/c/crenarchaeota.html LSPN page for Crenarchaeota]
+
+== Referencias ==
+{{Listaref|2}}
+
+{{Control de autoridades}}
+[[Categoría:Thermoproteia| ]]

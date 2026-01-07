@@ -1,0 +1,100 @@
+{{Ficha de persona
+| imagen = ClaudeShannon_MFO3807.jpg
+|causa muerte=no
+}}
+
+'''Claude Elwood Shannon''' (30 de abril de 1916 - 24 de febrero de 2001) fue un [[matemático]], [[Ingeniería eléctrica|ingeniero eléctrico]] y [[criptógrafo]] [[Estados Unidos de América|estadounidense]] recordado como «el padre de la [[teoría de la información]]».<ref>{{cita publicación | last1 = James | first1 = I. | enlaceautor = Ioan James| doi = 10.1098/rsbm.2009.0015 | título = Claude Elwood Shannon 30 April 1916 -- 24 February 2001 | publicación = [[Biographical Memoirs of Fellows of the Royal Society]] | volumen = 55 | páginas = 257–265 | año = 2009 | pmid =  | pmc = }}</ref><ref name="Bell Labs acknowledgement">{{cita web|url=http://www.alcatel-lucent.com/wps/portal/!ut/p/kcxml/04_Sj9SPykssy0xPLMnMz0vM0Y_QjzKLd4w39w3RL8h2VAQAGOJBYA!!?LMSG_CABINET=Bell_Labs&LMSG_CONTENT_FILE=News_Features/News_Feature_Detail_000025|urlarchivo=https://web.archive.org/web/20120722011711/http://www.alcatel-lucent.com/wps/portal/!ut/p/kcxml/04_Sj9SPykssy0xPLMnMz0vM0Y_QjzKLd4w39w3RL8h2VAQAGOJBYA!!?LMSG_CABINET=Bell_Labs&LMSG_CONTENT_FILE=News_Features%2FNews_Feature_Detail_000025|título=Bell Labs Advances Intelligent Networks|fechaarchivo=22 de julio de 2012|editorial=|idioma=en}}</ref>
+
+Shannon es reconocido por haber fundado el campo de la teoría de la información con la publicación ''[[Una teoría matemática de la comunicación]]'', que supuso un hito en 1948. Es quizás igualmente conocido por haber sentado las bases de la teoría del diseño de [[circuito digital|circuitos digitales]] en 1937, con apenas 21 años de edad. Mientras realizaba su [[maestría]] en el [[Massachusetts Institute of Technology]] (MIT), demostró en su tesis que las aplicaciones electrónicas de [[álgebra booleana]] podrían construir cualquier relación lógico-numérica.<ref name="Fortune">{{cita libro |apellido= Poundstone |nombre=William |título=Fortune's Formula : The Untold Story of the Scientific Betting System That Beat the Casinos and Wall Street |url= https://archive.org/details/fortunesformulau00poun |ubicación= |editorial=Hill & Wang |año=2005 |isbn=978-0-8090-4599-0 }}</ref> Shannon contribuyó asimismo al campo del [[criptoanálisis]] para la defensa de [[Estados Unidos]] durante la [[Segunda Guerra Mundial]], con trabajos sobre el descifrado de códigos y la seguridad en las [[telecomunicaciones]]. Es considerado  con el mismo grado de [[Abstracción (lógica)| abstracción]]  que el que poseía [[Albert Einstein]].<ref>[https://www.bbc.com/mundo/articles/cn0yxddw9dwo   El genio matemático del idioma binario]</ref>
+
+== Primeros años ==
+Los primeros años de su vida los pasó en Gaylord, donde se graduó de la secundaria en 1932. Desde joven, Shannon mostró una clara inclinación hacia las cosas mecánicas. Resaltaba respecto a sus compañeros en las asignaturas de ciencias. Su héroe de la niñez era [[Thomas Alva Edison|Edison]], con quien luego descubrió que tenía un parentesco y a cuyas investigaciones se aproximó bastante.
+
+En 1932 ingresó en la [[Universidad de Míchigan]], donde su hermana Catherine se doctoró como matemática. En 1936 obtuvo los títulos de ingeniero eléctrico y matemático. Su interés por la matemática y la ingeniería continuó durante toda su vida.
+
+En 1936 aceptó el puesto de asistente de investigación en el departamento de ingeniería eléctrica en el [[Instituto Tecnológico de Massachusetts]] (MIT). Su situación le permitió continuar estudiando mientras trabajaba por horas para el departamento, donde trabajó en el [[computador analógico]] más avanzado de esa era, el [[analizador diferencial]] de [[Vannevar Bush]].
+
+==Primeros descubrimientos==
+===Circuitos de relés complejos y álgebra booleana===
+En ese momento surgió su interés hacia los circuitos de [[relé]]s complejos. Intentando simplificar centralitas telefónicas de relés, se dio cuenta de que estos podían usarse para hacer cálculos. Sumado esto a su gusto por la [[lógica]] y el [[Álgebra de Boole|álgebra booleana]], pudo desarrollar esta idea durante el verano de 1937, que pasó en los [[laboratorios Bell]] en la ciudad de [[Nueva York]].
+
+===Álgebra booleana y circuitos digitales===
+En su tesis doctoral en el MIT<ref>{{Cita web |url=http://dspace.mit.edu/bitstream/handle/1721.1/11173/34541425-MIT.pdf?sequence=2|título= A Symbolic Analysis of Relay and Switching Circuits|obra=Tesis de maestría presentada en MIT|fechaacceso=30 de abril de 2016|fecha=22 de julio de 2012|idioma=inglés}}</ref> demostró cómo el [[álgebra de Boole|álgebra booleana]] se podía utilizar en el análisis y la síntesis de la [[Circuito de conmutación|conmutación]] y de los [[circuito]]s [[señal digital|digitales]]. La tesis despertó un interés considerable cuando apareció en 1938 en las publicaciones especializadas. En 1940 le fue concedido el Premio Alfred Nobel para ingenieros estadounidenses por parte de la [[Sociedad Estadounidense de Ingenieros Civiles]] de los [[Estados Unidos]],<!--Cuidado: Es Noble, no Nobel: véase http://en.wikipedia.org/wiki/Alfred_Noble_Prize --> otorgado cada año a una persona de no más de treinta años. Un cuarto de siglo más tarde, [[Herman Goldstine]], en su libro ''Las computadoras desde [[Blaise Pascal|Pascal]] hasta [[John von Neumann|Von Neumann]]'', citó su tesis como una de las más importantes de la historia que ayudó a cambiar el diseño de circuitos digitales.
+
+Durante el verano de 1938 realizó trabajos de investigación en el MIT y le fue concedida la [[beca Bolles]] cuando trabajaba como ayudante de enseñanza mientras realizaba un doctorado en matemática. En 1940 estudió un máster en [[ingeniería eléctrica]] y se doctoró en [[filosofía de la matemática]].
+
+==Laboratorios Bell==
+[[Archivo:Minivac601.jpg|thumb|[[Minivac 601]], computadora digital electromecánica creada por Claude Shannon]]
+Shannon pasó quince años en los laboratorios Bell, una asociación muy fructífera con muchos matemáticos y científicos de primera línea como [[Harry Nyquist]], [[Walter Houser Brattain]], [[John Bardeen]] y [[William Bradford Shockley]], inventores del [[transistor]]; [[George Stibitz]], quien construyó computadoras basadas en [[relés]]; [[Warren Weaver]], quien escribió una extensa y aclaradora introducción a su obra ''[[Una teoría matemática de la comunicación]]'' y muchos otros más.
+
+===Teoría matemática de la información===
+Durante este período Shannon trabajó en muchas áreas, y lo más notable fue todo lo referente a la [[teoría de la información]], que se publicó en 1948 con el nombre de ''Una teoría matemática de la comunicación''. En este trabajo se demostró que todas las fuentes de información ([[telégrafo eléctrico]], [[teléfono]], [[Radio (medio de comunicación)|radio]], la gente que habla, las cámaras de [[televisión]], etcétera) pueden medirse, y que los [[canal de comunicaciones|canales de comunicación]] tienen una unidad de medida similar, determinando la velocidad máxima de transferencia o [[capacidad de canal]]. Demostró también que la información se puede transmitir sobre un canal si y solamente si la magnitud de la fuente no excede la capacidad de transmisión del canal que la conduce, y sentó las bases para la corrección de errores, supresión de ruidos y redundancia.
+
+===Programación de computadoras para el ajedrez===
+En el área de las [[Computadora electrónica|computadora]]s y de la [[inteligencia artificial]], publicó en 1949 un trabajo que describía la programación de una [[Ajedrez por computadora|computadora para jugar al ajedrez]], convirtiéndose en la base de posteriores desarrollos.<ref>{{cita publicación|apellidos ={{versalita|Shannon}}|nombre =Claude E.|año =1950|título =Programación de una Computadora para Jugar al Ajedrez|revista =Philosophical Magazine|volumen =41, serie 7|número =314|url =http://archive.computerhistory.org/projects/chess/related_materials/text/2-0%20and%202-1.Programming_a_computer_for_playing_chess.shannon/2-0%20and%202-1.Programming_a_computer_for_playing_chess.shannon.062303002.pdf|publicación =|fechaacceso =30 de abril de 2016|urlarchivo =https://www.webcitation.org/5oFLE7Mgx?url=http://archive.computerhistory.org/projects/chess/related_materials/text/2-0%20and%202-1.Programming_a_computer_for_playing_chess.shannon/2-0%20and%202-1.Programming_a_computer_for_playing_chess.shannon.062303002.pdf|fechaarchivo =15 de marzo de 2010}}</ref><ref>{{Cita web |url=http://users.dcc.uchile.cl/~jegger/memoria/node12.html|título= Trabajos de Claude Shannon y Alan Turing|fechaacceso=30 de abril de 2016}}</ref>
+
+==Vida final y fallecimiento==
+Claude Shannon fue una celebridad en las comunidades científicas, aunque él rechazaba entrevistas, reconocimientos y evitaba la exposición al público, asistía de cuando en cuando a convenciones y seminarios. En 1985, Shannon comenzó a ser afectado por lapsus de memoria y en 1993 se le diagnosticó la enfermedad de Alzheimer, falleció en 2001 en un asilo de ancianos. <ref>[https://www.bbc.com/mundo/articles/cn0yxddw9dwo]</ref>
+
+==Otras contribuciones y reconocimientos==
+En el campo de la [[biblioteconomía]] y la [[documentación]], el desarrollo booleano revolucionó las búsquedas en [[Catálogo bibliográfico|catálogos]] de [[biblioteca]]s o en [[bases de datos]] de [[centro de documentación|centros de documentación]].
+
+A lo largo de su vida recibió numerosas condecoraciones y reconocimientos de universidades e instituciones de todo el mundo.
+
+Ante la pregunta de un periodista de si las máquinas podían pensar, replicó: «¡Naturalmente! ¡Usted y yo somos máquinas y vaya si pensamos!».
+
+== Publicaciones ==
+{{cita publicación |apellido=Shannon |nombre=Claude Elwood |título=[[A mathematical theory of communication]] |año=1948 |publicación=Bell System Technical Journal |volumen=27 |número=379-423 and 623-656}}<ref>{{Cita web|url=https://scholar.google.com/citations?view_op=view_citation&hl=es&user=2M6S-aAAAAAJ&citation_for_view=2M6S-aAAAAAJ:u5HHmVD_uO8C|título=A mathematical theory of communication|fechaacceso=2025-12-03|sitioweb=scholar.google.com}}</ref><br />
+{{cita publicación |apellido=Shannon |nombre=Claude Elwood |título=[[Communication theory of secrecy systems]] |año=1949 |publicación=Bell System Technical Journal |volumen=28 |número=656-715}}<ref>{{Cita web|url=https://scholar.google.com/citations?view_op=view_citation&hl=es&user=2M6S-aAAAAAJ&citation_for_view=2M6S-aAAAAAJ:u-x6o8ySG0sC|título=Communication theory of secrecy systems|fechaacceso=2025-12-03|sitioweb=scholar.google.com}}</ref>
+
+== Véase también ==
+* [[Abraham Lempel]]
+* [[Ajedrez por computadora]]
+* [[Minivac 601]]
+* [[Libreta de un solo uso]]
+* [[Número de Shannon]]
+* [[shannon (unidad)]], equivalente a un bit de información
+* [[Teorema de Shannon-Hartley]]
+* [[Teorema de codificación de fuentes de Shannon]]
+* [[Segundo teorema de Shannon]]
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+* {{cita publicación |apellido=Golom  |nombre=Solomon W. et Al |título=Claude Elwood Shannon (1916-2001)|año=2001 |publicación=Notices of the AMS |volumen=49 |número=1}}
+
+== Enlaces externos ==
+* {{commonscat|Claude Shannon}} 
+* {{wikiquote|Claude Elwood Shannon}} 
+* [http://www.infoamerica.org/teoria/shannon1.htm Claude Shannon - Biografía en Infoamérica]
+* [http://www.infoamerica.org/teoria/shannon2.htm Claude Shannon – El pensamiento en Infoamérica]
+* [http://cm.bell-labs.com/cm/ms/what/shannonday/paper.html Una teoría matemática de la comunicación] {{Wayback|url=http://cm.bell-labs.com/cm/ms/what/shannonday/paper.html |date=19980131083455 }} {{en}}
+
+{{NF|1916|2001|Shannon, Claude}}
+[[Categoría:Ateos de Estados Unidos]]
+[[Categoría:Alumnado del Instituto Tecnológico de Massachusetts]]
+[[Categoría:Profesores del Instituto Tecnológico de Massachusetts]]
+[[Categoría:Probabilistas]]
+[[Categoría:Miembros extranjeros de la Royal Society]]
+[[Categoría:Informáticos de Estados Unidos]]
+[[Categoría:Informatólogos de Estados Unidos]]
+[[Categoría:Ingenieros de Estados Unidos]]
+[[Categoría:Matemáticos de Estados Unidos]]
+[[Categoría:Telecomunicaciones]]
+[[Categoría:National Medal of Science]]
+[[Categoría:Medalla de honor del IEEE]]
+[[Categoría:Ciencias de la información]]
+[[Categoría:Pioneros de la informática]]
+[[Categoría:Científicos de Bell Labs]]
+[[Categoría:Premio Kioto]]
+[[Categoría:Enfermos de alzhéimer]]
+[[Categoría:Graduados honorarios de la Universidad de Princeton]]
+[[Categoría:Graduados honorarios de la Universidad de Pensilvania]]
+[[Categoría:Graduados honorarios de la Universidad Yale]]
+[[Categoría:Graduados honorarios de la Universidad de Anglia del Este]]
+[[Categoría:Doctores honorarios por la Universidad Northwestern]]
+[[Categoría:Candidatos al premio Nobel de Física]]
+[[Categoría:Miembros de la Leopoldina]]
+[[Categoría:Claude Shannon]]
+[[Categoría:Doctores por el Instituto de Tecnología de Massachusetts]]

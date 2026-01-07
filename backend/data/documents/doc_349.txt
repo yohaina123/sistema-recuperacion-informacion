@@ -1,0 +1,382 @@
+{{Ficha de taxón 
+| name = Commelinaceae
+| image = Dichorisandra aubletiana - Morren.jpg
+| image_width = 240 px
+| image_caption = ''[[Dichorisandra aubletiana]]''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Monocotyledoneae]]
+| subclassis = [[Commelinidae]]
+| ordo = [[Commelinales]]
+| familia = Commelinaceae (familia nº 78 en LAPG III 2009<ref name="LAPG III 2009">Elspeth Haston, James E. Richardson, Peter F. Stevens, Mark W. Chase, David J. Harris. The Linear Angiosperm Phylogeny Group (LAPG) III: a linear sequence of the families in APG III Botanical Journal of the Linnean Society, Vol. 161, No. 2. (2009), pp. 128-131. doi:10.1111/j.1095-8339.2009.01000.x Key: citeulike:6006207 pdf: http://onlinelibrary.wiley.com/doi/10.1111/j.1095-8339.2009.01000.x/pdf</ref>)
+| subdivision_ranks = Géneros
+| subdivision = 
+* ''[[Aetheolirion]]''
+* ''[[Amischotolype]]''
+* ''[[Aneilema]]''
+* ''[[Anthericopsis]]''
+* ''[[Belosynapsis]]''
+* ''[[Buforrestia]]''
+* ''[[Callisia]]''
+* ''[[Cartonema]]''
+* ''[[Cochliostema]]''
+* ''[[Coleotrype]]''
+* ''[[Commelina]]''
+* ''[[Cyanotis]]'' 
+* ''[[Dichorisandra]]''
+* ''[[Dictyospermum]]''
+* ''[[Elasis]]''
+* ''[[Floscopa]]''
+* ''[[Geogenanthus]]''
+* ''[[Gibasis]]''
+* ''[[Gibasoides]]''
+* ''[[Matudanthus]]''
+* ''[[Murdannia]]''
+* ''[[Palisota]]'' 
+* ''[[Pollia]]'' 
+* ''[[Polyspatha]]'' 
+* ''[[Pseudoparis]]'' 
+* ''[[Rhopalephora]]'' 
+* ''[[Sauvallea]]'' 
+* ''[[Siderasis]]''
+* ''[[Spatholirion]]'' 
+* ''[[Stanfieldiella]]'' 
+* ''[[Streptolirion]]'' 
+* ''[[Thyrsanthemum]]'' 
+* ''[[Tinantia]]''
+* ''[[Tradescantia]]'' 
+* ''[[Tricarpelema]]'' 
+* ''[[Triceratella]]'' 
+* ''[[Tripogandra]]'' 
+* ''[[Weldenia]]''
+''sensu'' [[Angiosperm Phylogeny Website|APWeb]]<ref name="APW" /> (visitado en enero de 2009)
+}}
+
+Las '''comelináceas''' ([[nombre científico]] '''Commelinaceae''') forman una [[familia (biología)|familia]] de plantas [[monocotiledónea]]s representadas por hierbas carnosas, a veces suculentas, con hojas planas o con forma de V en el corte transversal, en la base de las hojas con una vaina cerrada. La flor posee un perianto dividido en 3 sépalos y 3 pétalos (aunque a veces el tercer pétalo, de posición abaxial, es de otro color y pequeño e inconspicuo, pareciendo que hay solo dos pétalos); sus estambres se caracterizan por poseer pelos en sus filamentos. Las inflorescencias, que usualmente nacen por encima de brácteas grandes y foliosas, son cimas con muchas flores, y muchas veces son opuestas a las hojas. La familia fue reconocida por sistemas de clasificación modernos como el [[sistema de clasificación APG III]] (2009<ref name="APG III 2009">
+{{cita publicación
+|autor=The Angiosperm Phylogeny Group III ("APG III", en orden alfabético: Brigitta Bremer, Kåre Bremer, Mark W. Chase, Michael F. Fay, James L. Reveal, Douglas E. Soltis, Pamela S. Soltis y Peter F. Stevens, además colaboraron Arne A. Anderberg, Michael J. Moore, Richard G. Olmstead, Paula J. Rudall, Kenneth J. Sytsma, David C. Tank, Kenneth Wurdack, Jenny Q.-Y. Xiang y Sue Zmarzty)
+|año=2009
+|título=An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants: APG III.
+|revista=Botanical Journal of the Linnean Society
+|volumen=
+|número=161
+|páginas=105-121
+|id=
+|url=http://www3.interscience.wiley.com/journal/122630309/abstract
+|formato=pdf
+|fechaacceso=
+|publicación=
+|urlarchivo=https://wayback.archive-it.org/all/20170525104318/http://onlinelibrary.wiley.com/doi/10.1111/j.1095-8339.2009.00996.x/abstract
+|fechaarchivo=25 de mayo de 2017
+}}
+</ref>) y el [[Angiosperm Phylogeny Website|APWeb]].<ref name="APW">{{cita web
+  |url =http://www.mobot.org/mobot/research/apweb/
+  |título =Angiosperm Phylogeny Website (Versión 9, junio de 2008, y actualizado desde entonces)
+  |fechaacceso = 7 de julio de 2008
+  |apellido = Stevens
+  |nombre =P. F. 
+  |año =2001 en adelante
+  |obra = 
+  |idioma = inglés
+  }}</ref> Son nativas de regiones tropicales y templadas de todo el mundo salvo Europa. Las flores de las comelináceas están abiertas por un solo día (son fugaces) y frecuentemente son azules o rosas. Muchas de ellas son bien conocidas como ornamentales.
+
+== Descripción ==
+:''Introducción teórica en [[Terminología descriptiva de las plantas]]
+
+[[Hierba]]s perennes, a veces suculentas, con [[tallo]]s bien desarrollados que son más o menos hinchados en los nudos, o tallos a veces cortos. Muchas veces con células de [[mucílago]] o canales conteniendo [[rafidio]]s. Pelos simples, de una capa de células de espesor o unicelulares. Toda la superficie de la planta típicamente lleva "micropelos" de 3 células, glandulares.
+
+[[Hoja]]s alternas, dísticas o espirales, esparcidas a lo largo del tallo, simples, delgadas o algo expandidas, planas a agudamente dobladas (con forma de V en el corte transversal). Muchas veces con las mitades opuestas enrolladas separadamente contra el medio adaxialmente en el brote, temprano en el desarrollo. Hojas de margen entero, con venación paralela, con vaina basal cerrada. [[Estoma]]s tetracíticos. Sin [[estípula]]s.
+
+[[Inflorescencia]]s determinadas, compuestas por pocas a muchas cimas helicoides, a veces reducidas a una flor solitaria, o un racimo, terminal o axilar, muchas veces por encima de una bráctea foliosa doblada. Las flores muchas veces penetrando la bráctea.
+
+[[Flor]]es usualmente bisexuales, de simetría radial a bilateral, con perianto diferenciado en cáliz y corola. Hipóginas.
+
+3 [[sépalo]]s, usualmente separados pero a veces basalmente fusionados o lóbulos, imbricados o con estivación abierta.
+
+3 [[pétalo]]s, separados y usualmente con uña a connados, y entonces la corola con un tubo corto a elongado y lóbulos, la corola se autodigiere rápido (característicamente efímera), 1 pétalo (el anterior) a veces de otro color o reducido, imbricada y arrugada en el pimpollo.
+
+[[Estambre]]s 6 en 2 series, o 3 y entonces muchas veces con 3 [[estaminodio]]s (raramente 1 estambre fértil), apostémonos (separados entre sí y libres de las otras piezas de la flor). Filamentos esbeltos, separados a ligeramente connados, a veces adnatos a los pétalos, muchas veces con pelos conspicuos moniliformes (con forma de gotas). Los estambres fértiles a veces dimórficos. [[Antera]]s basifijas, versátiles, de dehiscencia longitudinal (ocasionalmente con poros apicales y basales), con el conectivo muchas veces extendido. [[Anterodio]]s (anteras estériles) presentes en los estaminodios.
+
+[[Polen]] usualmente monosulcado.
+
+3 [[carpelo]]s (el medio anterior), conados, ovario súpero, con placentación axilar, 1 estigma, capitado, con flecos, o 3-lobado. 3 lóculos o 1 en el ápice solamente el 1-2 (con el otro lóculo sin desarrollar o ausente). [[Óvulo (Botánica)|Óvulos]] 1 a muchos en cada lóculo, anátropos u ortótropos, bitégmicos. 
+
+Sin [[nectario]]s. 
+
+El [[fruto]] es usualmente una cápsula loculicida (ocasionalmente una baya o una cápsula indehiscente).
+
+Las [[semilla]]s con una capa cónica conspicua, raramente aladas o [[arilo|ariladas]], con [[endosperma]] con almidón.
+
+== Ecología ==
+
+Ampliamente distribuidos en regiones tropicales a subtempladas de todo el mundo salvo [[Europa]].
+
+Las flores de Commelinaceae funcionan solo un día a lo sumo. La [[polinización]] es usualmente realizada por [[Anthophila|abejas]] o [[Vespoidea|avispas]] que juntan polen. Es interesante que los [[estaminodio]]s son usualmente más conspicuos que los estambres, y las flores de simetría bilateral son asidas de forma que el sépalo impar quede adaxial. Las flores de esta familia pueden engañar a las abejas con sus [[estaminodio]]s aparentando tener más polen que lo que tienen en realidad. 
+
+La [[autopolinización]] es común en algunas especies.
+
+== Filogenia ==
+:''Introducción teórica en [[Filogenia]]
+
+La [[monofilia]] de Commelinaceae es sostenida tanto por datos morfológicos como moleculares (Linder y Kellogg 1995,<ref name="Linder y Kellogg 1995">{{cita libro
+| apellidos =Linder
+| nombre =H. P.
+| autor2 =Kellogg, E. A.
+| editor =Rudall, P. J., Cribb, P. J., Cutler, D. F., y Humphries, C. J.
+| título =Monocotyledons: Systematics and evolution.
+| edición =Royal Botanic Gardens
+| año =1995
+| ubicación =Kew
+| páginas =473-496
+| capítulo =Phylogenetic patterns in the commelinid clade.
+}}</ref> Evans ''et al.'' 2000a<ref name="Evans et al. 2000a">{{cita publicación
+|autor =Evans, T. M.
+|apellido2=Faden|nombre2= R. B.|apellido3= Simpson|nombre3= M. G.|apellido4=Sytsma|nombre4= K. J.
+|año=2000
+|título=Phylogenetic relationships in the Commelinaceae. 1. A cladistic analysis of morphological data.
+|revista=Syst. Bot.
+|volumen=
+|número=25
+|páginas=668-691
+|url=
+|fechaacceso= 25 de febrero de 2008
+}}</ref>). 
+
+Commelinaceae es hermana de [[Haemodoraceae]], y estas dos pueden a su vez ser hermanas de [[Philydraceae]]. Ver [[Commelinales]] para una discusión sobre estos [[clado]]s.
+
+El género ''[[Cartonema]]'' puede ser hermano del resto de los miembros de la familia, tiene flores amarillas radialmente simétricas, y no tiene ni los micropelos glandulares ni los canales de rafidios presentes en los demás taxones (Faden 1998,<ref name="Faden 1998">{{cita libro
+| apellidos =Faden
+| nombre =R. B.
+| editor =K. Kubitzki
+| título =The families and genera of vascular plants. vol. 4, Monocotyledons: Alismatanae and Commelinanae (except Gramineae).
+| año =1998
+| editorial = Springer-Verlag
+| ubicación =Berlin
+| páginas =109-128
+| capítulo =Commelinaceae.
+}}</ref> Evans ''et al.'' 2000a<ref name="Evans et al. 2000a" />). 
+
+La mayor parte de los géneros de Commelinaceae pertenecen a dos grandes tribus (Faden y Hunt 1991,<ref name="Faden y Hunt 1991">{{cita publicación
+|autor =Faden, R. B.
+|autor2=Hunt, D. R.
+|año=1991
+|título=The classification of the Commelinaceae.
+|revista=Taxon
+|volumen=
+|número=40
+|páginas=19-31
+|url=
+|fechaacceso= 25 de febrero de 2008
+}}</ref> Tucker 1989<ref name="Tucker 1989">{{cita publicación
+|autor =Tucker, G. C.
+|año=1989
+|título=The genera of Commelinaceae in the southeastern United States.
+|revista=J. Arnold Arbor
+|volumen=
+|número=70
+|páginas=[https://archive.org/details/biostor-62012/page/n97 97]-130
+|url=https://archive.org/details/biostor-62012
+|fechaacceso= 25 de febrero de 2008
+}}</ref>): [[Tradescantieae]] (25 géneros, entre ellos ''[[Callisia]]'', ''[[Tradescantia]]'', y ''[[Gibasis]]''), y [[Commelineae]] (13 géneros, entre ellos ''[[Commelina]]'', ''[[Murdannia]]'', y ''[[Aneilema]]''). El primer grupo se caracteriza por polen sin espinas, cromosomas medios a grandes, flores de simetría radial, y en el filamento pelos (cuando presentes) moniliformes. El último grupo tiene polen espinoso, pequeños cromosomas, flores de simetría radial a bilateral, y en el filamento pelos (cuando presentes) usualmente no moniliformes. Ha habido mucha convergencia en los caracteres florales dentro de la familia debido a una fuerte selección del polinizador, y los caracteres anatómicos (por ejemplo la estructura del estoma) pueden ser útiles en diagnosticar a los clados más grandes (Evans ''et al.'' 2000a,<ref name="Evans et al. 2000a" /> b,<ref name="Evans et al. 2000b">{{cita libro
+| apellidos =Evans
+| nombre =T. M.
+| apellido2=Faden|nombre2= R. B.|apellido3= Sytsma|nombre3= K. J.
+| editor =Wilson, K. L. y Morrison, D. A.
+| título =Monocots: Systematics and evolution.
+| edición =CSIRO Publ.
+| año =2000
+| ubicación =Collingwood, Australia
+| páginas =557-566
+| capítulo =Homoplasy in the Commelinaceae: a comparison of different classes of morphological characters.
+}}</ref> 2003<ref name="Evans et al. 2003">{{cita publicación
+|autor =Evans, T. M.
+|apellido2=Sytsma|nombre2=K. J.|apellido3= Faden|nombre3= R. B.|apellido4= Givnish|nombre4=T. J.
+|año=2003
+|título=Phylogenetic relationships in the Commelinaceae. II. A cladistic analysis of ''rbcL'' sequences and morphology.
+|revista=Syst. Bot.
+|volumen=
+|número=28
+|páginas=270-292
+|url=
+|fechaacceso= 25 de febrero de 2008
+}}</ref>).
+
+Comprende las siguientes subfamilia
+* [[Cartonematoideae]]
+* [[Commelinoideae]]<ref>USDA, ARS, National Genetic Resources Program. Germplasm Resources Information Network - (GRIN) [Online Database]. National Germplasm Resources Laboratory, Beltsville, Maryland. URL: http://www.ars-grin.gov/cgi-bin/npgs/html/family.pl?281 {{Wayback|url=http://www.ars-grin.gov/cgi-bin/npgs/html/family.pl?281 |date=20130222144606 }} (8 de noviembre de 2013)</ref>
+
+== Taxonomía ==
+:''Introducción teórica en [[Taxonomía]]
+
+La familia fue reconocida por el APG III (2009<ref name="APG III 2009" />), el Linear APG III (2009<ref name="LAPG III 2009" />) le asignó el número de familia 78. La familia ya había sido reconocida por el APG II (2003<ref name="APG II 2003">{{enlace roto|1={{Cita publicación
+ |autor       = APG II
+ |año        = 2003
+ |título     = An Update of the Angiosperm Phylogeny Group Classification for the orders and families of flowering plants: APG II.
+ |revista     = Botanical Journal of the Linnean Society
+ |número     = 141
+ |páginas    = 399-436
+ |url         = http://www.blackwell-synergy.com/doi/pdf/10.1046/j.1095-8339.2003.t01-1-00158.x
+ |formato     = pdf
+ |fechaacceso = 12 de enero de 2009
+}} |2=http://www.blackwell-synergy.com/doi/pdf/10.1046/j.1095-8339.2003.t01-1-00158.x |bot=InternetArchiveBot }}</ref>).
+
+Consta de 40 géneros, 650 especies. Los géneros más representados son ''[[Commelina]]'' (230 especies), ''[[Tradescantia]]'' (74 especies), ''[[Aneilema]]'' (60 especies), ''[[Murdannia]]'' (45 especies), y ''[[Callisia]]'' (20 especies).
+
+La lista de géneros y sus sinónimos, según el [[Angiosperm Phylogeny Website|APWeb]]<ref name="APW" /> (visitado en enero de 2009):
+
+<div style="-moz-column-count:2; column-count:2;">
+* ''[[Aclisia]]'' E.Mey. = ''[[Pollia]]'' Thunb.
+* ''[[Aetheolirion]]'' Forman
+* ''[[Amischophacelus]]'' R.S.Rao & Kammathy = ''[[Cyanotis]]'' D.Don
+* ''[[Amischotolype]]'' Hassk.
+* ''[[Aneilema]]'' R.Br.
+* ''[[Anthericopsis]]'' Engl.
+* ''[[Aploleia]]'' Raf. = ''[[Callisia]]'' Loefl.
+* ''[[Athyrocarpus]]'' Schltdl. ex Benth. = ''[[Commelina]]'' L.
+* ''[[Ballya]]'' Brenan = ''[[Aneilema]]'' R.Br.
+* ''[[Baoulia]]'' A.Chev. = ''[[Murdannia]]'' Royle
+* ''[[Belosynapsis]]'' Hassk.
+* ''[[Buforrestia]]'' C.B.Clarke
+* ''[[Callisia]]'' Loefl.
+* ''[[Campelia]]'' Rich. = ''[[Tradescantia]]'' L.
+* ''[[Cartonema]]'' R.Br.
+* ''[[Chamaeanthus]]'' Ule (SUH) = ''[[Geogenanthus]]'' Ule
+* ''[[Cochliostema]]'' Lem.
+* ''[[Coleotrype]]'' C.B.Clarke
+* ''[[Commelina]]'' L.
+* ''[[Commelinantia]]'' Tharp = ''[[Tinantia]]'' Scheidw.
+* ''[[Commelinopsis]]'' Pichon = ''[[Commelina]]'' L.
+* ''[[Cuthbertia]]'' Small = ''[[Callisia]]'' Loefl.
+* ''[[Cyanotis]]'' D.Don
+* ''[[Cymbispatha]]'' Pichon = ''[[Tradescantia]]'' L.
+* ''[[Descantaria]]'' Schltdl. = ''[[Tripogandra]]'' Raf.
+* ''[[Dichorisandra]]'' J.C.Mikan
+* ''[[Dictyospermum]]'' Wight
+* ''[[Donnellia]]'' C.B.Clarke ex Donn.Sm. (SUH) = ''[[Tripogandra]]'' Raf.
+* ''[[Elasis]]'' D.R.Hunt
+* ''[[Floscopa]]'' Lour.
+* ''[[Forrestia]]'' A.Rich. (SUH) = ''[[Amischotolype]]'' Hassk.
+* ''[[Geogenanthus]]'' Ule
+* ''[[Gibasis]]'' Raf.
+* ''[[Gibasoides]]'' D.R.Hunt
+* ''[[Gillettia]]'' Rendle = ''[[Anthericopsis]]'' Engl.
+* ''[[Hadrodemas]]'' H.E.Moore = ''[[Callisia]]'' Loefl.
+* ''[[Leiandra]]'' Raf. = ''[[Callisia]]'' Loefl.
+* ''[[Leptocallisia]]'' (Benth.) Pichon = ''[[Callisia]]'' Loefl.
+* ''[[Leptorhoeo]]'' C.B.Clarke = ''[[Callisia]]'' Loefl.
+* ''[[Mandonia]]'' Hassk. (SUH) = ''[[Tradescantia]]'' L.
+* ''[[Matudanthus]]'' D.R.Hunt
+* ''[[Murdannia]]'' Royle
+* ''[[Neodonnellia]]'' Rose = ''[[Tripogandra]]'' Raf.
+* ''[[Neomandonia]]'' Hutch. = ''[[Tradescantia]]'' L.
+* ''[[Neotreleasea]]'' Rose (SUS) = ''[[Tradescantia]]'' L.
+* ''[[Palisota]]'' Rchb. ex Endl.
+* ''[[Phaeosphaerion]]'' Hassk. = ''[[Commelina]]'' L.
+* ''[[Phyodina]]'' Raf. = ''[[Callisia]]'' Loefl.
+* ''[[Pollia]]'' Thunb.
+* ''[[Polyspatha]]'' Benth.
+* ''[[Porandra]]'' D.Y.Hong = ''[[Amischotolype]]'' Hassk.
+* ''[[Pseudoparis]]'' H.Perrier
+* ''[[Pyrrheima]]'' Hassk. = ''[[Siderasis]]'' Raf.
+* ''[[Rectanthera]]'' O.Deg. = ''[[Callisia]]'' Loefl.
+* ''[[Rhoeo]]'' Hance = ''[[Tradescantia]]'' L.
+* ''[[Rhopalephora]]'' Hassk.
+* ''[[Sauvallea]]'' W.Wright
+* ''[[Separotheca]]'' Waterf. = ''[[Tradescantia]]'' L.
+* ''[[Setcreasea]]'' K.Schum. & Syd. = ''[[Tradescantia]]'' L.
+* ''[[Siderasis]]'' Raf.
+* ''[[Spatholirion]]'' Ridl.
+* ''[[Spironema]]'' Lindl. (SUH) = ''[[Callisia]]'' Loefl.
+* ''[[Stanfieldiella]]'' Brenan
+* ''[[Streptolirion]]'' Edgew.
+* ''[[Thyrsanthemum]]'' Pichon
+* ''[[Tinantia]]'' Scheidw.
+* ''[[Tonningia]]'' Juss. (SUH) = ''[[Cyanotis]]'' D.Don
+* ''[[Tradescantella]]'' Small = ''[[Callisia]]'' Loefl.
+* ''[[Tradescantia]]'' L.
+* ''[[Treleasea]]'' Rose (SUH) = ''[[Tradescantia]]'' L.
+* ''[[Tricarpelema]]'' J.K.Morton
+* ''[[Triceratella]]'' Brenan
+* ''[[Tripogandra]]'' Raf.
+* ''[[Weldenia]]'' Schult.f.
+* ''[[Zebrina]]'' Schnizl. = ''[[Tradescantia]]'' L.
+</div>
+
+A veces se excluye '''Cartonemataceae''' en su propia familia (por ejemplo en Watson y Dallwitz 2007).
+
+== Importancia económica ==
+
+La familia posee cultivares ornamentales, como ''[[Rhoeo]]'', ''[[Tradescantia]]'' y ''[[Zebrina]]'', y algunas especies utilizadas localmente como medicinales y comestibles.
+
+== Véase también ==
+
+* [[Clasificación de los organismos vegetales]]
+
+== Referencias ==
+
+{{Listaref|2}}
+
+== Bibliografía ==
+
+* {{cita libro
+ | apellidos = Judd 
+ | nombre = W. S.
+ | apellido2= Campbell|nombre2= C. S|apellido3= Kellogg|nombre3= E. A.|apellido4= Stevens|nombre4= P.F.|apellido5= Donoghue|nombre5= M. J.
+ | edición = Sinauer Axxoc
+ | año = 2002
+ | título = Plant systematics: a phylogenetic approach
+ | ubicación = USA
+ | id = ISBN 0-87893-403-0
+ | páginas = 272-273
+ | capítulo =Commelinaceae
+}}
+* {{cita libro
+| apellidos =Simpson
+| nombre =Michael G.
+| título =Plant Systematics.
+| año =2005
+| editorial = Elsevier Inc.
+| id = ISBN 0-12-644460-9 ISBN 978-0-12-644460-5
+| páginas =188-190
+| capítulo =Commelinaceae
+}}
+* {{cita web
+|url =http://www.mobot.org/MOBOT/Research/APweb/orders/commelinalesweb.htm#Commelinaceae
+|título =Commelinaceae
+|fechaacceso = 30 de enero de 2009
+|apellido = Stevens
+|nombre =P. F.
+|año =2001 en adelante
+|obra =[http://www.mobot.org/MOBOT/research/APweb/ Angiosperm Phylogeny Website (Versión 9, junio de 2008, y actualizado desde entonces)]
+|idioma = inglés
+}}
+
+== Enlaces externos ==
+
+{{commonscat|Commelinaceae}}
+* {{cita web
+|url = http://delta-intkey.com/angio/www/commelin.htm
+|título = Commelinaceae
+|fechaacceso = 4 de noviembre de 2007
+|apellido = Watson
+|nombre = L.
+|autor2 = Dallwitz, M. J.
+|obra = [http://web.archive.org/web/http://delta-intkey.com/angio/www/index.htm The families of flowering plants: descriptions, illustrations, identification, and information retrieval.]  Version: 1st June 2007.
+|idioma = inglés
+|fechaarchivo = 6 de febrero de 2007
+|urlarchivo = https://web.archive.org/web/20070206095340/http://delta-intkey.com/angio/www/commelin.htm
+|deadurl = yes
+}}
+* {{cita web
+|url= http://delta-intkey.com/angio/www/cartonem.htm
+|título = Cartonemataceae
+|fechaacceso = 4 de noviembre de 2007
+|apellido = Watson
+|nombre = L. 
+|autor2 = Dallwitz, M. J. 
+|obra = [http://web.archive.org/web/http://delta-intkey.com/angio/www/index.htm The families of flowering plants: descriptions, illustrations, identification, and information retrieval.]  Version: 1st June 2007.
+|idioma = inglés
+}}
+
+{{Control de autoridades}}
+[[Categoría:Commelinaceae| ]]

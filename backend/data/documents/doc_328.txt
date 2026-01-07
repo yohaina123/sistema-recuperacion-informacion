@@ -1,0 +1,49 @@
+{{Ficha de taxón
+| name = Cornales
+| image = Davidia1.jpg
+| image_width = 250px
+| image_caption = ''[[Davidia involucrata]]''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| subclassis = [[Asteridae]] (basal)
+| ordo = '''Cornales'''
+| ordo_authority = [[Heinrich Friedrich Link|Link]]
+| subdivision_ranks = Familias
+| subdivision = 
+* [[Cornaceae]] [[Bercht.]] & J.Presl (incluye [[Nyssaceae]] Juss. ex Dumort.)
+* [[Curtisiaceae]] Takht.
+* [[Grubbiaceae]] Endl. ex Meisn.
+* [[Hydrangeaceae]] Dumort.
+* [[Hydrostachyaceae]] Engl.
+* [[Loasaceae]] Juss.
+}}
+'''Cornales''' es un [[Orden (biología)|orden]] de plantas [[eudicotiledóneas]] que se incluye dentro del [[clado]] de las [[astéridas]].<ref>
+{{cita publicación
+|autor=The Angiosperm Phylogeny Group III ("APG III", en orden alfabético: Brigitta Bremer, Kåre Bremer, Mark W. Chase, Michael F. Fay, James L. Reveal, Douglas E. Soltis, Pamela S. Soltis y Peter F. Stevens, además colaboraron Arne A. Anderberg, Michael J. Moore, Richard G. Olmstead, Paula J. Rudall, Kenneth J. Sytsma, David C. Tank, Kenneth Wurdack, Jenny Q.-Y. Xiang y Sue Zmarzty)
+|coautores=
+|año=2009
+|título=An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants: APG III.
+|revista=Botanical Journal of the Linnean Society
+|volumen=
+|número=161
+|páginas=105-121
+|id=
+|url=http://www3.interscience.wiley.com/journal/122630309/abstract
+|formato=pdf
+|fechaacceso=
+|publicación=
+|urlarchivo=https://wayback.archive-it.org/all/20170525104318/http://onlinelibrary.wiley.com/doi/10.1111/j.1095-8339.2009.00996.x/abstract
+|fechaarchivo=25 de mayo de 2017
+}}
+</ref>  
+
+== Sinonimia ==
+Grubbiales, Hortensiales, Hydrangeales, Hydrostachyales, Loasales.
+
+== Referencias ==
+{{Listaref}}
+== Enlaces externos ==
+
+{{Control de autoridades}}
+[[Categoría:Cornales| ]]

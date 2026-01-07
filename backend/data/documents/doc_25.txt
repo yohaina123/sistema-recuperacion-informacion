@@ -1,0 +1,61 @@
+{{Ficha de taxón 
+| name = Sapindáceas
+| image = Koelreuteria-paniculata-habit2.JPG 
+| image_caption = ''[[Koelreuteria paniculata]]''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| ordo = [[Sapindales]]
+| familia = '''Sapindaceae'''
+| familia_authority = [[Antoine Laurent de Jussieu|Juss.]], 1789, ''nom. cons.''
+| range_map = Sapindaceae Distribution.svg
+| subdivision_ranks = Géneros
+| subdivision = 
+'''[[Lista de géneros Sapindaceae]]'''
+}}
+Las '''sapindáceas''' ('''Sapindaceae''') son una [[familia (biología)|familia]] de [[Plantae|plantas]] perteneciente al [[Orden (biología)|orden]] [[Sapindales]]. Comparte con otras familias del orden Sapindales sus hojas creciendo en espiral, su forma pinaticompuesta (a veces palmada, trifoliada o con un solo [[Folíolo|foliolo]]), con un foliolo en el ápice y las flores tienen un disco nectarífero evidente rodeando al ovario. Hay alrededor de 140-150 géneros con 1400-2000 especies nativas de países cálidos. Entre otros géneros, pertenecen a ella los [[Acer (planta)|arces]], los [[Aesculus|castaños de Indias]], el [[Litchi chinensis|litchi]] y el [[Xanthoceras sorbifolium|castañito chino florido]].
+
+== Características ==
+Son [[árbol]]es, [[arbusto]]s, [[liana]]s y [[hierba]]s, frecuentemente [[bejuco]]s. Hojas esparcidas. A menudo con células secretoras. Flores [[hermafrodita]]s, o unisexuadas por aborto, [[zigomorfo|zigomorfas]], en general [[pentámero|pentámeras]], generalmente con un disco anular excéntrico entre la [[corola]] y el [[androceo]], con 8-10 [[estambre]]s; [[gineceo]] de 2-3 [[carpelo]]s [[concrescente]]s, con un único [[óvulo (Botánica)|óvulo]] cada uno. Fruto variable, [[cápsula (fruto)|capsular]], seco e [[Dehiscencia|indehiscente]], [[esquizocárpico]], en [[baya]] o [[drupa]].
+
+== Ex Aceraceae ==
+{{Ficha de taxón
+| name = ex Aceraceae
+| image = Acer campestrie L ag1.jpg
+| image_caption = ''Acer campestre''
+| regnum = [[Plantae]]
+| divisio  = [[Magnoliophyta]]
+| classis  = [[Magnoliopsida]]
+| subclassis  = [[Rosidae]]
+| ordo  = [[Sapindales]]
+| familia  = ex Aceraceae - '''Sapindaceae'''
+| familia_authority = [[Antoine Laurent de Jussieu|Juss.]], 1789 ''non'' [[Durande]], 1782, ''nom. cons.''
+| subdivision_ranks = genus
+| subdivision=
+* ''[[Acer (botánica)|Acer]]''
+* ''[[Dipteronia]]''
+}}
+
+Como '''Aceraceae''' se agrupaba anteriormente a unas 125 especies nativas de las regiones frías del [[hemisferio norte]], en los [[género (biología)|géneros]] vegetales ''[[Acer (botánica)|Acer]]'' (los arces) y ''[[Dipteronia]]''; estudios genéticos recientes han llevado a reclasificarlos en la familia de las sapindáceas, subfamilia [[Hippocastanoideae]], tribu [[Acerae]], y no se emplea actualmente.
+
+Las especies de este [[taxón]] son [[árbol]]es o [[arbusto]]s, generalmente [[caducifolio]]s, con hojas opuestas palmatilobadas o en ocasiones pinnaticompuestas. Presentan flores [[hermafrodita]]s o unisexuales, [[actinomorfa]]s, [[Perianto|diclamídeas]] o a veces apétalas, es decir, ([[Perianto|monoclamídeas]] sin [[corola]]), tetrámeras o [[pentámera]]s, [[Ovario (botánica)|hipoginas]]; agrupadas en [[corimbo]]s o en [[panícula]]s. Frutos en [[Sámara (fruto)|disámara]] (aquenios alados).
+
+== Subdivisiones taxonómicas ==
+Actualmente están aceptadas 4 subfamilias.<ref>[http://www.mobot.org/mobot/research/apweb/welcome.html Sapindaceae en APGWeb (requiere búsqueda)]</ref>
+
+=== Subfamilias ===
+* '''[[Xanthoceroideae]]''' [[Thorne]] & [[Reveal]]: monogenérica (''[[Xanthoceras]]'' [[Alexander von Bunge|Bunge]], 1833) y monoespecífica (''[[Xanthoceras sorbifolia]]'',  norte de [[República Popular China|China]], anteriormente en la tribu [[Harpullieae]] Radlk., 1890 de la subfamilia Sapindoideae<ref><[http://taxonomicon.taxonomy.nl/TaxonTree.aspx?id=100830&tree=0.1 The Taxonomicon -  Universal Taxonomic Services, 2004-2012]</ref>).
+* '''[[Hippocastanoideae]]''' [[Dumortier]]: 5 géneros 143 especies, con el género ''[[Acer (planta)|Acer]]'', [[Carlos Linneo|L.]], 1753 que tiene 126. Hemisferio norte templado; algunas tropicales y, en este caso, generalmente en montañas.
+* '''[[Dodonaeoideae]]''' [[Burnett]]: 22 géneros -con 70 especies del género ''[[Dodonaea]]'', [[P.Miller]], 1754-  y un total de 145 especies. Pantropical-templado cálido, especialmente en [[Australia]] y sureste de [[Asia]].
+* '''[[Sapindoideae]]''' Burnett: 111 géneros y 1340 especies. Principales géneros con número de especies: ''[[Serjania]]'' (230), ''[[Paullinia]]'' (195), ''[[Allophylus]]'' (1-250), ''[[Guioa]]'' (65), ''[[Cupaniopsis]]'' (60), ''[[Talisia]]'' (42), ''[[Cupania]]'' (50), ''[[Matayba]]'' (50). Pantropical.
+
+=== Géneros ===
+* '''Véase: [[Anexo:Géneros Sapindaceae]]'''
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+
+{{Control de autoridades}}
+[[Categoría:Sapindaceae| ]]

@@ -1,0 +1,60 @@
+{{Ficha de taxón
+| name = ''Coelachne''
+| image = 
+| image_width = 250px
+| image_caption = 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Apogonia]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Panicoideae]]
+| tribus = [[Isachneae]]
+| subtribus = 
+| alliance = 
+| genus = '''Coelachne'''
+| genus_authority = [[R.Br.]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = 
+Ver texto.
+}}
+'''''Coelachne''''' es un [[Genus|género]] de plantas [[herbácea]]s de la [[familia (biología)|familia]] de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=https://delta-intkey.com/grass/www/coelachn.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=25 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario de [[África]] [[zona intertropical|tropical]] [[Asia]] y [[Australia]].
+== Etimología ==
+El nombre del género deriva del [[idioma griego|griego]] ''koilos'' (hueco) y ''achne'' (paja, escala), refiriéndose a un ventricoso lemma inferior. 
+== Citología ==
+Número de la base del [[cromosoma]], x = 10. 2n = 40. 
+== Especies ==
+{|
+|-valign=top
+|
+* ''[[Coelachne africana]]'' [[Pilger]]
+* ''[[Coelachne angolensis]]'' ([[Rendle]]) [[Jacques Felix]]
+* ''[[Coelachne auquieri]]'' [[P.Ndabaneze]]
+* ''[[Coelachne brachiata]]'' [[Munro]] ex [[Benth.]]
+* ''[[Coelachne friesiorum]]'' [[C.E.Hubbard]]
+* ''[[Coelachne ghatica]]'' [[V.N.Naik]]
+* ''[[Coelachne hackeli]]'' [[Merrill]]
+* ''[[Coelachne infirma]]'' [[Buese]]
+* ''[[Coelachne japonica]]'' [[Hack.]]
+* ''[[Coelachne madagascariensis]]'' [[John Gilbert Baker|Baker]]
+|
+* ''[[Coelachne meeboldii]]'' [[C.E.C.Fischer]]
+* ''[[Coelachne minuta]]'' [[Norman Loftus Bor|Bor]]
+* ''[[Coelachne occidentalis]]'' [[Jacques Felix]]
+* ''[[Coelachne paludosa]]'' [[Peter]]
+* ''[[Coelachne perpusilla]]'' [[Thw.]]
+* ''[[Coelachne pulchella]]'' [[R.Br.]]
+* ''[[Coelachne simpliciuscula]]'' Munro ex Benth.
+* ''[[Coelachne soerensenii]]'' Bor
+* ''[[Coelachne subulifolia]]'' [[F.Muell.]]
+|}
+
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+
+* {{en}} [https://www.kew.org/data/grasses-db/www/gen00142.htm Grassbase - The World Online Grass Flora]
+
+{{Control de autoridades}}
+[[Categoría:Coelachne| ]]

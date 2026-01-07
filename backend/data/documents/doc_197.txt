@@ -1,0 +1,648 @@
+[[Archivo:Por la milpa.jpg|miniaturadeimagen|Agricultora de Michoacán, México, mostrando un cultivo de [[milpa]].]]
+La '''agricultura ecológica''', '''orgánica''' o '''biológica'''<ref>En los países de habla inglesa, emplean el término ''organic'' [‘orgánica’], mientras que en los países de habla alemana, tienden a hablar de ''biologische'' [‘biológica’].</ref> es un sistema de cultivo de una [[Explotación agraria|explotación agrícola]] basada en la utilización óptima de los [[recurso natural|recursos naturales]], sin emplear productos químicos [[Síntesis química|sintéticos]] u [[organismo genéticamente modificado|organismos genéticamente modificados]] (OGMs) en ninguna parte del proceso (ni como [[fertilizante|abono]] ni para combatir las [[plaga]]s).  De esta forma, se logra obtener [[alimento orgánico|alimentos orgánicos]] a la vez que se conserva la [[fertilidad de la tierra]] y se respeta el [[Medio ambiente natural|medio ambiente]]. Todo ello de manera sostenible, equilibrada y mantenible.<ref>{{cita libro |apellido=Oelhaf |nombre=Robert C. |título=Organic agriculture: economic and ecological comparisons with conventional agriculture |año=1978 |páginas=271 |editorial=John Wiley & Sons |idioma=en}}</ref><ref>{{cita web |url=http://ec.europa.eu/agriculture/organic/organic-farming/what-is-organic-farming/index_en.htm |título=What is organic farming? |editorial=Directorate-General for Agriculture and Rural Development, European Commission |fechaacceso=27 de septiembre de 2025 |idioma=en}}</ref>
+
+Los principales objetivos de la agricultura orgánica son la obtención de [[alimento]]s saludables, de mayor calidad nutritiva, sin la presencia de sustancias de síntesis química y obtenidos mediante procedimientos sostenibles. Este tipo de agricultura es un sistema global de gestión de la producción, que incrementa y realza la salud de los agrosistemas, inclusive la diversidad biológica, los ciclos biológicos y la actividad biológica del [[suelo]]. Esto se consigue aplicando, siempre que sea posible, métodos agronómicos, biológicos y mecánicos, en contraposición a la utilización de materiales sintéticos para desempeñar cualquier función específica del sistema. Esta forma de producción, además de contemplar el aspecto ecológico, incluye en su filosofía el mejoramiento de las condiciones de vida de sus practicantes, de tal forma que su objetivo se apega a lograr la sostenibilidad integral del sistema de producción agrícola; o sea, constituirse como un agrosistema social, ecológico y [[desarrollo sostenible|económicamente sostenible]].
+
+La [[agricultura natural]], la agricultura indígena, la agricultura familiar, la agricultura campesina, son tipos de agricultura natural que buscan el equilibrio con el ecosistema, son sistemas agrícolas sostenibles, que se han mantenido a lo largo del tiempo en distintas regiones del mundo buscando satisfacer la demanda de alimento natural y nutritivo a las personas y los animales, de manera que el agroecosistema mantenga el equilibrio. La [[agricultura biodinámica]], y la [[permacultura]], comparten algunos de sus principios y métodos, pero son más recientes.
+
+En esta práctica se puede tomar en cuenta los [[policultivo]]s que, a diferencia de los [[monocultivo]]s, no provocan la [[erosión en el suelo|erosión del suelo]] ni evitan que se aprovechen los recursos del [[suelo]].<ref>{{cita web |url=https://eos.com/es/blog/erosion-del-suelo/ |título=Erosión del suelo: tipos, cómo evitarla y controlarla |autor=EOSDA – Vasyl Cherlinka |fecha=19 de octubre de 2022 |obra=EOS Data Analytics |fechaacceso=27 de septiembre de 2025 |idioma=es}}</ref>
+
+== Tipos de cultivos ==
+[[Archivo:Bustarvie24 (3).jpg|alt=Finca de agricultura ecológica en Bustarviejo (España)|miniaturadeimagen|Finca de agricultura ecológica en [[Bustarviejo]] (España)]]
+Uno de los cultivos más utilizados por su practicidad es el [[bancal]]. Este es un sistema básico de la agricultura biodinámica, establecida por [[Rudolf Steiner]] en 1924. Al emplear este método se hacen divisiones en el terreno de aproximadamente 1{{esd}}[[metro|m]] de ancho y el largo que se desee. Al no dejar más de 1{{esd}}m de ancho tiene la ventaja de que se puede trabajar el bancal sin tener que pisarlo, y así no se apelmaza la tierra de cultivo. Es conveniente por tanto dejar entre bancal y bancal un paso adecuado.
+
+Han de estar en función de la adaptación al medio, su resistencia/[[Tolerancia (medicina)|tolerancia]] a las [[Plaga agrícola|plagas]] y [[Enfermedades de las plantas|enfermedades]] y de su rentabilidad económica. En la medida de lo posible se debe de mantener una [[biodiversidad|diversidad biológica]], que se consigue alternando variedades distintas. La biodiversidad viene dada por la integración de componentes a distintos niveles: [[Edafología|edáfico]] ([[Lumbricidae|lombrices]], bacterias beneficiosas, [[Fungi|hongos]], nódulos de ''[[Rhizobium]]''); especies silvestres (un 30{{esd}}% de plantas adventicias) y con la implementación de la [[rotación de cultivos]]. Esta biodiversidad dentro del ecosistema agrario proporciona estabilidad, resistencia y sostenibilidad frente a [[sequía]]s y plagas, etc.
+
+Los agricultores pueden utilizar [[semilla]]s cuyo origen pueden ser de cultivo convencional, debido a la dificultad para encontrar semillas producidas con criterios ecológicos. Las redes de semillas, cada vez más extensas, se ocupan de recuperar variedades de semillas autóctonas, bien adaptadas al entorno y sin modificaciones genéticas.
+
+{{VT|Permacultura|agroecología}}
+
+== Control de plagas y enfermedades ==
+{{AP|Control biológico}}
+El cultivo ecológico debe estar basado en métodos preventivos, potenciando el buen desarrollo de las plantas y por tanto su resistencia natural a plagas y enfermedades. Debe potenciarse al máximo la prevención mediante unas adecuadas prácticas de cultivo que aseguren el buen desarrollo de las plantas y, por tanto, que estas sean más resistentes. Las especies autóctonas y un [[fertilizante|abonado]] adecuado hacen las plantas más resistentes.
+
+Evitando el cultivo de una única especie, al diversificar las especies plantadas se dificulta la aparición de plagas, utilizando para ello una adecuada rotación y asociación en los campos.
+
+Es aconsejable promover el desarrollo de la fauna auxiliar autóctona, mediante el uso de setos y la suelta de insectos útiles ([[parasitismo|parásitos]] o [[depredación|depredadores]]), como los parasitoides del pulgón, ''[[Toxoptera aurantii]]''.
+
+En última instancia se podrán utilizar diferentes productos de origen natural, como las [[piretrina]]s que se obtienen de las flores secas del [[Chrysanthemum|crisantemo]] o el ''[[Bacillus thuringiensis]]'' que son unas bacterias aerobias que producen una toxina [[insecticida]].
+
+;Feromonas, atrayentes y repelentes
+El extracto de [[Allium sativum|ajo]] es biodegradable y sirve para repeler la [[Aleyrodidae|mosca blanca]], los pájaros y distintos tipos de chupadores. Se basa en un enmascarador del olor del alimento, de las [[feromona]]s (evita la reproducción de las plagas) y en los pájaros los desconcierta porque el ajo es irritante para los pájaros. No evita que en períodos de mucha hambre este método pueda ser ineficaz para los pájaros, se pueden usar otros métodos como el de los [[ultrasonido]]s o el de las explosiones de gas con detectores de movimiento.
+
+El extracto de ajo puede enmascarar el olor de las trampas de feromonas de algunas plagas y puede hacerlas más ineficaces.
+
+{{VT|Manejo integrado de plagas}}
+
+== Fertilización ==
+{{AP|Abono orgánico}}
+La fertilización del terreno dedicado a la agricultura ecológica es uno de los pilares de esta forma de cultivo. Es muy práctico que el fertilizante sea de producción propia, uno de los más utilizados es la producción de [[compost]].
+
+La [[compuesto orgánico|materia orgánica]] es la base de la fertilización, aunque también se pueden utilizar como fertilizantes el [[Abono verde|abonado en verde]] que consiste en cultivar y enterrar una planta, para que al descomponerse se convierta en abono, especialmente utilizando [[Fabaceae|leguminosas]], estas enriquecen el suelo especialmente en [[nitrógeno]] gracias a bacterias que viven en sus raíces y que fijan el nitrógeno atmosférico, y que la planta al ser enterrada cede al suelo en forma de abono. Los fertilizantes nitrogenados tienen un rol central, particularmente en cultivos estratégicos para la sustentabilidad agrícola, como el trigo y el maíz.<ref>{{Cita web|url=https://eleconomista.com.ar/2020-10-profertil-fertilizante/|título=Día Mundial de los Fertilizantes: su importancia en la cadena productiva|fechaacceso=2021-03-03|idioma=es-AR}}</ref>
+
+Los abonos minerales que se pueden utilizar son los procedentes de fuentes naturales que hayan sido extraídos por procesos físicos.
+
+{{VT|Compost}}
+
+== Mantenimiento del suelo ==
+=== Biológico ===
+
+En el suelo hay de forma natural una infinidad de organismos vivos que efectúan un «laboreo» continuado: las raíces al explorar en busca de agua y nutrientes; las lombrices, [[Insecta|insectos]] y [[Rodentia|roedores]], con sus galerías; otros organismos con sus exudaciones y residuos que ayudan a unir las partículas de [[arcilla]] y humus.
+
+Tampoco hay que despreciar la gran cantidad de materia orgánica que aportan estos organismos así como la conversión de la materia orgánica en material asimilable por las plantas.
+
+Diversas experiencias realizadas han demostrado que el trabajo biológico posee ventajas sobre el mecánico. Como son:
+* No apelmaza el suelo al pasar por el suelo, lo que comúnmente ocurre al trabajar la tierra con maquinaria y que obliga a realizar cada cierto tiempo un trabajo más profundo.
+* Al cortar la [[hierba]] y dejarla como [[mantillo]] se producen varias mejoras, por un lado el sol no seca el terreno conservando la humedad y por otro lado sirve de protección a los [[microorganismo]]s y demás organismos.
+* Por otro lado, las plantas adventicias, o también «malas hierbas», no son sistemáticamente combatidas. Se les atribuye la protección del suelo no cultivado y de organismos como insectos depredadores que pueden ayudar a combatir plagas. También pueden ayudar a mejorar la [[estructura del suelo]], cuando vuelve a él una vez secas o cortadas. Para evitar que el campo se llene de adventicias, se realizan rotaciones de cultivo con falsas siembras y programas de abonado equilibrado.
+
+=== Mecánico ===
+
+La principal condición que debe cumplir un [[herramienta agrícola|apero]], es no voltear el suelo en profundidad para no alterar el orden natural del suelo, trabajando con tempero y no abusando de los mismos, evitando en parte de esa forma los efectos indeseables del laboreo mecánico como la mineralización del suelo y la compactación del mismo por el peso de la maquinaria.
+
+Atendiendo a razones prácticas e históricas, las razones para utilizar el laboreo mecánico son:
+* Realizar más rápido los trabajos en el campo, tanto de siembra, recolección como los tratamientos.
+* Eliminar la competencia que provocan las adventicias.
+* El transporte de las producciones desde el mismo campo a su destino.
+
+=== Rotación de cultivos ===
+{{AP|Rotación de cultivos}}
+[[Archivo:Crops Kansas AST 20010624.jpg|thumb|300px|Imagen de campos de cultivo circulares en [[Kansas]], fin de junio de 2001. En verde los cultivos en crecimiento. [[Zea mays|Maíz]] en prefloración. [[Sorghum|Sorgo]], muy parecido al maíz, crece más despacio (más pequeño, posiblemente más pálido). [[Triticum|Trigo]] oro brillante al cosecharse, boreal, en junio. En castaño, lotes recientemente cosechados y arados, en barbecho por el año.]]
+Consiste en alternar plantas de diferentes familias y con necesidades nutritivas diferentes en un mismo lugar durante distintos ciclos, evitando que el suelo se agote y que las enfermedades que afectan a un tipo de plantas se perpetúe en el tiempo.
+
+De esta forma se aprovecha mejor el abonado (al utilizar plantas con necesidades nutritivas distintas y con sistemas radiculares diferentes), se controlan mejor las [[maleza|malas hierbas]] y disminuyen los problemas con las [[plaga]]s y las enfermedades, (al no encontrar un huésped tienen más dificultad para sobrevivir).
+
+También se debe introducir regularmente en la rotación una [[Fabaceae|leguminosa]] y alternar plantas que requieren una fuerte cantidad de [[compuesto orgánico|materia orgánica]], y la soportan parcialmente o incluso sin fermentar ([[Solanum tuberosum|papa]], [[calabaza]], [[Asparagus officinalis|espárragos]], etc.), con otras menos exigentes o que requieren materia orgánica muy descompuesta ([[Beta vulgaris var. cicla|acelga]], [[Allium cepa|cebolla]], [[Pisum sativum|guisantes]], etc.).
+
+En esta práctica se debe evitar que se sucedan plantas de tipo vegetativo diferente pero que pertenezcan a la misma familia botánica, por ejemplo: [[Spinacia oleracea|espinaca]] y [[Beta vulgaris|remolacha]] = [[Chenopodioideae|quenopodiáceas]], apio y zanahoria = [[Apiaceae|umbelíferas]], papa y tomate = [[Solanaceae|solanáceas]].
+
+;Ejemplo de rotación de cultivos
+Se han marcado en color según el resultado:
+{{Leyenda|red|malo}} {{Leyenda|orange|aceptable}} {{Leyenda|yellow|bueno}} {{Leyenda|lightgreen|muy bueno}}
+
+Se indica en literal el efecto no deseado:
+* Insectos: [[Tipulidae]], [[Elateridae]], [[Lepidoptera]]
+* Enfermedades: básicamente [[Fitopatología#Fungi (Hongos verdaderos)|hongos]]
+* Estructura: significa descomposición estructural
+* Calidad: pérdida de calidad
+* Tarde: retraso
+* Otros se indican directamente en el recuadro
+
+{| border="1" cellpadding="1" style="border-collapse:collapse;border:1px solid silver; font-size: 85%;"
+|- align="center" style="background:lightblue;"
+!rowspan=2;|Planta
+!colspan=18;|Cultivo previo
+|- align="center" style="background:lightblue;"
+!Patata
+!Remolacha
+!Amapola
+!Guisante
+![[Prado]]
+!Pastura
+!Alcaravea
+!Trébol<br>Alfalfa
+!Colza
+!Judía
+!Cebolla
+!Lino
+!Cebada de invierno
+!Centeno de invierno
+!Trigo de invierno
+!Avena
+!Cebada de verano
+!Trigo de verano
+|-
+| [[Solanum tuberosum|Patata]]
+| style="background:red;"|[[Nematoda|nematodos]]<br>enfermedades
+| style="background:yellow;"|estructura
+| style="background:yellow;"|enfermedades
+| style="background:lightgreen;"|
+| style="background:orange;"|insectos<br>calidad
+| style="background:yellow;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+|-
+| [[Beta vulgaris|Remolacha]]
+| style="background:lightgreen;"|
+| style="background:red;"|
+| style="background:lightgreen;"|
+| style="background:yellow;"|[[Thysanoptera|trips]]
+| style="background:yellow;"|insectos
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:yellow;"|insectos
+| style="background:orange;"|nematodos
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:orange;"|trips
+| style="background:yellow;"|
+| style="background:lightgreen;"|
+| style="background:yellow;"|
+| style="background:lightgreen;"|
+| style="background:yellow;"|trips
+| style="background:yellow;"|trips
+|-
+| [[Papaver|Amapola]]
+| style="background:lightgreen;"|
+| style="background:yellow;"|estructura
+| style="background:red;"|
+| style="background:yellow;"|trips
+| style="background:yellow;"|insectos
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:yellow;"|insectos
+| style="background:orange;"|[[maleza]]
+| style="background:lightgreen;"|
+| style="background:yellow;"|maleza
+| style="background:orange;"|trips
+| style="background:yellow;"|
+| style="background:yellow;"|
+| style="background:yellow;"|
+| style="background:yellow;"|
+| style="background:yellow;"|trips
+| style="background:yellow;"|trips
+|-
+| [[Pisum sativum|Guisante]]
+| style="background:lightgreen;"|
+| style="background:yellow;"|estructura
+| style="background:yellow;"|
+| style="background:red;"|
+| style="background:yellow;"|calidad
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:yellow;"|calidad
+| style="background:yellow;"|maleza
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:orange;"|trips
+| style="background:yellow;"|
+| style="background:lightgreen;"|
+| style="background:yellow;"|
+| style="background:lightgreen;"|
+| style="background:yellow;"|trips
+| style="background:yellow;"|trips
+|-
+| [[Pasto (ganadería)|Pastura]] en rotación
+| style="background:yellow;"|tarde
+| style="background:red;"|tarde
+| style="background:yellow;"|tarde
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:orange;"|tarde
+| style="background:orange;"|tarde
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:orange;"|tarde
+| style="background:yellow;"|tarde
+| style="background:yellow;"|
+| style="background:orange;"|tarde
+|-
+| [[Carum carvi|Alcaravea]]
+| style="background:red;"|tarde
+| style="background:red;"|tarde
+| style="background:orange;"|tarde
+| style="background:lightgreen;"|
+| style="background:red;"|
+| style="background:red;"|
+| style="background:orange;"|enfermedades
+| style="background:red;"|
+| style="background:orange;"|
+| style="background:red;"|tarde
+| style="background:red;"|tarde
+| style="background:orange;"|
+| style="background:red;"|
+| style="background:red;"|
+| style="background:red;"|
+| style="background:red;"|
+| style="background:red;"|
+| style="background:red;"|
+|-
+| [[Trifolium|Trébol]]<br>[[Medicago sativa|Alfalfa]]
+| style="background:orange;"|tarde
+| style="background:red;"|tarde
+| style="background:orange;"|tarde
+| style="background:orange;"|
+| style="background:red;"|
+| style="background:red;"|
+| style="background:orange;"|insectos
+| style="background:red;"|
+| style="background:orange;"|insectos
+| style="background:red;"|tarde
+| style="background:red;"|tarde
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:orange;"|tarde
+| style="background:yellow;"|tarde
+| style="background:yellow;"|
+| style="background:orange;"|tarde
+|-
+| [[Brassica napus|Colza]]
+| style="background:yellow;"|tarde
+| style="background:red;"|enfermedades<br>tarde
+| style="background:orange;"|tarde
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:yellow;"|insectos
+| style="background:lightgreen;"|
+| style="background:red;"|
+| style="background:red;"|tarde
+| style="background:red;"|tarde
+| style="background:yellow;"|
+| style="background:orange;"|tarde
+| style="background:orange;"|tarde
+| style="background:red;"|tarde
+| style="background:red;"|tarde
+| style="background:red;"|tarde
+| style="background:red;"|tarde
+|-
+| [[Phaseolus vulgaris|Judía]]
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:orange;"|
+| style="background:orange;"|calidad
+| style="background:yellow;"|calidad
+| style="background:lightgreen;"|
+| style="background:red;"|calidad
+| style="background:yellow;"|
+| style="background:red;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+|-
+| [[Allium cepa|Cebolla]]
+| style="background:lightgreen;"|
+| style="background:yellow;"|estructura
+| style="background:lightgreen;"|
+| style="background:red;"|
+| style="background:red;"|calidad
+| style="background:orange;"|calidad
+| style="background:lightgreen;"|
+| style="background:red;"|calidad
+| style="background:yellow;"|maleza
+| style="background:yellow;"|maleza
+| style="background:red;"|
+| style="background:orange;"|trips
+| style="background:yellow;"|
+| style="background:orange;"|nematodos
+| style="background:yellow;"|
+| style="background:orange;"|nematodos
+| style="background:yellow;"|
+| style="background:yellow;"|
+|-
+| [[Linum usitatissimum|Lino]]
+| style="background:yellow;"|calidad
+| style="background:orange;"|calidad<br>estructura
+| style="background:lightgreen;"|
+| style="background:red;"|trips
+| style="background:red;"|calidad
+| style="background:orange;"|calidad
+| style="background:lightgreen;"|
+| style="background:red;"|calidad
+| style="background:orange;"|
+| style="background:yellow;"|maleza
+| style="background:yellow;"|nematodes
+| style="background:red;"|trips
+| style="background:yellow;"|
+| style="background:lightgreen;"|no común
+| style="background:yellow;"|
+| style="background:lightgreen;"|
+| style="background:yellow;"|trips
+| style="background:yellow;"|trips
+|-
+| [[Hordeum vulgare|Cebada de invierno]]
+| style="background:yellow;"|tarde
+| style="background:red;"|tarde
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:red;"|insectos<br>calidad
+| style="background:orange;"|
+| style="background:lightgreen;"|
+| style="background:red;"|insectos<br>calidad
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|tarde
+| style="background:yellow;"|tarde
+| style="background:lightgreen;"|
+| style="background:red;"|
+| style="background:yellow;"|
+| style="background:orange;"|
+| style="background:orange;"|nematodos<br>tarde
+| style="background:red;"|enfermedades
+| style="background:orange;"|enfermedades<br>trips
+|-
+| [[Secale cereale|Centeno de invierno]]
+| style="background:yellow;"|tarde
+| style="background:orange;"|tarde
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:red;"|insectos<br>calidad
+| style="background:yellow;"|
+| style="background:lightgreen;"|
+| style="background:red;"|insectos<br>calidad
+| style="background:lightgreen;"|
+| style="background:yellow;"|tarde
+| style="background:orange;"|nematodos
+| style="background:lightgreen;"|no común
+| style="background:orange;"|
+| style="background:red;"|
+| style="background:yellow;"|tarde
+| style="background:yellow;"|nematodos<br>tarde
+| style="background:orange;"|
+| style="background:yellow;"|tarde
+|-
+| [[Triticum|Trigo de invierno]]
+| style="background:yellow;"|tarde
+| style="background:yellow;"|tarde
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:orange;"|insectos<br>calidad
+| style="background:yellow;"|insectos
+| style="background:lightgreen;"|
+| style="background:orange;"|insectos<br>calidad
+| style="background:lightgreen;"|
+| style="background:yellow;"|tarde
+| style="background:yellow;"|tarde
+| style="background:lightgreen;"|
+| style="background:orange;"|trips
+| style="background:yellow;"|
+| style="background:red;"|
+| style="background:yellow;"|
+| style="background:orange;"|
+| style="background:red;"|trips<br>tarde
+|-
+| [[Avena]]
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:orange;"|insectos<br>calidad
+| style="background:yellow;"|
+| style="background:lightgreen;"|
+| style="background:orange;"|insectos<br>calidad
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:orange;"|nematodos
+| style="background:lightgreen;"|
+| style="background:orange;"|
+| style="background:orange;"|nematodos
+| style="background:lightgreen;"|
+| style="background:red;"|
+| style="background:orange;"|
+| style="background:yellow;"|
+|-
+| [[Hordeum vulgare|Cebada de verano]]
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:red;"|insectos<br>calidad
+| style="background:orange;"|calidad
+| style="background:lightgreen;"|
+| style="background:red;"|insectos<br>calidad
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:yellow;"|trips
+| style="background:orange;"|
+| style="background:yellow;"|
+| style="background:orange;"|trips
+| style="background:orange;"|nematodos
+| style="background:orange;"|
+| style="background:orange;"|trips
+|-
+| [[Hordeum vulgare|Cebada]]
+| style="background:orange;"|
+| style="background:lightgreen;"|
+| style="background:yellow;"|
+| style="background:orange;"|
+| style="background:red;"|
+| style="background:orange;"|
+| style="background:lightgreen;"|
+| style="background:red;"|
+| style="background:yellow;"|
+| style="background:orange;"|
+| style="background:yellow;"|
+| style="background:lightgreen;"|
+| style="background:yellow;"|
+| style="background:yellow;"|
+| style="background:yellow;"|trips
+| style="background:orange;"|nematodos
+| style="background:yellow;"|
+| style="background:yellow;"|trips
+|-
+| [[Triticum|Trigo de verano]]
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:orange;"|insectos<br>calidad
+| style="background:yellow;"|
+| style="background:lightgreen;"|
+| style="background:orange;"|insectos<br>calidad
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:lightgreen;"|
+| style="background:yellow;"|trips
+| style="background:orange;"|trips
+| style="background:yellow;"|
+| style="background:orange;"|trips
+| style="background:yellow;"|
+| style="background:orange;"|trips
+| style="background:red;"|
+|}
+
+=== Asociación de cultivos ===
+{{AP|Asociación de cultivos}}
+La [[asociación de cultivos]] consiste en cultivar en la misma parcela varias especies distintas, de forma que se obtenga una sinergia entre ellas.
+
+Esta práctica muy extendida en el cultivo ecológico, puede obtener diversos tipos de mejoras. Por un lado podemos poner dos especies que se complementan en su sistema radicular (uno es profundo (el [[Cucumis melo|melón]]) y el otro superficial (la [[Lactuca sativa|lechuga]]), o una planta defiende a la otra con su aroma.
+
+== Historia ==
+Existen muchos modelos de agricultura ecológica, que ofrecen alternativas tecnológicas para los productores al ejercer una práctica armoniosa con la dinámica de los [[ecosistema]]s; estos modelos provienen de la fusión y apropiación de ideas de varias escuelas o corrientes que comparten los mismos objetivos generales; presentamos a continuación las corrientes principales que se han referenciado a lo largo del siglo pasado, época en donde se escribió e investigó con mayor propiedad sobre estos temas. Es importante notar que la agricultura ecológica comenzó a partir de las reformas agrarias que se produjeron en [[Alemania]] a finales del {{siglo|XIX||s}} y, además, por el advenimiento y efecto de lo que la llamada [[Revolución Industrial]] generó en el [[sector agropecuario]].
+
+=== Agricultura biodinámica ===
+La agricultura biológico-dinámica, creada en 1924 por [[Rudolf Steiner]] y denominada [[agricultura biodinámica]] se basa en los fundamentos y propuestas de estudio vinculados a la vertiente filosófica [[antroposofía]], cuyo autor es el mismo Steiner.
+
+A principios del {{siglo|XX||s}}, un grupo de agricultores que notaban la degeneración de la fertilidad de la tierra y de la calidad nutritiva de los alimentos, preguntaron a Rudolf Steiner qué podían hacer para remediar esta situación; como consecuencia, él organizó unas conferencias de trabajo en [[Koberwitz]], al este de [[Breslavia]], en Alemania, «abriendo el camino para un conocimiento de lo viviente, de lo anímico y de lo espiritual en la naturaleza, y con ello la posibilidad de conducir el trabajo con la tierra y sus criaturas hacia un “nuevo ordenamiento” donde lo natural se halla sobreelevado e integrado en lo humano».<ref>Texto tomado de: {{Cita web |url=http://www.biomanantial.com/%C2%BFque-es-la-agricultura-biodinamica-a-582.html |título=¿Que es la agricultura Biodinámica? |fechaacceso=9 de junio de 2010 |autor=Asociación de Agricultura Biodinámica de España |fecha=3 de octubre de 2006 |fechaarchivo=28 de marzo de 2009 |urlarchivo=https://web.archive.org/web/20090328113937/http://www.biomanantial.com/%C2%BFque-es-la-agricultura-biodinamica-a-582.html |deadurl=yes }}</ref>
+
+Llevando este concepto a términos más terrenos, lo que distingue a la corriente Biodinámica es el uso de los preparados dinamizados, a manera de una [[homeopatía]] agrícola; además de esto, se desarrolla en esta escuela la idea de que las unidades rurales son unos organismos agrícolas que se hallan sometidos a la influencia de factores cósmicos complementarios, diferentes a la influencia de la luz, las estaciones y el clima en general. «Desde el punto de vista conceptual, la Agricultura Biodinámica promueve una agricultura que reconoce y utiliza las fuerzas energéticas de todos los seres vivos y no se restringe a la visión materialista predominante de lo que en esa época se conoció como “la nueva agricultura científica”».<ref>Tomado de: {{Cita libro |apellido=Ardila |nombre=Luis |título=Agricultura sensitiva para plantas medicinales|capítulo=Sesión Tres. Modelos Sostenibles |año=2007 |editorial=Armonía |ubicación=Bogotá}}</ref>
+
+=== Agricultura biológica-ecológica ===
+Otra corriente de este tipo de agricultura es el método bioorgánico o biológico-ecológico, más científico, creado por los [[Suiza|suízos]] Hans Müller, su esposa María y por el médico alemán Hans-Peter Rusch, desarrollados a partir de 1951.
+
+=== Agricultura orgánica ===
+Esta corriente se inició en [[Inglaterra]], en la década de 1930, por los agrónomos Lady Eve Balfour y Albert Howard; Howard, determinó después de su llegada a la [[India]], que las limitaciones locales no permiten adoptar el sistema productivo basado en las experiencias occidentales, por lo que concluyó que era esencial observar los procesos productivos de la naturaleza y aprender de ella las lecciones necesarias para favorecer la producción de alimentos.
+
+Su libro ''Un Testamento Agrícola''<ref>{{cita web |url=http://docplayer.es/1201618-Un-testamento-agricola.html |título=Un testamento agrícola |autor=Sir Albert Howard |obra=Un testamento agrícola |fechaacceso=27 de septiembre de 2025 |idioma=es}}</ref> recopila sus observaciones estableciendo conceptos fundamentales para la agricultura orgánica, tales como la protección del suelo, el uso de coberturas permanentes, la producción de compost utilizando el sistema «Indore» (métodos pioneros de compostaje controlado), la idea de manejar mejor la salud de la planta en suelos saludables, la importancia de la investigación en fincas, y el uso racional de recursos locales entre otras.
+
+En 1943, Lady Eve Balfour publicó su libro ''The Living Soil,'' en el que promueve la idea de que la [[salud del suelo]] y la salud del hombre son inseparables. Su trabajo llevó a formar en 1946, la Soil Association como un ente de investigación e información sobre prácticas orgánicas de manejo de fincas y suelos. Desde entonces esta asociación se ha convertido en líder mundial en el establecimiento de normas y capacitación en agricultura orgánica.
+
+Los sistemas de producción orgánica, llamada «biológica» por los [[Francia|franceses]] e [[italia]]nos y «ecológica» por los alemanes, se iniciaron como movimiento alternativo con mayor fuerza en los años 1960 en [[Europa]] y [[Estados Unidos]]. Tanto las ideas de Howard como las de Balfour fueron promulgadas en Estados Unidos por [[Jerome Irving Rodale]], quien en 1942 publica su revista ''Organic Farming and Gardening,'' con un éxito rotundo llegando a vender más de dos millones de copias en 1980.
+
+Gracias a la popularidad de esta revista, se funda el Instituto Rodale que hoy es reconocido internacionalmente por su investigación y capacitación en agricultura orgánica. Esta denominación de «agricultura orgánica» ha sido la más difundida a nivel mundial y por ella se ha llegado a conformar los «Principios Básicos» de la misma, estableciendo en 1972 la «Federación Internacional de Movimientos de Agricultura Orgánica» (IFOAM por sus siglas en [[Idioma inglés|inglés]], de ''International Federation of Organic Agricultural Movements'').
+
+Soil Association,<ref>{{cita web |url=http://www.soilassociation.org |título=Soil Association |obra=Soil Association |fechaacceso=27 de septiembre de 2025 |idioma=en}}</ref> creada en 1946, es una organización dedicada a los cultivos ecológicos, la cual, a mediados de la década de 1980 vio crecer su número de empleados, sobre todo a partir de 1995 con el Plan de Ayuda Orgánica del gobierno para los agricultores a través del difícil proceso de conversión de 2 a 5 años, gracias a que una serie de supermercados comenzaron a ofrecer alimentos orgánicos y esto trajo una nueva credibilidad al movimiento. Sin embargo, el número de agricultores orgánicos sigue siendo pequeño. El número de empleados de la Soil Association entonces creció rápidamente; la tierra orgánica en el [[Reino Unido]] representa en la primera década del {{siglo|XXI||s}} casi el 4{{esd}}% de las tierras agrícolas. Los agricultores orgánicos reciben ahora el apoyo en curso en el reconocimiento de los beneficios ambientales que prestan y esto está animando a más agricultores para tratar sus tierras de forma orgánica.
+
+=== Agricultura natural de no intervención ===
+Propuesta por el biólogo y monje [[Zen]] [[Budismo en Japón|budista japonés]] [[Masanobu Fukuoka]], desde la década de 1950. Este tipo de agricultura no necesita [[máquina|maquinaria]] ni productos químicos, trabaja con muy poca deshierba y tampoco necesita labrar el suelo ni abonarlo. La filosofía de Fukuoka se basa en «practicar la agricultura cooperando con la naturaleza, en lugar de tratar de mejorarla, conquistándola».
+
+En su libro ''La Revolución de una brizna de paja y la senda natural del cultivo,'' cuenta cómo opera su técnica para generar condiciones favorables para los cultivos, luego de lo cual, se interfiere tan poco como sea posible sobre las comunidades animales y vegetales de sus campos. Por otro lado, Fukuoka unió su técnica agrícola con una filosofía cuya esencia expone el hecho de que sanar la tierra y purificar el espíritu humano son un mismo proceso. Propone para ello un tipo de vida y agricultura que permita este proceso.
+
+Esta filosofía se conoce también como «filosofía del no hacer». Parte del supuesto de una pregunta: ¿Por qué preguntarnos qué pasaría si hiciéramos esto en vez de preguntarnos qué pasaría si no se hiciese? Fukuoka llegó así a conclusiones que generan los cuatro principios de la agricultura natural: no laboreo, no arar ni voltear el suelo; no utilizar abonos químicos, ni compost preparado; no desherbar mediante cultivo o [[herbicida]]s; y, no utilizar productos químicos. Con base en esta corriente, Jean Marie Roger en 1958 expuso a la comunidad agrícola su modelo de agricultura natural, que difiere del modelo de Fukuoka en que promulga más la biodiversidad que la no intervención.
+
+=== Agricultura biológica o agrobiología ===
+Es el nombre usado en Francia y [[Portugal]] desde la década de 1960 para denominar el método difundido por los agrónomos Francis Chaboussou, Raul Lemaire y Claude Aubert. Se destaca por la importancia que se le da al control biológico, el manejo integrado de plagas y enfermedades y por la teoría de la trofobiosis.
+
+La idea del manejo integrado de plagas es, primero, buscar en cada insecto plaga su punto débil y atacarlo allí, buscar los enemigos de los insectos plagas y utilizarlos, llevándolos al lote; además de esto, se puede usar más de un método para el control de las plagas, lo que provee el mejor control y de esta manera, si un método de control por alguna razón falla, los otros métodos continuarán protegiendo al cultivo, convirtiéndolo realmente en un método integrado. Por otra parte, la teoría de la trofobiosis presentada por Francis Chaboussou sostiene que la vulnerabilidad de las plantas a las plagas es cuestión de equilibrio nutricional o deintoxicación por venenos. «Un cultivo bien nutrido es más resistente al ataque de plagas y enfermedades lo que favorecerá a hacer menos aplicaciones de [[plaguicida]]s y eso a su vez conservar mejor el ecosistema del suelo».
+
+Cuando se unen estos tres conceptos, se genera la idea de una agricultura sostenible puesto que no se puede concebir la nutrición como un componente aislado, sino como un manejo integrado de cultivo ya que los factores nutricionales (como contenido de materia orgánica, fórmulas y formas de fertilización y manejo de suelo, por citar algunos) y no nutricionales (entre los que están el control de plagas y enfermedades, la [[genética]] varietal, las condiciones ambientales, el manejo de cultivo) están interrelacionados e interactúan.
+
+La agricultura biológica o agrobiología, asegura que en la medida que se manejen bien los factores no nutricionales se facilita la obtención de calidad, productividad, se disminuye la contaminación y se bajan costos. Un ejemplo citado por Chaboussou era que cuando existe una aplicación muy concentrada de [[fertilizante]]s químicos, se elimina un porcentaje de microorganismos benéficos, como algunas especies de ''[[Bacillus]]'' o ''[[Trichoderma harzianum|Trichoderma]]''; como consecuencia, se pueden desarrollar enfermedades del suelo. Este fenómeno simple, puede traer consigo aplicaciones extra de agroquímicos para controlar pudriciones radiculares; esto afectará a [[Fungi|hongos]] de [[micorriza]]s y otros microorganismos que afectan el proceso de mineralización de ciertos elementos afectando en forma negativa la nutrición de las plantas.
+
+=== Agricultura mesiánica ===
+En 1983, [[Mokichi Okada]], filósofo japonés, realizó estudios e investigaciones y desarrolló, en Japón, una corriente similar a la agricultura natural, que denominó agricultura mesiánica, que se inició alertando a las personas del peligro de consumir alimentos contaminados, por el uso abusivo de agrotóxicos.
+
+Okada estaba seguro de que llegaría un día en el que habría alimentos en exceso, los que no podrían ser consumidos debido al alto índice de productos químicos contenidos en ellos. Según él, los alimentos naturales, además de proporcionar al ser humano una vida más saludable, lo tornan más productivo y capacitado para contribuir de manera más significativa al seguimiento de las leyes de la naturaleza, produciendo alimentos, que además de conservar su verdadero sabor, no agredan ni destruyan el medio ambiente.
+
+El método de la agricultura mesiánica corresponde a los principios de la propia naturaleza tomándola como modelo y obedeciendo sus leyes. Proyectando la preservación del medio ambiente y la calidad de vida del hombre, la agricultura promulgada por Mokiti Okada, tiene como objetivos, el producir alimentos que incrementen cada vez más la salud del hombre; ser económica y espiritualmente ventajosa, tanto para el productor como para el consumidor; ser practicada por cualquier persona fácilmente y, además de esto, tener carácter permanente; respetar la naturaleza y conservarla; y por último, garantizar la alimentación para toda la [[población mundial|humanidad]], independientemente de su [[crecimiento poblacional|crecimiento demográfico]].
+
+Existen otras corrientes que son importantes por tomar conceptos de estas escuelas y mezclarlos siguiendo los mismos principios orgánicos o biológicos, pero se encuentran desde el punto de vista técnico, en las corrientes descritas anteriormente, con denominaciones como ecológica, regenerativa o sostenible, terminología de carácter más amplio, que busca establecer un puente entre el diálogo científico y la transición tecnológica, conceptos que unidos deberán ser aplicados a la agricultura.
+
+{{VT|Revolución verde|Agricultura biodinámica|Movimiento ecologista|Masanobu Fukuoka|Anexo:Cronología de las tecnologías de la agricultura y alimentación}}
+
+== Política ==
+[[Archivo:Bio-siegel.JPG|thumb|Logo ''Bio'' en [[Alemania]].]]
+[[Archivo:MostoTrebujena Ecologico-DSC06671.JPG|thumb|[[Mosto]] producido desde [[uva]] ecológica (nótese como al no tener autorización en el proceso, no se vende como producto ecológico).]]
+En algunos países, la agricultura ecológica está también definida por el [[Derecho]]. Así en la [[Unión Europea]] (UE), la agricultura ecológica está regulada a partir del 1 de enero de 2009 por el Reglamento (CE) 834/2007 del Consejo de 28 de junio de 2007 sobre producción y etiquetado de los productos ecológicos, que deroga el antiguo Reglamento (CEE) 2092/91. En él se especifica claramente las técnicas autorizadas en este tipo de cultivo. Los productos ecológicos deben llevar obligatoriamente el sello oficial de la agricultura ecológica de la Unión Europea, permitiéndose añadir, además, los [[logotipo]]s del país o región de origen.
+
+La demanda de alimentos ecológicos aumenta cada año. En los últimos años, la cantidad de alimentos orgánicos que se venden a través de los mercados de agricultores y tiendas independientes ha estado creciendo rápidamente a medida que más personas se preocupan acerca de la frescura de los alimentos.<ref>{{Cita web |título=IFEMA MADRID: Un motor para la economía y la innovación |url=https://www.elmundo.es/extras/ifema/2022/10/04/633ae953fdddff7a688b459a.html |fecha=4 de octubre de 2022 |fechaacceso=23 de octubre de 2025 |editor=El Mundo |idioma=es}}</ref><ref>{{Cita web |título=Conscious Consumption: Younger Generations Fueling Growth in the Organic Industry |url=https://ota.com/news-center/conscious-consumption-younger-generations-fueling-growth-organic-industry |fecha=22 de mayo de 2023 |editor=Organic Trade Association |fechaacceso=23 de octubre de 2025 |idioma=en}}</ref>
+
+A veces, un producto producido con elementos ecológicos no se puede etiquetar como tal si el proceso de producción no tiene «certificación ecológica». En esos casos solo se hace notar el origen ecológico de los ingredientes.
+
+{{VT|Política Agrícola Común de la Unión Europea}}
+
+== Beneficios, perjuicios y controversias ==
+[[Archivo:Organic-vs.-Conventional-Impacts-FINAL-01-768x556.png|thumb|upright=2|Comparación del impacto ambiental de la agricultura orgánica frente a la convencional. Un valor de 1,0 significa que el impacto de ambos sistemas es el mismo; valores superiores a 1,0 significan que los impactos de los sistemas orgánicos son mayores (peores). En la mayoría de los parámetros, la agricultura orgánica obtiene peores resultados que la agricultura convencional.]]
+Los estudios hasta comienzos de la segunda década del {{siglo|XXI||s}} aún no habían demostrado que el consumo de productos biológicos repercutiera en un mayor beneficio sobre la salud. Una importante revisión de estudios científicos certificada por la ''Food Standard Agency'' publicada en el ''American Journal of Clinical Nutrition'' ha llegado a la conclusión de que no existen diferencias nutricionales significativas para la salud entre alimentos «bio» y alimentos clásicos<ref>[http://www.ajcn.org/content/92/1/203. Resumen de ''Nutrition-related health effects of organic foods: a systematic review'' {{en}}. De Alan D Dangour, Karen Lock, Arabella Hayter, Andrea Aikenhead, Elizabeth Allen, and Ricardo Uauy. Publicado en «The American Journal of Clinical Nutrition»]</ref> más allá de su contenido en [[plaguicida|pesticidas]].<ref>[http://sociedad.elpais.com/sociedad/2012/09/04/actualidad/1346771984_991772.html Un estudio afirma que los alimentos orgánicos son igual de sanos que los otros]</ref> Sin embargo, no existen suficientes estudios de calidad para poder concluir los efectos a largo plazo sobre la salud de los consumidores.<ref>{{Enlace roto|1=[http://www.ajcn.org/content/early/2009/07/29/ajcn.2009.28041. Resumen ''Nutritional quality of organic foods: a systematic review''] |2=http://www.ajcn.org/content/early/2009/07/29/ajcn.2009.28041. |bot=InternetArchiveBot }} {{en}}</ref>
+
+=== Controversias ===
+;¿Lo «natural» es saludable, seguro, beneficioso o inocuo?
+
+Hablando de la publicidad de los alimentos, con frecuencia se dice que «lo “natural” es saludable, seguro, beneficioso o inocuo». Según algunos autores, simplemente no es cierto.<ref>[http://www.consumer.es/web/es/alimentacion/aprender_a_comer_bien/complementos_dieteticos/2013/09/17/218075.php Basulto J. Complementos dietéticos: cuidado con lo “natural”. Eroski Consumer, 17 de septiembre de 2013]</ref> El adjetivo «natural» acompaña hoy, con ligereza, a demasiados productos destinados a la alimentación y la cosmética. El caso es que ya desde hace unos cuantos años, la legislación española prohíbe el uso del término «natural» en la publicidad; lo hace literalmente de esta forma:<ref name="BOE 1907/1996">[http://www.boe.es/diario_boe/txt.php?id=BOE-A-1996-18085 Real Decreto 1907/1996, de 2 de agosto, sobre publicidad y promoción comercial de productos, actividades o servicios con pretendida finalidad sanitaria]</ref>
+:* Artículo 4. Prohibiciones y limitaciones de la publicidad con pretendida finalidad sanitaria... Punto 13: Que utilicen el término «natural» como característica vinculada a pretendidos efectos preventivos o terapéuticos.
+
+En resumen, está justificado desconfiar de todo producto que en su promoción o publicidad use la palabra «natural». La lectura detallada de este artículo 4 del BOE 1907/1996 da idea de qué cantidad de veces se vulnera la legalidad en la publicidad de productos como complementos alimenticios, de cosmética y una infinidad de otros productos destinados a «mejorar» la salud o al menos nuestra autopercepción de la misma.
+
+;«La agricultura nunca es ecológica»
+
+Se trata de una «enmienda a la totalidad». Según el autor (J. M. Mulet) el mensaje ecologista ha calado en la opinión pública y está siendo usado para vender más, simplemente. Según él, la agricultura ecológica es «moda y postureo», que siempre —desde hace siglos— se ha usado la manipulación y selección genética en la agricultura y que el futuro de la humanidad no será posible sin los alimentos transgénicos.<ref>[http://sociedad.elpais.com/sociedad/2013/10/17/actualidad/1382034154_844227.html K. Suleng. «La agricultura nunca es ecológica (J. M. Mulet)». El País, sección Sociedad, 18 de octubre de 2013.]</ref>
+
+; Superficie
+
+Alguna vez se cita el mayor consumo de superficie agraria, junto a su correspondiente [[Destrucción de hábitat|pérdida de hábitats]] naturales, como uno de los principales perjuicios de la agricultura ecológica, {{Cita requerida}} lo que queda desmentido por el mayor respeto que tiene la agricultura ecológica hacia los hábitats, calificados como "malas hierbas" y eliminados por el agroextractivismo.
+
+=== Beneficios===
+Entre los beneficios ambientales más comúnmente mencionados suelen citarse la conservación de los [[suelo]]s, su productividad y su [[biota]] (microorganismos), la prevención de la [[eutrofización]] de las aguas superficiales y la contaminación de las [[Agua subterránea|aguas subterráneas]], la reducción del [[Consumo y recursos energéticos a nivel mundial|consumo de energía]] así como de los [[Gas de efecto invernadero|gases de efecto invernadero]] o el aumento de la [[biodiversidad]], entre otros. Debido a la dificultad de estudio, cada uno de estos potenciales efectos beneficiosos presentan, en la actualidad, diferentes grados de consenso científico.{{Cita requerida}} Además, se suelen mencionar otros beneficios para los pequeños productores locales, que suelen ser típicamente los principales productores de la agricultura biológica, y sobre la salud a la hora de evitar la manipulación de productos químicos peligrosos por parte de los agricultores.
+
+== Véase también ==
+{{Lista de columnas|3|
+* [[Agricultura sensitiva]]
+* [[Agricultura sin labranza]]
+* [[Agricultura sostenida por la comunidad]]
+* [[Agroecología]]
+* [[Agroextractivismo]]
+* [[Bioconstrucción]]
+* [[Banco de semillas]]
+* [[Coleccionismo de semillas]]
+* [[Disminución de polinizadores]]
+* [[Economía circular]]
+* [[Economía ecológica]]
+* [[Organización de las Naciones Unidas para la Alimentación y la Agricultura|FAO]]
+* [[Ganadería ecológica]]
+* [[Horticultura orgánica]]
+* [[Huella ecológica]]
+* [[Impacto ambiental]]
+* [[Jabón potásico]]
+* [[Manejo integrado de plagas]]
+* [[Masanobu Fukuoka]]
+* [[Mercado de productores]]
+* [[Mercado rural]]
+* [[Organoponía]]
+* [[Permacultura]]
+* [[Portal:Rural]]
+* [[Producción integrada]]
+* [[Recurso renovable]]
+* [[Revolución verde]]
+* [[Sistema alimentario]]
+* [[Sociedad Española de Agricultura Ecológica]] (SEAE)
+* [[Sostenibilidad]]
+}}
+
+== Referencias ==
+{{listaref}}
+
+=== Bibliografía ===
+<div style="-moz-column-count:2; column-count:2;">
+* Altieri, M.A. 1987. ''Agroecology: the scientific basis of alternative agriculture'' {{en}}. Boulder: Westview Press.
+* Altieri, M.A. 1992. ''Agroecological foundations of alternative agriculture in California'' {{en}}. Agriculture, Ecosystems and Environment 39: 23-53.
+* {{Cita libro |apellido=Alviar |nombre=Camilo |título=Manual agricultura alternativa: principios |url=http://books.google.com/books?id=BoSUZ6-ieVoC&pg=PT12&dq=agricultura+biol%C3%B3gico-din%C3%A1mica&hl=es&ei=dMAPTMmaGaKyNaSS0bEG&sa=X&oi=book_result&ct=result&resnum=6&ved=0CDoQ6AEwBQ#v=onepage&q=agricultura%20biol%C3%B3gico-din%C3%A1mica&f=false |fechaacceso=9 de junio de 2010 |año=2004 |isbn=958-8233-13-5 |formato=Google Books}}
+* ''Sustainable Agroecosystem Management: Integrating Ecology, Economics and Society'' (Advances in Agroecology) {{en}}, editado por Patrick J. Bohlen y Gar House 2009. ISBN 978-1-4200-5214-5 (CRC Press).
+* ''Agroforestry in Sustainable Agricultural Systems'' (Advances in Agroecology) {{en}}. Louise E. Buck, James P. Lassoie, and Erick C.M. Fernandes (pasta dura - 1 de octubre de 1998).
+* Buttel, F.H. and M.E. Gertler 1982. ''Agricultural structure, agricultural policy and environmental quality'' {{en}}. Agriculture and Environment 7: 101-119.
+* ''Curso de asesores en producción ecológica'' del CAAE. 2009.
+* Carrol, C. R., J.H. Vandermeer and P.M. Rosset. 1990. ''Agroecology'' {{en}}. McGraw Hill Publishing Company, Nueva York.
+* ''Guía de la agricultura ecológica en la Comunidad valenciana''. CERAI 1999.
+* ''Biodiversity in Agroecosystems (Advances in Agroecology)'' {{en}}, editado por Wanda W. Collins, Calvin O. Qualset 1998. ISBN 978-1-56670-290-4 (CRC Press).
+* ''Interactions Between Agroecosystems and Rural Communities'' (Advances in Agroecology) {{en}}. Cornelia Flora (Pasta dura - 5 de febrero de 2001)
+* {{Cita libro |apellido=Flórez Serrano |nombre=Javier |título=Agricultura ecológica |url=http://books.google.com/books?id=GxYfKYV_9awC&hl=es&ei=dMAPTMmaGaKyNaSS0bEG&sa=X&oi=book_result&ct=result&resnum=7&ved=0CEEQ6AEwBg |fechaacceso=9 de junio de 2010 |año=2009 |formato=Google Books}}
+* ''Multi-Scale Integrated Analysis of Agroecosystems'' (Advances in Agroecology) {{en}}. Mario Giampietro 2003. ISBN 978-0-8493-1067-6 (CRC Press)
+* ''Integrated Assessment of Health and Sustainability of Agroecosystems'' (Advances in Agroecology) {{en}}. Thomas Gitau, Margaret W. Gitau, David Waltner-ToewsClive A. Edwards. Junio de 2008. ISBN 978-1-4200-7277-8 (CRC Press).
+* ''Agroecosystem Sustainability: Developing Practical Strategies'' (Advances in Agroecology) {{en}}. Stephen R. Gliessman (pasta dura, 25 de septiembre de 2000).
+* ''Soil Organic Matter in Sustainable Agriculture'' (Advances in Agroecology) {{en}}. Fred Magdoff y Ray R. Weil (pasta dura - 27 de mayo de 2004).
+* {{Cita libro |editorial=Imprenta Universitaria |apellido=Howard |nombre=Albert |título=Un Testamento Agrícola |fecha=1947}}
+* {{Cita libro |apellido=Márquez Díaz |nombre=Raúl |título=Clasificación y certificaciones del vino en España |url=http://books.google.com/books?id=GxYfKYV_9awC&hl=es&ei=dMAPTMmaGaKyNaSS0bEG&sa=X&oi=book_result&ct=result&resnum=7&ved=0CEEQ6AEwBg |fechaacceso=9 de junio de 2010 |año=2003 |formato=Google Books}}
+* Paoletti, M.G., B.R. Stinner, and G.G. Lorenzoni, ed. ''Agricultural Ecology and Environment'' {{en}}. Nueva York: Elsevier Science Publisher B.V., 1989.
+* Robertson, Philip, and Scott M Swinton. ''Reconciling agricultural productivity and environmental integrity: a grand challenge for agriculture'' {{en}}. Frontiers in Ecology and the Environment 3.1 (2005): 38-46.
+* ''Landscape Ecology in Agroecosystems Management'' (Advances in Agroecology) {{en}}. Lech Rysza kowski (pasta dura - 27 de diciembre de 2001).
+* {{Cita libro|apellidos=Savory |nombre=Allan |autor2=Jody Butterfield |título=Holistic Management: A New Framework for Decision Making |año-original=1988 |edición=2.ª |fecha=1 de diciembre de 1998 |editorial=Island Press |ubicación=Washington, D.C. |isbn=1-55963-487-1 |idioma=inglés}}
+* ''Structure and Function in Agroecosystem Design and Management'' (Advances in Agroecology) {{en}}, editado por Masae Shiyomi, Hiroshi Koizumi 2001. ISBN 978-0-8493-0904-5 (CRC Press).
+* {{Cita libro |apellido=Steiner |nombre=Rudolf |título=Curso sobre agricultura biológico-dinámica |url=http://books.google.com/books?id=I5k6AAAACAAJ&dq=curso+sobre+agricultura+biol%C3%B3gico-din%C3%A1mica&hl=es&ei=p8MPTJfFDI76M6qekLIG&sa=X&oi=book_result&ct=result&resnum=1&ved=0CCgQ6AEwAA |fechaacceso=9 de junio de 2010 |edición=2ª |año=1988 |editorial=Rudolf Steiner |isbn=978-84-85370-47-4 |formato=Google Books}}
+* {{cita vídeo |título=The Power of Community:How Cuba Survived Peak Oil |editorial=The Community Solution |lugar=Yellow Springs, Ohio 45387}}
+* ''Soil Tillage in Agroecosystems'' (Advances in Agroecology) {{en}}, editado por Adel El Titi 2002. ISBN 978-0-8493-1228-1 (CRC Press).
+* Vandermeer, J. 1995. ''The ecological basis of alternative agriculture'' {{en}}. Ann. Rev. Ecol. Syst. 26: 201-224.
+* ''Tropical Agroecosystems'' (Advances in Agroecology) {{en}}, editado por John H. Vandermeer 2002. ISBN 978-0-8493-1581-7 (CRC Press).
+* Wojtkowski, P.A. 2002. ''Agroecological perspectives in agronomy, forestry and agroforestry'' {{en}}. Science Publishers Inc., Enfield, NH.
+* Modelo ecológico colombiano: [https://web.archive.org/web/20190507231907/http://www.agriculturasensitiva.com/ Agricultura sensitiva.]
+* "Cultivo Biointensivo de Alimentos*, *más alimentos en menos espacio (Ten Speed Press) escrito por John Jeavons, 6.ª edición, 2004, 261{{esd}}pp.
+</div>
+
+== Enlaces externos ==
+* [https://web.archive.org/web/20110320093623/http://ec.europa.eu/agriculture/organic/home_es Página oficial de la Unión Europea sobre agricultura ecológica.]
+* [http://www.agroecologia.net/ Sitio web de la Sociedad Española de Agricultura Ecológica (SEAE)].
+* [http://www.ifoam.org/en/value-chain/participatory-guarantee-systems-pgs Sitio web sobre SPG de IFOAM] {{en}}
+{{Control de autoridades}}
+[[Categoría:Agrarismo]]
+[[Categoría:Agricultura ecológica]]
+[[Categoría:Economía ambiental]]

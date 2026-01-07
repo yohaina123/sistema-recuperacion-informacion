@@ -1,0 +1,107 @@
+[[Archivo:Open Source Initiative.svg|thumb|[[Logotipo]] del código abierto.]]
+
+El '''código abierto''' ({{Lang-en|open source}}) es un modelo de [[desarrollo de software]] basado en la colaboración abierta, en el cual el [[código fuente]] de los programas está disponible públicamente para su uso, modificación y distribución.<ref>{{Cita publicación|url=https://papers.ssrn.com/abstract=1096442|título=Open Collaboration for Innovation: Principles and Performance|apellidos=Levine|nombre=Sheen S.|apellidos2=Prietula|nombre2=Michael|fecha=16 de septiembre de 2013|editorial=Social Science Research Network|número=ID 1096442|fechaacceso=5 de noviembre de 2017}}</ref>  
+
+El concepto de código abierto se vincula con el [[software libre]], aunque no son idénticos: mientras que el software libre pone énfasis en la libertad de los usuarios para ejecutar, estudiar, modificar y compartir el software, el código abierto se centra en los beneficios prácticos derivados de la apertura del código y en los modelos colaborativos de innovación.<ref>{{Cita web|url=https://opensource.org/osd|título=The Open Source Definition (OSD)|sitioweb=Open Source Initiative|idioma=inglés|fechaacceso=2 de septiembre de 2025}}</ref>  
+
+La disponibilidad del código no implica necesariamente que el software sea gratuito. La gratuidad puede ser una consecuencia, pero el aspecto central es la posibilidad de acceso, estudio y participación en su desarrollo, lo que facilita la reducción de costos, la interoperabilidad y la creación de comunidades de colaboración tecnológica.<ref>{{Cita web|url=https://www.gnu.org/philosophy/open-source-misses-the-point.es.html|título=Por qué el código abierto pierde de vista el objetivo del software libre|sitioweb=GNU Project|idioma=es|fechaacceso=2 de septiembre de 2025}}</ref>
+
+== Historia == 
+{{AP|Historia del código abierto}}
+
+Se utilizó por primera vez en 1990 en las comunidades de [[software libre]], tratando de usarlo como reemplazo al ambiguo nombre original en inglés del software libre (''free software''). Lo cual implica, para el caso que nos ocupa, «software que podemos usar, escribir, modificar y redistribuir libremente».
+
+La expresión, para algunos, no resultó apropiada como reemplazo para el ya tradicional ''free software'', pues eliminaba la idea de ''libertad'', confundida con la simple ''gratuidad''.<ref>{{Cita web|url=http://www.catb.org/~esr/open-source.html|título=Goodbye, "free software"; hello, "open source"|fechaacceso=2021-10-16|sitioweb=www.catb.org}}</ref> No obstante continúa siendo ambivalente, puesto que se usa en la actualidad por parte de programadores que no ofrecen software libre pero, en cambio, sí ofrecen el [[código fuente]] de los programas para su revisión o modificación ''previamente autorizada'' por parte de sus pares académicos.
+
+Dada la ausencia de tal ambigüedad en la lengua española, el término ''software libre'' es adecuado para referirse a programas que se ofrecen con total libertad de modificación, uso y distribución bajo la regla implícita de no modificar dichas libertades hacia el futuro. De hecho, en inglés también se usa el término «libre software» para evitar ambigüedades semánticas.
+
+Desde el punto de vista de una «traducción estrictamente literal», el significado textual de ''código abierto'' es que «se puede examinar el [[código fuente]]», por lo que puede ser interpretado como un término más débil y flexible que el del ''software libre''. Sin embargo, ambos movimientos reconocen el mismo conjunto de licencias y mantienen principios equivalentes.
+
+Sin embargo, hay que diferenciar los programas de ''código abierto'', que dan a los usuarios la libertad de mejorarlos, de los programas que simplemente tienen el código fuente disponible, previa restricciones sobre su uso o modificación.
+
+En la actualidad el código abierto se utiliza para definir un [[Movimiento del software de código abierto|movimiento nuevo de software]] (la [[Open Source Initiative|Iniciativa Open Source]]),<ref>{{Cita web|url=https://opensource.org/comment/872#comment-872|título=About the Open Source Initiative {{!}} Open Source Initiative|fechaacceso=2021-10-16|sitioweb=opensource.org|fechaarchivo=16 de octubre de 2021|urlarchivo=https://web.archive.org/web/20211016183205/https://opensource.org/comment/872#comment-872|deadurl=yes}}</ref> diferente al [[movimiento del software libre]], incompatible con este último desde el punto de vista filosófico, y completamente equivalente desde el punto de vista práctico, de hecho, ambos movimientos trabajan juntos en el desarrollo práctico de proyectos.
+
+La idea bajo el concepto de ''código abierto'' es sencilla: cuando los programadores (en [[Internet]]) pueden leer, modificar y redistribuir el código fuente de un programa, este evoluciona, se desarrolla y mejora. Los [[usuario]]s lo adaptan a sus necesidades, corrigen sus errores con un tiempo de espera menor a la aplicada en el desarrollo de software convencional o cerrado, dando como resultado la producción de un mejor software.
+
+== Movimiento del código abierto ==
+{{AP|Movimiento del software de código abierto}}
+
+[[Archivo:MapaConceptualFLOSS.png|350px|right|thumb|Mapa conceptual del [[software libre y de código abierto]].]]
+
+La idea del código abierto se centra en la premisa de que al compartir el código, el programa resultante tiende a ser de calidad superior al software propietario, es una visión técnica. Por otro lado, el [[software libre]] tiene tendencias [[Filosofía|filosóficas]] e incluso [[moral]]es:<ref name="inicio-codigo-abierto">{{cita web |url = https://www.gnu.org/philosophy/open-source-misses-the-point.es.html |título = Por qué el «código abierto» pierde de vista lo esencial del software libre |fechaacceso = 30 de julio de 2018 |apellidos = Stallman |nombres = Richard |fecha = 11 de octubre de 2017 |sitioweb = [[Free Software Foundation]] |idioma = castellano |formato = html |urlarchivo = https://web.archive.org/web/20180711192601/http://www.gnu.org/philosophy/open-source-misses-the-point.es.html |fechaarchivo = 11 de julio de 2018 }}</ref> el software propietario, al no poder compartirse, es «antiético» dado que prohibir compartir entre seres humanos va en contra del sentido común. Ninguna adaptación ni cambios que no haya realizado previamente la empresa fabricante.
+
+Al igual que el [[software libre]], el ''código abierto'' tiene una serie de requisitos necesarios para que un programa pueda considerarse dentro de este movimiento,<ref>{{Cita web|url=https://opensource.org/docs/osd|título=The Open Source Definition {{!}} Open Source Initiative|fechaacceso=12 de octubre de 2016|sitioweb=opensource.org}}</ref> estos son:
+
+* Libre redistribución: el software debe poder ser regalado o vendido libremente.
+* Código fuente: el código fuente debe estar incluido u obtenerse libremente.
+* Trabajos derivados: la redistribución de modificaciones debe estar permitida.
+* Integridad del código fuente del autor: las licencias pueden requerir que las modificaciones sean redistribuidas solo como parches.
+** La licencia no debe discriminar a ninguna persona o grupo: nadie puede quedarse fuera.
+* Sin discriminación de áreas de iniciativa: los usuarios comerciales no pueden ser excluidos.
+* Distribución de la licencia: deben aplicarse los mismos derechos a todo el que reciba el programa.
+* La licencia no debe ser específica de un producto: el programa no puede licenciarse solo como parte de una distribución mayor.
+* La licencia no debe restringir otro software: la licencia no puede obligar a que algún otro software que sea distribuido con el software abierto deba también ser de código abierto.
+* La licencia debe ser tecnológicamente neutral: no debe requerirse la aceptación de la licencia por medio de un acceso por clic de ratón o de otra forma específica del medio de soporte del software.
+
+Este decálogo es compatible con las [[cuatro libertades del software libre]].
+
+== Programas en código abierto ==
+[[Archivo:LibreOffice 6.pdf|alt=Logo de LibreOffice. Programa en código abierto.|miniaturadeimagen|Logo de LibreOffice. Programa en código abierto.]]
+
+* [[Sistemas operativos]]: los más conocidos, [[Red Hat Linux|Red Hat]] ([[Centos]]), [[Ubuntu]], [[Debian]], [[Deepin]]<ref name=China-código-abierto/> basados en [[Núcleo Linux|Linux]]. [[Android]], de [[Google]], para teléfonos inteligentes y tabletas; [[OpenHarmony]] (basado en Harmony).<ref name=China-código-abierto/>
+* Programas: Existen [[Anexo:Paquetes de software libre y de código abierto|programas de código abierto]] en diferentes áreas, algunos de ellos son: las suites ofimáticas [[LibreOffice]] y [[Open Office]], el navegador web [[Firefox]], el cliente de correo electrónico [[Thunderbird]], el reproductor multimedia [[VLC media player|VLC]], editores de imágenes [[GIMP]] y [[InkScape]], editores de video [[Kdenlive]] y [[Shotcut]], editor de audio [[Audacity]], videojuegos [[Frets on fire]] y ''[[0 A.D.]]., En la animación 3D y CGI está [[Blender]]''
+* ''Hypnotix''<ref>{{Cita web|url=https://github.com/linuxmint/hypnotix|título=Aplicación Hipnotix. Para reproducir radio y TV}}</ref> es una aplicación de transmisión de IPTV con soporte para transmisión en vivo, películas y programas. También puedes obtener canales de televisión gratuitos de todo el mundo. 
+* ''[[DeepSeek]]'', modelo de Inteligencia artificial chino.<ref name=China-código-abierto/>
+* ''[[CunA]]'', unidad de procesamiento gráfico china para entrenar modelos de IA (alternativa a [[CUDA]], de Nvidia).<ref name=China-código-abierto/> 
+* ''[[RISC-V]]'', arquitectura de procesadores de código abierto.<ref name=China-código-abierto/> 
+* [[Apertium]]<ref>{{Cita web|url=https://github.com/apertium|título=Apertium. Aplicación para traducción automática}}</ref> es una plataforma de software libre y de código abierto para la traducción automática, con licencia [[GNU General Public License|GNU]]. Ofrece traducción automática independiente del idioma, herramientas de recogida de datos lingüísticos para la traducción automática y datos lingüísticos de un gran número de pares de lenguas. Apertium es utilizado por la [[Fundación Wikimedia]] para la traducción de artículos.
+* [[Antivirus]]: [[ClamWin]].
+* Los programas de [[Apache Software Foundation]] y [[Github]].
+* [[Gitee]], plataforma y repositorio chino de código fuente (código abierto).<ref name=China-código-abierto/> 
+* [[Gitea]], plataforma y repositorio. Paquete de sotware y proveedor de alojamiento.
+* El lenguaje de programación de Apple, [[Swift (lenguaje de programación)|Swift 2]].
+* Sistemas gestores de bases de datos como [[MariaDB]].
+* Plataformas de enseñanza como [[Moodle]], [[Sloodle]] y [[Chamilo]].
+*Hyperledger Fabric: Proyecto de código abierto de Linux Foundation, es una infraestructura modular de blockchain.<ref>{{Cita web|url=https://www.ibm.com/mx-es/topics/hyperledger|título=Hyperledger Fabric en IBM}}</ref>
+
+== Código abierto en educación ==
+[[Archivo:Fastflow.png|miniaturadeimagen|El código abierto permite la retroalimentación educativa]]
+{{AP|Software libre en educación}}
+El software libre o de código abierto está siendo implementado en la educación, debido tanto a razones pragmáticas (menor coste, estabilidad, seguridad, eficiencia) como a razones éticas, sociales y políticas.<ref>{{Cita publicación|url=https://dialnet.unirioja.es/servlet/articulo?codigo=2276161|título=Software libre en educación|apellidos=Segura|nombre=Jordi Adell|apellidos2=Muñoz|nombre2=Iolanda Bernabé|fecha=2007|publicación=Tecnología educativa, 2007, ISBN 84-481-5613-7, págs. 173-194|editorial=McGraw-Hill|páginas=173–194|fechaacceso=6 de mayo de 2020|isbn=978-84-481-5613-8}}</ref> Autores como Stallman, insisten en que, a nivel educativo, debería utilizarse solamente software de código abierto, debido a que:<ref>{{Cita web|url=http://www.gnu.org/education/edu-schools.es.html|título=Por qué las escuelas deben usar exclusivamente software libre|autor=Stallman, R. M.|fecha=2013}}</ref>
+
+# Da la libertad de copiar y redistribuir, por lo que se genera un ahorro para las instituciones educativas.
+# Permite a los alumnos aprender realmente cómo funciona el software y a compartir lo aprendido dentro de una comunidad.
+# Promueve que el software libre siga siendo utilizado, lo que ayuda al desarrollo de ciudadanos más independientes en materia de tecnología.
+
+== Extensiones del concepto ==
+
+Recientemente se está aplicando por extensión el término «código abierto» o su equivalente en inglés ''open source'' a creaciones que no son [[Programa informático|programas informáticos]]. En concreto se habla popularmente de cine ''open source'' para referirse a cine bajo distintos tipos de [[Licencia de software libre|licencias libres.]]<ref>{{Cita web|url=https://creativecommons.org/tag/open-source-cinema/|título=Open source Cinema casos}}</ref> Otro ejemplo es el proyecto de una economía de código abierto de la plataforma [[Open Source Ecology]], comenzado con el desarrollo de máquinas industriales de código abierto.<ref>{{Cita noticia|título=About|url=http://opensourceecology.org/about-overview/|fecha=7 de febrero de 2014|fechaacceso=12 de octubre de 2016|periódico=Open Source Ecology|idioma=en-US}}</ref>  Ocurre lo mismo con el movimiento social para que liberen las vacunas contra el [[COVID-19]].<ref>{{Cita web|url=https://news.un.org/es/story/2021/04/1490842|título=Liberación de patentes para enfrentar el COVID-19}}</ref> 
+
+== Véase también ==
+{{Lista de columnas|2|
+* [[Código cerrado]]
+* [[Diseño abierto]]
+* [[Economía de código abierto]]
+* [[Movimiento del software de código abierto]]
+* [[Open Source Initiative]]
+* [[Software libre y de código abierto]]
+* [[Software libre]] y [[Hardware libre]]
+* [[Software no libre]]
+* [[Databricks]]
+}}
+
+== Referencias ==
+{{Listaref|2}}
+
+== Enlaces externos ==
+* ABD
+*
+* [http://www.gnu.org/philosophy/free-software-for-freedom.es.html Crítica de la FSF al término código abierto (''open source'')]
+* [http://observatorio.cenatic.es Observatorio Nacional del Software de Fuentes Abiertas] {{Wayback|url=http://observatorio.cenatic.es/ |date=20111228095421 }}
+* [http://lignux.com/ Comunidad para la difusión del Open Source y de Gnu Linux]
+* [http://www.etnassoft.com/biblioteca/producir-software-de-codigo-abierto-como-llevar-a-buen-puerto-un-proyecto-de-codigo-libre/ Varios, "Producir Software de Código Abierto: Como Llevar a Buen Puerto un Proyecto de Código Libre". O'Reilly, 2007. PDF | OpenLibra] Libro gratuito (español).
+*[https://www.youtube.com/watch?v=wteGVGRYqLs Video explicativo sobre software Libre]  
+
+{{Control de autoridades}}
+[[Categoría:Dispositivos electrónicos de hardware libre]]
+[[Categoría:Código abierto| ]]

@@ -1,0 +1,454 @@
+{{Artículo bueno}}
+{{Ficha de taxón 
+| name = Amaryllidoideae
+| image = Amaryllis belladonna sfbg 2.jpg
+| image_width = 250 px
+| image_caption = ''[[Amaryllis belladonna]]'' 
+| regnum = [[Plantae]]
+| divisio = [[Angiospermae]]
+| classis = [[Monocotyledoneae]]
+| ordo = [[Asparagales]]
+| familia = [[Amaryllidaceae]] 
+| subfamilia =  '''Amaryllidoideae'''
+| familia_authority = [[Gilbert Thomas Burnett|Burnett]]
+| subdivision_ranks = géneros
+| subdivision =
+[[Amaryllidaceae#Listado de géneros|ver texto]]
+}}
+
+Las '''amarilidóideas''' ('''Amaryllidoideae''') son una subfamilia de [[Vegetal|planta]]s [[monocotiledónea]]s, herbáceas, [[planta perenne|perennes]], provistas de [[Bulbo (botánica)|bulbos]] o [[rizoma]]s perteneciente a la [[familia (biología)|familia]] de las amarilidáceas y al orden [[Asparagales]]. Comprende 59 [[género (biología)|géneros]] y aproximadamente 800 [[Especie|especies]] propias de regiones sobre todo templadas y cálidas, de todos los continentes.<ref name="cero">Amaryllidaceae. ''In'': Stevens, P. F. (2001 en adelante). Angiosperm Phylogeny Website. Version 7, mayo de 2006.</ref> Fueron clasificadas por primera vez por [[Jean Henri Jaume Saint-Hilaire]] en su obra publicada en 1805.<ref>{{cita web|apellido = Erickson|nombre = Robert|título = Jean Henri Jaume Saint-Hilaire|año = 2001|editorial = Missouri Botanical Garden|url = http://www.illustratedgarden.org/mobot/rarebooks/author.asp?creator=Jaume%20Saint-Hilaire%2C%20Jean%20Henri&creatorID=6|fechaacceso = 09 ago. 2007|urlarchivo = https://web.archive.org/web/20160312025729/http://illustratedgarden.org/mobot/rarebooks/author.asp?creator=Jaume%20Saint-Hilaire,%20Jean%20Henri&creatorID=6|fechaarchivo = 12 de marzo de 2016}}</ref>
+
+Las amarilidóideas usualmente son [[plantas bulbosas]] que pueden ser fácilmente reconocidas por sus [[hoja]]s bastante carnosas, su [[inflorescencia]] en [[umbela]] en la extremidad de un [[escapo]] y por sus [[flor]]es, generalmente grandes y vistosas, con seis [[estambre]]s y un [[ovario ínfero]].<ref name="cero" /> Los miembros de la subfamilia del [[ajo]] y de la [[cebolla]] ([[Allioideae]]) son bastante similares a las amarilidóideas, pero se diferencian de ellos por la posición del ovario y por no presentar [[sulfuro de alilo]], compuesto azufrado que le da el olor característico a los ajos. De otra grupo muy relacionado, el de los [[agapanto]]s (subfamilia [[Agapanthoideae]]), también se distinguen por la posición del ovario y por la ausencia de [[saponina]]s esteroidales, las que son típicas de estos últimos. 
+
+Muchas de las especies de las amarilidóideas son populares como [[plantas ornamentales]] en parques y jardines y, además, se las cultiva también como [[flor de corte]] en todo el mundo. 
+
+== Descripción ==
+[[Archivo:A Perfect Pair Daffodills (Narcissus) - 8.jpg|thumb|Perigonio (crema) y paraperigonio (amarillo) en ''[[Narcissus]]''.]] 
+[[Archivo:Amaryllis stigma.jpg|thumb|Estigma trífido en ''[[Hippeastrum]]''.]] 
+[[Archivo:Scadoxus-multiflorus-ssp.-katharinae-1.jpg|thumb|Umbela en ''[[Scadoxus]]''.]]
+[[Archivo:Hippeastrum-pod.jpg|thumb|[[Cápsula loculicida]] en ''[[Hippeastrum]]''.]]
+
+
+Las amarilidóideas son plantas terrestres, raramente acuáticas o [[epífita]]s, [[herbácea]]s o [[suculenta]]s y [[planta perenne|perennes]]. Presentan [[Bulbo (botánica)|bulbos]] o, más raramente, [[rizoma]]s (por ejemplo en ''[[Clivia]] y ''[[Scadoxus]]'')''. Los bulbos se hallan recubiertos por las bases membranosas de las hojas, formando una estructura que se denomina "túnica". La [[raíz (botánica)|raíz]] primaria se halla bien desarrollada y presentan raíces contráctiles.<ref name="uno">Dimitri, M. 1987. ''Enciclopedia Argentina de Agricultura y Jardinería.'' Tomo I. Descripción de plantas cultivadas. Editorial ACME S.A.C.I., Buenos Aires.</ref> 
+
+Las [[hoja]]s son simples, paralelinervadas, de borde entero, lineares, oblongas, elípticas, lanceoladas o filiformes, sésiles o pecioladas, generalmente arrosetadas, espiraladas o dísticas. Las hojas presentan un [[meristema]] basal persistente y desarrollo basípeto. 
+
+Las [[flor]]es son hermafroditas, [[actinomórfica]]s (es decir, de [[simetría radial (biología)|simetría radial]]) o ligeramente [[zigomórfica]]s, pediceladas o [[sésil]]es, vistosas, cada una asociada a una [[bráctea]] filiforme. El [[perigonio]] está compuesto de seis [[tépalo]]s dispuestos en dos verticilos de 3 piezas cada uno, las cuales presentan aproximadamente la misma forma y el mismo tamaño. Los tépalos se hallan libres entre sí o bien, pueden estar soldados en la base formando un tubo perigonial o hipanto, el cual se prolonga a menudo en una [[corona (Botánica)|corona]] ([[paraperigonio]] o falsa [[corola]], por ejemplo en ''[[Narcissus]]''), a veces reducido a escamas o dientes poco notables. Los tépalos pueden ser de color verde o verde y blanco, blanco puro, o alguna combinación de crema, amarillo, rojo, rosa, púrpura o marrón, muy raramente azules.<ref name="cero" /><ref name="uno" /> 
+
+El [[androceo]] presenta seis [[estambre]]s en dos verticilos de tres piezas cada uno (rara vez 3 estambres, como en ''[[Zephyra]],'' o en algún caso hasta 9-18, como en ''[[Gethyllis]]''), opuestos a los tépalos, insertos sobre el tubo del perigonio o la base de los tépalos. Los [[filamento (Botánica)|filamentos]] son delgados, filiformes o se hallan ensanchados en la base, pueden ser libres ''([[Hippeastrum]]'') o estar unidos entre sí por medio de una membrana que rodea a todo el ovario que se denomina "copa estaminal", como por ejemplo en ''[[Hymenocallis]]''. Las [[antera]]s son oblongas o lineales.<ref name="uno" /> Los estambres a veces tienen apéndices que forman una corona estaminal (por ejemplo en ''[[Hymenocallis]]'').
+
+El [[gineceo]] es de [[ovario (Botánica)|ovario]] es ínfero, formado por tres carpelos unidos entre sí y delimitando tres cavidades o lóculos, los cuales contienen desde dos a tres hasta muchos [[óvulo (Botánica)|óvulos]] [[anátropo]]s de [[placentación axilar]]. El ovario se continua con un [[estilo (botánica)|estilo]] y con un [[estigma (botánica)|estigma]] diminuto, capitado a profundamente trífido. Presentan usualmente [[nectario]]s florales y la secreción de [[néctar (Botánica)|néctar]] proviene del perigonio o del gineceo, usualmente en los septos del ovario.<ref name="uno" /><ref name="dos">Amaryllidaceae. In: L. Watson & M.J. Dallwitz (1992 en adelante). The families of flowering plants: descriptions, illustrations, identification, information retrieval. Version: 27th April 2006. http://delta-intkey.com {{Wayback|url=http://delta-intkey.com/ |date=20070103200438 }}. Fecha de acceso: 10 de agosto de 2007</ref>
+
+Las flores se hallan dispuestas en [[inflorescencia]]s determinadas cimosas en la extremidad de un [[escapo]], a veces compactadas y similares a [[umbela]]s (por lo que reciben el nombre de "pseudoumbelas"), raramente reducidas a flores solitarias. Las [[bráctea]]s involucrales, aquellas que encierran a los pimpollos de las flores, pueden estar presentes o ausentes.<ref name="uno" /><ref name="dos" />
+
+El [[fruto]] es una [[cápsula (fruto)|cápsula]] indehiscente o una [[cápsula loculicida]], ocasionalmente puede ser una [[baya]]. Las [[semilla]]s son secas a carnosas, aplanadas a globosas, aladas o sin alas, y presentan endosperma queno reserva almidón sino aceites. La testa está usualmente incrustada con [[fitomelanina]]s (con algunas excepciones, como ''[[Amaryllis]]'' o ''[[Hymenocallis]]''). El color de las semillas usualmente es negro, o también verde o rojo. 
+Los [[cromosoma]]s en las amarilidóideas son en general largos, de 3 a 28 [[µm]]. Los números cromosómicos básicos son ''x'' = 6, 8, 9, 10, 11 y 26; y difieren entre las tribus.<ref name="uno" /><ref name="dos" />
+
+== Ecología ==
+
+Ampliamente distribuidas, de regiones tropicales a templadas, y especialmente diversas en Sudáfrica, Sudamérica andina, y la región mediterránea.
+
+=== Biología de la reproducción ===
+
+La [[reproducción vegetativa|multiplicación vegetativa]] en las especies de amarilidóideas está asegurada a través de los bulbos y los rizomas que presentan estas especies. Como ocurre en otras [[plantas bulbosas]], un solo individuo, aun en aislamiento, puede multiplicarse indefinidamente a través del tiempo en forma asexual gracias a estas estructuras. Asimismo, varias especies de amarilidóideas son estériles, por lo que la [[reproducción vegetativa]] es la única alternativa reproductiva que poseen. Un ejemplo es ''[[Hippeastrum petiolatum]]'' originaria de [[Uruguay]]. Esta especie es un [[poliploidía|triploide]] sexualmente estéril que produce una abundante cantidad de bulbillos alrededor del bulbo madre. Esos bulbillos son capaces de flotar en el agua, por lo que en la estación lluviosa son arrastrados por las corrientes superficiales y viajan hasta sitios alejados del bulbo original, lo que asegura no solo la propagación sino también la distribución de esta especie.<ref name="dispers">{{Cita web |url=http://www.amaryllidaceae.org/eco/dispers-veget.htm |título=Dispersion des bulbilles<!-- Título generado por un bot --> |fechaacceso=8 de agosto de 2007 |urlarchivo=https://web.archive.org/web/20071103223213/http://www.amaryllidaceae.org/eco/dispers-veget.htm |fechaarchivo=3 de noviembre de 2007 }}</ref>
+
+Todas las especies de la subfamilia son hermafroditas, por lo que la posibilidad de producir semillas por [[polinización|autopolinización]] es alta. Este modo de reproducción, si bien no garantiza una elevada diversidad genética en las poblaciones naturales, permite la multiplicación a través de semillas aun en aislamiento, por lo que es una estrategia utilizada por muchas especies colonizadoras. ''[[Hippeastrum reticulatum]]'' es un ejemplo de una especie [[autogamia|autógama]]. 
+Del mismo modo, la [[apomixis]] (reproducción asexual a través de semillas) es otra de las estrategias reproductivas que ponen en juego numerosas especies de amarilidóideas para producir descendientes idénticos a la planta madre, aun en condiciones de aislamiento de otros individuos de la misma especie. Ejemplos de géneros que presentan especies con reproducción apomíctica son ''[[Habranthus]], [[Zephyranthes]]'' y ''[[Crinum]]''.<ref name="nueve">{{Cita web |url=http://www.amaryllidaceae.org/bio/apomixie.htm |título=Apomixie<!-- Título generado por un bot --> |fechaacceso=8 de agosto de 2007 |urlarchivo=https://web.archive.org/web/20070807150156/http://www.amaryllidaceae.org/bio/apomixie.htm |fechaarchivo=7 de agosto de 2007 }}</ref><ref name="diez">Flory, W.S. 1939. Parthenogenesis in Zephyrantheae. ''Herbertia'' 3: 196-202.</ref> 
+
+La multiplicación vegetativa, la autogamia y la apomixis son alternativas reproductivas sumamente eficaces en especies colonizadoras o estériles. No obstante, la continua evolución en estas especies también exige la generación de nueva variabilidad genética a través del cruzamiento entre individuos diferentes de la misma especie, mecanismo denominado [[alogamia]]. Las amarilidóideas presentan varias estrategias para impedir la autopolinización y favorecer, por lo tanto, la alogamia. Así hay especies [[autoincompatibilidad|autoincompatibles]], es decir que solo pueden producir semillas si reciben polen de individuos que no estén genéticamente relacionados, como ocurre en numerosas especies de ''[[Hippeastrum]]''.<ref name="once">{{Enlace roto|1=http://www.amaryllidaceae.orgbio/reproSX.htm |2=http://www.amaryllidaceae.orgbio/reproSX.htm |bot=InternetArchiveBot }}</ref><ref name="doce">Williams, M. 1980. Self-sterility in ''Hippeastrum'' (''Amaryllis'') species. ''Amaryllis Bulletin'' 1:20.</ref>
+
+La dicogamia ([[protandria]] o [[protoginia]]) también es un mecanismo promotor de la alogamia en numerosas especies de amarilidóideas. En este caso, el momento de la madurez del polen o del estigma son diferentes, por lo que no es posible que el polen pueda polinizar los pistilos de la misma flor. En ''[[Hippeastrum]]'', por ejemplo, el polen se libera aproximadamente dos días antes de que el estigma de la misma flor se encuentre receptivo, por lo que la autopolinización en esta especie es bastante poco probable.<ref name="once" /> 
+
+Finalmente, la [[heterostilia]] es otro de los mecanismos promotores de la alogamia presente en varias especies de amarilidóideas. En este caso, existen dos tipos de flores (raramente tres): flores con estilo largo y estambres cortos y flores son estilo corto y estambres largos. Las únicas polinizaciones legítimas (es decir, que pueden dar origen a semillas) son aquellas que se realizan entre el polen producido por anteras del mismo tamaño que los pistilos, por lo que, nuevamente, se impide la autopolinización. La heterostilia es frecuente en especies de ''[[Narcissus]]''.<ref name="dulberger">Dulberger, R. 1964. Flower dimorphism and self-incompatibility in ''Narcissus tazetta'' ''L. Evolution'' 18: 361-363.</ref><ref name="trece">Lloyd, D.G., Webb, C.J., Dulberger, R. 1990. Heterostyly in species of ''Narcissus'' (Amaryllidaceae), Hugonia (Linaceae) and other disputed cases. ''Plant Systematics and Evolution'' 172: 215-227.</ref>
+
+=== Polinización ===
+
+[[Archivo:Hyles_gallii,_Lodz(Poland)01(js).jpg|thumb|150px|Las mariposas de la familia [[Sphingidae]] son polinizadoras de varias especies de amarilidóideas.]] 
+La autoincompatibilidad, la hercogamia y heterostilia son estrategias reproductivas que favorecen la alogamia en las amarilidóideas y que exigen que el polen sea transportado entre plantas diferentes. Ese transporte se realiza a través de insectos o pájaros.<ref name="catorce">{{Cita web |url=http://www.amaryllidaceae.org/eco/pollinisation.htm |título=Pollinisation, pollinisateur des Amaryllidacées<!-- Título generado por un bot --> |fechaacceso=8 de agosto de 2007 |urlarchivo=https://web.archive.org/web/20070928045336/http://www.amaryllidaceae.org/eco/pollinisation.htm |fechaarchivo=28 de septiembre de 2007 }}</ref>
+
+Las vistosas flores de Amaryllidaceae son [[polinización|polinizadas]] por abejas, avispas, mariposas, polillas y pájaros. Cada especie ha desarrollado diferentes métodos para asegurar la visita de pájaros o insectos y, por ende, el transporte del polen. Por ejemplo, las amarilidóideas adaptadas a la polinización por mariposas nocturnas ([[Sphingidae]]) presentan flores con un tubo perigonial largo, colores claros, un perigonio que se expande completamente de noche, fuerte fragancia y abundante producción de néctar. Las especies de los géneros ''[[Crinum]]'', ''[[Cyrtanthus]]'' y ''[[Pancratium]]'' del sur de África presentan estas características.<ref name="quince">Manning J.C. y D. Snijman. 2002. Hawkmoth-pollination in ''Crinum variabile'' (Amaryllidaceae) and the biogeography of sphingophily in southern African Amaryllidaceae. ''South African Journal of Botany'' 68: 212-216</ref>
+
+=== Dispersión ===
+
+Las [[semilla]]s son usualmente [[Dispersión de los propágulos|dispersadas]] por el viento o el agua, pero en algunos taxones, como en ''[[Eucharis]]'' subgen. ''Eucharis'', las semillas azules que contrastan con las cápsulas naranjas brillantes, promueven la dispersión por pájaros. Las semillas grandes, carnosas, sin [[fitomelanina]]s han aparecido numerosas veces dentro de la familia. Algunas son dispersadas por agua.
+
+== Fitoquímica y toxicidad ==
+
+Las amarilidóideas presentan un tipo único de [[alcaloide]]s derivados de la [[tirosina]] llamados [[norbeladina]]s. Tales alcaloides son responsables de las propiedades ponzoñosas de un gran número de especies de la subfamilia. Se conocen más de 200 estructuras diferentes, de las cuales 79 fueron identificadas solamente en el género ''[[Narcissus]]''.<ref name="cero" />
+Las amarilidóideas no presentan [[sulfuro de alilo]] (característico de las Alliáceas), [[antocianidina]]s, ácido elágico, [[saponinas]] ni [[inulina]]. Los [[flavonol]]es pueden o no estar presentes.<ref name="dos" />
+
+Las amarilidóideas están dotadas de diversas defensas químicas contra la [[herbivoría]] (insectos, mamíferos). Entre tales mecanismos de defensa se hallan los [[alcaloide]]s y las [[lectina]]s. Si bien la presencia de estas substancias brinda a las plantas un mecanismo eficaz de defensa contra los animales herbívoros, las hacen altamente tóxicas para los humanos. De hecho, los nombres vernáculos de algunas especies aluden a esta característica. Así, ''[[Boophone disticha]]'' es conocido en [[Sudáfrica]] como "''gifbol''" (bulbo venenoso) debido a su legendaria toxicidad.<ref name="dieciseis">{{Cita web |url=http://www.amaryllidaceae.org/pharmaco/toxique.htm |título=Toxicité des Amaryllidaceae<!-- Título generado por un bot --> |fechaacceso=9 de agosto de 2007 |urlarchivo=https://web.archive.org/web/20130424021833/http://amaryllidaceae.org/pharmaco/toxique.htm |fechaarchivo=24 de abril de 2013 }}</ref> Esta propiedad era utilizada por los aborígenes de África Austral para envenenar las puntas de sus flechas al realizar cacerías.<ref name="dieciseis" /> La mayoría, sino todas, las amarilidóideas son tóxicas para los humanos. A modo de ejemplo, ''[[Amaryllis belladonna]]'' presenta un alcaloide en el bulbo llamado [[licorina]], el cual afecta al corazón y si los bulbos son ingeridos en cantidad pueden ser mortales.<ref name="dieciseis" /> Los géneros ''[[Ammocharis]], [[Boophone]], [[Brunsvigia]], [[Clivia]], [[Crinum]], [[Cyrtanthus]], [[Galanthus]], [[Haemanthus]], [[Hymenocallis]], [[Narcissus]], [[Nerine]], [[Scadoxus]]'' y ''[[Zephyranthes]]'' han sido citados como tóxicos para los humanos debido a la presencia de [[alcaloide]]s en los bulbos u otras partes de la planta.<ref name="diecisiete">Munday, J. 1988. ''Poisonous Plants in South African Gardens and Parks. A Field Guide.'' Delta Books, Craighall, Johannesburg</ref>
+
+== Sistemática ==
+
+=== [[Filogenia]] ===
+El análisis combinado de tres secuencias de [[ADN]] de [[cloroplasto]] para 50 géneros de amarilidóideas analizados conjuntamente con miembros de la subfamilia de las alióideas y de las familias [[Behniaceae]], [[Convallariaceae]], [[Hyacinthaceae]], [[Themidaceae]], y [[Hemerocallidaceae]] resolvió a las amarilidóideas como un grupo [[monofilético]] y a las agapantóideas como su [[clado]] más estrechamente relacionado. A su vez, dispuso al clado agapantóideas-amarilidóideas como el clado hermano de las alióideas.<ref name="Chase et al. 1995a">{{cita libro
+| apellido =Chase
+| nombre =M. W.
+| coautores =Duvall, M. R., Hills, H. G., Conran, J. G., Cox, A. V., Eguiarte, L. E., Hartwell, J., Fay, M. F., Caddick, L. R., Cameron, K. M., y Hoot, S.
+| editor =Rudall, P. J., Cribb, P. J., Cutler, D. F.
+| título =Monocotyledons: Systematics and evolution.
+| edición =Royal Botanic Gardens
+| año =1995
+| ubicación =Kew
+| páginas =109-137
+| capítulo =Molecular systematics of Lilianae.
+}}</ref><ref name="Meerow y Snijman 1998">{{cita libro
+| apellido =Meerow
+| nombre =A. W.
+| enlaceautor =Alan W. Meerow
+| apellidos2 =Snijman
+| nombre2 =D. A.
+| enlaceautor2 =Dierdre Snijman
+| editor =Kubitzki, K.
+| título =The families and genera of vascular plants, vol 3, Monocotyledons: Lilianae (except Orchidaceae).
+| edición =Royal Botanic Gardens
+| año =1998
+| editorial = Springer-Verlag
+| ubicación =Berlin
+| páginas =83-110
+| capítulo =Amaryllidaceae.
+}}</ref><ref name="Meerow et al. 1999a">{{Cita publicación
+|autor =Meerow, A. W.
+|coautores=Fay, M. F., Guy, C. L., y Li, Q. -B.
+|año=1999a
+|título=:Systematics of Amaryllidaceae based on cladistic analysis of plastid ''rbcL'' and ''trnL-F'' sequence data.
+|revista=Amer. J. Bot.
+|número=86
+|páginas=1325-1345
+|fechaacceso= 25 de febrero de 2008
+}}</ref><ref name="Meerow et al. 1999b">{{Cita publicación
+|autor =Meerow, A. W.
+|coautores=Fay, M. F., Chase, M. W., Guy, C. L., y Li, Q. -B..
+|año=1999b
+|título=:The new phylogeny of Amaryllidaceae.
+|revista=Herbertia
+|número=54
+|páginas=180-203
+|fechaacceso= 25 de febrero de 2008
+}}</ref> 
+
+Las caracterizaciones tribales dentro de la familia fueron provistas por [[Alan W. Meerow]] (1995<ref name="Meerow 1995">{{cita libro
+| apellido =Meerow
+| nombre =A. W.
+| editor =Rudall, P. J., Cribb, P. J., Cutler, D. F., y Humphries, C. J.
+| título =Monocotyledons: Systematics and evolution.
+| edición =Royal Botanic Gardens
+| año =1995
+| ubicación =Kew
+| páginas =169-179
+| capítulo =Towards a phylogeny of Amaryllidaceae.
+}}</ref>), Meerow ''et al.'' (1999a,<ref name="Meerow et al. 1999a" /> b,<ref name="Meerow et al. 1999b" /> 2000a,<ref name="Meerow et al. 2000a">{{cita libro
+| apellido =Meerow
+| nombre =A. W.
+| coautores =Fay, M. F., Chase, M. W., Guy, C. I., Li, Q., -B., Snijman, D., y S. -L. Yang
+| editor =Wilson, K. L. y Morrison, D. A.
+| título =Monocots: Systematics and evolution.
+| edición =CSIRO Publ.
+| año =2000a
+| ubicación =Collingwood, Australia
+| páginas =372-386
+| capítulo =Phylogeny of Amaryllidaceae: molecules and morphology.
+}}</ref> b<ref name="Meerow et al. 2000b">{{Cita publicación
+|autor =Meerow, A. W.
+|coautores=Guy, C. L., Li, Q. -B. y Yang, S. -L.
+|año=2000b
+|título=:Phylogeny of the American Amaryllidaceae based on nrDNA ITS sequences.
+|revista=Syst. Bot.
+|número=25
+|páginas=708-726
+|fechaacceso= 25 de febrero de 2008
+}}</ref>), y Meerow y Snijman (1998,<ref name="Meerow y Snijman 1998" /> 2006<ref name="Meerow y Snijman 2006">{{Cita publicación
+|autor =Meerow, A. W.
+|autor2=Snijman, D. A.
+|año=2006
+|título=:The never-ending story: multigene approaches to the phylogeny of Amaryllidaceae.
+|revista=Aliso
+|número=22
+|páginas=355-366
+|fechaacceso= 25 de febrero de 2008
+}}</ref>). 
+
+[[Amaryllideae]] (''[[Amaryllis]], [[Nerine]], [[Crinum]]'' y afines) es hermana de los demás géneros, Amaryllideae es fácilmente reconocible por las apomorfías de la presencia de una vaina de esclerénquima en el escapo, polen bisulcado con una exina espinosa, óvulos con un solo tegumento, semillas no durmientes, ricas en agua que no tienen fitomelaninas y tienen embrión clorofílico. 
+
+Entre los demás géneros, [[Haemantheae]] (que contiene por ejemplo a ''[[Haemanthus]], [[Clivia]]'') son diagnosticados por sus frutos ser bayas, y están presentes en África, mientras que el resto de los géneros son americanos y eurasiáticos y forman un clado. 
+
+Un gran grupo de géneros americanos (''[[Hymenocallis]], [[Eucharis]], [[Habranthus]], [[Zephyranthes]], [[Hippeastrum]], ''y'' [[Griffinia]]'') probablemente forman un grupo monofilético. Podrían ser reconocidos por sus brácteas obvolutas espatáceas (es decir, dos brácteas que se solapan en la yema de forma que una mitad de cada una es externa y la otra mitad es interna). Los géneros eurasiáticos, como ''[[Lycoris (planta)|Lycoris]]'', ''[[Narcissus]], [[Leucojum]]'', y ''[[Galanthus]]'', también forman un clado, que aparentemente no tiene sostén morfológico.
+
+El [[cladograma]] que sintetiza las [[relaciones filogenéticas]] entre las tribus y subtribus de las amarilidóideas se provee a continuación:
+
+{{Clade
+| style= font-size:90%; line-height:100%
+| 1= {{clade
+| label2= '''AMARYLLIDOIDEAE'''  
+| 1= [[Agapanthoideae|AGAPANTHOIDEAE]]
+| 2= {{clade
+| label1= ''[[Amaryllideae]]'' 
+| 1= {{clade
+| 1= [[Amaryllidinae]]
+| 2= {{clade
+| 1= [[Boophoninae]]
+| 2= {{clade
+| 1= [[Strumariinae]]
+| 2= [[Crininae]]
+}}
+}}
+}}
+| 2= {{clade
+| 1= {{clade
+| 1= ''[[Cyrtantheae]]''
+| 2= {{clade
+| 1= ''[[Haemantheae]]''
+| 2= ''[[Calostemmateae]]''
+}}
+}}
+| 2= {{clade
+| label1= Clado euroasiático
+| label2= Clado americano
+| 1= {{clade
+| 1= ''[[Lycorideae]]'' 
+| label2= Tribus europeas
+| 2= {{clade
+| 1= ''[[Galantheae]]''
+| 2= {{clade
+| 1= ''[[Pancratieae]]''
+| 2= ''[[Narcisseae]]''
+}}
+}}
+}}
+| 2= {{clade
+| label1= Clado "Hippeastroide" 
+| label2= Clado andino
+| 1= {{clade
+| 1= ''[[Griffineae]]''
+| label2= ''[[Hippeastreae]]''
+| 2= {{clade
+| 1= ''[[Hippeastrineae]]''
+| 2= ''[[Zephyranthinea]]''
+}}
+}}
+| 2= {{clade
+| 1= {{clade
+| 1= ''[[Eustephieae]]''
+}}
+| 2= {{clade
+| 1= {{clade
+| 1= ''[[Stenomesseae]]''
+| 2= ''[[Eucharideae]]''
+}}
+| 2= {{clade
+| 1= {{clade
+| 1= ''[[Clinantheae]]''
+| 2= ''[[Hymenocallideae]]''
+}}
+}} 
+}}
+}}
+}}
+}}
+}}
+}}
+}}
+}}
+
+=== Las tribus de Amaryllidoideae ===
+
+La subfamilia, según se desprende de los [[análisis filogenético]]s, se originó en [[Gondwana]] occidental (África) y luego migró hacia el resto del mundo. Las 800 especies de la subfamilia pueden ordenarse en 13 [[tribu (biología)|tribus]] las que, a su vez, pueden agruparse en [[clado]]s según sugiere el análisis filogenético de las mismas basado en secuencias de ADN plastídico.<ref name="Meerow y Snijman 1998" /> Tales clados son congruentes con la distribución geográfica de las tribus.<ref name="siete">Meerow, A.; Fay, M.; Chae, M. Guy, Ch. & Q-B. Li, Zaman, F. y Chase, M. 1999. Systematics of Amaryllidaceae based on cladistic analysis of plastid ''rbcL ''and ''trnL-F'' sequence data. ''American Journal of Botany'' 86: 1325-1345.</ref> Un primer clado, formado por la tribu Amaryllideae, es hermano del resto de la familia. Las dos tribus africanas restantes (Haemantheae y Cyrtantheae) y la tribu de Australasia (Calostemmataceae) conforman un segundo clado. Finalmente, los elementos americanos y euroasiáticos de la familia conforman dos clados separados, monofiléticos y hermanos entre sí.<ref name="cuatro">Meerow, A.; Fay, M. y Chae, M. Guy, Ch. y Q-B. Li. The New Phylogeny of the Amaryllidaceae. ''Herbertia'' 54:180-203; 1999</ref>
+Las tribus de Amaryllidaceae, el número de géneros que componen cada una, su número cromosómico básico y algunas características de cada una, se listan a continuación:<ref name="cuatro" />
+
+* '''[[Amaryllideae]]''' (11 géneros, x=10 y 11): esta tribu está caracterizada por la presencia de fibras cartilaginosas en las hojas, [[escapo]]s con esclerénquima, [[polen]] bisulcado con exina espinulosa (los granos de polen son monosulcados y con exina reticulada en los restantes géneros de la familia) y por los [[óvulo (Botánica)|óvulos]] unitégmicos. Las semillas de los miembros de esta tribu son verdes y carnosas y no presentan un período de dormición o latencia, por lo que germinan rápidamente, incluso sobre la misma planta madre. Varios géneros populares en jardinería pertenecen a esta tribu, enteramente africana, tales como ''[[Amaryllis]], [[Crinum]]'' y ''[[Nerine]].''<ref name="Snj 96">Snijman, D. A. and H. P. Linder. 1996. Phylogenetic relationships, seed characters, and dispersal system evolution in Amaryllideae (Amaryllidaceae). Annals of the Missouri Botanical Garden 83: 362-386.</ref>
+
+* ''' [[Cyrtantheae]]''' (1 género, x=8): consiste en un solo género endémico de África, ''[[Cyrtanthus]],'' el cual ha sido separado de los restantes miembros de Haemantheae para disponerlo en su propia tribu. Comparte con algunos géneros de Haemantheae el mismo número cromosómico (x=8) y la distribución estrictamente africana, pero se distingue por sus cápsulas loculicidas. Las semillas chatas, aladas y con fitomelaninas distinguen a Cyrtantheae de todas las restantes tribus africanas. Es, por otro lado, la tribu más diversa en cuanto a [[morfología floral]]. 
+
+* '''[[Haemantheae]]''' (6 géneros, x= 6, 8, 9, 11 y 12): esta tribu africana comprende géneros que presentan fruto en forma de baya carnosa y con semillas de viabilidad breve. En general, no tienen bulbo sino raíces fasciculadas, como por ejemplo ''[[Clivia]], [[Scadoxus]]'' y ''[[Cryptostephanus]]''<ref name="meerow &Clayton">Meerow, A. W., & Clayton J. R. 2004. Generic relationships among the baccate-fruited Amaryllidaceae (tribe Haemantheae) inferred from plastid and nuclear non-coding DNA sequences. Plant Syst. Evol. 244: 141-155.</ref>
+
+* '''[[Calostemmateae]]''' (2 géneros, x= 10). Esta tribu consiste en dos géneros, ''[[Proiphys]]'' y ''[[Calostemma]],'' que constituyen un componente de Australasia aislado del resto de la familia. 
+
+* '''[[Lycoridae]]''' (2 géneros, x= 11). Constituye el linaje de Asia central y oriental de la familia. Los dos géneros que la componen ''([[Lycoris (planta)|Lycoris]]'' y ''[[Ungernia]])'' están estrechamente relacionados filogenéticamente con la tribu Pancratiae.
+
+* '''[[Pancratieae]]''' (2 géneros, x= 11). Es una tribu distribuida en el Viejo Mundo, con una posición filogenética bastante controvertida. ''[[Pancratium]]'' es el miembro de la tribu con una distribución más amplia.
+
+* '''[[Narcisseae]]''' (2 géneros, x=7, 10 y 11). Caracterizada por un escapo sólido y brácteas espatáceas fusionadas en un tubo. ''[[Narcissus]]'' presenta paraperigonio, el cual está ausente en ''[[Sternbergia]].''
+
+* '''[[Galantheae]]''' (5 géneros, x=7, 8, 9, 11 y 12), es una tribu muy relacionada con la anterior y, de hecho, para algunos taxónomos debe considerarse una subtribu de Narcisseae. ''[[Galanthus]]'' y ''[[Leucojum]]'' son dos géneros popularmente conocidos en [[jardinería]].
+[[Archivo:Hippeastrum bicolor.jpg|thumb|''[[Hipeastrum bicolor]]''.]]
+* '''[[Hippeastreae]]''' (ca 10 géneros, x= 6, 8, 9, 10, 11 y 12). Es una tribu neotropical originaria de América. Está caracterizada por un escapo hueco y cierto desarrollo del paraperigonio. ''[[Hippeastrum]],'' ''[[Griffinia]], [[Habranthus]],'' y ''[[Sprekelia]]'' son algunos de los géneros de esta tribu. 
+
+* '''[[Eucharideae]]''' (4 géneros, x= 23). Tribu americana con representantes originarios del este de [[Los Andes]]. Presentan hojas largas y pecioladas. Los géneros que constituyen esta tribu son ''[[Eucharis]], '' ''[[Caliphuria]], '' ''[[Urceolina]]'' y ''[[Plagiolirion]]''.
+
+* '''[[Stenomesseae]]''' (8 géneros, x=23). Es una tribu andina, caracterizada por un número cromosómico 2n=46 y por un paraperigonio bien desarrollado en la mayoría de los géneros. ''[[Stenomesson]]'' es uno de los representantes de la tribu.
+
+* '''[[Hymenocallideae]]''' (3 géneros, x=23). Tribu americana constituida por los géneros ''[[Ismene (planta)|Ismene]],'' ''[[Hymenocallis]]'' y ''[[Leptochiton]],'' los que presentan una corona estaminal muy desarrollada. 
+
+* '''[[Eustephieae]]''' (3 géneros, x=23). Esta tribu representa un clado de los Andes centrales y australes. Los géneros ''[[Eustephia]],'' ''[[Hieronymiella]]'' y ''[[Chlidanthus]]'' presentan semillas secas, chatas y discoideas.
+
+=== Listado de géneros ===
+
+La familia cuenta con 59 géneros y más de 800 especies. Los géneros más representados son ''[[Crinum]]'' (130 especies), ''[[Hippeastrum]]'' (70 especies), ''[[Zephyranthes]]'' (60 especies), ''[[Hymenocallis]]'' (50 especies), ''[[Cyrtanthus]]'' (50 especies), ''[[Haemanthus]]'' (40 especies), y ''[[Narcissus]]'' (30 especies).
+
+Los géneros actualmente aceptados de Amaryllidaceae son los siguientes (los sinónimos se listan entre paréntesis).
+
+* ''[[Acis (planta)|Acis]]'' [[Richard Anthony Salisbury|Salisb.]]
+* ''[[Amaryllis]]'' [[Carlos Linneo|L.]] 
+* ''[[Ammocharis]]'' [[William Herbert|Herb.]] (Incl.: ''[[Cybistetes]]'' [[Edgar Wolston Bertram Handsley Milne-Redhead|Milne-Redh.]] & [[Herold Georg Wilhelm Johannes Schweickerdt|Schweick.]]) 
+* ''[[Apodolirion]]'' [[John Gilbert Baker|Baker]] 
+* ''[[Boophone]]'' [[Herb.]] 
+* ''[[Brunsvigia]]'' [[Lorenz Heister|Heist.]] 
+* ''[[Caliphruria]]'' Herb. 
+* ''[[Calostemma]]'' [[Robert Brown|R.Br.]] 
+* ''[[Chlidanthus]]'' Herb. (incl.: ''[[Castellanoa]]'' [[Traub]])
+* ''[[Clinanthus]]'' Herb. (sin.: ''[[Callithauma]]'' Herb.; ''[[Crocopsis]]'' Pax; ''[[Anax]]'' [[Pierfelice Ravenna|Ravenna]])
+* ''[[Clivia]]'' [[John Lindley|Lindl.]] 
+* ''[[Crinum]]'' L. 
+* ''[[Crossyne]]'' Salisb.
+* ''[[Cryptostephanus]]'' [[Friedrich Welwitsch|Welw.]] ex Baker 
+* ''[[Cyrtanthus]]'' [[William Aiton|Aiton]] (sin: ''[[Anoiganthus]]'' Baker; ''[[Vallota]]'' Salisb. ex Herb.)
+* ''[[Eucharis]]'' [[Jules Emile Planchon|Planch.]] & [[Jean Jules Linden|Linden]] 
+* ''[[Eucrosia]]'' [[Ker Gawl.]] (sin: ''[[Callipsyche]]'' Herb.)
+* ''[[Eustephia]]'' [[Antonio José de Cavanilles|Cav.]] 
+* ''[[Galanthus]]'' [[L.]] 
+* ''[[Gethyllis]]'' [[L.]] (sin.: ''[[Klingia]]'' [[Schönl.]])
+* ''[[Griffinia]]'' [[John Bellenden Ker Gawler|Ker Gawl.]] (incl. ''[[Hyline]]'' Herb. como subgénero)
+* ''[[Griffiniopsis]]'' [[Dutilh]] & [[Alan W. Meerow|Meerow]] (sin.: ''[[Eithea]]'' Ravenna)
+* ''[[Habranthus]]'' Herb. (sin.: ''[[Zephyranthella]]'' (Pax) Pax; ''[[Haylockia]]'' Herb.)
+* ''[[Haemanthus]]'' L. 
+* '' [[Hannonia]]'' [[Josias Braun-Blanquet|Braun-Blanq.]] & [[René Charles Maire|Maire]] 
+* ''[[Hessea]]'' Herb. (sin.: ''[[Kamiesbergia]]'' [[Dierdre Snijman|Snijman]])
+* ''[[Hieronymiella]]'' [[Ferdinand Albin Pax|Pax]] (sin.: ''[[Eustephiopsis]]'' [[Robert Elias Fries|R.E.Fr.]])
+* ''[[Hippeastrum]]'' Herb. (sin: ''[[Moldenkea]]'' [[Traub]])
+* ''[[Hymenocallis]]'' Salisb. 
+* ''[[Ismene (planta)|Ismene]]'' Salisb. ex Herb (incl. ''[[Elisena]]'' Herb. y ''[[Pseudostenomesson]]'' Velarde como subgéneros) 
+* ''[[Lapiedra]]'' [[Mariano Lagasca|Lag.]] 
+* ''[[Leptochiton]]'' [[Joseph Robert Sealy|Sealy]]
+* ''[[Leucojum]]'' L. 
+* ''[[Lycoris (planta)|Lycoris]]'' Herb. 
+* ''[[Mathieua]]'' [[Johann Friedrich Klotzsch|Klotzsch]] 
+* ''[[Namaquanula]]'' [[Dietrich Müller-Doblies|D.Müll.-Doblies]] & [[Ute Müller-Doblies|U.Müll.-Doblies]] 
+* ''[[Narcissus]]'' L. (incluidos ''[[Braxireon]]'' Raf. y ''[[Tapeinanthus]]'' Herb.)
+* ''[[Nerine]]'' Herb. 
+* ''[[Pamianthe]]'' [[Otto Stapf|Stapf]] 
+* ''[[Pancratium]]'' L. (sin.: '' [[Mizonia]]'' A.Chev.; ''[[Chapmanolirion]]'' Dinter )
+* ''[[Paramongaia]]'' [[Octavio Velarde|Velarde]] 
+* ''[[Phaedranassa]]'' Herb. (sin: ''[[Neostricklandia]]'' Rauschert; '' [[Stricklandia]]'' Baker)
+* ''[[Phycella]]'' Lyndl. (incl.:''[[Famatina (planta)|Famatina]]'' Ravenna) 
+* ''[[Placea]]'' [[John Miers|Miers]] 
+* ''[[Plagiolirion]]'' Baker 
+* ''[[Proiphys]]'' Herb. (sin.: ''[[Eurycles]]'' Salisb. ex Schult. & Schult.)
+* ''[[Pyrolirion]]'' Herb. 
+* ''[[Rauhia]]'' Traub 
+* ''[[Rhodophiala]]'' [[Karel Presl|C.Presl]] (sin.: ''[[Rhodolirium]]'' [[Phil.]]; ''[[Rhodolirion]]'' [[Dalla Torre]] & Harms)
+* ''[[Scadoxus]]'' [[Raf.]] (sin: ''[[Choananthus]]'' Rendle)
+* ''[[Sprekelia]]'' [[Lorenz Heister|Heist.]] 
+* ''[[Stenomesson]]'' Herb. (sin: ''[[Stenomesson|Pucara]]'' Ravenna)
+* ''[[Sternbergia]]'' [[Franz de Paula Adam von Waldstein|Waldst.]] & [[Pál Kitaibel|Kit.]] 
+* ''[[Strumaria]]'' [[Jacq.]] ex [[Willd.]] (Sin.: ''[[Bokkeveldia]]'' [[D.Müll.-Doblies]] & [[U.Müll.-Doblies]]; ''[[Carpolyza]]'' Salisb.; * ''[[Gemmaria]]'' Salisb.; ''[[Carpolyza]]'' Salisb.; ''[[Tedingea]]'' D.Müll.-Doblies & U.Müll.-Doblies) 
+* ''[[Traubia]]'' [[Harold Norman Moldenke|Moldenke]]
+* ''[[Ungernia]]'' [[Alexander von Bunge|Bunge]] 
+* ''[[Urceolina]]'' [[Ludwig Reichenbach|Rchb.]] (sin: '' [[Collania]]'' [[Josef August Schultes|Schult.]] & [[Julius Hermann Schultes|Schult.f.]]; ''[[Pseudourceolina]]'' [[Julio César Vargas Calderón|Vargas]])
+* ''[[Vagaria]]'' Herb. 
+* ''[[Worsleya]] '' ([[William Watson|W.Watson]] ex Traub) [[Traub]]
+* ''[[Zephyranthes]]'' Herb. (sin: ''[[Cooperia]]'' Herb.)
+
+El género monotípico ''[[Stenomesson|Pucara]]'' Ravenna ha sido incluido dentro de ''[[Stenomesson]]'' Herb. de acuerdo a los estudios filogenéticos realizados sobre secuencias de ADN nuclear y plastídico.<ref name="Meerow 2004">Meerow, A.W., Van Der Werff, H. 2004. ''Pucara'' (Amaryllidaceae) reduced to synonymy with ''Stenomesson'' on the basis of nuclear and plastid DNA spacer sequences, and a new related species of ''Stenomesson''. Systematic Botany.</ref> El género ''[[Acis (planta)|Acis]]'' ha sido re-instalado en 2004 como una segregación de varias especies de ''[[Leucojum]]'' después de realizados los estudios filogenéticos sobre datos moleculares del ADN y la morfología de ''[[Leucojum]]'' y ''[[Galanthus]]''.<ref name="Lledó 2004">Lledó Ma D., Davis A.P., Crespo M.B., Chase M.W., Fay M.F. 2004. Phylogenetic analysis of ''Leucojum'' and ''Galanthus'' (Amaryllidaceae) based on plastid matK and nuclear ribosomal spacer (ITS) DNA sequences and morphology. Plant Syst. Evol., 246(3-4): 223-243..</ref> El estudio de los cromosomas de varias especies de la tribu Amaryllideae llevó a algunos taxónomos a la creación de varios géneros, muchos de ellos monotípicos, tales como ''[[Bokkeveldia]]'', ''[[Tedingea]]'', ''[[Namaquanula]]'', ''[[Kamiesbergia]]'' y a la re-instalación del viejo género ''[[Gemmaria]]''.<ref name="MD&MD 1985">Mueller-Doblies. D. & Mueller-Doblies, U. 1985. De Liliifloris notulae 2. De taxonomia subtribus Strumarinae (Amaryllidaceae). Botanische Jahrbücher fur Systematik 107: 17-47.</ref> No obstante, estudios posteriores condujeron a la reducción de los mismos como sinónimos de ''[[Hessea]]'' y ''[[Strumaria]]''.<ref name="Snj 93">Snijman D. 1993. Review of the Systematics of the Strumariinae (Amaryllidaceae). Herbertia 48(1992): 52-57.</ref><ref name="Snj 92">Snijman, D.A. 1992. Notes on the Strumariinae (Amaryllidaceae: Amaryllideae): six new taxa in ''Strumaria'' and ''Hessea'' from the central and northwestern Cape, South Africa, and southern Namibia. Bothalia 22(1): 1-11.</ref><ref name="Snj 94">Snijman, D.A. 1994. Systematics of ''Hessea'', ''Strumaria'' and ''Carpolyza'' (Amaryllideae: Amaryllidaceae). Contributions from the Bolus Herbarium, 16. 162p. CapeTown.</ref> Sobre la base de varios aspectos morfológicos, se consideró que el género ''[[Hyline]]'' no reunía suficientes diferencias para mantenerlo separado de ''[[Griffinia]]'' y fue transferido como un subgénero de este último.<ref name="Rav69">Ravenna, P.F. 1969. Contribution to South American Amaryllidaceae. III. Plant Life 25:55-76.</ref>
+
+=== Híbridos intergenéricos ===
+
+En las amarilidóideas se han obtenido varios híbridos intergenéricos en forma artificial los cuales se propagan asexualmente. Estos híbridos de origen hortícola ([[notogénero]]s) reciben nombres que incluyen el de los dos géneros que le dieron origen. Algunos de los notogéneros reconocidos de amarilidóideas, con sus correspondientes sinónimos, son:
+
+* ''[[× Amarcrinum]]'' [[Coutts]] (sin.:'' × Crindonna'' [[Ragion.]]; ''× Crinodonna'' [[Stapf]]; ''× Amarcrinaflora''): es el resultado del cruzamiento entre especies del género ''[[Amaryllis]]'' con miembros del género ''[[Crinum]]''.<ref name="diecinueve">Traub H.P. 1961. The genus × Crinodonna 1921-1960. Catalogue of ''× Crinodonna'' cultivars. ''Plant Life'' 17: 65-74.</ref> 
+
+* ''[[× Amarine]]'' [[Sealy]], es el resultado del cruzamiento entre ''[[Amaryllis]]'' con ejemplares del género ''[[Nerine]]''.<ref name="veinte">Sealy, J. Roy. Hort. Soc. 93: 430. 1968.</ref> 
+
+* ''[[× Hippeastrelia]],'' es el resultado del cruzamiento entre una especie de ''[[Hippeastrum]]'' con una especie de ''[[Sprekelia]]''.<ref name="veintiuno">Manning, R. 1974. ''Sprekelia-Amaryllis'' cross. ''Plant Life'', 30:85-86.</ref>
+
+== Importancia económica ==
+
+Muchas de las especies de amarilidóideas son populares como plantas ornamentales en parques y jardines. Así, varias especies y variedades de los géneros ''[[Crinum]],'' ''[[Nerine]],'' ''[[Amaryllis]],'' ''[[Leucojum]],'' e ''[[Hippeastrum]]'' se cultivan con ese objeto desde hace siglos. Una mención aparte merece el caso de ''[[Narcissus]],'' cultivado en varias partes del mundo como ornamental en jardines y también para flor de corte.
+
+También se cultivan ''[[Eucharis]], [[Galanthus]], [[Haemanthus]], [[Hymenocallis]],'' ''[[Lycoris (planta)|Lycoris]]'' y ''[[Cyrtanthus]]''. Otros géneros, tales como ''[[Habranthus]]'' y ''[[Zephyranthes]],'' no son tan conocidos, pero su cultivo y mejoramiento ya se ha establecido en varias partes del mundo.<ref name="veintitres">Hessayon, D.G. ''The Bulb Expert.'' Transworld Publishers Ltd. Londres, 1999.</ref><ref name="veinticuatro">Taylor, P. 1996. ''Gardening with bulbs, a practical and inspirational guide.'' Pavillion Books Ltd., Londres.</ref> 
+
+Muchos taxones son utilizados por pueblos indígenas por sus usos medicinales, como saborizantes, psicotrópicos, y otros propósitos.
+
+== La diversidad de tipos de flores en las Amarilidóideas ==
+
+<gallery>
+Archivo:Starr_021019-0011_Zephyranthes_citrina.jpg|''Zephyranthes citrina''
+Archivo:Narcissus pseudonarcissus2.jpg|''Narcissus pseudonarcissus''
+Archivo:Eucharis amazonica2MTFL.jpg|''Eucharis amazonica''
+Archivo:HippeastrumRed.jpg|''Hippeastrum''
+</gallery>
+
+== Véase también ==
+
+* [[Clasificación de los organismos vegetales]]
+
+== Referencias ==
+
+{{Listaref|2}}
+== Bibliografía ==
+
+* {{cita libro
+| apellido =Judd
+| nombre =W. S.
+| coautores =C. S. Campbell, E. A. Kellogg, P. F. Stevens, M. J. Donoghue
+| título =Plant Systematics: A Phylogenetic Approach, Third edition.
+| año =2007
+| editorial = Sinauer Associates
+| ubicación =Sunderland, Massachusetts
+| id = ISBN 978-0-87893-407-2
+| páginas =270-272
+| capítulo =Amaryllidaceae
+}}
+* {{cita libro
+| apellido =Simpson
+| nombre =Michael G.
+| título =Plant Systematics.
+| año =2005
+| editorial = Elsevier Inc.
+| id = ISBN 0-12-644460-9, ISBN 978-0-12-644460-5
+| páginas =169-171
+| capítulo =Amaryllidaceae
+}}
+* {{cita web
+|url =http://www.mobot.org/MOBOT/Research/APweb/orders/asparagalesweb.htm#Amaryllidaceae
+|título =Amaryllidaceae
+|fechaacceso = 15 de enero de 2009
+|apellido = Stevens
+|nombre =P. F.
+|año =2001 en adelante
+|obra =[http://www.mobot.org/MOBOT/research/APweb/ Angiosperm Phylogeny Website (Versión 9, junio de 2008, y actualizado desde entonces)]
+|idioma = inglés
+}}
+* {{cita web
+ |url          = http://delta-intkey.com/angio/www/amarylli.htm
+ |título      = Amaryllidaceae
+ |fechaacceso  = 4 de noviembre de 2007
+ |apellido     = Watson
+ |nombre       = L.
+ |autor2       = Dallwitz, M. J.
+ |obra         = [http://web.archive.org/web/http://delta-intkey.com/angio/www/index.htm The families of flowering plants: descriptions, illustrations, identification, and information retrieval.]  Version: 1st June 2007.
+ |idioma       = inglés
+ |urlarchivo   = https://web.archive.org/web/20071012220749/http://delta-intkey.com/angio/www/amarylli.htm
+ |fechaarchivo = 12 de octubre de 2007
+}}
+
+
+* Dimitri, M. 1987. ''Enciclopedia Argentina de Agricultura y Jardinería. Tomo I. Descripción de plantas cultivadas.'' Editorial ACME S.A.C.I., Buenos Aires. 
+* Fay, M. y Chase, M. 1996. Resurrection of Themidaceae for the ''Brodiaea'' alliance, and Recircumscription of Alliaceae, Amaryllidaceae and Agapanthoideae. ''Taxon'' 45: 441-451 
+* Meerow, A.; Fay, M. & Chase, M. Guy, Ch. y Q-B. Li. 1999a. The New Phylogeny of the Amaryllidaceae. ''Herbertia'' 54:180-203.
+* Meerow, A.; Fay, M.; Chase, M. Guy, Ch. y Q-B. Li, Zaman, F. & Chase, M. 1999. Systematics of Amaryllidaceae based on cladistic analysis of plastid rbcL and trnL-F sequence data. ''American Journal of Botany'' 86: 1325-1345.
+* Meerow, A.W. 1989. Systematics and Evolution of the Stenomesseae (Amaryllidaceae). ''Herbertia''. 45:138-151. 
+* Meerow, A.W. 1995. Towards a phylogeny of the Amaryllidaceae. En P. J. Rudall, P. J. Cribb, D. F. Cutler, and C. J. Humphries (editores), ''Monocotyledons: systematics and evolution'', 169-179. Royal Botanic Gardens, Kew. 
+* Meerow, A.W., Guy C.L., Li Q.B., y Clayton J.R. 2002. Phylogeny of the tribe Hymenocallideae (Amaryllidaceae) based on morphology and molecular characters. ''Annals of the Missouri Botanical Garden'', 89(3): 400-413.
+* Meerow, A. W., y Clayton J. R. 2004. Generic relationships among the baccate-fruited Amaryllidaceae (tribe Haemantheae) inferred from plastid and nuclear non-coding DNA sequences. ''Plant Syst. Evol.'' 244: 141-155. 
+* Snijman, D. A. and H. P. Linder. 1996. Phylogenetic relationships, seed characters, and dispersal system evolution in Amaryllideae (Amaryllidaceae). ''Annals of the Missouri Botanical Garden'' 83: 362-386.
+
+== Enlaces externos ==
+
+* [https://web.archive.org/web/20090502103308/http://www.bulbsociety.org/GALLERY_OF_THE_WORLDS_BULBS/index.html Acceso a imágenes de la mayoría de los géneros de Amaryllidaceae en "Bulbsociety"]
+* [http://www.pacificbulbsociety.org/pbswiki/index.php/Amaryllidaceae Información e imágenes de varios géneros de Amaryllidaceae en "Pacificbulbsociety"]
+* [http://www.chileflora.com/Florachilena/FloraSpanish/PIC_FAMILIES_SIMPLE_Amaryllidaceae.php Amaryllidaceae chilenos, por Chileflora]
+
+{{Control de autoridades}}
+[[Categoría:Amaryllidoideae| ]]
+[[Categoría:Plantas bulbosas]]

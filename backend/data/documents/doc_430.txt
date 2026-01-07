@@ -1,0 +1,41 @@
+{{Ficha de taxón
+| name = ''Calderonella''
+| image = 
+| image_width = 250px
+| image_caption = 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Centothecoideae]]
+| tribus = [[Centotheceae]]
+| subtribus = 
+| alliance = 
+| genus = Calderonella
+| genus_authority = [[Soderstr.]] & [[H.F.Decker]] 
+| subdivision_ranks = [[Especie]]s
+| subdivision = 
+Ver texto.
+}}
+
+'''''Calderonella''''' es un [[Genus|género]] [[monotípico]] de plantas [[herbácea]]s perteneciente a familia de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/calderon.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Su única [[especie]], '''''Calderonella sylvatica''''' [[Soderstr.]] & [[H.F.Decker]], es originaria de [[Panamá]] y [[Colombia]].
+== Taxonomía ==
+=== [[Etimología]] ===
+El nombre del género fue otorgado en honor de [[C.E.Calderón]], [[botánica]] argentina.
+
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+* [http://www.kew.org/data/grasses-db/www/gen00100.htm Grassbase - The World Online Grass Flora]
+* [http://images.google.co.uk/images?q=Calderonella&safe=active Imágenes en Google]
+{{control de autoridades}}
+
+[[Categoría:Calderonella]]
+
+[[Categoría:Flora de Sudamérica occidental]]
+[[Categoría:Flora de América del Sur continental]]
+[[Categoría:Flora de América Central]]
+
+[[nl:Calderonella]]

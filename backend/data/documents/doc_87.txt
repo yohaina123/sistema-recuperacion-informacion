@@ -1,0 +1,52 @@
+{{Ficha de taxón
+| name = ''Avellinia''
+| image = 
+| image_width = 250px
+| image_caption = Nos falta una [[Wikipedia:Imágenes solicitadas|imagen]] para este artículo.
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo = [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Pooideae]]
+| tribus = [[Aveneae]]
+| subtribus = [[Aveninae]]
+| alliance = 
+| genus = '''Avellinia'''
+| genus_authority = [[Parl.]], 1842
+| type_species = [[Avellinia festucoides]]
+| type_species_authority = ([[Heinrich Friedrich Link|Link]]) [[Benito Valdés|Valdés]] y [[H.Scholz]], 2006
+| subdivision_ranks = [[Especie]]s
+| subdivision = Ver texto.
+}}
+
+'''''Avellinia''''' es un [[Genus|género]] de [[plantas]] [[herbácea]]s perteneciente a la [[familia]] de las [[poáceas]].<ref name="TGGW2">{{Cita web|url=https://www.delta-intkey.com/grass/www/avellini.htm|título=''Avellinia''|fechaacceso=2010-01-18|autor=Watson, L., Macfarlane, T.D., Dallwitz, M.J.|fecha=1992|sitioweb=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references|idioma=en}}</ref> Es originaria de [[Eurasia]].
+
+== Descripción ==
+Son plantas anuales. Hojas con márgenes ligeramente soldados en la base; lígula corta, obtusa y dentada, membranosa; [[Limbo foliar|limbo]] generalmente convoluto. Inflorescencia en [[panícula]] laxa. [[Espiga|Espigas]] comprimidas lateralmente, con 2-4 flores [[Hermafroditismo|hermafroditas]] articulada con la raquilla. [[Gluma|Glumas]] 2, muy desiguales, aquilladas; la inferior uninervada, la superior trinervada. Lema con 3-5 nervios, bidentada; arista dorsal inserta en el 1/3 o 1/4 superior de la lema, recta. [[Callo (biología)|Callo]] obtuso. [[Pálea]] más corta que la mitad de la lema, con 2 quillas ciliadas, bífida. [[Lodícula|Lodículas]] bilobadas. Ovario glabro. [[Cariopsis]] estrechamente fusiforme, no surcada. Hilo linear.<ref name=":0">{{Cita web|url=https://www.floravascular.com/index.php?genero=Avellinia|título=''Avellinia''|fechaacceso=2013-02-14|apellido=Gálvez|nombre=Francisco|sitioweb=Flora Vascular}}</ref>
+
+== Taxonomía ==
+El género fue descrito por [[Filippo Parlatore]] y publicado en ''[[Plantae Novae vel Minus Notae]]'' ... 59, en 1842.<ref name="Trop">{{cita web|url=http://www.tropicos.org/Name/40023219|título=''Avellinia''|fechaacceso=2013-02-14|obra=Tropicos.org. [[Missouri Botanical Garden]]|idioma=en}}</ref>
+
+==== Etimología ====
+'''''Avellinia''''': nombre genérico otorgado en honor de Giulio Avellino ([[fl.]] 1840 – 1843), [[botánico]] y [[naturalista]] [[Nápoles|napolitano]].<ref name="TGGW2" /><ref>{{Cita web|url=https://www.actaplantarum.org/etimologia/etimologia.php|título=Etimologia dei nomi botanici e micologici|fechaacceso=2024-02-03|sitioweb=Acta Plantarum|editorial=Scheda IPFI|idioma=it}}</ref><ref>{{Cita libro|título=Etymological Dictionary of Grasses|url=https://books.google.com.mx/books?id=FQRHAAAAQBAJ&pg=PA39&lpg=PA39&dq=avenella+grass+etymology&source=bl&ots=Ue8wazlKS6&sig=ACfU3U3rV6tZn3H_PvvHCpgGjVcT8OTJag&hl=es&sa=X&ved=2ahUKEwj_ronlgrP-AhXZjYkEHfcrCOo4bhDoAXoECBQQAw#v=onepage&q&f=false|editorial=Springer Science & Business Media|fecha=2007-05-16|fechaacceso=2024-02-03|isbn=978-3-540-38434-2|idioma=en|nombre=Harold T.|apellidos=Clifford|nombre2=Peter D.|apellidos2=Bostock|página=39}}</ref>
+
+==== Citología ====
+El [[cromosoma|número cromosómico]] básico del género es x=7, con números cromosómicos somáticos de 2n=12.<ref name="TGGW2" />
+
+==== Especies ====
+Comprende 2 [[especies]] aceptadas:<ref>{{Cita web|url=http://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17559-1|título=''Avellinia''|fechaacceso=2024-02-03|sitioweb=Plants of the World Online|editorial=Kew Science|idioma=en}}</ref>
+* ''[[Avellinia festucoides]]'' {{Small|([[Heinrich Friedrich Link|Link]]) [[Benito Valdés|Valdés]] y [[H.Scholz]], 2006}}
+* ''[[Avellinia longiaristata]]'' {{Small|([[Font Quer]]) [[Romero Zarco]] y [[L.Sáez]], 2018}}
+
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+* [http://images.google.co.uk/images?q=Avellinia&safe=active Imágenes en Google]
+
+{{Control de autoridades}}
+[[Categoría:Avellinia]]
+[[Categoría:Géneros epónimos]]
+[[Categoría:Plantas descritas por Parlatore]]
+[[Categoría:Plantas descritas en 1842]]

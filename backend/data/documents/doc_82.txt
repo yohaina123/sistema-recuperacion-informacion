@@ -1,0 +1,60 @@
+{{Ficha de taxón
+| name = ''Apera''
+| image = Apera spica-venti.jpg
+| image_width = 240px
+| image_caption = ''Apera spica-venti''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Pooideae]]
+| tribus = [[Poeae]]
+| subtribus = [[Poinae]]
+| alliance = 
+| genus = Apera
+| genus_authority = [[Adans.]]
+| subdivision_ranks = [[Especies]]
+| subdivision = <center>Ver texto</center>
+| synonyms =
+* ''Anemagrostis'' [[Trin.]]<ref name = Poa /> 
+}}
+'''Apera''' es un [[genus|género]] de plantas de la familia de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/apera.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario de [[Europa]] y [[Asia]] occidental.
+
+== Descripción ==
+Es una planta anual similar al [[bambú]]. Tiene raíces fibrosas y el [[tallo]] generalmente redondo y hueco con nodos hinchados. Las [[hoja]]s son alternas y por lo general lineales; [[vaina]] generalmente abierta; [[lígula]] membranosa. La [[inflorescencia]] con muchas espiguillas. Las [[flor]]es son generalmente bisexuales, diminutas con tres [[estambre]]s y tres [[estigma (Botánica)|estigmas]]. El [[fruto]] es un [[aquenio]].
+== Taxonomía ==
+El género fue descrito por [[Michel Adanson]] y publicado en ''[[Familles des Plantes]]'' 2: 495. 1763.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40017176 |título= ''Apera''|fechaacceso=14 de febrero de 2013 |formato= |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> La [[especie tipo]] es: '' [[Apera spica-venti]]''
+;[[Etimología]]:
+'''''Apera''''': nombre genérico derevidado del [[idioma griego|griego]] del ''a'' = (no) y ''peros'' = (mutilado), contrastando la arista del [[lema]] bien desarrollado con la de ''[[Calamagrostis calamagrostis]]'', que fue lo que ayudó a [[Michel Adanson]] a distinguir este género.<ref name = Poa/>
+== Especies ==
+* '' [[Apera baytopiana]]''
+* '' [[Apera intermedia]]''
+* '' [[Apera interrupta]]''
+* '' [[Apera spica-venti]]''
+* '' [[Apera triaristata]]''<ref>[http://www.theplantlist.org/tpl/search?q=apera ''Apera'' en PlantList]</ref>
+
+== Véase también ==
+* [[Terminología descriptiva de las plantas]]
+* [[Anexo:Cronología de la botánica]]
+* [[Historia de la Botánica]]
+* [[poaceae#Descripción|Características de las poáceas]]
+== Referencias ==
+{{listaref}}
+== Bibliografía ==
+# Bor, N. L. 1960. Grass. Burma, Ceylon, India & Pakistan i–xviii, 1–767. Pergamon Press, Oxford.
+# Missouri Botanical Garden. MO Generic Names in Use
+# Soreng, R. J. 2003. Apera. In Catalogue of New World Grasses (Poaceae): IV. Subfamily Pooideae. Contr. U.S. Natl. Herb. 48: 115. 
+# Soreng, R. J., G. Davidse, P. M. Peterson, F. O. Zuloaga, E. J. Judziewicz, T. S. Filgueiras & O. Morrone. 2003 and onwards. On-line taxonomic novelties and updates, distributional additions and corrections, and editorial changes since the four published volumes of the Catalogue of New World Grasses (Poaceae) published in Contr. U.S. Natl. Herb. vols. 39, 41, 46, and 48. http://www.tropicos.org/Project/CNWG:. In R. J. Soreng, G. Davidse, P. M. Peterson, F. O. Zuloaga, T. S. Filgueiras, E. J. Judziewicz & O. Morrone Internet Cat. New World Grasses. Missouri Botanical Garden, St. Louis. 
+# Valdes, B. & H. Scholz. 2006. The Euro+Med treatment of Gramineae - a generic synopsis and some new names. Willdenowia 36(2): 657–669.
+== Enlaces externos ==
+{{commonscat}}
+{{wikispecies}}
+* [http://ucjeps.berkeley.edu/cgi-bin/get_JM_treatment.pl?8738,8809 Jepson Manual Treatment]
+* [http://plants.usda.gov/java/profile?symbol=APERA USDA Plants Profile]
+* [https://web.archive.org/web/20110611124133/http://herbarium.usu.edu/webmanual/info2.asp?name=Apera&type=treatment Grass Manual Treatment]
+* {{Enlace roto|1=[http://images.google.co.uk/images?q=Apera&safe=active Imágenes en Google] |2=http://images.google.co.uk/images?q=Apera&safe=active |bot=InternetArchiveBot }}
+
+{{Control de autoridades}}
+[[Categoría:Poinae]]

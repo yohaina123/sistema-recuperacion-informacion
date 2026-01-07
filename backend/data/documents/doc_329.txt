@@ -1,0 +1,43 @@
+{{Ficha de taxón 
+| name = Cornáceas
+| image = Cornus suecica.jpg 
+| image_width = 250 px
+| image_caption = ''Cornus suecica''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| ordo = [[Cornales]]
+| familia = '''Cornaceae'''
+| familia_authority = [[Bercht.]] ex [[J.Presl]]
+| subdivision_ranks = Subfamilias y géneros
+| subdivision = 
+* [[Cornoideae]]
+* [[Davidioideae]]
+* [[Mastixioideae]]
+}}
+'''Cornaceae,''' las '''cornáceas,''' son una [[familia (biología)|familia]] de [[Plantae|plantas]] [[dicotiledóneas]] perteneciente al [[Orden (biología)|orden]] [[Cornales]]. Se incluye en esta familia el género Nyssa. 
+==Descripción==
+Su [[Hábito (botánica)|hábito]] se desarrolla en forma de [[árbol]]es, [[arbusto]]s o, raramente [[hierba]]s [[Planta perenne|perennes]]. Posee [[hoja]]s simples y vistosas, generalmente opuestas, sin [[estípula]]s, caducas. Las [[flor]]es son frecuentemente [[hermafrodita|hermafroditas]], [[actinomorfo|actinomorfas]], tetrámeras; [[androceo]] con 4 [[estambre]]s [[alternipétalo]]s; [[gineceo]] de ovario ínfero bilocular. [[Inflorescencia]]s cimosas, usualmente [[paniculiforme]]s o [[umbeliforme]]s. [[Fruto]]s en [[drupa]] o a veces en [[baya]]. Se incluyen unas 115 especies, casi todas de las regiones templadas del [[hemisferio norte]].
+ 
+== Taxonomía ==
+La familia fue descrita por [[Bercht.]] ex [[J.Presl]]  y publicado en ''[[O Prirozenosti rostlin, aneb rostlinar]]'' 2(23): 92, 91. 1825.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/42000206 |título= ''Cornaceae''|fechaacceso=6 de diciembre de 2013 |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> El [[género tipo]] es: ''[[Cornus]]'' L. 
+== Géneros ==
+* ''[[Afrocrania (planta)|Afrocrania]]''
+* ''[[Alangium]]''
+* ''[[Camptotheca]]''
+* ''[[Cornus]]''
+* ''[[Curtisia]]'' Aiton 
+* ''[[Davidia]]''
+* ''[[Diplopanax]]'' Hand.-Mazz. 
+* ''[[Mastixia]]''
+* ''[[Nyssa]]''
+
+== Sinonimia ==
+* Curtisiaceae*[http://delta-intkey.com/angio/www/curtisia.htm] {{Wayback|url=http://delta-intkey.com/angio/www/curtisia.htm |date=20070103200438 }}, Davidiaceae*[http://delta-intkey.com/angio/www/davidiac.htm], Mastixiaceae[http://delta-intkey.com/angio/www/mastixia.htm], Alangiaceae, Davidiaceae[https://web.archive.org/web/20130711170000/http://biopl-a-181.plantbio.cornell.edu/]
+
+==Referencias==
+{{listaref}}
+== Enlaces externos ==
+
+{{Control de autoridades}}
+[[Categoría:Cornaceae| ]]

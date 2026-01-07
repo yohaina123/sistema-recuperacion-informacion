@@ -1,0 +1,335 @@
+{{Ficha de taxón
+| name = Alismataceae
+| image = Illustration Sagittaria sagittifolia0.jpg
+| image_width = 250 px
+| image_caption = ''[[Sagittaria sagittifolia]]''
+| regnum   = [[Plantae]]
+| divisio  = [[Magnoliophyta]]
+| classis  = [[Liliopsida]]
+| ordo     = [[Alismatales]]
+| familia  = '''Alismataceae''' 
+| familia_authority = [[Étienne Pierre Ventenat|Vent.]], ''nom. cons.'' (familia nº 32 en el LAPG III 2009<ref name="LAPG III 2009">Elspeth Haston, James E. Richardson, Peter F. Stevens, Mark W. Chase, David J. Harris. The Linear Angiosperm Phylogeny Group (LAPG) III: a linear sequence of the families in APG III Botanical Journal of the Linnean Society, Vol. 161, No. 2. (2009), pp. 128-131. doi:10.1111/j.1095-8339.2009.01000.x Key: citeulike:6006207 pdf: http://onlinelibrary.wiley.com/doi/10.1111/j.1095-8339.2009.01000.x/pdf</ref>)
+| subdivision_ranks = genus
+| subdivision =
+Alismataceae ''sensu stricto'' (probablemente [[parafilético]])
+* ''[[Alisma]]''
+* ''[[Astonia]]''
+* ''[[Baldellia]]''
+* ''[[Burnatia]]''
+* ''[[Caldesia]]''
+* ''[[Damasonium]]''
+* ''[[Echinodorus]]''
+* ''[[Limnophyton]]''
+* ''[[Luronium]]''
+* ''[[Ranalisma]]''
+* ''[[Sagittaria]]''
+* ''[[Wiesneria]]''
+''sensu'' Royal Botanic Gardens, Kew,<ref name="kew" /> a enero de 2009
+
+Géneros de [[Limnocharitaceae]],<ref name="kew" /> incluidos en Alismataceae ''sensu lato'' (monofilético) por el [[Angiosperm Phylogeny Website|APWeb]]:
+* ''[[Butomopsis]]''
+* ''[[Hydrocleys]]''
+* ''[[Limnocharis]]''
+}}
+
+Las '''alismatáceas''' ([[nombre científico]] '''Alismataceae''' [[Étienne Pierre Ventenat|Vent.]]) son una [[familia (biología)|familia]] de plantas [[monocotiledónea]]s del orden [[Alismatales]]. Es utilizada por sistemas de clasificación modernos como el [[sistema de clasificación APG III]] (2009<ref name="APG III 2009">{{cita publicación
+|autor=The Angiosperm Phylogeny Group III ("APG III", en orden alfabético: Brigitta Bremer, Kåre Bremer, Mark W. Chase, Michael F. Fay, James L. Reveal, Douglas E. Soltis, Pamela S. Soltis y Peter F. Stevens, además colaboraron Arne A. Anderberg, Michael J. Moore, Richard G. Olmstead, Paula J. Rudall, Kenneth J. Sytsma, David C. Tank, Kenneth Wurdack, Jenny Q.-Y. Xiang y Sue Zmarzty)
+|coautores=
+|año=2009
+|título=An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants: APG III.
+|revista=Botanical Journal of the Linnean Society
+|volumen=
+|número=161
+|páginas=105-121
+|id=
+|url=http://www3.interscience.wiley.com/journal/122630309/abstract
+|formato=pdf
+|fechaacceso=
+|publicación=
+|urlarchivo=https://wayback.archive-it.org/all/20170525104318/http://onlinelibrary.wiley.com/doi/10.1111/j.1095-8339.2009.00996.x/abstract
+|fechaarchivo=25 de mayo de 2017
+}}</ref>) y el [[Angiosperm Phylogeny Website|APWeb]] (2001 en adelante<ref name="APW">{{cita web
+|url =http://www.mobot.org/MOBOT/research/APweb/
+|título =Angiosperm Phylogeny Website (Versión 9, junio de 2008, y actualizado desde entonces)
+|fechaacceso = 12 de enero de 2009
+|apellido = Stevens
+|nombre =P. F.
+|año =2001 en adelante
+|idioma = inglés
+ }}</ref>). Su circunscripción ha cambiado en los últimos años, el antiguo APG II en el 2003<ref name="APG II 2003">{{Enlace roto|1={{Cita publicación
+ |autor       = APG II
+ |año        = 2003
+ |título     = An Update of the Angiosperm Phylogeny Group Classification for the orders and families of flowering plants: APG II.
+ |revista     = Botanical Journal of the Linnean Society
+ |número     = 141
+ |páginas    = 399-436
+ |url         = http://www.blackwell-synergy.com/doi/pdf/10.1046/j.1095-8339.2003.t01-1-00158.x
+ |formato     = pdf
+ |fechaacceso = 12 de enero de 2009
+}} |2=http://www.blackwell-synergy.com/doi/pdf/10.1046/j.1095-8339.2003.t01-1-00158.x |bot=InternetArchiveBot }}</ref> la definió de forma estricta, ahora tanto el APG III como el [[Angiosperm Phylogeny Website|APWeb]] la definen en forma amplia ("Alismataceae ''sensu lato''") incluyendo los géneros antes comprendidos en [[Limnocharitaceae]], para que la familia se mantenga [[monofilético|monofilética]]. 
+
+Como aquí definida comprende 15 [[género (biología)|géneros]] ampliamente distribuidos, especialmente en áreas templadas del Hemisferio Norte. Son [[hierba]]s [[Planta perenne|perennes]], palustres o acuáticas, laticíferas. Poseen [[hoja]]s flotantes o aéreas, pecioladas con una vena media prominente, pero las especies son muchas veces dificultosas de determinar porque hay mucha variación en la morfología de la hoja, que tiene que ver con parámetros ambientales como la profundidad del agua, su composición química y su caudal, incluso suelen aparecer muchas morfologías de hoja dentro de una misma planta (por ejemplo, las hojas sumergidas son usualmente lineales, mientras que las flotantes o emergentes son pecioladas). Las [[flor]]es son de monocotiledóneas, con sépalos y pétalos, los pétalos abigarrados en el pimpollo. Cuando los sexos están separados, las flores femeninas tienen 6 o más [[carpelo]]s, libres o soldados en la base, y las flores masculinas tienen muchas [[antera]]s extrorsas. Muchas veces las [[inflorescencia]]s están constituidas por verticilos bracteados de flores. En las [[semilla]]s se observa claramente que el embrión está fuertemente curvado.
+
+== Descripción ==
+:''Introducción teórica en [[Terminología descriptiva de las plantas]]
+
+[[Hierba]]s perennes (raramente anuales), [[rizoma]]tosas, acuáticas (entonces flotantes o emergentes) o de marismas, con laticíferos, el [[látex]] blanco. Tejidos más o menos [[aerénquima|aerenquimatosos]]. El [[tallo]] es un cormo o rizoma, el último a veces portando tubérculos.
+
+Usualmente sin [[tricoma|pelos]].
+
+[[Hoja]]s alternas, espirales o dísticas, usualmente más o menos basales, simples, de margen entero, usualmente pecioladas (raramente sésiles), usualmente con una lámina bien desarrollada, con venación paralela, o a veces palmada según Judd 2007 (reticulada según Simpson 2005), envainadoras en la base. A veces polimórficas, con las sumergidas más angostas, y las flotantes o emergentes más amplias, lineales a ovadas a triangulares sagitadas o hastadas. Sin [[estípula]]s. Pequeñas escamas presentes en el nodo dentro de la vaina de la hoja.
+
+Las especies son muchas veces dificultosas de identificar debido a la extensiva variación en la morfología de la [[hoja]], que se correlaciona con parámetros ambientales como la intensidad de la luz, la profundidad del agua, la química del agua, y el caudal (Adams y Godfrey 1961<ref name="Adams y Godfrey 1961">{{Cita publicación
+|autor =Adams, P.
+|autor2=Godfrey, R. K.
+|año=1961
+|título=Observations on the ''Sagittaria subulata'' commplex.
+|url =https://archive.org/details/biostor-139110
+|revista=Rhodora
+|número=63
+|páginas=[https://archive.org/details/biostor-139110/page/n0 247]-266
+|fechaacceso= 25 de febrero de 2008
+}}</ref>). Las hojas sumergidas son usualmente lineales, mientras que las flotantes o emergentes son pecioladas con lámina elíptica a ovada con una base aguda a sagitada. Muchas formas de hojas diferentes pueden aparecer en la misma planta.
+
+[[Inflorescencia]]s determinadas, pero muchas veces pareciendo indeterminadas, con ramas o flores muchas veces más o menos verticiladas, terminales, en el ápice de un escapo, siendo un racimo o una panícula (a veces como una umbela). Sin [[espata]].
+
+[[Flor]]es bisexuales o unisexuales (plantas entonces [[monoico|monoicas]]), radiales, subsésiles a pediceladas, bracteadas, hipóginas, el receptáculo es chato o expandido y convexo.
+
+El [[perianto]] en dos verticilos y diferenciado en cáliz y corola ("diclamídeo"), trímero, sin [[hipanto]].
+
+3 [[sépalo]]s, separados, imbricados.
+
+3 [[pétalo]]s, separados, imbricados y arrugados, usualmente blancos o rosas, caducos.
+
+[[Estambre]]s usualmente 6, 9, o numerosos (raramente 3), filamentos separados, libres de otras partes de la flor, en un verticilo o en dos verticilos (muchas veces en pares). Las anteras son longitudinales, de dehiscencia extrorsa o latrorsa.
+
+[[Polen]] usualmente de 2 a poliporado.
+
+[[Carpelo]]s 3, 6, o numerosos, separados, ovario súpero, con placentación más o menos basal (raramente marginal). 1 [[estilo (planta)|estilo]] y 1 [[estigma (Botánica)|estigma]] diminuto, los dos terminales. [[óvulo (Botánica)|Óvulos]] pocos a más comúnmente 1 por carpelo (raramente numerosos), anátropos, bitégmicos.
+
+[[Nectario]]s en la base de los carpelos, estambres, o piezas del perianto.
+
+El [[fruto]] es un agregado de aquenios (o folículos que se abren basalmente).
+
+[[Semilla]]s sin albúmina. [[embrión (planta)|Embrión]] fuertemente curvado, sin [[endosperma]].
+
+Ver Haynes ''et al.'' (1998) para más información de la familia.<ref name="Haynes et al. 1998">{{cita libro
+| apellido =Haynes
+| nombre =R. R.
+| coautores =D. H. les, y L. B. Holm-Nielsen
+| editor =K. Kubitzki
+| título =The Families and Genera of Vascular Plants. IV. Flowering Plants. Monocotyledons. Alismatanae and Commelinanae (except Gramineae).
+| año =1998
+| editorial = Springer-Verlag
+| ubicación =Berlin
+| páginas =11-18
+| capítulo =Alismataceae
+}}</ref>
+
+== Ecología ==
+
+Ampliamente distribuidas, especialmente en regiones templadas del [[Hemisferio Norte]].
+
+Plantas de marismas de agua dulce, pantanos, lagos, ríos y corrientes de agua.
+
+Las vistosas flores de Alismatacae son [[polinización|polinizadas]] por varios insectos colectores de polen (muchas veces [[Anthophila|abejas]] y [[Diptera|moscas]]).
+
+En ''[[Alisma]]'' y ''[[Echinodorus]]'' las flores son bisexuales, mientras que usualmente son unisexuales en ''[[Sagittaria]]''.
+
+Los [[aquenio]]s son muchas veces [[dispersión (Botánica)|dispersados]] por agua, flotan debido a la presencia de tejido esponjoso y son resinosos en la superficie exterior. También son comidos y así dispersados por aves acuáticas.
+
+== Filogenia ==
+
+Alismataceae se define en sentido amplio (incluyendo [[Limnocharitaceae]], ver Pichon 1946,<ref name="Pichon 1946">{{Cita publicación
+|autor =Pichon, M.
+|año=1946
+|título=Sur les Alismatacées et les Butomaceés.
+|revista=Not. Syst.
+|número=12
+|páginas=170-183
+|fechaacceso= 25 de febrero de 2008
+}}</ref> Thorne 1992<ref name="Thorne 1992">{{Cita publicación
+|autor =Thorne, R. F.
+|año=1992
+|título=Classification and geography of the flowering plants.
+|revista=Bot. Rev.
+|número=58
+|páginas=225-348
+|fechaacceso= 25 de febrero de 2008
+}}</ref>) y se considera [[monofilético|monofilética]] sobre la base de caracteres morfológicos y de ADN (Dahlgren ''et al.'' 1985,<ref name="Dahlgren et al. 1985">{{cita libro
+| apellido =Dahlgren
+| nombre =R. M.
+| coautores =Clifford, H. T., Yeo, P. F.
+| título =The families of the monocotyledons.
+| url =https://archive.org/details/familiesofmonoco0000rmtd
+| edición =Springer-Verlag
+| año =1985
+| ubicación =Berlín
+}}</ref> Les y Haynes 1995,<ref name="Les y Haynes 1995">{{cita libro
+| apellido =Les
+| nombre =D. H.
+| autor2 =Haynes, R. R.
+| editor =Rudall, P. J., Cribb, P. J., Cutler, D. F., y Humphries, C. J.
+| título =Monocotyledons: Systematics and evolution. Vol. 2
+| edición =Royal Botanic Gardens
+| año =1995
+| ubicación =Kew
+| páginas =353-377
+| capítulo =Systematics of subclass Alismatidae: A synthesis of approaches.
+}}</ref> Soros y Les 2002<ref name="Soros y Les 2002">{{Cita publicación
+|autor =Soros, C. L.
+|autor2=Les, D. H.
+|año=2002
+|título=Phylogenetic relationships in the Alismataceae. Abstract.
+|revista=Botany
+|número=2002
+|páginas=152
+|fechaacceso= 25 de febrero de 2008
+}}</ref>). Los géneros con aquenios y solo un óvulo basal por carpelo (por ejemplo ''[[Alisma]]'', ''[[Sagittaria]]'', y ''[[Echinodorus]]'') pueden formar un subgrupo monofilético (Chase ''et al.'' 1993,<ref name="Chase et al. 1993">{{Cita publicación
+|autor =Chase, M. W.
+|coautores=Soltis, D. E., Olmstead, R. G., Morgan, D., Les, D. H., Mishler, B. D., Duvall, M. R., Price, R. A., Hills, H. G., Qiu, Y.-L., Kron, K. A., Rettig, J. H., Conti, E., Palmer, J. D., Manhart, J. R., Sytsma, K. J., Michaels, H. J., Kress, W. J., Karol, K. G., Clark, W. D., Hedrén, M., Gaut, B. S., Jansen, R. K., Kim, K.-J., Wimpee, C. F., Smith, J. F., Furnier, G. R., Strauss, S. H., Xiang, Q.-Y., Plunkett, G. M., Soltis, P. S., Swensen, S. M., Williams, S. E., Gadek, P. A., Quinn, C. J., Eguiarte, L. E., Golenberg, E., Learn, G. H., Jr., Graham, S. W., Barrett, S. C. H., Dayanandan, S., y Albert, V. A.
+|año=1993
+|título=Phylogenetics of seed plants: An analysis of nucleotide sequences from the plastid gene ''rbcL''.
+|revista=Ann. Missouri Bot. Gard.
+|número=80
+|páginas=528-580
+|url=http://links.jstor.org/sici?sici=0026-6493(1993)80:3%3C528:POSPAA%3E2.0.CO;2-W
+|fechaacceso= 25 de febrero de 2008
+}}</ref> 1995b<ref name="Chase et al. 1995b">{{cita libro
+| apellido =Chase
+| nombre =M. W.
+| coautores =Stevenson, D. W., Wilkin, P., y Rudall, P. J.
+| editor =Rudall, P. J., Cribb, P. J., Cutler, D. F.
+| título =Monocotyledons: Systematics and evolution.
+| edición =Royal Botanic Gardens
+| año =1995b
+| ubicación =Kew
+| páginas =685-730
+| capítulo =Monocot systematics: A combined analysis.
+}}</ref>).
+
+Alismataceae (y [[Butomaceae]]) fueron alguna vez consideradas monocotiledóneas primitivas (Cronquist 1981,<ref name="Cronquist 1981">{{cita libro
+| apellido =Cronquist
+| nombre =A.
+| título =An integrated system of classification of flowering plants.
+| url =https://archive.org/details/integratedsystem0000cron
+| año =1981
+| editorial = [[Columbia University Press]]
+| ubicación =Nueva&nbsp;York
+}}</ref> Hutchinson 1973<ref name="Hutchinson 1973">{{cita libro
+| apellido =Hutchinson
+| nombre =J.
+| título =The families of flowering plants. 3rd. ed.
+| año =1973
+| editorial = Clarendon Press
+| ubicación =Oxford
+}}</ref>), debido a sus estambres separados y numerosos y sus carpelos, en flores que son superficialmente como las de [[Ranunculaceae]]. Sin embargo, los estudios del desarrollo y anatómicos han indicado que estos numerosos estambres son en realidad un aumento secundario.
+
+== Taxonomía ==
+
+La familia fue reconocida por el APG III (2009<ref name="APG III 2009" />), el Linear APG III (2009<ref name="LAPG III 2009" />) le asignó el número de familia 32. La familia ya había sido reconocida por el APG II (2003<ref name="APG II 2003"/>).
+
+[[Sinonimia (biología)|Sinónimos]] (según el [[Angiosperm Phylogeny Website|APWeb]]<ref name="APW" />): Damasoniaceae Nakai, Limnocharitaceae Cronquist
+
+15 géneros, 100 especies. Los géneros más representados son ''[[Echinodorus]]'' (45 especies), y ''[[Sagittaria]]'' (35 especies). La lista de géneros, a enero de 2009:<ref name="kew">{{cita web
+|url =http://apps.kew.org/wcsp/reportbuilder.do
+|título =Royal Botanic Gardens, Kew: World Checklist Series
+|fechaacceso = 15 de enero de 2009
+|idioma = inglés
+ }}</ref>
+* ''[[Alisma]]'' L., Sp. Pl.: 342 (1753).
+* ''[[Astonia]]'' S.W.L.Jacobs, Telopea 7: 140 (1997).
+* ''[[Baldellia]]'' Parl., Nuov. Gen. Sp. Monocot.: 57 (1854).
+* ''[[Burnatia]]'' Micheli in A.L.P.P.de Candolle & A.C.P.de Candolle, Monogr. Phan. 3: 81 (1881).
+* ''[[Caldesia]]'' Parl., Fl. Ital. 3: 598 (1860).
+* ''[[Damasonium]]'' Mill., Gard. Dict. Abr. ed. 4 (1754).
+* ''[[Echinodorus]]'' Rich., Mém. Mus. Hist. Nat. 1: 365 (1815).
+* ''[[Limnophyton]]'' Miq., Fl. Ned. Ind. 3: 242 (1856).
+* ''[[Luronium]]'' Raf., Autik. Bot.: 63 (1840).
+* ''[[Ranalisma]]'' Stapf, Hooker's Icon. Pl. 27: t. 2652 (1900).
+* ''[[Sagittaria]]'' Rupp. ex L., Sp. Pl.: 993 (1753).
+* ''[[Wiesneria]]'' Micheli in A.L.P.P.de Candolle & A.C.P.de Candolle, Monogr. Phan. 3: 82 (1881).
+
+Géneros de [[Limnocharitaceae]],<ref name="kew" /> incluidos en Alismataceae ''sensu lato'' por el [[Angiosperm Phylogeny Website|APWeb]]:
+* ''[[Butomopsis]]'' Kunth, Enum. Pl. 3: 164 (1841).
+* ''[[Hydrocleys]]'' Rich., Mém. Mus. Hist. Nat. 1: 368 (1815). (nota: ''[[Hydrocleis]]'' es sinónimo)
+* ''[[Limnocharis]]'' Humb. & Bonpl., Pl. Aequinoct. 1: 116 (1808).
+
+== Importancia económica ==
+
+''[[Sagittaria]]'', ''[[Alisma]]'', ''[[Echinodorus]]'' e ''[[Hydrocleys]]'' proveen [[planta ornamental|ornamentales]] de estanques y acuarios.
+
+Los rizomas de ''[[Sagittaria]]'' son comestibles.
+
+Algunos taxones de esta familia son utilizados como alimento por pueblos indígenas.
+
+== Referencias ==
+
+* {{cita libro
+| apellido =Judd
+| nombre =W. S.
+| coautores =C. S. Campbell, E. A. Kellogg, P. F. Stevens, M. J. Donoghue
+| título =Plant Systematics: A Phylogenetic Approach, Third edition.
+| año =2007
+| editorial = Sinauer Associates
+| ubicación =Sunderland, Massachusetts
+| id = ISBN 978-0-87893-407-2
+| páginas =252-254
+| capítulo =Alismataceae
+}}
+
+* {{cita libro
+| apellido =Simpson
+| nombre =Michael G.
+| título =Plant Systematics.
+| año =2005
+| editorial = Elsevier Inc.
+| id = ISBN 0-12-644460-9 ISBN 978-0-12-644460-5
+| páginas =160-163
+| capítulo =Alismataceae
+}}
+
+* {{cita web
+|url =http://www.mobot.org/MOBOT/research/APweb/
+|título =Angiosperm Phylogeny Website (Versión 9, junio de 2008, y actualizado desde entonces)
+|fechaacceso = 12 de enero de 2009
+|apellido = Stevens
+|nombre =P. F.
+|año =2001 en adelante
+|idioma = inglés
+ }}
+
+=== Referencias citadas ===
+
+{{Listaref|2}}
+
+== Enlaces externos ==
+
+* {{cita web
+ |url          = http://delta-intkey.com/angio/www/alismata.htm
+ |título      = Alismataceae
+ |fechaacceso  = 15 de enero de 2009
+ |apellido     = Watson
+ |nombre       = L.
+ |autor2       = Dallwitz, M. J.
+ |obra         = [http://web.archive.org/web/http://delta-intkey.com/angio/www/index.htm The families of flowering plants: descriptions, illustrations, identification, and information retrieval.]  Version: 1st June 2007.
+ |idioma       = inglés
+ |urlarchivo   = https://web.archive.org/web/20090201125757/http://delta-intkey.com/angio/www/alismata.htm
+ |fechaarchivo = 1 de febrero de 2009
+}}
+
+* {{cita web
+ |url          = http://delta-intkey.com/angio/www/limnocha.htm
+ |título      = Limnocharitaceae
+ |fechaacceso  = 15 de enero de 2009
+ |apellido     = Watson
+ |nombre       = L.
+ |autor2       = Dallwitz, M. J.
+ |obra         = [http://web.archive.org/web/http://delta-intkey.com/angio/www/index.htm The families of flowering plants: descriptions, illustrations, identification, and information retrieval.]  Version: 1st June 2007.
+ |idioma       = inglés
+ |urlarchivo   = https://web.archive.org/web/20090201131628/http://delta-intkey.com/angio/www/limnocha.htm
+ |fechaarchivo = 1 de febrero de 2009
+}}
+
+{{Control de autoridades}}
+[[Categoría:Alismataceae| ]]

@@ -1,0 +1,324 @@
+{{Ficha de organización
+|nombre             = Organización Europea<br />para la Investigación Nuclear
+|nombre_original=Organisation européenne<br>pour la recherche nucléaire|fundación          = {{Fecha|29|septiembre|1954|e}}<ref name="foundation">{{cita web
+|url=http://public.web.cern.ch/public/en/About/History54-en.html
+|título=CERN History highlights - 1954
+|autor= |enlaceautor= |idioma= }}</ref>
+|presidente         = [[Ursula Bassler]]<ref>{{Cita web |url=https://home.cern/news/press-release/cern/dr-ursula-bassler-elected-next-president-cern-council |título=Ursula Bassler elected as next President of the CERN Council |fechaacceso=15 de febrero de 2019|sitioweb=CERN |idioma=inglés}}</ref> (presidenta del consejo) 
+|título_líder1      = Directora general
+|nombre_líder1      = [[Fabiola Gianotti]]
+|miembros           = 22 Estados miembros
+}}
+La '''Organización Europea para la Investigación Nuclear''' (nombre oficial en español),<ref>{{Cita web |url=https://home.cern/fr/about |título=Le CERN |fechaacceso=15 de febrero de 2019 |sitioweb=home.cern |editorial=CERN}}</ref> comúnmente conocida por la [[sigla]] '''CERN''' (sigla provisional utilizada en 1952, que responde al nombre en francés ''Conseil Européen pour la Recherche Nucléaire'', es decir, '''Consejo Europeo para la Investigación Nuclear'''),<ref>{{cita web|url=http://public.web.cern.ch/public/fr/About/Name-fr.html |título=Le nom CERN |idioma=francés |autor=CERN |fechaacceso=21 de enero de 2009}}</ref> es una organización de investigación europea que opera el laboratorio de Física más grande del mundo.
+La organización tiene 22 Estados miembros<ref>{{cita web |url=https://international-relations.web.cern.ch/International-Relations/ms/ |título=Member States |sitioweb=International Relations |editorial=CERN |fechaacceso =25 de noviembre de 2015}}</ref> —[[Israel]] es el único país no europeo con una membresía plena concedida—<ref>{{cita web|url=https://web.archive.org/web/20180619044901/http://cerncourier.com/cws/article/cern/55869|título=CERN to admit Israel as first new member state since 1999 - CERN Courier|sitioweb=cerncourier.com}}</ref> y está oficialmente observado por las Naciones Unidas.<ref>{{cita web |url=https://www.un.org/en/sections/member-states/intergovernmental-organizations/index.html |título=Intergovernmental Organizations |sitioweb=www.un.org}}</ref>
+
+El laboratorio principal, también llamado con el acrónimo CERN, está situado en [[Suiza]], en la comuna de [[Meyrin]], cerca de la frontera con Francia.
+
+Como instalación internacional que es, el CERN no está oficialmente bajo jurisdicción francesa ni suiza. Los Estados miembros contribuyen conjunta y anualmente con {{unidad|1 000|millones de [[Franco suizo|CHF]]}} (aproximadamente {{unidad|664 millones de euros}} o {{unidad|1 000|millones de dólares}}).<ref>{{cita web |url=http://dg-rpc.web.cern.ch/dg-rpc/Scale.html |título=CERN Website - Resources Planning and Control |fechaacceso=27 de septiembre de 2008 |idioma=inglés |urlarchivo=https://web.archive.org/web/20080913195635/http://dg-rpc.web.cern.ch/dg-rpc/Scale.html |fechaarchivo=13 de septiembre de 2008 }}</ref>
+
+El centro fue premiado en 2013 con el [[Premio Príncipe de Asturias de Investigación Científica y Técnica]] junto a [[Peter Higgs]],  y [[François Englert]].
+
+== Historia ==
+[[Archivo:Location CERN member countries on map of Europe.svg|thumb|right|250px|El CERN en 2012: {{Leyenda|#006BA8|Estados miembros.}}{{Leyenda|#7BA800|Estados candidatos.}}{{Leyenda|#E5CA20|Posibles futuros candidatos.}}]]
+Fundado en 1954 por 12 países [[Europa|europeos]], el CERN es hoy en día un modelo de colaboración científica internacional y uno de los centros de investigación más importantes en el mundo. Actualmente cuenta con 21 Estados miembros, los cuales comparten la financiación y la toma de decisiones en la organización. Además, otros 28 países no miembros participan con científicos de 220 institutos y universidades en proyectos en el CERN utilizando sus instalaciones. De estos países no miembros, ocho estados y organizaciones tienen calidad de observadoras, participando en las reuniones del consejo.
+
+El primer gran éxito científico del CERN se produjo en 1984, cuando [[Carlo Rubbia]] y [[Simon van der Meer]] obtuvieron el [[Anexo:Premio Nobel de Física|Premio Nobel de Física]] por el descubrimiento de los [[bosón|bosones]] W y Z. En 1992 le tocó el turno a [[Georges Charpak]] «por la invención y el desarrollo de [[detectores de partículas]], en particular la [[cámara de hilos|cámara proporcional multihilos]]».
+
+== Logros científicos ==
+
+Se han logrado varios logros importantes en física de partículas gracias a experimentos en el CERN. Entre estos están:
+
+* 1973: El descubrimiento de corrientes neutras en la cámara de burbujas de Gargamelle;<ref name=":1">{{Cite book|url=https://link.springer.com/10.1007/978-3-662-12779-7|title=Prestigious discoveries at CERN|publisher=Springer Berlin Heidelberg|year=2003|isbn=978-3-642-05855-4|editor-last=Cashmore|editor-first=Roger|location=Berlin & Heidelberg|language=en|doi=10.1007/978-3-662-12779-7|editor-last2=Maiani|editor-first2=Luciano|editor-last3=Revol|editor-first3=Jean-Pierre}}</ref>
+* 1983: El descubrimiento de los bosones W y Z en los experimentos UA1 y UA2;<ref name=":1" />
+* 1989: Determinación del número de familias de neutrinos ligeros en el Gran Colisionador de Electrones y Positrones (LEP) que opera en el pico del bosón Z;<ref>{{Citation|last=Mele|first=Salvatore|title=60 Years of CERN Experiments and Discoveries|chapter=The measurement of the number of light neutrino species at LEP|chapter-url=https://www.worldscientific.com/doi/abs/10.1142/9789814644150_0004|series=Advanced Series on Directions in High Energy Physics|year=2015|volume=23|pages=89–106|publication-date=2015|publisher=World Scientific|language=en|doi=10.1142/9789814644150_0004|isbn=978-981-4644-14-3|url=https://cds.cern.ch/record/2103251|access-date=2021-02-23}}</ref>
+* 1995: La primera creación de átomos de [[antihidrógeno]] en el experimento PS210;<ref>{{Cite book|last=Close|first=Frank|url=https://books.google.com/books?id=lLRwDwAAQBAJ&q=first++1995+antihydrogen&pg=PA93|title=Antimatter|publisher=Oxford University Press|year=2018|isbn=978-0-19-883191-4|pages=93–96|language=en}}</ref><ref>{{Cite journal|last1=Baur|first1=G.|last2=Boero|first2=G.|last3=Brauksiepe|first3=A.|last4=Buzzo|first4=A.|last5=Eyrich|first5=W.|last6=Geyer|first6=R.|last7=Grzonka|first7=D.|last8=Hauffe|first8=J.|last9=Kilian|first9=K.|last10=LoVetere|first10=M.|last11=Macri|first11=M.|year=1996|title=Production of antihydrogen|url=https://linkinghub.elsevier.com/retrieve/pii/0370269396000056|journal=Physics Letters B|language=en|volume=368|issue=3|pages=251–258|doi=10.1016/0370-2693(96)00005-6|bibcode=1996PhLB..368..251B}}</ref>
+* 1995–2005: Medición de precisión de la forma de la línea Z,<ref>{{cite journal |author1=The ALEPH Collaboration |author2=The DELPHI Collaboration |author3=The L3 Collaboration |author4=The OPAL Collaboration |author5=The SLD Collaboration |author6=The LEP Electroweak Working Group |author7=The SLD Electroweak Group |author8=The SLD Heavy Flavour Group |title=Precision electroweak measurements on the Z resonance |journal=Physics Reports |date=May 2006 |volume=427 |issue=5–6 |pages=257–454 |doi=10.1016/j.physrep.2005.12.006 |arxiv=hep-ex/0509008 |bibcode=2006PhR...427..257A |s2cid=119482321 |url=https://www.sciencedirect.com/science/article/pii/S0370157305005119 |access-date=2023-04-11}}</ref><ref>{{cite news |last1=Blondel |first1=Alain |last2=Mariotti |first2=Chiara |last3=Pieri |first3=Marco |last4=Wells |first4=Pippa |title=LEP's electroweak leap |url=https://cerncourier.com/a/leps-electroweak-leap/ |access-date=2023-04-11 |work=CERN Courier |date=2019-09-11}}</ref> basada predominantemente en datos LEP recopilados en la resonancia Z de 1990 a 1995;
+* 1999: Descubrimiento de una violación directa de CP en el experimento NA48;<ref name="NA48">{{cite journal|url=https://na48.web.cern.ch/NA48/Welcome/papers/eprime97/eprime97.pdf|title=A new measurement of direct CP violation in two pion decays of the neutral kaon|last1=Fanti|first1=V.|last2=Lai|first2=A.|journal=Physics Letters B|volume=465|issue=1–4|pages=335–348|bibcode=1999PhLB..465..335F|doi=10.1016/S0370-2693(99)01030-8|archive-url=https://ghostarchive.org/archive/20221009/https://na48.web.cern.ch/NA48/Welcome/papers/eprime97/eprime97.pdf|archive-date=2022-10-09|last3=Marras|first3=D.|last4=Musa|first4=L.|last5=Bevan|first5=A.J.|last6=Gershon|first6=T.J.|last7=Hay|first7=B.|last8=Moore|first8=R.W.|last9=Moore|first9=K.N.|year=1999|display-authors=1|arxiv=hep-ex/9909022|last10=Munday|first10=D.J.|last11=Needham|first11=M.D.|last12=Parker|first12=M.A.|last13=Takach|first13=S.F.|last14=White|first14=T.O.|last15=Wotton|first15=S.A.|last16=Barr|first16=G.|last17=Blümer|first17=H.|last18=Bocquet|first18=G.|last19=Bremer|first19=J.|last20=Ceccucci|first20=A.|last21=Cogan|first21=J.|last22=Cundy|first22=D.|last23=Doble|first23=N.|last24=Funk|first24=W.|last25=Gatignon|first25=L.|last26=Gianoli|first26=A.|last27=Gonidec|first27=A.|last28=Govi|first28=G.|last29=Grafström|first29=P.|last30=Kesseler|first30=G.|hdl=11577/2490003|s2cid=15277360}}</ref>
+* 2000: El Programa de Iones Pesados descubrió un nuevo estado de la materia, el Plasma Quark Gluon.<ref>{{Cite web|title=New State of Matter created at CERN|url=https://home.cern/news/press-release/cern/new-state-matter-created-cern|access-date=2021-07-30|website=CERN|language=en}}</ref> 
+* 2010: El aislamiento de 38 átomos de antihidrógeno;<ref>{{Cite journal|last=Reich|first=Eugenie Samuel|year=2010|title=Antimatter held for questioning|journal=Nature|language=en|volume=468|issue=7322|pages=355|doi=10.1038/468355a|pmid=21085144|bibcode=2010Natur.468..355R|s2cid=4428830|issn=0028-0836}}</ref><ref name="Antihydrogen">{{cite news |author=Shaikh |first=Thair |date=2010-11-18 |title=Scientists capture antimatter atoms in particle breakthrough |publisher=CNN |url=https://edition.cnn.com/2010/WORLD/europe/11/18/switzerland.cern.antimatter/?hpt=Mid}}</ref>
+* 2011: Mantener el antihidrógeno durante más de 15 minutos;<ref>{{Cite journal|last=Matson|first=John|year=2011|title=Antimatter trapped for more than 15 minutes|url=https://www.nature.com/articles/news.2011.349|journal=Nature|language=en|pages=news.2011.349|doi=10.1038/news.2011.349|issn=0028-0836}}</ref><ref>{{cite web |author=Amos |first=Jonathan |date=2011-06-06 |title=Antimatter atoms are corralled even longer |url=https://www.bbc.com/news/science-environment-13666892 |publisher=BBC}}</ref>
+* 2012: Un bosón con una masa de alrededor de 125 GeV/c<sup>2</sup> consistente con el tan buscado bosón de Higgs.<ref>{{Cite book |last=Randall |first=Lisa |url=https://books.google.com/books?id=qcL1D2vlMKoC |title=Higgs Discovery: The Power of Empty Space |year=2012 |publisher=Random House |isbn=978-1-4481-6116-4 |language=en}}</ref><ref>{{Cite journal |last1=Aad |first1=G. |last2=Abajyan |first2=T. |last3=Abbott |first3=B. |last4=Abdallah |first4=J. |last5=Abdel Khalek |first5=S. |last6=Abdelalim |first6=A.A. |last7=Abdinov |first7=O. |last8=Aben |first8=R. |last9=Abi |first9=B. |last10=Abolins |first10=M. |last11=AbouZeid |first11=O.S. |year=2012 |title=Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC |url=https://linkinghub.elsevier.com/retrieve/pii/S037026931200857X |journal=Physics Letters B |language=en |volume=716 |issue=1 |pages=1–29 |doi=10.1016/j.physletb.2012.08.020 |arxiv=1207.7214 |bibcode=2012PhLB..716....1A |s2cid=119169617}}</ref><ref>{{Cite journal |year=2012 |title=Observation of a new boson at a mass of 125 GeV with the CMS experiment at the LHC |url=https://www.sciencedirect.com/science/article/pii/S0370269312008581 |journal=Physics Letters B |language=en |volume=716 |issue=1 |pages=30–61 |doi=10.1016/j.physletb.2012.08.021 |issn=0370-2693 |last1=Chatrchyan |first1=S. |last2=Khachatryan |first2=V. |last3=Sirunyan |first3=A.M. |last4=Tumasyan |first4=A. |last5=Adam |first5=W. |last6=Aguilo |first6=E. |last7=Bergauer |first7=T. |last8=Dragicevic |first8=M. |last9=Erö |first9=J. |last10=Fabjan |first10=C. |last11=Friedl |first11=M. |last12=Frühwirth |first12=R. |last13=Ghete |first13=V.M. |last14=Hammer |first14=J. |last15=Hoch |first15=M. |last16=Hörmann |first16=N. |last17=Hrubec |first17=J. |last18=Jeitler |first18=M. |last19=Kiesenhofer |first19=W. |last20=Knünz |first20=V. |last21=Krammer |first21=M. |last22=Krätschmer |first22=I. |last23=Liko |first23=D. |last24=Majerotto |first24=W. |last25=Mikulec |first25=I. |last26=Pernicka |first26=M. |last27=Rahbaran |first27=B. |last28=Rohringer |first28=C. |last29=Rohringer |first29=H. |last30=Schöfbeck |first30=R. |arxiv=1207.7235 |bibcode=2012PhLB..716...30C |display-authors=1}}</ref>
+
+En septiembre de 2011, el CERN atrajo la atención de los medios cuando la Colaboración OPERA informó de la detección de neutrinos posiblemente más rápidos que la luz.<ref>Adrian Cho, [https://www.science.org/content/article/neutrinos-travel-faster-light-according-one-experiment "Neutrinos Travel Faster Than Light, According to One Experiment"], [[Science_(revista)#Availability|Science NOW]], 22 September 2011.</ref> Pruebas adicionales demostraron que los resultados eran erróneos debido a un cable de sincronización GPS conectado incorrectamente.<ref name="OPERAanomaly">{{cite web|url=https://press.cern/press-releases/2011/09/opera-experiment-reports-anomaly-flight-time-neutrinos-cern-gran-sasso|title=OPERA experiment reports anomaly in flight time of neutrinos from CERN to Gran Sasso |publisher=CERN |access-date=2016-11-12}}</ref>
+
+El Premio Nobel de Física de 1984 fue otorgado a [[Carlo Rubbia]] y [[Simon van der Meer]] por los avances que dieron lugar al descubrimiento de los bosones W y Z.<ref>{{Cite journal|journal=New Scientist|last=Sutton|first=Christine|url=https://books.google.com/books?id=mba_9vGmyesC&q=nobel+prize+rubbia+meer&pg=PA10|title=CERN scoops up the Nobel physics prize|date=1984-10-25|publisher=Reed Business Information|language=en}}</ref> El Premio Nobel de Física de 1992 fue otorgado al investigador del CERN [[Georges Charpak]] "por su invención y desarrollo de detectores de partículas, en particular la cámara proporcional multicables". El Premio Nobel de Física de 2013 fue otorgado a [[François Englert]] y [[Peter Higgs]] por la descripción teórica del mecanismo de Higgs un año después de que los experimentos del CERN descubrieran el bosón de Higgs.
+
+== Ciencias de la Computación ==
+{{vt|Historia de Internet|Historia de la World Wide Web}}
+
+
+{{multiple image
+| align = right
+| image1 = First Web Server.jpg
+| width1 = 250
+| alt1 = 
+| caption1 = Esta computadora NeXT utilizada por el científico británico [[Sir Tim Berners-Lee]] en el CERN se convirtió en el primer [[servidor web]].
+| image2 = Ciscosystemsrouteratcern.jpg
+| width2 = 203
+| alt2 = 
+| caption2 = Este enrutador de Cisco Systems en el CERN fue uno de los primeros enrutadores IP implementados en Europa
+| image3 = Where the WEB was born.jpg
+| width3 = 250
+| alt3 = 
+| caption3 = Una placa en el CERN que conmemora la invención de la World Wide Web por Tim Berners-Lee y [[Robert Cailliau]]
+| footer =
+}}
+
+El CERN fue pionero en la introducción de la tecnología de Internet a principios de la década de 1980. Esto jugó un papel influyente en la adopción de TCP/IP en Europa.<ref>{{Cite journal |last=Segal |first=Ben |date=1995 |title=A short history of Internet protocols at CERN |url=https://www.researchgate.net/publication/245061001 |journal=CERN}}</ref>
+
+La World Wide Web comenzó como un proyecto en el CERN iniciado por [[Tim Berners-Lee]] en 1989. Esto surgió de su trabajo anterior en una base de datos llamada ENQUIRE. [[Robert Cailliau]] se involucró en 1990.<ref>{{Cite book|last=O’Regan|first=Gerard|url=https://books.google.com/books?id=oSq5BAAAQBAJ|title=Giants of Computing: A Compendium of Select, Pivotal Pioneers|publisher=Springer Science & Business Media|year=2013|isbn=978-1-4471-5340-5|language=en}}</ref><ref>{{Cite book|last=O’Regan|first=Gerard|url=https://link.springer.com/10.1007/978-3-030-02619-6|title=The Innovation in Computing Companion: A Compendium of Select, Pivotal Inventions|publisher=Springer International Publishing|year=2018|isbn=978-3-030-02618-9|location=Cham|language=en|doi=10.1007/978-3-030-02619-6|s2cid=54457158}}</ref><ref>{{Cite book|last=Scott|first=Virginia A.|url=https://books.google.com/books?id=UVz06fnwJvUC&q=ENQUIRE+cern+web&pg=PA19|title=Google|publisher=Greenwood Publishing Group|year=2008|isbn=978-0-313-35127-3|language=en}}</ref><ref>{{cite web|url=https://public.web.cern.ch/Public/en/About/WebStory-en.html |title=CERN.ch |publisher=CERN |access-date=2010-11-20}}</ref> Berners-Lee y Cailliau fueron honrados conjuntamente por la Association for Computing Machinery en 1995 por sus contribuciones al desarrollo de la World Wide Web.<ref>{{Cite web|title=Robert Cailliau|url=https://awards.acm.org/award_winners/cailliau_5353144|access-date=2021-02-28|website=awards.acm.org|language=en}}</ref> Una copia de la primera página web original, creada por Berners-Lee, todavía está publicada en el sitio web del World Wide Web Consortium como documento histórico.<ref>{{cite web|url=https://www.w3.org/History/19921103-hypertext/hypertext/WWW/TheProject.html |title=The World Wide Web project |publisher=W3C |access-date=2010-11-20}}</ref>
+
+Basado en el concepto de [[hipertexto]], el proyecto fue diseñado para facilitar el intercambio de información entre investigadores. El primer sitio web se activó en 1991. El 30 de abril de 1993, el CERN anunció que la World Wide Web sería gratuita para todos. Se convirtió en la forma dominante a través de la cual la mayoría de los usuarios interactúan con Internet.<ref>{{Cite web |last1=Ari-Pekka |first1=Hameri |last2=Nordberg |first2=Markus |date=1997 |title=From Experience: Linking Available Resources and Technologies to Create a Solution for Document Sharing The Early Years of the WWW |url=https://cds.cern.ch/record/371101/files/from%20experience_linking%20avalble%20resources.pdf}}</ref><ref>{{Cite web |last=Andrew |first=Oram |date=2021 |title=Open, Simple, Generative: Why the Web is the Dominant Internet Application |url=https://www.lpi.org/blog/2021/08/17/open-simple-generative-why-web-dominant-internet-application/}}</ref>
+
+Más recientemente, el CERN se ha convertido en una instalación para el desarrollo de la computación ''grid'' (en malla) y alberga proyectos que incluyen Enabling Grids for E-sciencE (EGEE) y LHC Computing Grid. También alberga el Punto de Intercambio de Internet del CERN (CIXP), uno de los dos principales puntos de intercambio de Internet en Suiza. A partir de 2022, el CERN empleará diez veces más ingenieros y técnicos que físicos investigadores.<ref>{{cite web|title=Engineering at CERN|url=https://home.cern/science/engineering|website=home.cern}}</ref>
+
+== Funcionamiento ==
+
+[[Archivo:CERN-20060225-21.jpg|thumb|190px|Gran Cámara de Burbujas Europea (BEBC), un detector utilizado antiguamente para estudiar la física de partículas en el CERN.]]
+
+=== Infraestructura ===
+El CERN se encuentra en [[Suiza]], cerca de [[Ginebra (ciudad)|Ginebra]], y próximo a la frontera con [[Francia]]. Cuenta con una serie de [[acelerador de partículas|aceleradores de partículas]], entre los que destaca el ya desmantelado [[gran colisionador de electrones y positrones]]. Actualmente en su lugar se ha construido el [[gran colisionador de hadrones]], un acelerador [[protón]]-protón previsto para operar a mayor [[energía]] y [[luminosidad]] (se producirán más colisiones por segundo) de {{unidad|27|[[kilómetro|km]]}} de circunferencia y que constituye el acelerador de partículas más grande construido hasta la fecha. Financiado con la colaboración de 60 países, hizo posible la confirmación de la existencia del [[bosón de Higgs]]. La primera prueba de este último se realizó con éxito el 10 de septiembre de 2008.
+
+El éxito del CERN no es solo su capacidad para producir resultados científicos de gran interés, sino también el desarrollo de nuevas tecnologías tanto informáticas como industriales. Entre los primeros destaca en 1990 la invención del [[World Wide Web]] por los científicos [[Tim Berners-Lee]] y [[Robert Cailliau]], pero no hay que olvidar el desarrollo y mantenimiento de importantes bibliotecas matemáticas ([[CERNLIB]] ahora llamada [[ROOT]]) usadas durante muchos años en la mayoría de centros científicos, o también sistemas de almacenamiento masivo (el gran colisionador de hadrones almacenará un volumen de datos del orden de varios [[petabyte|PB]] cada año). 
+
+Para finales de 2010 los directivos del CERN anunciaron que habían conseguido producir y capturar átomos de antimateria por un lapso de más de una décima de segundo. Este hecho es importantísimo para la ciencia ya que abre un campo que, al menos en la práctica, era desconocido y podría proporcionar energía en cantidades inmensas.{{Cita requerida}}
+
+=== Lista de directores generales ===
+
+El director general, por tradición científica, es nombrado por la organización y tiene una duración en sus funciones de cinco años, contabilizando desde el 1 de enero. La lista de directores generales que ha tenido el CERN es la siguiente:<ref>{{cita web|url=http://library.cern.ch/archives/dg/directors.html|título=Directors-general at CERN|fechaacceso=27 de septiembre de 2008|idioma=inglés|urlarchivo=https://web.archive.org/web/20090112101052/http://library.cern.ch/archives/dg/directors.html|fechaarchivo=12 de enero de 2009|deadurl=yes}}</ref>
+
+* [[Edoardo Amaldi]], secretario general de la organización de septiembre de 1952 hasta septiembre de 1954;
+* [[Felix Bloch]], de octubre de 1954 a agosto de 1955;
+* [[Cornelis Bakker]], de septiembre de 1955 hasta su fallecimiento en un accidente de avión en abril de 1960;
+* [[John Bertram Adams]], director interino desde mayo de 1960 a julio de 1961;
+* [[Victor Weisskopf]], de agosto de 1961 a diciembre de 1965;
+* [[Bernard Gregory]], de enero de 1966 a diciembre de 1970;
+* [[Willibald Jentschke]], director del Laboratorio I de [[Meyrin]] de enero de 1971 a diciembre de 1975;
+* [[John Bertram Adams]], director del Laboratorio II de [[Prévessin]] de enero de 1971 a diciembre de 1975;
+* [[John Bertram Adams]], director general ejecutivo de enero de 1976 a diciembre de 1980;
+* [[Léon Van Hove]], director general de investigación de enero de 1976 a diciembre de 1980;
+* [[Herwig Schopper]], de enero de 1981 a diciembre de 1988;
+* [[Carlo Rubbia]], de enero de 1989 a diciembre de 1993;
+* [[Christopher Llewellyn Smith]], de enero de 1994 a diciembre de 1998;
+* [[Luciano Maiani]], de enero de 1999 a diciembre de 2003;
+* [[Robert Aymar]], de enero de 2004 a diciembre de 2008;
+* [[Rolf Dieter Heuer]], de enero de 2009 a diciembre de 2015;
+* [[Fabiola Gianotti]], desde enero de 2016.<ref>{{cita web|url=https://cds.cern.ch/record/1976432|título=Fabiola Gianotti signs her contract as CERN's new Director- General|fechaacceso=17 de enero de 2016|fecha=12 de diciembre de 2014|obra=Bulletin Issue: 51/2014 & 52/2014 & 01/2015 & 02/2015, Mon 15 Dec 2014|editorial=[[CERN]]|idioma=inglés|apellidos1=Del Rosso|nombre1=Antonella}}</ref>
+
+== Miembros ==
+[[Archivo:Globo de Ciencia e Innovación.jpg|miniaturadeimagen|[https://visit.cern/fr/globe Globo de la Ciencia y la Innovación], en el corazón del CERN (Ginebra, Suiza).]]
+[[Archivo:Shiva's statue at CERN engaging in the Nataraja dance.jpg|thumb|upright| estatua [[Shiva]] danzando como [[Nataraja]] en el CERN.]]
+=== Estados miembros ===
+Los doce miembros fundadores fueron:
+* {{DEU}} (entonces [[Alemania Occidental]])
+* {{BEL}}
+* {{DEN}}
+* {{FRA}}
+* {{GRE}}
+* {{ITA}}
+* {{NOR}}
+* {{NLD}}
+* {{GBR}}
+* {{SWE}}
+* {{CHE}}
+* {{YUG}}, luego se retiró<nowiki></nowiki>
+
+Todos los miembros fundadores se mantuvieron en el CERN, excepto Yugoslavia, que se retiró en 1961 y nunca volvió a formar parte.
+
+Desde su fundación, el CERN aceptó regularmente nuevos miembros. Todos ellos se mantuvieron dentro de la organización continuamente, excepto España, que se unió en 1961, se retiró en 1969 y volvió a unirse en 1983. También Austria anunciaría en 2009 su decisión de marcharse para 2010,<ref>{{Cita web|url=https://home.cern/news/press-release/cern/austrian-participation-cern|título=Austrian participation in CERN {{!}} CERN|fechaacceso=19 de enero de 2019|sitioweb=home.cern}}</ref> aunque finalmente se mantuvo como miembro.<ref>{{Cita web|url=https://international-relations.web.cern.ch/stakeholder-relations/states/Austria|título=Austria {{!}} International Relations|fechaacceso=19 de enero de 2019|sitioweb=international-relations.web.cern.ch}}</ref> La lista de miembros a lo largo de la historia es la siguiente:
+
+* {{AUT}} se unió en 1959 (13 miembros);
+* {{ESP}} se unió en 1961, volvió a unirse en 1983<ref>{{Cita web|url=https://international-relations.web.cern.ch/stakeholder-relations/states/Spain|título=Spain {{!}} International Relations|fechaacceso=19 de enero de 2019|sitioweb=international-relations.web.cern.ch}}</ref> (13 miembros);
+* {{PRT}} se unió en 1985 (14 miembros);
+* {{FIN}} se unió en 1991 (15 miembros);
+* {{POL}} se unió en 1991 (16 miembros);
+* {{HUN}} se unió en 1992 (17 miembros);
+* {{CZE}} se unió en 1993;
+* {{SVK}} se unió en 1993 (junto con la República Checa, incrementando el total de miembros a 19);
+* {{BGR}} se unió en 1999 (20 Estados miembros);
+* {{ISR}} se unió en 2013 (21 Estados miembros).
+* {{ROM}} se unió en 2016 (22 Estados miembros).
+* {{SRB}} se unió en 2018 (23 Estados miembros).
+Actualmente hay 23 Estados miembros.<ref name="members">{{cita web |url=http://public.web.cern.ch/public/fr/About/Global-fr.html |título=Cern – Une aventure mondiale  |fechaacceso=21 de febrero de 2019 |idioma=francés}}</ref>
+=== Miembros asociados<ref>{{cita web | url=https://international-relations.web.cern.ch/stakeholder-relations/Associate-Non-Member-State-Relations | título=Associate & Non-Member State Relations | idioma=en}}</ref> ===
+
+* {{TUR}} desde 2015
+* {{PAK}} desde 2015
+* {{UKR}} desde 2016
+* {{IND}} desde 2017
+* {{LTU}} desde 2018
+* {{HRV}} desde 2019
+* {{LVA}} desde 2021
+* {{BRA}} desde 2024
+* {{CHI}} desde 2025<ref>{{Cita noticia|título=Ministra Aisén Etcheverry firma en Ginebra el acuerdo de admisión de Chile como Estado Miembro Asociado a CERN|url=https://www.minciencia.gob.cl/noticias/ministra-aisen-etcheverry-firma-en-ginebra-el-acuerdo-de-admision-de-chile-como-estado-miembro-asociado-a-cern/|fechaacceso=18 de mayo de 2025|periódico=MinCiencia}}</ref>
+* {{Bandera2|Irlanda}} desde 2025 <ref>{{Cita web|url=https://home.cern/news/news/cern/ireland-becomes-associate-member-state-cern|título=Ireland becomes an Associate Member State of CERN|fechaacceso=2025-10-27|fecha=2025-10-22|sitioweb=CERN|idioma=en}}</ref>
+
+=== Observadores e involucrados ===
+Seis organizaciones internacionales o países tienen «estatuto de observador»:<ref>{{Cita web|url=https://international-relations.web.cern.ch/stakeholder-relations/Associate-Non-Member-State-Relations|título=Associate & Non-Member State Relations {{!}} International Relations|fechaacceso=19 de agosto de 2020|sitioweb=international-relations.web.cern.ch}}</ref>
+
+* {{Bandera2|Unión Europea|nombre=Comisión Europea}}
+* {{USA}}
+* [[Instituto Central de Investigaciones Nucleares]] (suspendido desde marzo de 2022<ref name="war2022">{{cite web|url=https://home.cern/news/news/cern/cern-council-takes-further-measures-response-invasion-ukraine|title=CERN Council takes further measures in response to the invasion of Ukraine|access-date=2022-03-25|website=News|publisher=CERN}}</ref>)
+* {{JPN}}
+* {{RUS}} (suspendido desde marzo de 2022<ref>{{cite web|url=https://home.cern/news/news/cern/cern-council-responds-russian-invasion-ukraine|title=CERN Council responds to Russian invasion of Ukraine|access-date=2022-03-08|website=News|publisher=CERN}}</ref>)
+* {{bandera2|UNESCO}}
+
+La lista de países no miembros involucrados en programas del CERN, la conforman [[Albania]], [[Argelia]], [[Argentina]], [[Armenia]], [[Australia]], [[Azerbaiyán]], [[Baréin]], [[Bangladés]], [[Bielorrusia]] (suspendida desde marzo de 2022<ref name="war2022" />), [[Bolivia]], [[Brasil]], [[Canadá]], [[China]], [[Colombia]], [[Costa Rica]], [[Cuba]], [[Ecuador]], [[Egipto]], [[Estonia]], [[Georgia]], [[Ghana]], [[Hong Kong]], [[Islandia]], [[Indonesia]], [[Irán]], [[Irlanda]], [[Jordania]], [[Kazajistán]], [[Corea del Sur]], [[Kuwait]], [[Letonia]], [[Líbano]], [[Madagascar]], [[Malasia]], [[Malta]], [[México]], [[Mongolia]], [[Montenegro]], [[Marruecos]], [[Mozambique]], [[Nepal]], [[Nueva Zelanda]], [[Macedonia del Norte]], [[Omán]], [[Estado de Palestina|Palestina]], [[Paraguay]], [[Perú]], [[Filipinas]], [[Catar]], [[Ruanda]], [[Arabia Saudí]], [[Singapur]], [[Sudáfrica]], [[Sri Lanka]], [[Taiwán]], [[Tailandia]], [[Túnez]], [[Emiratos Árabes Unidos]], [[Uzbekistán]], [[Vietnam]].<ref name="members" />
+
+=== Presupuesto (2019)<ref>[https://fap-dep.web.cern.ch/rpc/2019-annual-contributions-cern-budget 2019 Annual Contributions to CERN budget]</ref> ===
+{| class="wikitable sortable"
+|- class="hintergrundfarbe5"
+! Estado miembro !! Contribución (% del presupuesto total) !! Mil. [[CHF]] !! Mil. [[Euro|EUR]]
+|-
+| {{Austria}}
+| style="text-align:right" | 2,16
+| style="text-align:right" | 24,67
+| style="text-align:right" | 21,70
+|-
+| {{BEL}}
+| style="text-align:right" | 2,68
+| style="text-align:right" | 30,69
+| style="text-align:right" | 27,00
+|-
+| {{Bulgaria}}
+| style="text-align:right" | 0,30
+| style="text-align:right" | 3,39
+| style="text-align:right" | 2,98
+
+|-
+| {{CHE}}
+| style="text-align:right" | 0,95
+| style="text-align:right" | 10,86
+| style="text-align:right" | 9,55
+
+|-
+| {{DEN}}
+| style="text-align:right" | 1,79
+| style="text-align:right" | 20,45
+| style="text-align:right" | 17,99
+
+|-
+| {{FIN}}
+| style="text-align:right" | 1,32
+| style="text-align:right" | 15,12
+| style="text-align:right" | 13,30
+
+|-
+| {{Francia}}
+| style="text-align:right" | 14,02
+| style="text-align:right" | 160,3
+| style="text-align:right" | 141,06
+
+|-
+| {{Alemania}}
+| style="text-align:right" | 20,64
+| style="text-align:right" | 236,0
+| style="text-align:right" | 207,68
+
+|-
+| {{Grecia}}
+| style="text-align:right" | 1,09
+| style="text-align:right" | 12,45
+| style="text-align:right" | 10,95
+
+|-
+| {{HUN}}
+| style="text-align:right" | 0,61
+| style="text-align:right" | 6,96
+| style="text-align:right" | 6,12
+
+|-
+| {{ISR}}
+| style="text-align:right" | 1,73
+| style="text-align:right" | 19,73
+| style="text-align:right" | 17,36
+
+|-
+| {{Italia}}
+| style="text-align:right" | 10,36
+| style="text-align:right" | 118,4
+| style="text-align:right" | 104,19
+
+|-
+| {{NLD}}
+| style="text-align:right" | 4,53
+| style="text-align:right" | 51,84
+| style="text-align:right" | 45,61
+
+|-
+| {{Noruega}}
+| style="text-align:right" | 2,48
+| style="text-align:right" | 28,34
+| style="text-align:right" | 24,93
+
+|-
+| {{Polonia}}
+| style="text-align:right" | 2,79
+| style="text-align:right" | 31,87
+| style="text-align:right" | 28,04
+
+|-
+| {{Portugal}}
+| style="text-align:right" | 1,09
+| style="text-align:right" | 12,48
+| style="text-align:right" | 10,98
+
+|-
+| {{ROM}}
+| style="text-align:right" | 1,05
+| style="text-align:right" | 11,96
+| style="text-align:right" | 10,52
+
+|-
+| {{SVK}}
+| style="text-align:right" | 0,49
+| style="text-align:right" | 5,60
+| style="text-align:right" | 4,93
+
+|-
+| {{España}}
+| style="text-align:right" | 7,06
+| style="text-align:right" | 80,68
+| style="text-align:right" | 70,99
+
+|-
+| {{Suecia}}
+| style="text-align:right" | 2,66
+| style="text-align:right" | 30,45
+| style="text-align:right" | 26,79
+
+|-
+| {{Suiza}}
+| style="text-align:right" | 4,12
+| style="text-align:right" | 47,11
+| style="text-align:right" | 41,45
+
+|-
+| {{Reino Unido}}
+| style="text-align:right" | 16,09
+| style="text-align:right" | 183,9
+| style="text-align:right" | 161,83
+|}
+<small>Tipo de cambio: 1 CHF = 0,88 EUR (21 de febrero de 2019)</small><ref>[https://www.expansion.com/mercados/divisas.html Divisas de Europa ] expansion.com</ref>
+
+== Véase también ==
+{{Portal|Unión Europea}}
+* [[Investigación e innovación en la Unión Europea]]
+* [[Gran Colisionador de Hadrones|Gran Colisionador de Hadrones (LHC)]]
+* [[LHCb|El experimento LHCb]]
+* [[Acelerador de partículas]]
+* [[Física de partículas]]
+* [[Tim Berners-Lee]], informático del CERN creador de la [[World Wide Web|WWW]].
+
+== Referencias ==
+{{listaref| 2}}
+
+== Enlaces externos ==
+{{commons|CERN}}
+* [https://home.cern/ Sitio oficial del CERN]
+* [http://ert.cern.ch/ Recruitment and training opportunities at CERN]
+* [http://public.web.cern.ch/public/en/LHC/LHC-en.html Página del GCH] - [[Gran colisionador de hadrones]]
+* [http://lhc-milestones.web.cern.ch/LHC-Milestones/ Datos y evolución cronológica del GCH -inglés y francés-]
+
+{{Control de autoridades}}
+[[Categoría:CERN| ]]

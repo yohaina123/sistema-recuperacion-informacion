@@ -1,0 +1,23 @@
+'''Aféresis''' (del [[idioma griego|griego]] ''ἀφαίρεσις'' «quitar, llevarse» ''aphaeresis'')<ref>{{cita libro|apellidos=Gómez de Silva|nombre=Guido|título=Diccionario Internacional de Literatura y Gramática|año=1999|editorial=Fondo de Cultura Económica|isbn=978-96-8165-741-3|páginas=799}}</ref> es la pérdida de un [[sonido]] o grupo de sonidos al comienzo de una [[palabra]].<ref name=drae>{{Cita DRAE|aféresis|fechaacceso=30 de abril de 2012}}</ref><ref>{{cita libro|apellidos=Goetz|nombre=Rainer H.|título=La lengua española|url=https://archive.org/details/lalenguaespaolap0000goet|año=2007|editorial=McFarland|isbn=978-07-8642-989-9|páginas=[https://archive.org/details/lalenguaespaolap0000goet/page/n234 221]}}</ref> Esta puede darse en la [[Evolución del lenguaje#Evolución patrimonial|evolución patrimonial]] de una palabra, por ejemplo, del [[latín]] al [[Idioma español|español]]:
+
+:''lectorile > letril > latril > atril.''
+
+La aféresis puede ser de una letra inicial;<ref>{{cita libro|apellidos=García Barrientos|nombre=José Luis|título=Las Figuras Retóricas: El Lenguaje Literario 2|año=1998|editorial=Arco Libros|isbn=978-84-7635-296-0|páginas=96}}</ref>  por ejemplo, la pérdida de la ''p'' en la palabra ''psicología'' > ''sicología''.
+
+Más concretamente, la aféresis es un [[metaplasmo]] donde se produce la pérdida o desaparición de uno o varios fonemas o sílabas al principio de algunas palabras (cuando la pérdida se produce al final de la palabra se denomina [[wikt:apócope|apócope]], y si la pérdida tiene lugar en medio de la palabra se llama [[wikt:síncopa|síncopa]]).<ref>{{cita libro|apellidos=Iglesias Ovejero|nombre=Ángel|título=El habla del Rebollar. Descripción|año=1982|editorial=Universidad de Salamanca|isbn=978-84-5008-143-5|páginas=313}}</ref>
+
+== Aféresis en poesía ==
+
+La aféresis es un recurso poético consistente en la supresión de una sílaba al principio de una palabra. Este recurso era habitual en la [[poesía]] en español hasta el [[Romanticismo]], y muy usado en el [[Siglo de Oro]] ya que la exigencia [[métrica]] en las distintas [[estrofa]]s conllevaba a este tipo de licencias y libertades. Con el tiempo cayó en desuso y hoy en día es muy raro encontrarla; constituye, cuando se da, un rasgo de [[extrañamiento]] más que un recurso métrico.
+
+== Véase también ==
+* [[Contracción (gramática)|contracción]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{wikcionario|aféresis}}
+{{ORDENAR:Aferesis (fonetica)}}
+{{Control de autoridades}}
+[[Categoría:Figuras de transformación]]

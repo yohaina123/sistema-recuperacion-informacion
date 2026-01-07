@@ -1,0 +1,82 @@
+{{Ficha de taxón
+| name = ''Anthoxanthum''
+| image = Anthoxanthum_odoratum.jpg
+| image_width = 240px
+| image_caption = ''Anthoxanthum odoratum''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Pooideae]]
+| tribus = [[Poeae]]
+| subtribus = [[Phalaridinae]]
+| alliance = 
+| genus = '''Anthoxanthum'''
+| genus_authority = [[L.]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = <center>Ver texto.</center>
+| synonyms =
+* ''Flavia'' [[Fabric.]]
+* ''Foenodorum'' [[Johann Wilhelm Krause|Krause]]
+* ''Xanthonanthus'' [[St-Lager]]<ref name = Poa/> Ataxia R. Br.
+* ''Dimesia'' Raf.
+* ''Disarrenum'' Labill.
+* ''Hierochloe'' R. Br.
+* ''Savastana'' Schrank
+* ''Torresia'' Ruiz & Pav.
+* ''Xanthanthos'' St.-Lag., orth. var.
+* ''Xanthonanthos'' St.-Lag., orth. var.<ref>USDA, ARS, National Genetic Resources Program. Germplasm Resources Information Network - (GRIN) [Base de Datos en Línea]. National Germplasm Resources Laboratory, Beltsville, Maryland. URL: {{cita web |url=http://www.ars-grin.gov/cgi-bin/npgs/html/genus.pl?775 |título=Copia archivada |fechaacceso=18 de enero de 2014 |urlarchivo=https://web.archive.org/web/20140201132535/http://www.ars-grin.gov/cgi-bin/npgs/html/genus.pl?775 |fechaarchivo=1 de febrero de 2014 }} (18 de enero de 2014)</ref>
+}}
+'''''Anthoxanthum''''' es un género de plantas de la familia de las [[poáceas]].<ref name = Poa>{{cita web |url=http://delta-intkey.com/grass/www/anthoxan.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World |fechaarchivo=6 de junio de 2011 |urlarchivo=https://web.archive.org/web/20110606065208/http://delta-intkey.com/grass/www/anthoxan.htm |deadurl=yes }}</ref> Tienen una distribución cosmopolita. ''A. odoratum'' puede encontrarse en el norte de [[Europa]]; en particular en terrenos ácidos como ocurre en [[Portlethen Moss]] Reserva natural en [[Escocia]].
+
+El género ''[[Hierochloe]]'' ha sido incluido en ''Anthoxanthum'' recientemente por algunos autores.<ref name=BSBI>Hope, Tom, & Gray, Alan, ''Grasses of the British Isles: BSBI Handbook No. 13'', [[Botanical Society of the British Isles]], 2009, p 312. ISBN 978-0-901158-42-0.</ref>
+== Descripción ==
+Son plantas anuales, rara vez bienales. Hojas con limbo plano. Inflorescencia en [[panícula]] densa. [[Pedúnculo]]s de las espiguillas delgados, ligeramente pelosos o escábridos. Espiguillas comprimidas lateralmente, trifloras, con 1 flor superior fértil sin periantio y 2 flores inferiores reducidas a una lema estéril aristada. [[Gluma]]s 2, marcadamente desiguales. Lemas estériles más largas que la flor fértil, con parte inferior escariosa y parte superior membranosa; la inferior con arista recta inserta por encima de la parte media; la superior con arista más o menos marcadamente geniculada, inserta por debajo de la parte media. Lema de la flor fértil de dorso redondeado, trinervada, mútica, rara vez cortamente aristada. [[Pálea]] de la flor fértil membranosa, uninervada. [[Androceo]] con 2 estambres.<ref>[http://www.floravascular.com/index.php?genero=Anthoxanthum ''Anthoxanthum'' en Flora Vascular]</ref>
+== Taxonomía ==
+El género fue descrito por [[Carlos Linneo]] y publicado en ''[[Species Plantarum]]'' 1: 28. 1753.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40016473 |título= ''Anthoxanthum''|fechaacceso=14 de febrero de 2013 |formato= |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> La [[especie tipo]] es: ''[[Anthoxanthum odoratum]]''
+;[[Etimología]]:
+'''''Anthoxanthum''''': nombre genérico que deriva del [[idioma griego|griego]]: ''anthos'' = (flor) y ''xanthos'' = (amarillo), refiriéndose al color de la panícula después de la floración.<ref name = Poa/>
+== Especies ==
+* ''[[Anthoxanthum aethiopicum]]''
+* ''[[Anthoxanthum amarum]]''
+* ''[[Anthoxanthum alpinum]]''
+* ''[[Anthoxanthum aristatum]]''
+* ''[[Anthoxanthum borii]]''
+* ''[[Anthoxanthum dregeanum]]''
+* ''[[Anthoxanthum ecklonii]]''
+* ''[[Anthoxanthum gracila]]''
+* ''[[Anthoxanthum hookeri]]''
+* ''[[Anthoxanthum horsfieldii]]''
+* ''[[Anthoxanthum japonicum]]''
+* ''[[Anthoxanthum madagascariense]]''
+* ''[[Anthoxanthum nivale]]''
+* ''[[Anthoxanthum odoratum]]''
+* ''[[Anthoxanthum ovatum]]''
+* ''[[Anthoxanthum pallidum]]''
+* ''[[Anthoxanthum sikkimense]]''
+* ''[[Anthoxanthum tongo]]''<ref>[http://www.theplantlist.org/tpl/search?q=Anthoxanthum ''Anthoxanthum'' en PlantList]</ref>
+
+== Referencias ==
+{{listaref}}
+== Bibliografía ==
+# Forzza, R. C. & et al. 2010. 2010 Lista de especies Flora do Brasil. https://web.archive.org/web/20150906080403/http://floradobrasil.jbrj.gov.br/2010/. 
+# Idárraga-Piedrahíta, A., R. D. C. Ortiz, R. Callejas Posada & M. Merello. (eds.) 2011. Fl. Antioquia: Cat. 2: 9–939. Universidad de Antioquia, Medellín.
+# Longhi-Wagner, H. M., V. Bittich, M. d. G. L. Wanderley & G. J. Shepherd. 2001. Poaceae. Fl. Fanerogâm. Estado São Paulo 1: i–xxv,.
+# Luteyn, J. L. 1999. Páramos, a checklist of plant diversity, geographical distribution, and botanical literature. Mem. New York Bot. Gard. 84: viii–xv, 1–278.
+# Missouri Botanical Garden. MO Generic Names in Use
+# Morales, J. F. 2003. Poaceae. En: Manual de Plantas de Costa Rica. Vol. 3. B.E. Hammel, M.H. Grayum, C. Herrera & N. Zamora (eds.). Monogr. Syst. Bot. Missouri Bot. Gard. 93: 598–821.
+# Nasir, E. & S. I. Ali (eds). 1980-2005. Fl. Pakistán Univ. of Karachi, Karachi.
+# Pohl, R. W. 1994. 44. Anthoxanthum L. Fl. Mesoamer. 6: 236.
+# Renvoize, S. A. 1998. Gram. Bolivia i–xxx,. The Royal Botanic Gardens, Kew.
+# Sharp, D. & B. K. Simon. 2002. AusGrass: Grasses of Australia. CD-ROM, Version 1.0. CD–ROM.
+# Soreng, R. J. 2003. Anthoxanthum. In Catalogue of New World Grasses (Poaceae): IV. Subfamily Pooideae. Contr. U.S. Natl. Herb. 48: 111–1115.
+# Rodríguez Díez, Alba.Análisis biogeográfico de las especies sudafricanas del género "Anthoxanthum L.".2013.Universidade da Coruña. Facultade de Ciencias.Traballo fin de grao (UDC.CIE). Bioloxía. Curso 2012/2013 [https://ruc.udc.es/dspace/bitstream/handle/2183/11609/Rodriguez%20Diez_Alba_TFG_2013.pdf?sequence=2&isAllowed=y]
+
+== Enlaces externos ==
+
+* [http://images.google.co.uk/images?q=Anthoxanthum&safe=active Imágenes en Google]
+
+{{Control de autoridades}}
+[[Categoría:Anthoxanthum| ]]

@@ -1,0 +1,47 @@
+{{referencias|t=20201130032406|cultura|sociedad}}
+{{Ficha de persona
+|cabecera = ajedrecista
+|fecha de nacimiento = {{fecha|17|12|1953|edad}}
+|lugar de nacimiento = [[Leópolis]], [[Unión Soviética]]<br /> (actual [[Ucrania]])
+|nacionalidad = 
+|ocupación = [[Ajedrecista]]
+|elo = 2517 <small>(2021)</small>
+}}
+
+'''Aleksandr Guénrijovich Beliavski''' ({{lang-ru|Алекса́ндр Ге́нрихович Беля́вский}}; {{lang-uk|Олександр Белявський}} [Oleksandr Beliavski]; [[Leópolis]] (antigua [[República Socialista Soviética de Ucrania|RSS Ucrania]]), 17 de diciembre de 1953) es un [[ajedrez|ajedrecista]] ucraniano nacionalizado [[Eslovenia|esloveno]].
+
+En la actualidad reside en [[Eslovenia]], país del cual [[Naturalización|se hizo ciudadano]] en 1996 y defiende el primer tablero del equipo olímpico de [[ajedrez]] de dicho país.
+Es conocido entre los [[Gran Maestro Internacional|Grandes Maestros de Ajedrez]] como 'Satán'.
+Venció en el Campeonato del Mundo Juvenil en 1973, y ha sido cuatro veces campeón de la antigua [[Unión Soviética]].
+Posiblemente sea el jugador de alto nivel que tiene un repertorio de aperturas más clásico de la actualidad. Él juega el [[gambito de dama]], la [[apertura Ruy López]] y la [[defensa francesa]], entre otras.
+
+En agosto de 2006, participó en un Torneo celebrado en Países Bajos en el que se enfrentaban Grandes Maestros ya veteranos (el equipo estaba formado por Ljubojević, Andersson, Yusúpov, Nunn y el propio Beliavski) contra representantes de la nueva ola del ajedrez encabezados por [[Magnus Carlsen]], al que acompañaban [[Kariakin]], Wang Hao, Smeets y Stellwagen; Beliavski alcanzó 6'5 puntos sobre 10 posibles en sus enfrentamientos contra los jóvenes, siendo el GM del equipo veterano que mejor puntuación obtuvo.
+
+En septiembre de 2012, Beliavsky participó y ganó el [[ITT Simón Bolívar]] sorprendiendo a los más de 600 participantes del evento. Este importante éxito lo consiguió a la edad de 58 años. Este evento fue realizado en la ciudad de [[San Cristóbal (Venezuela)|San Cristóbal]], [[Venezuela]], siendo este el más importante evento realizado en Venezuela, tanto por la cantidad de jugadores como la presencia de más de 60 jugadores titulados, entre ellos 30 grandes maestros. Beliavsky terminó de manera invicta con una puntuación de 8.5/10.<ref name="Resultados ITT Simón Bolívar">{{cita noticia|nombre1=Resultados ITT Simón Bolívar|url=http://chess-results.com/tnr81770.aspx?lan=2&art=1&rd=10&fed=ven&turdet=yes&flag=30 |título=Resultados ITT Simón Bolívar 2012}}</ref>
+
+== Véase también ==
+* [[Ajedrez]]
+* [[Campeonato del mundo de ajedrez]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* {{chessgames jugador|id=13755}}
+
+{{NF|1953||Beliavski, Aleksandr}}
+[[Categoría:Ajedrecistas de Eslovenia]]
+[[Categoría:Ajedrecistas de Ucrania]]
+[[Categoría:Ajedrecistas de la Unión Soviética]]
+[[Categoría:Ajedrecistas del siglo XX]]
+[[Categoría:Competidores de las Olimpíadas de ajedrez]]
+[[Categoría:Grandes maestros internacionales de ajedrez]]
+[[Categoría:Compositores de ajedrez]]
+[[Categoría:Judíos de la Unión Soviética]]
+[[Categoría:Judíos de Eslovenia]]
+[[Categoría:Judíos de Ucrania]]
+[[Categoría:Personas con doble nacionalidad]]
+[[Categoría:Nacidos en Leópolis]]
+[[Categoría:Nacionalizados de Eslovenia]]
+[[Categoría:Campeones mundiales juveniles de ajedrez]]
+[[Categoría:Emigrantes ucranianos hacia Eslovenia]]

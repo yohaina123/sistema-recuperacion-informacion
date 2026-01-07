@@ -1,0 +1,24 @@
+{{fusionar en|t=20160225232338|Cycadopsida}}
+{{Ficha de taxón
+| name = Cicadofitinos
+| image = RIMG0124.JPG
+| image_caption = 
+| image_width = 265px
+| regnum = [[Plantae]]
+| divisio  = [[Gymnospermae]]
+| classis  = '''Cycadopsida'''
+| classis_authority =  [[Adolphe Théodore de Brongniart|Brongn.]], 1843
+| subdivision_ranks = [[Orden (biología)|Órdenes]]
+| subdivision = 
+*[[Cycadales]]
+}}
+Los '''Cicadofitinos''' ('''Cycadatae''' o '''Cycadopsida''') son una [[Clase (biología)|clase]] de plantas de aspecto semejante a las [[Arecaceae|palmeras]] o a los [[helecho]]s arborescentes.
+
+Se caracterizan por sus tallos simples, más o menos carnosos, con poco crecimiento secundario en grosor, y que pueden aparecer ramificados. Raíces bien desarrolladas, algunas con geotropismo negativo, es decir, que tienden a salir a la superficie (raíces coraloides). [[Hoja]]s pinnadas o bipinnadas, forman una roseta en el extremo del tallo, cada año se forma un nuevo [[verticilo]] de hojas y las más viejas se desprenden dejando cicatrices a lo largo del tallo.
+
+[[Dioica]]s, presentan estructuras sexuales tipo estróbilo, en posición, generalmente, terminal.
+
+Los miembros de esta clase alcanzaron su máximo desarrollo en el [[Mesozoico]]. En la actualidad sobreviven unas 160 especies, agrupadas en 11 géneros, generalmente en [[Zona intertropical|zonas intertropicales]]. Se utilizan en jardinería como plantas ornamentales.
+
+{{Control de autoridades}}
+[[Categoría:Cycadopsida]]

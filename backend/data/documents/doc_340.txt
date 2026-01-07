@@ -1,0 +1,14 @@
+{{museo}}
+Los [[wikipedistas]] de Wikipedia en español ya podemos conectarnos a través de la red de [[Internet Relay Chat]] . El nombre del canal es  '''#wikipedia_es''' y está situado en el servidor '''eu.openprojects.net'''.
+
+Sería interesante conectarnos mientras estemos trabajando en el wiki.
+
+*Introducción al IRC: http://www.irchelp.org/irchelp/misc/esnew2irc.html
+
+Ha quedado abierto el foro de wikipedistas en español. 
+Este foro no necesita registro ni está moderado.
+
+*La dirección es http://www.tesisdoctoral.org/phpBB/
+
+
+No estaría de mas revisarlo de vez en cuando y proponer temas nuevos. Es una buena manera de no sobrecargar las páginas  personales de wikipedia.

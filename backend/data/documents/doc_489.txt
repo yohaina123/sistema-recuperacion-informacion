@@ -1,0 +1,131 @@
+La '''clasificación [[Unesco]]''' ('''Nomenclatura Internacional de la Unesco para los campos de Ciencia y Tecnología'''), creada por dicho organismo, es un sistema de clasificación del conocimiento ampliamente usado en la ordenación de proyectos de investigación y de las [[tesis doctoral]]es.
+
+Los apartados se diferencian por niveles según el nivel de detalle en campos, disciplinas y subdisciplinas, que son codificados con dos, cuatro y seis dígitos respectivamente.<ref>''[http://www.et.bs.ehu.es/varios/unesco.htm Clasificación Unesco. Nomenclatura para los campos de las ciencias y las tecnologías] {{Wayback|url=http://www.et.bs.ehu.es/varios/unesco.htm |date=20081201202402 }}''. Universidad del País Vasco, Departamento de Economía Aplicada III (9 de enero de 2007). España. Consultado el 30 de enero de 2009.</ref>
+
+* Campos (dos dígitos): son los apartados más generales. Cada uno comprende varias disciplinas distintas entre sí, pero con características comunes.
+* Disciplinas ([[Clasificación Unesco de 4 dígitos|cuatro dígitos]]): suponen una descripción general de grupos de especialidades.
+* Subdisciplinas ([[Clasificación Unesco de 6 dígitos|seis dígitos]]): representan las actividades que se realizan dentro de una disciplina.
+
+En el nivel de dos dígitos se clasifican los siguientes campos:<ref>{{Cita web|url=http://www.uis.unesco.org/Education/Documents/isced-fields-of-education-training-2013ES.pdf|título=Campos de educación y capacitación 2013 de la CINE (ISCED-F 2013)|fechaacceso=2016|autor=UNESCO|enlaceautor=|fecha=|idioma=español|sitioweb=http://www.uis.unesco.org/|editorial=}}</ref>
+
+{| border=0 cellpadding=0 cellspacing=1
+|- style="background:silver" align="center"
+! colspan="3" | '''Campo UNESCO'''
+|- style="background:silver" align="center"
+| width=75  |'''Campo amplio'''
+| width=250 |'''Campo específico'''
+!Campo detallado
+|-
+| align="center" | 11
+| [[Lógica]]
+| [[:Categoría:Lógica]]
+|-
+| align="center" | 12
+| [[Matemáticas]]
+| [[:Categoría:Matemáticas]]
+|-
+| align="center" | 21
+| [[Astronomía]] y [[Astrofísica]]
+| [[:Categoría:Astronomía]] y [[:Categoría:Astrofísica]]
+|-
+| align="center" | 22
+| [[Física]]
+| [[:Categoría:Física]]
+|-
+| align="center" | 23
+| [[Química]]
+| [[:Categoría:Química]]
+|-
+| align="center" | 24
+| [[Ciencias de la vida]]
+| [[:Categoría:Ciencias de la vida]]
+|-
+| align="center" | 25
+| [[Ciencias de la Tierra]] y el Espacio
+| [[:Categoría:Ciencias de la Tierra]]
+|-
+| align="center" | 31
+| [[Agronomía|Ciencias agronómicas]]
+| [[:Categoría:Agronomía]]
+|-
+| align="center" | 32
+| [[Medicina|Ciencias Médicas]]
+| [[:Categoría:Medicina]]
+|-
+| align="center" | 33
+| [[Tecnología|Ciencias tecnológicas]]
+| [[:Categoría:Tecnología]]
+|-
+| align="center" | 51
+| [[Antropología]]
+| [[:Categoría:Antropología]]
+|-
+| align="center" | 52
+| [[Demografía]]
+| [[:Categoría:Demografía]]
+|-
+| align="center" | 53
+| [[Economía|Ciencias Económicas]]
+| [[:Categoría:Economía]]
+|-
+| align="center" | 54
+| [[Geografía]]
+| [[:Categoría:Geografía]]
+|-
+| align="center" | 55
+| [[Historia]]
+| [[:Categoría:Historia]]
+|-
+| align="center" | 56
+| [[Derecho|Ciencias Jurídicas y Derecho]]
+| [[:Categoría:Derecho]]
+|-
+| align="center" | 57
+| [[Lingüística]]
+| [[:Categoría:Lingüística]]
+|-
+| align="center" | 58
+| [[Pedagogía]]
+| [[:Categoría:Pedagogía]]
+|-
+| align="center" | 59
+| [[Ciencia política|Ciencia Política]]
+| [[:Categoría:Ciencia política]]
+|-
+| align="center" | 61
+| [[Psicología]]
+| [[:Categoría:Psicología]]
+|-
+| align="center" | 62
+| Ciencias de las [[Arte]]s y las [[Literatura|Letras]]
+|
+|-
+| align="center" | 63
+| [[Sociología]]
+| [[:Categoría:Sociología]]
+|-
+| align="center" | 71
+| [[Ética]]
+| [[:Categoría:Ética]]
+|-
+| align="center" | 72
+| [[Filosofía]]
+| [[:Categoría:Filosofía]]
+|}
+
+== Véase también ==
+* [[Clasificación Internacional Normalizada de la Educación]]
+* [[Clasificación Unesco de 4 dígitos]]
+* [[Clasificación Unesco de 6 dígitos]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* 6 dígitos: [http://skos.um.es/unesco6/ Versión SKOS de la Clasificación/Nomenclatura Unesco (en Español, Inglés y Francés)]
+* [http://unesdoc.unesco.org/images/0008/000829/082946eb.pdf Documento] original ([[PDF]] en inglés) para más información revise la [http://unesdoc.unesco.org/ulis/cgi-bin/ulis.pl?database=ged&set=442CCDF2_2_50&rec=10&mode=e&lin=1&req=2&nl=1&sc1=1&sc2=1&ref=http://unesdoc.unesco.org/ulis/spa/index.html&by=3 Ficha Técnica]
+* 4 dígitos: ''[https://web.archive.org/web/20091215122043/http://ciencia.micinn.fecyt.es/ciencia/culturacientifica/files/conv-2006-clasificacion-unesco.pdf Clasificación Unesco de las áreas de ciencia y tecnología]''. Ministerio de Ciencia e Innovación. España.
+* 6 dígitos: ''[https://web.archive.org/web/20081201202402/http://www.et.bs.ehu.es/varios/unesco.htm Clasificación Unesco. Nomenclatura para los campos de las ciencias y las tecnologías]''. Universidad del País Vasco, Departamento de Economía Aplicada III (9 de enero de 2007). España.
+
+{{Control de autoridades}}
+[[Categoría:Clasificación Unesco| ]]

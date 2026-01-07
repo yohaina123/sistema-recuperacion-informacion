@@ -1,0 +1,76 @@
+{{Ficha de taxón 
+| name = ''Arundinaria''
+| image = Arundinaria pumila2.jpg
+| image_width = 250px
+| image_caption = ''Arundinaria pumila''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| ordo = [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Bambusoideae]]
+| tribus = [[Arundinarieae]]
+| genus = '''Arundinaria'''
+| genus_authority = [[Michx.]]
+| subdivision_ranks = Especies
+| subdivision = 
+Alrededor de 50, ver texto.
+| synonyms =
+*''Bashania'' [[Keng f.]] & [[Yi]]
+*''Butania'' Keng f.
+*''Ludolphia'' [[Willd.]]
+*''Clavinodum'' [[Wen]]
+*''Macronax'' [[Raf.]]
+*''Miegia'' [[Pers.]]
+*''Nipponocalamus'' [[Takenoshin Nakai|Nakai]]
+*''Oligostachyum'' [[Wang]] & [[Ye]]
+*''Omeiocalamus'' Keng f.
+*''Pleioblastus'' Nakai
+*''Triglossum'' [[Roem.]] & [[Schult.]]
+*''Tschompskia'' [[Asch.]] &  [[Graebn.]]<ref name = Poa/> 
+}}
+'''''Arundinaria'''''<ref name="flora">{{Citation|title=Flora of North America|last=Clark|first=Lynn G.; Triplett, J.K.|url=http://www.herbarium.usu.edu/treatments/Arundinaria.htm|accessdate=14 de julio de 2007|publisher=[[Oxford University Press]]|place=New York & Oxford|contribution=Arundinaria|contribution-url=http://www.herbarium.usu.edu/treatments/Arundinaria.htm|volume=25|pages=|editor-last=Flora of North America Editorial Committee, eds.  1993+|editor-first=|urlarchivo=https://web.archive.org/web/20100626062256/http://www.herbarium.usu.edu/treatments/Arundinaria.htm|fechaarchivo=26 de junio de 2010|year=2006|deadurl=yes}}</ref> es un [[Genus|género]] de [[bambú]] de la familia de las [[Poaceae|poáceas]],<ref name=Poa>(en inglés) {{cita web |url=http://delta-intkey.com/grass/www/arundina.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=18 de febrero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World |urlarchivo=https://web.archive.org/web/20071114213259/http://delta-intkey.com/grass/www/arundina.htm |fechaarchivo=14 de noviembre de 2007 }}</ref> comúnmente conocido como '''''cañas'''''. Nativas de los [[Himalaya]]s, [[República Popular China|China]] y [[Norteamérica]].<ref>[http://apps.kew.org/wcsp/qsearch.do?plantName=Arundinaria&page=quickSearch Lista de resultados para ''Arundinaria''] en [http://apps.kew.org/ World Checklist of Selected Plant Families] del [[Real Jardín Botánico de Kew]]</ref> Comprende 471 [[especies]] descritas y de estas, solo 20 aceptadas.<ref>[http://www.theplantlist.org/tpl/search?q=Arundinaria ''Arundinaria'' en PlantList]</ref> 
+== Descripción ==
+Son plantas [[Planta perenne|perennes]], de raíces [[rizoma]]tosas con tallos que pueden alcanzar más de siete metros de altura. Las [[hoja]]s son largas, lanceoladas y muy flexibles. Sin embargo, las hojas basales son más cortas y [[sésil]]es. La [[flor]]ación se da en espiguillas solitarias que nacen sobre [[bráctea]]s glabras en la parte superior de la planta.
+== Taxonomía ==
+El género fue descrito por [[A.Juss.|Adrien-Henri de Jussieu]] y publicado en ''[[Annales des Sciences Naturelles; Botanique, sér. 2]], 13: 255'', en el año 1840. La [[especie tipo]] es ''[[Dinemandra ericoides]]'' [[A.Juss.]]<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40031587 |título= ''Arundinaria''|fechaacceso=26 de agosto de 2010 |formato= |obra=  Tropicos.org. [[Jardín Botánico de Misuri]]}}</ref>
+;[[Etimología]]:
+'''''Arundinaria''''': nombre genérico que deriva de la palabra [[latin]]a ''arundo'' que significa "una caña".
+
+== Especies ==
+* ''[[Arundinaria acerba]]'' [[W.T.Lin]]
+* ''[[Arundinaria appalachiana]]'' [[Triplett]], [[Weakley]] & [[L.G.Clark]]
+* ''[[Arundinaria baviensis]]'' Balansa	
+* ''[[Arundinaria caudiceps]]'' [[Koidz.]]
+* ''[[Arundinaria chino]]'' ([[Franch.]] & [[Sav.]]) [[Makino]]
+* ''[[Arundinaria fargesii]]'' [[E.G.Camus]]
+* ''[[Arundinaria gigantea]]'' (Walter) [[Muhl.]]
+* ''[[Arundinaria graminea]]'' (Bean) Makino	
+* ''[[Arundinaria kongosanensis]]'' Makino
+* ''[[Arundinaria linearis]]'' Hack.	
+* ''[[Arundinaria matsunoi]]'' Makino	
+* ''[[Arundinaria nagashima]]'' (Mitford) Asch. & Graebn.	
+* ''[[Arundinaria pygmaea]]'' (Mitford) J. Houz.	
+* ''[[Arundinaria qingchengshanensis]]'' ([[Keng f.]] & T.P.Yi) D.Z.Li	
+* ''[[Arundinaria racemosa]]'' Munro	
+* ''[[Arundinaria scandens]]'' [[Soderstr.]] & [[R.P.Ellis]]
+* ''[[Arundinaria shiobarensis]]'' Nakai	
+* ''[[Arundinaria simonii]]'' ([[Carrière]]) [[Rivière]] & [[C.Rivière]]
+* ''[[Arundinaria spanostachya]]'' (T.P.Yi) D.Z.Li	
+* ''[[Arundinaria wightiana]]'' [[Nees]]
+== Véase también ==
+* [[Terminología descriptiva de las plantas]]
+* [[Anexo:Cronología de la botánica]]
+* [[Historia de la Botánica]]
+* [[poaceae#Descripción|Descripción de las poáceas]]
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+{{commonscat}}
+{{wikispecies|Arundinaria}}
+* [http://images.google.co.uk/images?q=Arundinaria&safe=active Imágenes en Google]
+* {{en}} [http://www.csdl.tamu.edu/FLORA/taes/tracy/610/arundinaria.html Descripción de ''Arundinaria''] {{Wayback|url=http://www.csdl.tamu.edu/FLORA/taes/tracy/610/arundinaria.html |date=20080516221957 }}
+* {{en}} [http://www.kew.org/data/grasses-db/www/gen00062.htm Grassbase - The World Online Grass Flora]
+
+{{Control de autoridades}}
+[[Categoría:Arundinaria| ]]

@@ -1,0 +1,460 @@
+{| class=toccolours align="right" style="width:200px; font-size:90%; margin: 0 0 1em 1em;" height:200px" border="0";
+|style="text-align: center; font-size:17px;"|'''Arqueología'''
+|-
+|style="text-align: center;"|[[Archivo:Indusketa arkeologikoa.webm|200px]]<br />
+'''<small>La arqueología es la ciencia que estudia lo que se refiere a las artes, a los monumentos y a los objetos de la antigüedad, especialmente a través de los restos encontrados.'''<br />(''[[Diccionario de la lengua española|DRAE]]'', 23.ª edición, 2014)'''</small>'''<br />
+'''[[Portal:Antropología]]'''
+|-
+|
+----
+|-
+|align="left" style="font-size:95%;"|
+;Ramas principales:
+:-[[Arqueología subacuática]]
+:-[[Arqueometría]]
+:-[[Egiptología]]
+:-[[Etnoarqueología]]
+
+----
+;[[Historia y teoría de la Arqueología|Teorías, corrientes, escuelas arqueológicas]]:
+:[[Arqueología postprocesual]]
+:[[Arqueología procesual]]
+:[[Determinismo medioambiental]]
+:[[Difusionismo (arqueología)|Difusionismo]]
+:[[Evolución cultural]]
+:[[Funcionalismo]]
+:[[Materialismo histórico]]
+
+----
+;Métodos de investigación:
+:[[Métodos de datación en arqueología]]
+:[[Etnografía]]
+:[[Metodología arqueológica]]
+:[[Prospección arqueológica]]
+
+----
+;Técnicas de investigación:
+
+:[[Datación absoluta]]
+:[[Datación potasio-argón]]
+:[[Dendrocronología]]
+:[[Estratigrafía arqueológica]]
+:[[Excavación]]
+:[[Paleomagnetismo]]
+:[[Racemización de aminoácidos]]
+:[[Rehidroxilación]]
+:[[Técnica de cronología relativa]]
+:[[Termoluminiscencia]]
+:[[Trabajo de campo]]
+
+----
+;Autores Principales:
+:[[Lewis Binford]]
+:[[Howard Carter]]
+:[[Vere Gordon Childe]]
+:[[Ian Hodder]]
+:[[Alfred Kroeber]]
+:[[Lewis Henry Morgan]]
+:[[William Matthew Flinders Petrie]]
+:[[Edward Burnett Tylor]]
+:[[Gordon Willey]]
+
+----
+;Temas más estudiados
+:[[Asimilación cultural]]
+:[[Cerámica]]
+:[[Costumbre]]
+:[[Creencia]]s
+:[[Cueva]]
+:[[Cultura]]
+:[[Ecología cultural]]
+:[[Etnia]]
+:[[Exotismo]]
+:[[Folclore]]
+:[[Genocidio]]
+:[[Historia]]
+:[[Hominización]]
+:[[Identidad cultural]]
+:[[Jeroglífico]]
+:[[Mitología]]
+:[[Parentesco]]
+:[[Período Cuaternario]]
+:[[Petroglifo]]
+:[[Pintura rupestre]]
+:[[Prehistoria]]
+:[[Razas humanas]]
+:[[Religión]]
+:[[Ritual]]
+:[[Sincretismo cultural]]
+:[[Sociedad]]
+
+|-
+|style="font-size:95%; padding: 0 5px 0 5px;" align=right|
+----
+[[Portal:Antropología]]
+|}
+[[Archivo:SantaCruz-CuevaManos-P2210651b.jpg|miniatura|[[Pintura rupestre|Pinturas rupestres]] de la [[Cueva de las Manos]], [[Provincia de Santa Cruz|Santa Cruz]], [[Argentina]], fechadas en el 7350&nbsp;a.&nbsp;C., se encuentran entre las expresiones artísticas más antiguas de América.]]
+[[Archivo:Dolina-Pano-3.jpg|miniatura|Excavación en el yacimiento de Gran Dolina, en [[Sierra de Atapuerca|Atapuerca]], [[provincia de Burgos]], [[España]].]]
+[[Archivo:Stonehenge back wide.jpg|miniatura|[[Stonehenge]], monumento megalítico de finales del neolítico, en el condado de Wiltshire, [[Inglaterra]].]]
+
+La '''arqueología''' (del [[griego antiguo|griego]] «ἀρχαίος» ''archaios'', viejo o antiguo, y «λόγος» ''logos'', ciencia o estudio) es la [[ciencia]] que estudia los cambios que se producen en las [[sociedades]], desde las primeras agrupaciones de humanos hasta las actuales, a través de [[artefacto arqueológico|restos materiales]] dispersos en la [[geografía]] y conservados a través del tiempo.<ref>{{Cita libro|título=Introduction|url=http://dx.doi.org/10.1017/cho9781139017831.002|editorial=Cambridge University Press|fechaacceso=2021-09-19|páginas=3–8|nombre=Colin|apellidos=Renfrew|nombre2=Paul G.|apellidos2=Bahn}}</ref> La arqueología puede considerarse tanto una [[ciencia social]] como una rama de las [[humanidades]].<ref>{{cita libro |nombre=Colin Andrew |apellido=Renfrew |nombre2=Paul G. |apellido2=Bahn |enlaceautor=Colin Renfrew |enlaceautor2=Paul Bahn |título=Archaeology: Theories, Methods and Practice |editorial=Thames & Hudson |url=https://books.google.es/books/about/Archaeology.html?id=A4ltNAEACAAJ&redir_esc=y |año=2012 |páginas=656 |ubicación=Londres |idioma=inglés |isbn=9780500289761 |oclc=185808200}}</ref><ref>{{cita publicación |nombre=A. |apellido=Sinclair |título=The Intellectual Base of Archaeological Research 2004-2013: a visualisation and analysis of its disciplinary links, networks of authors and conceptual language |url=http://dx.doi.org/10.11141/ia.42.8 |revista=Internet Archaeology |año=2016 |número=42 |fechaacceso=13 de diciembre de 2016 |idioma=inglés}}</ref>
+
+== Introducción ==
+En [[Estados Unidos]], la arqueología es considerada un subcampo de la [[antropología]],<ref>{{cita libro |nombre=William A. |apellido=Haviland |nombre2=Harald E. L. |apellido2=Prins |nombre3=Bunny |apellido3=McBride |nombre4=Dana |apellido4=Walrath |título=Cultural Anthropology: The Human Challenge |url=https://books.google.es/books?id=DfEWAAAAQBAJ&printsec=frontcover&hl=es#v=onepage&q&f=false |editorial=Cengage Learning |fecha=8 de marzo de 2013 |páginas=480 |edición=13ª |idioma=inglés |isbn=9781285675305}}</ref> mientras que en [[Europa]] la arqueología a menudo se considera una [[Disciplinas afines usadas en Historia|disciplina]] en sí misma o un subcampo de otras disciplinas.
+
+Los arqueólogos estudian la [[prehistoria]] y la historia humana, desde el desarrollo de las primeras herramientas de piedra en [[Lomekwi]] en el [[África Oriental]] ([[Kenia]]) hace 3,3 millones de años hasta la actualidad. 
+
+La arqueología es una mezcla de descubrimientos de restos materiales, su intervención con metodología rigurosa, paciente trabajo de [[Analista-investigador|analistas]] [[científico]]s, y la etapa de interpretación, que permite entender el significado de los elementos descubiertos o explorados en la [[historia de la humanidad]].<ref name="Renfrew" /> En consecuencia, la arqueología es tanto una [[actividad física]] de campo como una búsqueda y exploración intelectual en el [[laboratorio]].<ref name="Renfrew" />
+
+La mayoría de los primeros arqueólogos, que aplicaron la nueva disciplina a los estudios de los anticuarios, definieron la arqueología como el «estudio sistemático de restos materiales de la vida humana ya desaparecida». Otros arqueólogos enfatizaron aspectos [[psicológico]]-[[Psicología conductista|conductistas]], y definieron la arqueología como «la reconstrucción de la vida de los pueblos antiguos».{{Cita requerida}}
+
+La disciplina implica [[topografía]], [[excavación]] y, finalmente, el [[análisis post-excavación]] de los datos recopilados para aprender más sobre el pasado. En un amplio alcance, la arqueología se basa en la investigación interdisciplinaria. Se basa en [[Antropología]], [[Historia]], [[historia del arte|Historia del Arte]], [[Estudios Clásicos]], [[Etnología]], [[Geografía]], [[Geología]], [[Historia de la literatura]], [[Lingüística]], [[Semiología]], [[Ecdótica|Crítica Textual]], [[Física]], [[Ciencia de la información]], [[Química]], [[Estadística]], [[Paleoecología]], [[Paleografía]], [[Paleontología]], [[Paleozoología]] y [[Paleobotánica]].
+
+En Estados Unidos e [[Inglaterra]], la arqueología ha sido siempre considerada como una disciplina perteneciente a la [[antropología]]. En efecto, mientras que la antropología se centra en el estudio de las culturas humanas, la arqueología se dedica al estudio de las manifestaciones materiales de dichas culturas. De este modo, en tanto que las antiguas generaciones de arqueólogos estudiaban un antiguo instrumento de cerámica como un elemento cronológico que ayudaría a ponerle una fecha a la cultura que era objeto de estudio, o simplemente como un objeto con un cierto valor estético, los antropólogos verían el mismo objeto como un instrumento que les serviría para comprender el pensamiento, los valores y la cultura de quien lo fabricó. Sin embargo, en la mayoría de los países, la arqueología ha estado más unida al estudio de la historia; en un principio como ciencia auxiliar de la [[estudio de la historia del arte|historia del arte]], y luego de la [[historiografía]] en general.
+
+Con el paso del tiempo se ha dejado de lado la tradicional visión de la arqueología como una de las [[ciencias auxiliares de la historia]]. En la actualidad, la arqueología es considerada una ciencia histórica autónoma;<ref>{{cita libro |apellidos=Bianchi Bandinelli |nombre=Ranuccio |título=Introducción a la arqueología |url=https://books.google.es/books?id=orURtl7Y4CMC&pg=PA27#v=onepage&q&f=false |capítulo=Prefacio. La arqueología como ciencia histórica |url-capítulo=https://books.google.es/books?id=orURtl7Y4CMC&pg=PA15#v=onepage&q&f=false |editorial=Ediciones AKAL |año=1992 |página=27 |isbn=9788446001249 |ubicación=Madrid}}</ref> es decir sería una de las distintas disciplinas históricas.
+
+La arqueología es una de las principales [[ciencias del karst]] objeto de la [[espeleología]], ocupándose de los yacimientos en [[Cueva|cavidades subterráneas]].<ref>{{Cita web|url=https://www.uis-speleo.org/index.php?option=com_content&view=article&id=71&Itemid=388|título=UIS Commissions and Working Groups|fechaacceso=7 de agosto de 2018|autor=Union Internationale de Spéléologie|sitioweb=https://www.uis-speleo.org/}}</ref>
+
+Su principal objetivo es el estudio de los cambios en la organización social, así como la diversidad del comportamiento humano (económico, político, ideológico) en el pasado. Esto normalmente se logra a través del estudio de restos materiales en contextos espaciales y temporales definidos. Es por este motivo que la arqueología tiene, en primer lugar, un particular interés en la definición clara de secuencias temporales (divisiones diacrónicas), que se concretan en periodos; aunque hay arqueólogos que tienden a especializarse en un periodo, también prestan atención a sucesos previos y posteriores a ese periodo; a este patrón constituye una excepción la [[arqueología urbana]], donde no resulta posible establecer divisiones temporales o diacrónicas. En segundo lugar, la arqueología centra su atención en marcos espaciales concretos (divisiones sincrónicas) tales como «regiones» o unidades políticas, «sub-regiones» o comunidades, y «áreas locales-yacimientos» o unidades domésticas y sus restos asociados (lugares de actividad, tumbas, entre otros). A diferencia de la Historia, secuencias temporales profundas y diversidad de espacios la proveen de variadas y complementarias escalas de análisis, rasgos únicos que le permiten reconstruir y dar explicaciones acerca de los cambios sociales y la diversidad de la organización social humana.
+
+La Arqueología ha cruzado un largo camino que inicia desde la búsqueda de ciudades antiguas o perdidas, identificación de grupos humanos con características particulares, hasta encontrar y coleccionar objetos desconocidos, permitiendo así la realización proyectos de investigación comprometidos con el entorno social y político de un país, debido a que por legislación el [[patrimonio]] arqueológico es considerado como una [[Herencia (Derecho)|herencia]] del mismo, que se debe preservar y estudiar, generando modelos imaginarios que identifican diversos aspectos del pasado que serán proyectados en el futuro.<ref>{{Cita publicación|url=https://www.redalyc.org/pdf/3873/387334693022.pdf|título=Reflexiones sobre arqueología y construcción de identidades para Santiago del Estero|apellidos=Taboada|nombre=Constanza|fecha=2013|publicación=Trabajo y Sociedad, núm. 21, pp. 347-361, Universidad Nacional de Santiago del Estero, Argentina|fechaacceso=26 de noviembre de 2019|doi=|pmid=}}</ref>
+
+La investigación arqueológica ha estado relacionada fundamentalmente a la Prehistoria y a la Antigüedad; sin embargo, durante las últimas décadas la metodología arqueológica se ha aplicado a etapas más recientes, como la Edad Media ([[arqueología medieval]]), la Edad Moderna ([[arqueología postmedieval]]) o el periodo industrial. En la actualidad, los arqueólogos dedican ocasionalmente su atención a materiales actuales, investigan residuos urbanos, con lo que está naciendo la denominada [[arqueología industrial]].
+
+La arqueología se desarrolló a partir del [[Anticuario (escritor)|Anticuario]] en [[Europa]] durante el {{siglo|XIX||s}}, y desde entonces se ha convertido en una disciplina que se práctica en todo el mundo. Desde su desarrollo temprano, varias subdisciplinas específicas de la arqueología se han desarrollado, incluida la [[arqueología marítima]], la [[arqueología feminista]] y la [[arqueoastronomía]], y se han desarrollado numerosas técnicas científicas diferentes para ayudar a la investigación arqueológica. Sin embargo, hoy en día, los arqueólogos se enfrentan a muchos problemas, como el manejo de la [[pseudoarqueología]], el saqueo de artefactos, la falta de interés público y la oposición a la excavación de restos humanos.
+
+== Historia ==
+{{AP|Historia de la Arqueología y del método arqueológico|Historia y teoría de la arqueología}}
+
+La arqueología surgió del antiguo estudio multidisciplinario conocido como [[Anticuario (ocupación)|anticuario]]. Los anticuarios estudiaron la historia con especial atención a los [[Artefacto arqueológico|artefactos]] y manuscritos antiguos, así como a los sitios históricos.
+La arqueología establece que el [[estudio del hombre]] y la [[sociedad]] no es un [[hecho científico]].<ref>{{cita libro |nombre=Ernest |apellido=Gellner |enlaceautor=Ernest Gellner |título=Relativism and the Social Sciences |url=https://books.google.es/books?id=5IUZevjs8KEC&pg=PA120#v=onepage&q&f=false |capítulo=The scientific status of the social sciences (''und leider auch Sociologie'') |url-capítulo=https://books.google.es/books?id=5IUZevjs8KEC&pg=PA101#v=onepage&q&f=false |editorial=Cambridge University Press |fecha=26 de febrero de 1987 |página=120 |idioma=inglés |isbn=9780521337984}}</ref>
+
+Desde los años cincuenta, la arqueología en [[Norteamérica]] y en [[Europa occidental]] ha pasado desde una [[ortodoxia]] histórico-cultural hacia [[innovaciones teóricas]].{{Harvnp|Trigger|1992|p=13|c=La importancia de la historia de la arqueología}} Las innovaciones teóricas produjeron el surgimiento de desacuerdos sobre los objetivos de la disciplina de la arqueología y cómo se debe acceder a ellos.<ref>{{cita publicación |nombre=Robert Chester |apellido=Dunnel |título=A review of the Americanist archaeological literature for 1982 |url=https://www.jstor.org/stable/pdf/504111.pdf?seq=1#page_scan_tab_contents |revista=American Journal of Archaeology |número=87 |año=1983 |página=535 |idioma=inglés}}</ref> Con el paso del tiempo los arqueólogos han abandonado su [[positivismo]] y han dudado sobre la objetividad de sus investigaciones, considerando los factores sociales y las soluciones convincentes como problemas.{{Harvnp|Trigger|1992|p=13|c=La importancia de la historia de la arqueología}} Algunos extremistas niegan que las interpretaciones ofrecidas por los arqueólogos sean un reflejo de los valores transitorios de las sociedades donde viven.{{Harvnp|Trigger|1992|p=13|c=La importancia de la historia de la arqueología}}
+
+La perspectiva histórica de las relaciones entre la arqueología y el contexto social aborda un modo comparativo donde surgen problemas como la subjetividad, la objetividad y la acumulación de conocimiento.{{Harvnp|Trigger|1992|p=13|c=La importancia de la historia de la arqueología}} En los últimos años los arqueólogos están de acuerdo con que «ningún problema histórico debería ser tratado sin estudiar antes... la historia del pensamiento histórico sobre él», cita dicha por el [[filósofo]] [[R. G. Collingwood]].<ref>{{cita publicación |nombre=Robert Chester |apellido=Dunnel |título=The Americanist literature for 1983: a year of contrasts and challenges |url=https://www.jstor.org/stable/504738?seq=1#page_scan_tab_contents |revista=American Journal of Archaeology |número=4 |volumen=88 |fecha=octubre de 1984 |página=490 |idioma=inglés}}</ref> La investigación histórica sobre la interpretación arqueológica se ha multiplicado y adoptado a metodologías más sofisticadas.<ref>{{cita publicación |nombre=Bruce Graham |apellido=Trigger |enlaceautor=Bruce Trigger |título=Writing the history of archaeology: a survey of trends |nombre-editor=G. W. |apellido-editor=Stocking, Jr. |revista=History of Anthropology |editorial=University of Wisconsin Press |ubicación=Madison |volumen=3 |páginas=218-235 |idioma=inglés}}</ref> [[Michael Schiffer]] afirma que hay que exponer y articular las teorías actuales, y las [[licenciatura]]s deberían dejar de ser 
+«[[Historia del pensamiento|historias del pensamiento]]».<ref name=Schiffer>{{cita libro |nombre=Michael Brian |apellido=Schiffer |título=Behavioral Archeology |url=https://books.google.es/books/about/Behavioral_archeology.html?id=KWeYMOXEHLUC&redir_esc=y |editorial=Academic Press |año=1976 |página=193 |ubicación=Nueva York |idioma=inglés |isbn=9780126241501}}</ref> Tanto la veracidad como la falsedad de las formulaciones teóricas son independientes de las influencias sociales y de la historia, y están determinadas por la aplicación de procedimientos de evaluación.<ref name=Schiffer/> Siguiendo esta idea, tanto la [[historia de la arqueología]] como la [[Filosofía de la arqueología|filosofía]] están desconectadas, y el análisis histórico es el elemento que observa estas posiciones.<ref name=Schiffer/>
+
+Se puede distinguir entre un [[diálogo interno]], donde los arqueólogos desarrollan métodos para inferir en el [[comportamiento humano]] a través de los datos arqueológicos, y un [[diálogo externo]], donde se utilizan los hallazgos para hacer alusión a los problemas sobre dicho comportamiento y la [[historia humana]].<ref name=Binford>{{cita libro |nombre=Lewis Roberts |apellido=Binford |enlaceautor=Lewis Binford |título=Bones: Ancient Men and Modern Myths |url=https://books.google.es/books/about/Bones.html?id=YLCyAAAAIAAJ&redir_esc=y |editorial=Academic Press |año=1981 |páginas=320 |ubicación=Nueva York |idioma=inglés}}</ref> El diálogo interno trata los rasgos de la arqueología como [[disciplina]], y el diálogo externo contribuye a la participación de la arqueología en las [[ciencias sociales]].<ref name=Binford/>
+
+La reacción del público ante los hallazgos arqueológicos señala la necesidad de contemplar la historia de la arqueología a través de un amplio contexto social.{{Harvnp|Trigger|1992|p=14|c=La importancia de la historia de la arqueología}} La imagen más popular que muestra la misma es la de una disciplina [[esotérica]] sin ninguna relevancia en la actualidad.{{Harvnp|Trigger|1992|p=14|c=La importancia de la historia de la arqueología}} En ocasiones los arqueólogos son descritos como «seniles casanovas de la ciencia que se mueven entre los montones de basura de la antigüedad»,<ref>{{cita libro |nombre=Ernest Albert |apellido=Hooton |título=Apes, Men, and Morons |editorial=Allen and Unwin |url=https://books.google.es/books/about/Apes_men_and_morons.html?id=7oc5AAAAMAAJ&redir_esc=y |año=1938 |página=218 |ubicación=Londres |idioma=inglés}}</ref> aunque en los últimos doscientos años se ha despertado el interés por esta rama, sobresaliendo autores como [[Austen Layard]] en [[Nimrud]] o [[Heinrich Schliemann]] en [[Troya]], y descubrimientos como la [[tumba de Tutankamon]], el [[Palacio de Minos]], el [[ejército de terracota]]s del [[emperador chino]] [[Qin Shihuangdi]] y los fósiles de [[Hominina|homínidos]] en el [[África Oriental]] de hace millones de años.{{Harvnp|Trigger|1992|p=15|c=La importancia de la historia de la arqueología}} Durante la segunda mitad del {{Siglo|XIX||s}} la arqueología recibió apoyo, debatiéndose entre el [[evolucionismo]] y el [[libro del Génesis]].{{Harvnp|Trigger|1992|p=15|c=La importancia de la historia de la arqueología}}
+
+Las interpretaciones históricas son subjetivas, y debido a la abundancia de estas, en muchas ocasiones se manipula.{{Harvnp|Trigger|1992|p=15|c=La importancia de la historia de la arqueología}} Si la interpretación histórica es una forma de creación de mitos, estos ayudan a guiar a la [[acción pública]] y constituyen un sustituto para el [[instinto]].<ref name=McNeill>{{cita libro |nombre=William Hardy |apellido=McNeill |título=Mythistory and Other Essays |url=https://books.google.es/books/about/Mythistory_and_Other_Essays.html?id=H2OlQgAACAAJ&redir_esc=y |editorial=University of Chicago Press |año=1986 |página=164 |idioma=inglés |isbn=9780226561356}}</ref> Según este punto de vista, los mitos están sujetos a la [[selección natural]] y pueden aproximarse a la realidad, sin embargo, dicha realidad es endeble acerca de la objetividad de las interpretaciones históricas.<ref name=McNeill/>
+
+El enfoque histórico de la historia de la arqueología examina entre la interpretación arqueológica y el medio social-cultural.{{Harvnp|Trigger|1992|p=15|c=La importancia de la historia de la arqueología}} La perspectiva temporal proporciona distinciones entre la arqueología y la sociedad y permite identificar factores mediante la [[observación]].{{Harvnp|Trigger|1992|p=16|c=La importancia de la historia de la arqueología}}
+
+=== Aproximaciones a la historia de la arqueología ===
+
+Con el estudio de la historia de la arqueología se produjeron numerosos desacuerdos sobre la naturaleza y el significado de la misma.{{Harvnp|Trigger|1992|p=16|c=La importancia de la historia de la arqueología}} [[G. R. Willey]] y [[J. A. Sabloff]] distinguieron cuatro periodos sucesivos en su ''History of American Archaeology'' (1974, 1980): especulativo, clasificatorio-descriptivo, clasificatorio-histórico y explicativo.<ref name=Willey>{{cita libro |nombre=Gordon Randolph |apellido=Willey |nombre2=Jeremy A. |apellido2=Sabloff |título=A History of American Archaeology |url=https://books.google.es/books?id=42ZqQgAACAAJ |editorial=W.H. Freeman |año=1993 |páginas=384 |idioma=inglés |isbn=9780716723714}}</ref> Esto implica que en el [[hemisferio occidental]], la arqueología se centra en la [[descripción]] y la [[Propiedad (lógica)|clasificación]].<ref name=Willey/> Clasificando los datos en relevantes o irrelevantes, como ocurre también en el periodo clasificatorio-descriptivo, implica la existencia de un [[marco teórico]].<ref>{{cita libro |nombre=Edward Hallett |apellido=Carr |título=What is History? |url=https://books.google.es/books?id=eL9JNAAACAAJ |editorial=Vintage |año=1967 |páginas=3-35 |ubicación=Nueva York |isbn=9780141037738}}</ref> También puede sostenerse que el hecho más simple no puede constituirse independientemente de un contexto teórico.<ref>{{cita libro |nombre=M. Alison |apellido=Wylie |título=Symbolic and Structural Archaeology |url=https://books.google.es/books?id=dWdwiY7ziRYC&pg=PA42#v=onepage&q&f=false |editorial=Cambridge University Press |fecha=5 de febrero de 2007|capítulo=Epistemological issues raised by a structuralist archaeology |url-capítulo=https://books.google.es/books?id=dWdwiY7ziRYC&pg=PA39#v=onepage&q&f=false |página=42 |isbn=9780521035507}}</ref> En el pasado, estos marcos teóricos no lo formulaban los arqueólogos, y actualmente es la [[arqueología norteamericana]] la que elabora propuestas teóricas.{{Harvnp|Trigger|1992|p=16|c=La importancia de la historia de la arqueología}}
+
+En el pasado los arqueólogos emplearon teorías, pero ha sido en la actualidad cuando esas teorías han adquirido un [[paradigma]] de investigación.<ref>{{cita libro |nombre=Thomas Samuel |apellido=Kuhn |enlaceautor=Thomas Kuhn |título=The Structure of Scientific Revolutions |url=https://books.google.es/books?id=qo4QAQAAIAAJ |editorial=University of Chicago Press |año=1970 |edición=2ª |página=10 |ubicación=Chicago |idioma=inglés |isbn=9780226458076}}</ref> La [[comunidad científica]] mantiene esta tradición, y se encarga de divulgarlo en [[Libro de texto|libros de texto]] y [[Revista científica|revistas científicas]].{{Harvnp|Trigger|1992|p=17|c=La importancia de la historia de la arqueología}} A partir de entonces la arqueología se definió como una «indisciplinada disciplina empírica» y sugirió que su desarrollo teórico se considere en un estado pre[[paradigmático]].{{Harvnp|Clarke|1968|p=13}} Las propuestas que son reconocidas internacionalmente son las únicas que se pueden calificar como paradigma.{{Harvnp|Clarke|1968|p=153-155}} Los estudios de las primeras fases del desarrollo arqueológico revelan formulaciones más globales y consistentes, para lo que se necesita un estudio que respete el pasado y juzgue el trabajo según el periodo.<ref>{{cita libro |nombre=Donald K. |apellido=Grayson |título=The Establishment of Human Antiquity |url=https://books.google.es/books/about/The_Establishment_of_Human_Antiquity.html?id=y8uAAAAAMAAJ&redir_esc=y |editorial=Academic Press |fecha=1 de enero de 1983 |ubicación=Nueva York |isbn=9780122972508}}</ref><ref>{{cita libro |nombre=David J. |apellido=Meltzer |nombre2=Don D. |apellido2=Fowler |nombre3=Jeremy Arac |apellido3=Sabloff |título=American Archaeology, Past and Future: A Celebration of the Society for American Archaeology, 1935-1985 |url=https://books.google.es/books/about/American_archaeology_past_and_future.html?id=YrEWAAAAYAAJ&redir_esc=y |capítulo=Eoliths, archaeological ambiguity, and the generation of "middle-range"|editorial=Society for American Archaeology |año=1986 |páginas=77-133 |ubicación=Nueva York |isbn=9780874746921}}</ref><ref>{{cita libro |nombre=David J. |apellido=Meltzer |título=Advances in Archaeological Method and Theory |url=https://books.google.es/books?id=JieLBQAAQBAJ&pg=PG1-55#v=onepage&q&f=false |capítulo=The antiquity of man and the development of American archaeology |url-capítulo=https://books.google.es/books?id=JieLBQAAQBAJ&pg=PG1#v=onepage&q&f=false |editorial=Elsevier |fecha=28 de junio de 2014 |páginas=1-51 |volumen=6 |isbn=9781483294292}}</ref>
+
+Algunos arqueólogos mezclan la idea de Kuhn con una visión evolucionista.{{Harvnp|Trigger|1992|p=17|c=La importancia de la historia de la arqueología}} Mantienen que las fases sucesivas del desarrollo de la [[teoría arqueológica]] poseen una consistencia interna suficiente como para ser calificadas de paradigmas, y que la sustitución de un paradigma por otro constituye una [[revolución científica]].<ref>{{cita libro |nombre=E. L. |apellido=Sterud |año=1973 |título=The Explanation of Culture Change: Models in Prehistory |url=https://books.google.es/books/about/The_explanation_of_culture_change_models.html?id=tZmBAAAAMAAJ&redir_esc=y |capítulo=A paradigmatic view of prehistory |editorial=University of Pittsburgh Press |ubicación=Duckworth |páginas=3-17 |isbn=9780822911111}}</ref> A raíz de esta visión, innovadores como [[Christian Thomsen]], [[Oscar Montelius]], [[Gordon Childe]] y [[Lewis Binford]] encontraron errores y formaron nuevos paradigmas que cambiaron la dirección de la investigación arqueológica y determinaron qué tipo de problemas eran importantes o no.{{Harvnp|Trigger|1992|p=17|c=La importancia de la historia de la arqueología}}
+
+== Estudio arqueológico ==
+
+=== Prospección ===
+{{Extracto|Prospección arqueológica|marcador=si}}
+
+=== Excavación ===
+
+{{AP|Metodología arqueológica}}
+
+[[Archivo:Archaeology.rome.arp.jpg|miniatura|Trabajos de excavación en el foro romano.]]
+Dentro de las excavaciones arqueológicas podemos observar diversos tipos: las de urgencia, las de investigación y las de patrimonio.
+Las excavaciones de urgencia están condicionadas por la transformación del espacio. Esta transformación va ligada a la construcción de infraestructuras o edificios. Esto exige documentar los restos ya que el sitio va a ser destruido por la construcción. Este tipo las pagan las constructoras públicas o privadas que van a modificar el espacio y se realiza un Estudio de Impacto Arqueológico.
+Las excavaciones de investigación se realizan para descubrir nuevos datos que nos ayudan a cubrir lagunas de información concretas que hay en la Historia.
+Las de patrimonio cultural se centran en el desarrollo estratégico de actividades culturales (turismo) y el aporte de interés a ciertos puntos de atracción del territorio.
+
+[[Archivo:Sifting for POW remains, Wake Island.jpg|miniatura|Criba de tierra]]
+La arqueología es una ciencia que permite registrar a partir de sus evidencias materiales la evolución de la actividad humana, es decir, en creación, en tecnología y ciencia.
+Para poder excavar hay que tener el permiso de la autoridad correspondiente. Existe un registro arqueológico de las excavaciones y las autoridades son las que exigen una serie de condiciones para la excavación de los yacimientos: el lugar donde se han de guardar los restos, el director de la excavación, las fechas, el derecho a inspecciones, la elaboración de un libro diario donde se recoja todo lo relacionado con la excavación.
+Una vez finalizada la excavación se ha de elaborar un inventario de materiales para el ingreso en el museo y una memoria preliminar para la autoridad correspondiente analizando los resultados de la excavación.
+
+=== Trabajo de laboratorio ===
+
+[[Archivo:Cocci.jpg|miniatura|Tipología de terracota]]
+Con los datos obtenidos en la excavación, se deben analizar los restos obtenidos exhaustivamente. Para ello se realizan las tareas de procesado en el laboratorio.
+
+En primer lugar, los restos se lavan y consolidan (en caso de ser necesario) evitando deteriorar los materiales. Hay que tener cuidado al lavar la cerámica pintada, para no deteriorar su pigmentación. Los huesos son higroscópicos, por lo que no es bueno lavarlos con agua, sino con un pincel o una esponja en seco. Es conveniente lavar en seco y cuidadosamente los estucos, yesos y otros materiales frágiles.
+
+Después se llevan a cabo las labores de siglado y registro, en donde cada pieza se sigla para poder identificarla en caso de confusión. Se sigla identificando el yacimiento y un número con la pieza exacta que se indica en el registro. Hecho esto, se ha de identificar la cerámica mediante tablas tipológicas.
+
+Cuando está hecho todo lo anterior, se ha de dibujar el material representativo para la publicación. Además, hay que analizar mediante otras técnicas (métodos de datación, medios químicos...).
+
+== Métodos de datación absoluta ==
+
+[[Archivo:Archäologie schichtengrabung.jpg|miniatura|Corte estratigráfico en un yacimiento]]
+{{AP|Datación absoluta}}
+{{VT|Rehidroxilación}}
+
+=== Dendrocronología ===
+{{AP|Dendrocronología}}
+
+[[Archivo:Dendrochronologie.jpg|miniatura|izquierda|Sección de un tronco de árbol mostrando el fechado de sus anillos de crecimiento.]]
+La [[dendrocronología]] (dendro: árbol; cronos: tiempo) es fundamental actualmente y necesaria para correlacionar los resultados del C-14. Se basa en los anillos de crecimiento de los árboles. Su conocimiento se remonta al Renacimiento ya que [[Leonardo da Vinci]] hizo un estudio sobre ellos. Sin embargo, fue en el {{Siglo|XVIII||s}} cuando naturalistas como Duhamel y Buffon empezaron a realizar estudios sobre ello con árboles que habían sido cortados simultáneamente. Así, reconocieron que anualmente el árbol generaba un anillo más. Cuando llegaron al anillo 28 (contando desde fuera) observaron que en todas las especies este tenía un grosor más pequeño que denotaba un escaso crecimiento del árbol. Cada anillo tiene una parte más clara y otra más oscura debido a las diferencias en el ritmo de crecimiento según las estaciones. El anillo 28 corresponde al año 1709 en el que hubo unas heladas históricas. Fueron los primeros que relacionaron las características climáticas con la forma de los anillos. A principios del {{Siglo|XX||s}}, el astrónomo estadounidense Douglass estudió si la radiación procedente de las manchas solares quedaban reflejadas en el crecimiento de los árboles. Para ello observó la evolución de los anillos intentando llegar lo más lejos posible. Así, utilizó especies de larga duración como las secuoyas o los pinos amarillos. Tras esto, se consiguió realizar secuencias de la morfología de los anillos de zonas geográficas concretas. Hoy en día en la mayor parte de Europa se tiene una secuencia maestra que se remonta a 3000 años e incluso en ciertos lugares hasta los 5000. Para la arqueología europea el material básico de construcción es la madera debido a su riqueza forestal por lo que se posee gran cantidad de material para estos estudios. Es el método más seguro que existe.
+
+Hay que tener cuidado con el factor "madera antigua" en donde se datan objetos hechos con partes interiores de un árbol (podría decirse que el corazón del árbol) pudiendo dar fechas alteradas de varios cientos de años.
+
+=== Carbono 14 ===
+
+{{AP|Datación por radiocarbono}}
+
+El profesor Libby, que trabajaba en el Instituto de Estudios Nucleares de Chicago, desarrolló el método de [[datación por radiocarbono]] adecuadamente entre 1946-1949. El método alcanzó una popularidad inmediata y Libby obtuvo el premio Nobel en 1960. Este rápido reconocimiento se debe a dos grandes ventajas: el uso de muestras provenientes de cualquier lugar del mundo sin necesidad de un estudio previo, y que alcanza una cronología bastante amplia que llega hasta el 50.000 BP. Actúa sobre la materia orgánica. Los átomos de Carbono 14 (<sup>14</sup>C) están presentes en la atmósfera y se forman en la estratosfera a partir de la interacción de la radiación solar y el N. El <sup>14</sup>C es absorbido por los seres vivos mediante la [[fotosíntesis]] de las plantas a través de la cadena alimenticia. No todos los seres vivos poseen la misma proporción de <sup>14</sup>C.
+
+Mientras un organismo está vivo conserva la misma proporción de <sup>14</sup>C en el organismo; cuando muere disminuye de forma constante. El ritmo de pérdida se conoce como la vida media del <sup>14</sup>C y es conocido. Libby calculó una vida media de 5568 años, pero actualmente se ha corregido en 5730. Esta cifra se refiere al tiempo que tarda un organismo en disminuir la proporción de <sup>14</sup>C a la mitad. Así, al cabo de otros 5730 años se habrá reducido a la mitad del 50{{esd}}% que quedaba. Los laboratorios miden la cantidad de <sup>14</sup>C que tiene la muestra. La diferencia entre esta cifra y la que debería tener se traduce en años. El trabajo de laboratorio es muy complejo ya que hay que limpiar el elemento con gran cuidado para no contaminar el exterior. Son necesarios unos gramos de materia prima para obtener la datación. Hoy día existe una opción, el <sup>14AMS</sup>C, que trabaja con cantidades muy pequeñas pero es más caro y laborioso. No todos los materiales suponen la misma facilidad de datación ya que las conchas son muy complicadas por su alto porcentaje de minerales. Por el contrario, los huesos se fechan muy bien aunque lo más fácil es la madera. Gracias a este método se puede datar el polen.
+
+=== Potasio-argón ===
+
+{{AP|Datación potasio-argón}}
+El método del potasio-argón es otro método de [[datación radiométrica]], que permite datar rocas de origen volcánico asociadas a algunos de los restos fósiles y arqueológicos más antiguos del origen de la humanidad. En el momento de solidificación de una roca ígnea, el <sup>40</sup>K que contiene comienza a desintegrarse, a un ritmo conocido, en <sup>40</sup>Ar. La vida media del <sup>40</sup>K es de 1,25{{esd}}Ma y la edad de la roca viene dada por la proporción <sup>40</sup>K/<sup>40</sup>Ar que presenta actualmente. Este método, junto al similar del argón-argón (basado la proporción <sup>40</sup>Ar/<sup>39</sup>Ar) ha dado muy buenos resultados en los yacimientos de origen sedimentario africanos, donde es frecuente la intercalación de rocas procedentes de episodios volcánicos, como por ejemplo en la secuencia estratigráfica de la [[Garganta de Olduvai]]. Otro ejemplo es el del yacimiento de [[Laetoli]], donde una erupción volcánica dejó una capa de cenizas, fechada por K/Ar en 3,7{{esd}}Ma, sobre la que imprimieron sus huellas algunos animales y varios ejemplares de ''[[Australopithecus afarensis]]''.
+
+=== Termoluminiscencia ===
+{{AP|Termoluminiscencia}}
+La termoluminiscencia se usa para datar cerámicas, pero en ocasiones se ha usado para elementos de sílex. El sistema consiste en que las partículas de arcilla van absorbiendo materiales radiactivos del suelo (uranio, potasio). Cuando esa arcilla es sometida a altas temperaturas la carga radioactiva queda a 0. A partir de ese momento vuelve a empezar a cargarse. Se traslada al laboratorio el resto y en condiciones controladas se vuelve a someter al calor y unas máquinas miden la cantidad de carga que se desprende y que había acumulado la arcilla. Cuanto mayor sea la carga radioactiva, mayor será su antigüedad. El sistema se completa analizado la carga de ese estrato para ver si el estrato ha fomentado la carga, ya que el ritmo de carga puede depender del estrato. Tras el proceso, el material queda completamente destruido.
+
+=== Paleomagnetismo ===
+{{AP|Paleomagnetismo}}
+Se basa en el hecho de que la polaridad magnética de la Tierra no es estática: los polos Norte y Sur magnéticos se invierten cada cierto tiempo por causas aún poco conocidas. No se presentan pautas o ciclos periódicos. Estos cambios de polaridad quedan reflejados en las rocas de origen ígneo y en algunos estratos sedimentarios, en los que las partículas minerales magnéticas quedan orientadas según la posición de los polos magnéticos en el momento de su formación, a modo de "brújulas fosilizadas". El último gran cambio de polaridad (de sur a norte) se dio hace 780 milenios (''[[Inversión magnética de Brunhes-Matuyama]]''). El paleomagnetismo fue muy importante en la excavación de Atapuerca: en el sector de Gran Dolina, los estratos en los que se estaban sacando restos humanos de ''[[Homo antecessor]]'' (TD 6), se formaron en una época de polaridad inversa, por lo que son más antiguos de 780.000 años.
+
+=== Racemización de aminoácidos ===
+{{Extracto|Racemización de aminoácidos|marcador=si}}
+
+== Subdisciplinas arqueológicas ==
+
+La arqueología en el gran desarrollo teórico y metodológico de las últimas décadas, ha dado lugar a numerosas subdisciplinas de marcado carácter temático-conceptual:
+
+=== Arqueología de Campos de Batalla ===
+
+Recibe diversas denominaciones, tales como arqueología del conflicto, arqueología de los [[campo de batalla|campos de batalla]] o arqueología de la guerra. Su objetivo es el estudio de los procesos bélicos a partir de los restos recuperados en los escenarios donde estos se desarrollaron; siendo la [[prospección arqueológica]] determinante para conocer aspectos de los hechos que sucedieron sobre el terreno.{{cita requerida|}}
+
+=== Arqueología histórica ===
+
+[[Archivo:Arqueologia_impresionante.jpg|alt=Arqueología de las culturas y etnias primitivas.|miniaturadeimagen|250x250px|''Arqueología impresionante de las culturas y etnias primitivas.'']]
+
+La [[arqueología histórica]] es la arqueología que estudia culturas con algunas formas de [[escritura]]s. En [[Inglaterra]] los arqueólogos descubrieron planos de pueblos medievales del {{Siglo|XIV||s}}, abandonados después de que se produjeran [[crisis]], como es el caso de la [[peste negra]].<ref name=dyer>{{cita publicación|last1=Dyer|first1=Christopher|título=Deserted Medieval Villages in the West Midlands|volumen=35|number=1|fecha=1982|publicación=Economic History Society|url=http://www.jstor.org/stable/pdf/2595101|p=19-34}}</ref>
+
+La arqueología, de la misma manera que se dedica al estudio de la [[antropología]] ([[arqueología antropológica]]), también se dedica al estudio de la [[historia]] (arqueología histórica).<ref name=Renfrew/> La arqueología histórica es la crónica de la [[humanidad]] desde los comienzos hasta hace unos tres millones de años, aunque las [[Fuente histórica|fuentes históricas]] comienzan más temprano, con el nacimiento del documento escrito en [[Asia Occidental]] en el {{esd|3000 a. C.}}, aunque en otros lugares, [[Australia]] por ejemplo, existió en {{DC|1788 d. C.}}.<ref name=Renfrew/> En ese sentido, la arqueología comprende los periodos y lugares donde existen dichos [[documento]]s e [[inscripción|inscripciones]].<ref name=Renfrew/>
+
+==== Sitios arqueológicos notables ====
+
+{{lista de columnas|3|
+* [[Monumento nacional Cementerio Africano]]
+* [[Annapolis]]
+* [[Brunswick Town Historic District]]
+* [[Jamestown (Virginia)|Jamestown]]
+* [[Monticello (Virginia)|Monticello]]
+* [[Mount Vernon (plantación)|Mount Vernon]]
+* [[Plimoth Plantation]]
+* [[St. Mary's City]]
+* [[Sully Historic Site]]
+* [[Colonial Williamsburg]]
+* [[Fort Raleigh National Historic Site]]
+* [[Moundville Archaeological Site]]
+* [[Prather Site]]
+* [[San Esteban (sitio arqueológico)|San Esteban]]
+* [[Tule Springs Archaeological Site]]
+* [[Kreilich Archaeological Site]]
+* [[West Point Foundry]]
+}}
+
+==== Arqueólogos históricos notables ====
+
+{{lista de columnas|3|
+* [[J. C. Harrington]]
+* [[John L. Cotter]]
+* [[Ivor Noël Hume]]
+* [[James Deetz]]
+* [[Stanley South]]
+* [[Judy Birmingham]]
+}}
+
+=== Etnoarqueología ===
+{{Extracto|Etnoarqueología|marcador=si}}
+
+=== Arqueología cognitiva ===
+{{Extracto|Arqueología cognitiva|marcador=si}}
+
+=== Arqueología contextual ===
+
+Se preocupa por el contexto de un artefacto y de las asociaciones que hay entre varios objetos. También tienen en cuenta la cantidad de objetos idénticos que hay en un yacimiento y el lugar donde se encuentra. Por lo tanto, permite averiguar la función de un artefacto y la información sobre cómo influía en la sociedad.
+
+=== Arqueología darwinista ===
+
+Afirma que los procesos que llevan a la estabilidad y al cambio cultural son similares a los de la evolución biológica. La evolución cultural es el conjunto de modificaciones en la distribución de los atributos de las sociedades. También defiende que la cultura humana es consecuencia de un aprendizaje social a través del contacto con otros seres humanos.{{cita requerida}}
+
+=== Arqueología de género ===
+
+Es el estudio del rol, acciones e ideologías que hay entre hombres y mujeres. Busca las diferencias entre el papel social de cada uno de ellos en distintas culturas. Se fija en las desigualdades biológicas y en las construcciones sociales que se transmiten a los humanos desde la infancia.
+
+=== Arqueología experimental ===
+{{Extracto|Arqueología experimental|marcador=si|archivos=1}}
+
+=== Arqueología holística ===
+
+La [[arqueología holística]] engloba todos los aspectos de las sociedades humanas (ecología, economía, política, arte, ideología...) y los relaciona entre ellos. Sus principales fuentes provienen de otros tipos distintos de la misma disciplina: etnografía, etnohistoria y arqueología contextual.<ref>{{Cita web|url=https://definicion.de/arqueologia/|título=ARQUEOLOGÍA|autor=Definición.de|fechaacceso=2024-06-19}}</ref>
+
+=== Arqueología del paisaje ===
+{{Extracto|Arqueología del paisaje|marcador=si}}
+
+=== Arqueología de la arquitectura ===
+
+{{Extracto|Arqueología de la Arquitectura|marcador=si}}
+
+=== Arqueometría ===
+{{Extracto|arqueometría|marcador=si}}
+
+=== Paleoetnobotánica ===
+
+{{AP|Paleoetnobotánica}}
+
+=== Tafonomía arqueológica ===
+{{Extracto|tafonomía|marcador=si}}
+
+=== Estudios osteológicos ===
+
+==== Zooarqueología ====
+{{Extracto|Zooarqueología |marcador=si}}
+
+==== Antropología física (bioarqueología) ====
+{{Extracto|Antropología física |marcador=si}}
+
+=== Arqueología pública ===
+
+Si la arqueología intenta crear un nuevo conocimiento desde el estudio de la cultura material de sociedades pasadas, la [[arqueología pública]] trata de estudiar todas las relaciones entre esa Arqueología y la sociedad actual para así mejorar su entendimiento general y la coexistencia entre ambas.<ref name="Pre-editorial. Towards a Public Archaeology">Almansa, J. (2010), «Pre-editorial. Towards a Public Archaeology.» ''AP: Online Journal in Public Archaeology'', Vol 0, p. 2.</ref>
+
+=== Arqueología genética y molecular ===
+{{Extracto|Arqueogenética|marcador=si}}
+
+== Tipos de trabajo arqueológico ==
+
+Así como a otras de perfil metodológico-contextual:
+
+* [[Arqueología aérea]]
+* [[Arqueología subacuática]]
+
+== Categorías cronoarqueológicas ==
+
+Asimismo existen delimitaciones cronoespaciales a nivel mundial, que delimitan una serie de grandes áreas culturales, cuyos estudios se configuran usualmente como subdisciplinas con cierta autonomía dentro de la ciencia arqueológica. Las más destacables serían:
+{{lista de columnas|3|
+* Arqueología mundial:
+** [[Arqueología del conflicto]]
+** [[Arqueología del pasado contemporáneo]]
+** [[Arqueología industrial]]
+* Arqueología americana:
+** [[Civilización caral|Arqueología andina]] (véase también [[Arqueología del Perú]])
+** [[Arqueología argentina]]
+** Arqueología comparada (Área Intermedia; Norte, Centro y Suramérica)
+** Arqueología de sociedades complejas (Área Intermedia; Norte, Centro y Suramérica)
+** [[Arqueología mesoamericana]]
+*  Arqueología de Egipto y de Próximo Oriente:
+** [[Egiptología|Arqueología egipcia]] (división que conforma junto a otros campos de estudio la [[Egiptología]])
+** [[Asiriología|Arqueología Acadia]]
+** [[Babilonia (ciudad)|Arqueología Babilónica]]
+** [[Arqueología bíblica]]
+** [[Arqueología de Israel]]
+** [[Arqueología fenicio-púnica]]
+** [[Hititas|Arqueología Hitita]]
+** [[Asiriología]]
+** [[Sumeriología]]
+*  Arqueología europea:
+** [[Arqueología clásica]]
+** [[Arqueología europea]]
+** [[Arqueología medieval]]
+** [[Arqueología postmedieval]]
+** [[Arqueología prehistórica]]
+** [[Arqueología protohistórica]]
+}}
+
+[[Archivo:Acheron.jpg|miniaturadeimagen|Sitio arqueológico Necromanteion de Acheron, ubicado en [[Mesopotamos]], Grecia.]]
+[[Archivo:Sitio arqueológico Palo blanco. Provincia de Catamarca. Argentina.jpg|miniaturadeimagen|Sitio arqueológico Cerro Palo blanco. Provincia de Catamarca. Argentina]]
+== Revistas científicas de arqueología ==
+{{lista de columnas|3|
+*[[American Antiquity]]
+*[[American Journal of Archaeology]]
+*[[Anales de Antropología]]
+*[[Antiguo Oriente (revista)]]
+*[[Anuario de Arqueología]]
+*[[Anuario de Prehistoria Madrileña]]
+*[[Archaeology]]
+*[[Arqueología Mexicana]]
+*[[Arquivos do Museu Nacional]]
+*[[Atek Na]]
+*[[Boletín Auriense]]
+*[[Boletín de Lima]]
+*[[Bryn Mawr Classical Review]]
+*[[Bulletin de correspondance hellénique]]
+*[[Bulletin de l'Institut Français d'Études Andines]]
+*[[Damqatum]]
+*[[Dialektikê. Cahiers de typologie analytique (revista)]]
+*[[Hesperia (revista)]]
+*[[Intersecciones en Antropología]]
+*[[La Zaranda de Ideas]]
+*[[L'Année épigraphique]]
+*[[Madrider Mitteilungen]]
+*[[Mainake (revista)]]
+*[[Museo Español de Antigüedades]]
+*[[Ñawpa Pacha]]
+*[[Pyrenae]]
+*[[Relaciones de la Sociedad Argentina de Antropología]]
+*[[Revista Bíblica]]
+*[[Revista del Instituto de Historia Antigua Oriental]]
+*[[Revista del Museo de La Plata]]
+*[[Revue d'Égyptologie]]
+*[[Starinar]]
+*[[Studia Troica]]
+*[[Trabajos de Arqueología Navarra]]
+}}
+== Cultura popular ==
+
+La mezcla del peligro y la labor detectivesca han convertido a la arqueología en un vehículo para escritores de ficción y cineastas, desde [[Agatha Christie]] con ''[[Asesinato en Mesopotamia]]'' hasta [[Steven Spielberg]] con ''[[Indiana Jones]],'' incluso en videojuegos como ''[[Lara Croft]]''.<ref name="Renfrew">{{Cita libro |apellidos=Renfrew |nombre=Colin |título=Archeology. Theories, Methods and Practice |url=https://books.google.es/books?id=crqRZPgkys8C&hl=es&source=gbs_book_other_versions |fechaacceso=27 de junio de 2017 |año=1998 |editorial=Akal |isbn=8446002345 |apellido-editor=Fábregas Valcarce |nombre-editor=Ramón |ubicación=Madrid |fecha-publicación=1993 |página=9 |título-trad=Arqueología. Teorías, Métodos y Prácticas |capítulo=Introducción: La Naturaleza y los Propósitos de la Arqueología |apellidos2=Bahn |nombre2=Paul |número-autores=2 |traductor=María Jesús Mosquera Rial}}</ref> Aunque estas imágenes se alejen de la realidad, captan la verdad esencial de que la arqueología es una búsqueda de conocimiento entre el presente y el pasado.<ref name=Renfrew/> 
+
+== Véase también ==
+
+{{lista de columnas|2|
+* [[Antropología]]
+* [[Antropólogo]]
+* [[Zooarqueologia]]
+* [[Arqueología de los naufragios]]
+* [[Etnografía]]
+* [[Exoarqueología]]
+}}
+
+== Referencias ==
+
+{{listaref|2}}
+
+== Bibliografía ==
+
+{{refcomienza}}
+* {{cita libro |nombre=David L. |apellido=Clarke |título=Analytical Archaeology |url=https://books.google.es/books/about/Analytical_archaeology.html?id=vzRmAAAAMAAJ |editorial=Methuen |año=1968 |páginas=684 |ubicación=Londres |idioma=inglés}}
+* {{cita libro |apellido=Domingo Sanza |nombre=Inés |apellido2=Burke |nombre2=Heather |apellido3=Smith |nombre3=Claire |título=Manual de campo del arqueólogo |url=https://books.google.es/books?id=AKt4CgAAQBAJ&printsec=frontcover&hl=es#v=onepage&q&f=false |editorial=Grupo Planeta Spain |fecha=17 de septiembre de 2015 |ubicación=Barcelona |isbn=9788434422872}}
+* {{cita libro |apellido=Fernández Martínez |nombre=Víctor M. |título=Una arqueología crítica: ciencia, ética y política en la construcción del pasado |url=https://books.google.es/books?id=4eVzSDrqbzoC&printsec=frontcover&hl=es#v=onepage&q&f=false |editorial=Grupo Planeta (GBS) |año=2006 |páginas=270 |ubicación=Barcelona |isbn=9788484327110}}
+* {{cita libro |apellido=Gamble |nombre=Clive |título=Arqueología básica |url=https://books.google.es/books?id=e9iOGSKYSIEC&printsec=frontcover&hl=es#v=onepage&q&f=false |editorial=Grupo Planeta (GBS) |año=2002 |páginas=246 |ubicación=Barcelona |isbn=9788434466791}}
+* {{cita libro |apellido=Hortolà |nombre=Policarp |título=Datación por racemización de aminoácidos: principios, técnicas y aplicaciones |url=https://books.google.es/books?id=Qo9WeNPeuGAC&printsec=frontcover&hl=es#v=onepage&q&f=false |editorial=Edicions Universitat Barcelona |año=1998 |páginas=104 |ubicación=Barcelona |isbn=9788483380116}}
+* {{cita libro |apellido=Johnson |nombre=Matthew |título=Teoría arqueológica: una introducción |url=https://books.google.es/books?id=DpW6twAACAAJ&dq=Teor%C3%ADa+Arqueol%C3%B3gica&hl=es&sa=X&ved=0ahUKEwjAqaeE843WAhVCWhoKHbBzAZoQ6AEIOTAE |editorial=Ediciones Ariel |año=2009 |páginas=284 |ubicación=Barcelona |isbn=8434466236}}
+* {{cita libro|apellido=Renfrew |nombre=Colin |apellido2=Bahn |nombre2=Paul |título=Arqueología. Conceptos clave |url=https://books.google.es/books?id=GngO_r30s_IC&printsec=frontcover&hl=es#v=onepage&q&f=false |editorial=Ediciones Akal |año=2008 |páginas=346 |ubicación=Barcelona |isbn=9788446025900}}
+* {{cita libro|apellido=Renfrew |nombre=Colin |apellido2=Bahn |nombre2=Paul |título=Arqueología: Teorías, métodos y prácticas |url=https://books.google.es/books?id=crqRZPgkys8C&printsec=frontcover&hl=es#v=onepage&q&f=false |editorial=Ediciones Akal |año=1993 |páginas=576 |ubicación=Madrid |isbn=9788446002345}}
+* {{Cita libro |apellidos=Trigger |nombre=Bruce Graham |título=Historia del pensamiento arqueológico |url=https://books.google.es/books/about/Historia_del_pensamiento_arqueol%C3%B3gico.html?id=yWF1AAAACAAJ&redir_esc=y |nombre-editor=Silvia |apellido-editor=Gili |traductor=Isabel García Trócoli |año=1992 |editorial=Editorial Crítica |isbn=9788474235302 |ubicación=Barcelona |páginas=475}}
+{{reftermina}}
+
+== Enlaces externos ==
+
+{{Commons|Archaeology}}
+{{wikiquote}}
+{{Wikinoticias|Categoría:Arqueología}}
+{{Wikcionario}}
+* [http://www.equiponaya.com.ar/ Portal de Arqueología NAyA] Revista académica con gran cantidad de artículos y ponencias de congresos (en español)
+* [http://www.pozi.pl/ ''Experimental Archaeology, Archeoparagliding, Reconstructions''] (en inglés, alemán, polaco y ucraniano)
+* [https://web.archive.org/web/20200117141201/http://www.northpacificprehistory.com/ ''North Pacific Prehistory''], revista académica especializada en arqueología del nordeste asiático y América del Norte (en español, inglés y francés)
+* [http://www.rupestreweb.info/ Rupestreweb] Publicación de arte rupestre (pinturas y petroglifos) de América latina.
+* [http://www.laiesken.net/arqueologia/ Arqueología Iberoamericana] - Revista científica internacional de acceso abierto dedicada a la arqueología americana e ibérica.
+
+{{control de autoridades}}
+
+[[Categoría:Disciplinas auxiliares de la Antropología]]
+[[Categoría:Arqueología| ]]
+[[Categoría:Antropología]]
+[[Categoría:Disciplinas auxiliares usadas en historia]]
+[[Categoría:Ciencias históricas]]
+[[Categoría:Helenismos]]

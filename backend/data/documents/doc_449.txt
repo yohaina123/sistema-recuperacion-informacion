@@ -1,0 +1,50 @@
+{{Ficha de taxón
+| name = ''Coelorachis''
+| image = Coelorachis cylindrica.jpg
+| image_width = 200px
+| image_caption = ''Coelorachis cylindrica''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Panicoideae]]
+| tribus = [[Andropogoneae]]
+| subtribus = [[Rottboelliinae]]
+| alliance = 
+| genus = '''Coelorachis'''
+| genus_authority = [[Brongn.]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = <center>Ver texto.</center>
+| synonyms = 
+* ''Apogonia'' [[Nutt]]
+* ''Coelorhachis'' [[Brongn.]]
+* ''Cycloteria'' [[Stapf]]<ref name = Poa /> 
+}}
+'''''Coelorachis''''' es un [[Genus|género]] de plantas [[herbácea]]s perteneciente a la [[familia (biología)|familia]] de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/coelorac.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=25 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario de las regiones [[zona intertropical|tropicales]] del globo.
+
+== [[Etimología]] ==
+El nombre del género deriva del [[idioma griego|griego]] ''koilon'' (cavidad) y ''raquis'' (eje), refiriéndose a su raquis. 
+== [[Citología]] ==
+
+El [[cromosoma|número cromosómico]] básico del género es x = 9, con números cromosómicos somáticos de 2n = 18,36 y 54, ya que hay especies [[diploide]]s y una serie [[poliploide]].<ref name = Poa/>
+
+== Especies seleccionadas ==
+* ''[[Coelorachis aurita]]
+* ''[[Coelorachis balansae]]
+* ''[[Coelorachis clathrata]]
+* ''[[Coelorachis corrugata]]
+* ''[[Coelorachis cylindrica]]
+* ''[[Coelorachis fasciculata]]
+* ''[[Coelorachis forsteriana]]
+* ''[[Coelorachis foveolata]]
+* ''[[Coelorachis helferi]]<ref>[http://www.ppp-index.de/L1BYP0c9Q29lbG9yYWNoaXMmTUlEPTI3NTY.html?UID=7F315E87B86891177668ACB5DA7BA78BE66CF07225AFD5DD88 Lista de especies en PPP-index]</ref>
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+
+* {{en}} [http://www.kew.org/data/grasses-db/www/gen00144.htm Grassbase - The World Online Grass Flora]
+
+{{Control de autoridades}}
+[[Categoría:Coelorachis| ]]

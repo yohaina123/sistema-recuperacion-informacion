@@ -1,0 +1,38 @@
+{{Desambiguación}}
+
+'''Clase''' hace referencia a varios artículos:
+
+== Televisión ==
+
+* '''[[Clase (canal de televisión)|Clase]]''' (estilizado como '''Cl@se''') fue un canal de televisión por suscripción latinoaméricano.
+
+==Biología==
+* '''[[Clase (biología)|Clase]]''', grupo taxonómico que comprende varios órdenes de plantas o animales con muchos caracteres comunes.
+
+==Sociología==
+* '''[[Clase social]]''', tipo de estratificación social basada en criterios educativos o económicos. Desde el punto de vista económico son comunes las expresiones '''[[clase alta]]''', '''[[clase media]]''' y '''[[clase baja]]''', alusivas a los tres bloques en los que se suele dividir a la población según su riqueza.
+==Informática==
+* '''[[Clase (informática)]]''', declaración o abstracción de un objeto cuando se programa según el paradigma de orientación a objetos.
+* En la teoría de la complejidad computacional, una '''[[clase de complejidad]]''' es un conjunto de problemas de decisión de complejidad relacionada.
+
+==Filosofía==
+* '''[[Clase natural]]''', conjunto considerado ontológicamente real; es decir, no resultante de una agrupación artificial de elementos elaborada por uno o varios sujetos humanos en virtud de criterios subjetivos.
+==Filosofía==
+* En lógica, es una '''[[propiedad (lógica)|propiedad]]''' que puede reunir en una unidad o definir a una colección de posibles elementos o individuos. 
+
+==Educación==
+* '''[[Aula]]''' o lugar donde se reúnen los alumnos y el profesor; también equivale a lección.
+
+==Náutica==
+* '''[[Clase naval]]''', grupo de buques de un diseño similar.
+
+==Matemáticas==
+* '''[[Clase característica]]''' es uno de los conceptos geométricos unificadores en topología algebraica, geometría diferencial y geometría algebraica.
+* '''[[Clase (teoría de conjuntos)]]'''
+* '''[[Clase de diferenciabilidad]]''' de una aplicación (entre dos variedades diferenciables).
+* '''[[Relación de equivalencia]]''' o clase de equivalencia es un subconjunto de elementos relacionados con uno dado según una relación de equivalencia dada.
+* '''[[Clase de isomorfismo]]''' es una colección de objetos matemáticos isomorfos con cierto objeto matemático.
+
+== Enlaces externos ==
+{{Wikcionario|clase}}
+{{RAE|clase}}

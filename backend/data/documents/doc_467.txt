@@ -1,0 +1,11 @@
+El '''Atari-Go''' o '''Capture Go''' es una variante del [[Go]]. Fue creada por [[Yasuda Yasutoshi]], un jugador octavo dan profesional con gran actividad en la enseñanza del Go a niños y adultos.<ref name=AGA>[http://www.usgo.org/teach/capturegame.html American Go Association] {{Wayback|url=http://www.usgo.org/teach/capturegame.html |date=20100428032517 }} article ''The Capture Game''</ref>
+
+La variante se juega igual que el Go original, pero, a diferencia de este, el primer jugador en realizar una captura es quien gana. Debido a esto, no es necesario explicar reglas como el ''ko'' o conceptos como [[vida y muerte (Go)|vida y muerte]].<ref name=AGA/> 
+
+Esta modalidad del juego tiene la ventaja de que las reglas pueden ser aprendidas en pocos minutos, y que dos principiantes pueden jugarla sin complicaciones, de modo que un maestro del juego puede instruir grupos de varias personas simultáneamente. Luego de que el principiante ha obtenido un cierto nivel de juego, se puede empezar a enseñarle paulatinamente las demás reglas del Go completo.<ref name=AGA/> 
+
+==Referencias==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Go]]

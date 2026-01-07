@@ -1,0 +1,188 @@
+{{redirigeaquí|Castañar|Castañar de Ibor|el municipio español}}
+{{Ficha de taxón
+| name = Castaño común
+| image = Castanea sativa 001.jpg
+| image_caption = ''Castanea sativa'' en [[Alemania]].
+| status = lc
+| regnum = [[Plantae]]
+| divisio = [[Tracheophyta]]
+| classis = [[Magnoliopsida]]
+| ordo = [[Fagales]]
+| familia = [[Fagaceae]]
+| subfamilia = [[Quercoideae]]
+| genus = [[Castanea]]
+| species = '''Castanea sativa'''
+| binomial_authority = [[Philip Miller|Mill.]], ''Gard. Dict.'', ed. 8., n. 1, 1768
+| range_map = Castanea sativa range.svg
+| range_map_caption = 
+Mapa de distribución <br/>
+:{{Colorbox|#70A800}} <span style="color:#70A800">'''✖'''</span> Distribución nativa probable y población aislada.
+:{{Colorbox|#FFD37F}} <span style="color:#FFD37F">'''✖'''</span> Distribución introducida y naturalizada (sinantrópica) y población aislada desde el Neolítico.
+}}
+
+{{Ficha de valor nutricional
+| nombre=Castañas, crudas
+| foto= C. sat-nux-1.jpg
+| kJ= 824
+| proteínas= 1.63 g
+| grasas=  1.25 g
+| carbohidratos= 44.17 g
+| fibra = 
+| azúcares =
+| agua = 52.00 g
+| calcio_mg= 19
+| hierro_mg= 0.94
+| magnesio_mg= 30
+| fósforo_mg= 38
+| potasio_mg= 484
+| sodio_mg= 2
+| zinc_mg= 0.49
+| manganeso_mg= 
+| vitA_ug= 1
+| betacaroteno_ug =
+| vitC_mg= 40.2
+| vitB1_mg=  0.144
+| vitB2_mg=  0.016
+| vitB3_mg= 1.102
+| vitB5_mg= 
+| vitB6_mg= 0.352
+| vitB9_mg= 58
+| vitE_mg=
+| vitK_ug= 
+| fuente_usda= 12098
+}}
+[[Archivo:Illustration Castanea sativa0 clean.jpg|thumb|''Castanea sativa'' en [[Otto Wilhelm Thomé]], ''Flora von Deutschland, Österreich und der Schweiz'', 1885.]]
+[[Archivo:Castaño Santo de Istán.jpg|thumb|[[Castaño Santo]] de [[Istán]] (Málaga).]]
+[[Archivo:Castanea sativa 0004.JPG|thumb|Inflorescencias femeninas.]]
+[[Archivo:Castanea sativa en Tejedo de Ancares.jpg|thumb|Follaje]]
+[[Archivo:Castanea sativa2.jpg|thumb|Hojas y calibios ''in situ''.]]
+[[Archivo:Chestnuts.jpg|thumb|Castañas emergentes ''in situ''.]]
+[[Archivo:C.sat-aq.-1.jpg|thumb|Anatomía del aquenio en parte abierto.]]
+El '''castaño''' ('''''Castanea sativa''''') es un [[árbol]] que pertenece a la familia de las [[Fagaceae|fagáceas]], cuyo fruto, la [[castaña]], es comestible y fue una importante fuente alimenticia, en particular en algunas regiones del [[Europa meridional|sur de Europa]].
+
+== Descripción ==
+Árboles de hasta 25-30 m, de tronco derecho, corto y grueso (hasta 2 m de diámetro) y de corteza lisa, cenicienta o pardusca hasta los 15-20 años, después castaño-oscura y agrietada longitudinalmente con ramitas glabras, castaño-verdosas
+
+Yemas ovoideas, obtusas, las terminales ausentes. [[Hoja]]s de 8-22 por 4,5-8 cm, oblanceoladas, agudas, de base redondeada ligeramente asimétrica, serradas, con dientes agudos, glabras por el haz y un poco pubescentes a lo largo de los nervios por el envés.
+
+[[Flor]]es masculinas en [[amento]]s de hasta 20 cm, con [[periantio]] trímero doble, y con 8-12 [[estambre]]s exertos rodeando un [[ovario]] estéril rudimentario ([[Carpelo|pistilodio]]); las femeninas con 7-9 [[estilo (botánica)|estilos]] en el ápice del [[ovario]], ápice cubierto de pelos sedosos adpresos que se extienden hasta la base de los estilos, y persistirán en el [[aquenio]] derivado de dicho ovario.
+
+El [[fruto]] es una [[Cúpula (botánica)|cúpula]] subglobosa cubierta de largas espinas ramificadas y algo pelosas ([[calibio]]) que mide entre 5-11 cm de diámetro, de [[dehiscencia]] por 4 valvas y que contiene usualmente 2-3 aquenios que son las castañas propiamente dicho. Dichos aquenios, aunque se puede también interpretar como una [[nuez (fruto)|"nuez"]], en el sentido botánico del término, miden unos 2-4cm; tienen forma abombada hacía el exterior y la cara interior plana (cuando hay más de 2, ambos lados de los centrales adoptan una forma aplanada). La base, convexa o planoconvexa, de cada uno presenta una ancha cicatriz ([[Terminología descriptiva de las plantas#Óvulo|Hilo]]) grisácea que corresponde a su fijación en la cúpula exterior, y conserva en el ápice el pistilo peludo y también sus estilos. El [[endocarpo]], que es la "piel"/cáscara exterior integra, aunque puede presentar [[dehiscencia]] por ruptura, tiene color pardo oscuro ("castaño") con bandas longitudinales algo más oscuras; es brillante, prácticamente liso con imperceptibles surcos irregulares longitudinales desde el hilo (excluido) casi hasta el ápice. Su cara interna es abundantemente peluda/aterciopelada, con largos y sinuosos pelos blanquecinos. Dicho endocarpo rodea la [[semilla]], que es [[Terminología descriptiva de las plantas#Textura|ruminada]], sin [[endospermo]] y envuelta por un [[tegumento]] ([[epispermo]]) de color canela, irregular e íntimamente pegado a los [[cotiledón|cotiledones]], penetrando en las fisuras e irregularidades de sus superficies. Dicha semilla es la parte comestible de la castaña.<ref name="FLIB">[http://www.floraiberica.es/floraiberica/texto/pdfs/02_041_02_Castanea.pdf] ''Castanea sativa'' en Flora Ibérica, RJB/CSIC, Madrid, ''pro parte''</ref>
+
+== Distribución ==
+Es originario de [[Europa meridional]] y [[Anatolia|Asia Menor]]. Forma bosques en suelos frescos y húmedos. Introducido para su cultivo, y ocasionalmente naturalizado, en muchos países de todo el mundo,<ref name=GRIN>[http://www.ars-grin.gov/cgi-bin/npgs/html/taxon.pl?9445 ''Castanea sativa'' en USDA-GRIN Taxonomy for Plants] {{Wayback|url=http://www.ars-grin.gov/cgi-bin/npgs/html/taxon.pl?9445 |date=20150924160306 }}</ref> incluidos [[Australia]] y [[Nueva Zelanda]]<ref name = nzcouncil>[http://www.nzcc.org.nz/factsheet.html Chestnuts worldwide and in New Zealand]. By the New Zealand Chestnut Council, 2000.</ref>
+
+En la [[península ibérica]] además de en España lo podemos encontrar en el norte y centro de [[Portugal]], si bien en este país se da una tendencia a realizar nuevas plantaciones con [[castanea crenata|castaño japonés]], más resistente a las enfermedades.
+
+En Francia es muy frecuente en el [[Macizo Central]], [[Córcega]] y la [[Isla de Francia|región de París]], si bien su cultivo está muy abandonado, y se trata casi siempre de bosques de castaños no injertados.
+
+En [[Italia]] se extiende por toda la península, el área al pie de los Alpes en [[Piamonte]] y Lombardia, en la Barbagia de [[Cerdeña]] y en zonas de montaña de [[Sicilia]]. Aparece también en el sureste de [[Inglaterra]]; y en el [[Renania-Palatinado|Palatinado]], el [[Selva de Oden|Odenwald]] y regiones en torno al alto valle del Rin en Alemania.
+
+Lo podemos encontrar en la región oriental de [[Estiria]] ([[Austria]]) o en el [[Transdanubia|Transdanubio]] ([[Hungría]]),  así como en algunas regiones del sur de [[Moravia]] ([[República Checa]]), o algunas zonas del sur de [[Eslovaquia]]. Está presente en la zona occidental de [[Rumania]], en torno a las [[Puertas de Hierro]] del [[Danubio]], así como en [[Serbia]]. Es un árbol frecuente en el norte de [[Grecia]].
+
+=== Castaños en España ===
+En [[España]] es especialmente abundante en [[Asturias]] y [[Galicia]] (principalmente en las provincias de [[Lugo (desambiguación)|Lugo]] y [[Orense (desambiguación)|Orense]]). Es también muy frecuente en la parte occidental de [[Provincia de León|León]], especialmente en el [[El Bierzo|Bierzo]] y [[Cabrera (León)|la Cabrera]], con algunos ejemplares impresionantes en los [[Montes Aquilianos]], cercanos a [[Ponferrada]], las [[Las Médulas|Médulas]] o [[los Ancares]]; también aparece en  [[Sanabria]], [[La Carballeda|Carballeda]] y [[Aliste]] sierras del sur de Salamanca ([[Peña de Francia]], [[Sierra de Béjar (sierra)|sierra de Béjar]], [[Las Quilamas|Quilamas]]) y sur de Ávila, [[Valle del Tiétar]] y castañar del [[El Tiemblo|Tiemblo]]). Existen algunos ejemplares en el norte de Burgos, comarca de las [[Las Merindades|Merindades]].
+
+Es un árbol frecuente en  [[País Vasco]] (principalmente [[Vizcaya]] y [[Guipúzcoa]]). Si bien en estas zonas, su cultivo no tiene la importancia que ha tenido tradicionalmente en [[Asturias]], [[Galicia]] o [[Provincia de León|León]], donde hasta hace no muchas décadas era un alimento básico en zonas de montaña.
+
+En Extremadura lo encontramos en las sierras del norte de [[Provincia de Cáceres|Cáceres]] ([[Las Hurdes|Hurdes]], [[Sierra de Gata]], [[Valle del Jerte]] y comarca de [[la Vera]]), en las [[Las Villuercas|Villuercas]] y en estribaciones de [[Sierra Morena]], al sur de [[Provincia de Badajoz|Badajoz]].
+
+En [[Castilla-La Mancha]] aparece en la [[Sierra de San Vicente (Sistema Central)|sierra de San Vicente]], en los [[Los Ibores|Ibores]] y [[La Jara (comarca)|la Jara]], [[provincia de Toledo]]; y en [[Sierra Madrona]], Ciudad Real. Está ausente en las provincias de [[Provincia de Albacete|Albacete]], Cuenca y [[Provincia de Guadalajara|Guadalajara]].
+
+Podemos encontrar castaños en el suroeste de la [[Comunidad de Madrid]], en el término municipal de [[Cadalso de los Vidrios]].<ref>{{Cita web |url=http://zorrocorredero.blogspot.com.es/2011/02/castano.html |título=Zorro Corredero de Cadalso de los Vidrios: Castaño |fechaacceso=18 de abril de 2017 |apellido=Alfonso |nombre=Pedro |fecha=16 de febrero de 2011 |sitioweb=Zorro Corredero de Cadalso de los Vidrios}}</ref> Está ausente, no obstante, en otras zonas serranas de más al norte de la provincia.
+
+En [[Aragón]] aparece el castaño de forma muy localizada en algunas sierras silíceas del [[sistema Ibérico]] zaragozano (Algairen, [[Moncayo]] o Herrera, [[Luesma]]<ref>{{Cita web |url=http://naturaxilocae.blogspot.com.es/2013/03/los-castanos-de-luesma.html |título=Natura Xilocae: LOS CASTAÑOS DE LUESMA |fechaacceso=18 de abril de 2017 |apellido=Chabier |fecha=28 de marzo de 2013 |sitioweb=Natura Xilocae}}</ref>). No existen castañares ni en el Pirineo oscense, ni en [[Provincia de Teruel|Teruel]].
+
+En [[La Rioja (España)|La Rioja]] aparece algún ejemplar aislado en la comarca de [[Cameros]].<ref>{{Cita web |url=https://www.guiarepsol.com/es/turismo/atractivos-naturales/72553-castanos-y-alerces-de-ribavellosa-en-almarza-de-cameros/ |título=Castaños y Alerces de Ribavellosa en Almarza De Cameros |fechaacceso=4 de abril de 2017 |sitioweb=Guía Repsol |fechaarchivo=5 de abril de 2017 |urlarchivo=https://web.archive.org/web/20170405170554/https://www.guiarepsol.com/es/turismo/atractivos-naturales/72553-castanos-y-alerces-de-ribavellosa-en-almarza-de-cameros/ |deadurl=yes }}</ref>
+
+En [[Cataluña]], el castaño es muy abundante en la provincia de [[Provincia de Gerona|Gerona]] ([[La Garrocha|Garrocha]], [[Selva (comarca)|la Selva]], [[Alto Ampurdán]]), algunas sierras del noreste de Barcelona ([[Vallés Oriental|Valles Orienta]]<nowiki/>l, [[Osona]], serranías litorales del [[El Maresme|Maresme]]) y en la provincia de [[Provincia de Tarragona|Tarragona]], el núcleo aislado de las [[montañas de Prades]], bosque de [[Monasterio de Poblet|Poblet]]. No aparece en las comarcas occidentales de [[Provincia de Barcelona|Barcelona]], ni en [[Provincia de Lérida|Lérida]].
+
+En la [[Comunidad Valenciana]] existen algunos ejemplares en la [[Parque natural de la Sierra de Espadán|sierra de Espadán]], en el entorno de [[Almedíjar|Almedijar]],<ref>{{Cita web |url=http://www.almedijar.es/es/page/geografia |título=Ajuntament d'Almedijar |fechaacceso=18 de abril de 2017 |sitioweb=www.almedijar.es |urlarchivo=https://web.archive.org/web/20161024142123/http://almedijar.es/es/page/geografia |fechaarchivo=24 de octubre de 2016 }}</ref> Ah!,y [[Alcudia de Veo]],<ref>{{Cita web |url=http://trotasendas.blogspot.com.es/2013/05/alcudia-de-veo-el-jinquer-y-los-organos.html |título=Alcudia de Veo, el Jinquer y los Órganos de Benitandús |fechaacceso=18 de abril de 2017 |apellido=Trotasendas |fecha=28 de mayo de 2013 |sitioweb=trotasendas}}</ref> [[Algimia de Almonacid]]. Se trata de una población totalmente aislada y muy escasa, desconocida para la mayoría de los valencianos. No aparece en ningún otro punto de la [[Comunidad Valenciana|Comunidad]].
+
+En [[Región de Murcia|Murcia]] está totalmente ausente, pero vuelve a aparecer en las [[La Alpujarra|Alpujarras]], tanto  de [[Provincia de Almería|Almería]] como de [[Provincia de Granada|Granada]]. Está presente en la [[serranía de Ronda]] y las serranías del [[Parque natural de Los Alcornocales|parque natural de los Alcornocales]], entre [[Provincia de Málaga|Málaga]] y [[Provincia de Cádiz|Cádiz]]. En [[Sierra Morena]] aparece en [[Provincia de Huelva|Huelva]]  ([[Parque natural de Sierra de Aracena y Picos de Aroche|Sierra de Aracena]]), [[Sierra Norte de Sevilla]] y algunas zonas de la [[Sierra Morena]] cordobesa.<ref>{{Cita web |url=https://cordobapedia.wikanda.es/wiki/Casta%C3%B1o |título=Castaño - Cordobapedia - La Enciclopedia Libre de Córdoba |fechaacceso=4 de abril de 2017|sitioweb=cordobapedia.wikanda.es}}</ref>
+
+Existe un [[Castaño de Ceuta|ejemplar monumental]] en las colinas de sierra de [[Benzú]] ([[Ceuta]]).
+
+Igualmente, existen castañares en [[Gran Canaria]], [[Teror]] (castañar de Osorio, descrito por [[Miguel de Unamuno]]), [[Tenerife]] y norte de Canarias, en zonas ocupadas antiguamente por la laurisilva (al igual que sucede en la isla portuguesa de [[Madeira]]).
+
+== Cultivo ==
+Esta [[especie]] requiere un [[clima]] suave y una [[humedad]] adecuada para su crecimiento y la producción de castañas. Es sensible a las fuertes sequías [[estival]]es y a las grandes heladas invernales, perjudicándole las tardías de [[primavera]] y las [[escarcha]]s precoces del [[otoño]]. Le gustan los terrenos silíceos, no tolera los suelos calizos. En [[hábitat]]s boscosos puede tolerar una [[sombra]] ligera; se encuentra bien en laderas de [[montaña]] algo frescas pero calientes durante el [[verano]], que es cuando se forman sus [[fruto]]s.
+
+En los últimos tiempos, este magno árbol ha retrocedido enormemente, debido, en gran parte, a dos terribles [[plaga]]s: la [[Phytophthora cinnamomi|tinta]] y el [[Cancro del castaño|cancro]], pero su enorme vitalidad y la facultad de [[Rebrote|rebrotar]] de [[cepa]] aseguran la supervivencia de muchos castañares.
+
+== Usos ==
+El castaño es ampliamente cultivado por sus sabrosos frutos comestibles, las castañas, que se consumen crudas o asadas y son utilizadas por los confiteros. La castaña ha sido un recurso alimenticio de primerísimo orden en muchos lugares, en el pasado se consumían durante todo el año, pero el [[progreso]], la introducción de nuevos cultivos y el cambio de hábitos alimenticios amenazan su buena fama y protagonismo.
+
+En noviembre, estos árboles colosales dejan caer su preciado fruto, para disfrute de los animales del bosque, y para que los seres humanos no dejen pasar la ocasión de recolectar castañas. En tiempos de los [[Antigua Roma|romanos]] fue introducido en regiones más [[septentrional]]es y más tarde cultivado por [[monje]]s en los [[monasterio]]s. En la actualidad se pueden encontrar especímenes de varios siglos en [[Gran Bretaña]] y toda la parte central y [[Oeste|occidental]] de [[Europa]], y en el sur de Sudamérica, en [[Chile]].
+
+Su duradera [[madera]] se usa para fabricar [[muebles]], tutores para plantas, vigas para [[Elemento arquitectónico|decoración]] y construcción, barriles y vallas, bicheros para la pesca del [[atún]]. Sus hojas, que se cuentan entre las más fáciles de reconocer de todos los árboles, han sido usadas en la alimentación animal.
+[[Archivo: Castanea sativa MHNT.BOT.2006.0.1272.JPG|thumb|Madera, corte axial del tronco.]]
+;Medicinales
+Las hojas se usan como [[expectorante]], [[antitusivo]], [[astringente]], [[antidiarréico]], [[antipirético]] y [[antirreumático]].
+La corteza es astringente. Las hojas [[febrífugo]], astringente.
+
+Indicado para [[estomatitis]], parodontopatías, [[faringitis]], [[bronquitis]], tos irritativa, [[gripe]], [[resfriado]]s, [[diarrea]]s.
+
+Los [[tanino]]s pueden producir molestias digestivas, especialmente en pacientes con dispepsias hipersecretoras. Para paliar este posible efecto secundario, se recomienda administrar las tisanas asociadas a drogas con [[mucílago]]s, como el [[malvavisco]].<ref name=Lin>{{Cita web |url=http://www.plantasutiles.info/plut.html |título=''Castanea sativa'' |fechaacceso=23 de mayo de 2013 |obra=Plantas útiles: Linneo |urlarchivo=https://web.archive.org/web/20130626212551/http://www.plantasutiles.info/plut.html |fechaarchivo=26 de junio de 2013 }}</ref>
+
+== Taxonomía del castaño ==
+''Castanea sativa'' fue descrita por [[Philip Miller]] y publicado en ''[[The Gardeners Dictionary]]'': . . . eighth edition no. 1., 1768.<ref name="Trop">{{Cita web |url=http://www.tropicos.org/Name/13100366 |título=''Castanea sativa'' |fechaacceso=12 de febrero de 2013 |obra=Tropicos.org. [[Jardín Botánico de Misuri]]}}</ref>
+;[[Etimología]]:
+* '''''Castanea''''': nombre genérico que deriva del [[idioma griego|Griego]] ''χάστανον'' y luego el Latín ''castănĕa, -ae'', nombre del castaño y de la castaña ([[Virgilio]], [[Bucolicas]],1, 82), esta última también llamada ''castanea nux'' (Virgilio, Bucolicas, 2, 52), la nuez del castaño.<ref>[http://www.lexilogos.com/latin/gaffiot.php?q=castanea Gaffiot F., Dictionnaire Latin-Français, p. 271, Hachette, Paris, 1934]</ref> También podría derivar de ''Castanaea, -ae'' o ''Castana, -ae'', ciudad de Asia Menor o, según otros, del nombre armenio de este árbol.<ref name = FLIB/>
+
+* '''''sativa''''': [[epíteto]] [[latin]]o que significa "cultivado".<ref>[http://www.winternet.com/~chuckg/dictionary/dictionary.162.html En Epítetos Botánicos]</ref>
+
+;[[sinonimia (biología)|Sinonimia]]:
+* ''Castanea castanea'' (L.) [[H.Karst.]]
+* ''Castanea prolifera'' ([[K.Koch]]) [[Hickel]]
+* ''Castanea sativa'' f. ''discolor'' [[Vuk.]]
+* ''Castanea sativa'' var. ''hamulata'' A.Camus
+* ''Castanea sativa'' var. ''microcarpa'' Lavialle
+* ''Castanea sativa'' var. prolifera'' K.Koch
+* ''Castanea sativa'' var. ''spicata'' Husn.
+* ''Castanea vesca'' Gaertn.
+* ''Castanea vulgaris'' Lam.
+* ''Fagus castanea'' L.
+* ''Fagus castanea var. variegata'' Weston
+* ''Fagus procera'' Salisb.<ref>[http://www.theplantlist.org/tpl/search?q=Castanea+sativa ''Castanea sativa'' en PlantList]</ref>
+
+== Nombres comunes ==
+[[Archivo:Maroni.jpg|thumb|Castañas sueltas y aún en su cúpula.]]
+[[Archivo:Afgevallen kastanje van een Tamme kastanje (Castanea sativa) 24-10-2021 (d.j.b.) 01.jpg|thumb|Castañas caídas de una ''Castanea sativa''.]]
+Su [[nombre común]] en castellano incluye: bravas, castaña, castañal, castañal bravo, castañar, castañas, castañas bravas, castañas (fruto), castañeda, castañeiro, castañero, castaño, castaño bravo, castaño común, castaño macho, castaño molar, castaño real, castaño regoldano, castaño regoldo, castaño regueldo, castaño salvaje, castaño silvestre, castañu, concha, concho, engertos, erizo, molso, morso, reboldanos comunes, reboldos, regoldana, regoldanos, regoldo, regoldonas, regoldos, sanmartiniegos, tagarnizos, valdunas, zapatonas.<ref>Nombres en [http://www.anthos.es Anthos, Sistema de información de las plantas de España, Real Jardín Botánica (requiere búsqueda)]</ref>
+
+== Véase también ==
+
+* [[Magosto]], fiesta de las castañas asadas.
+* ''[[Trapa natans]]'' (Castañas de agua)
+*''[[Aesculus flava]]'' (falso Castaño)
+* ''[[Araucaria]]''
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+# Breedlove, D. E. 1986. Flora de Chiapas. Listados Floríst. México 4: i–v, 1–246.
+# Morales, J. F. 2010. Fagaceae. En: Manual de Plantas de Costa Rica. Vol. 5. B.E. Hammel, M.H. Grayum, C. Herrera & N. Zamora (eds.). Monogr. Syst. Bot. Missouri Bot. Gard. 119: 776–781.
+# Nasir, E. & S. I. Ali (eds). 1980-2005. Fl. Pakistan Univ. of Karachi, Karachi.
+
+# El libro de EL ÁRBOL. Bernard Fischesser. Ed. DRAC. ISBN 84-88893-80-9
+# La Magia de los Árboles. Ignacio Abella. integral. ISBN 84-7901-190-4
+# ÁRBOLES. Allen J. Coombes. Ed. OMEGA. ISBN 84-282-0942-1
+# Guía de los árboles y arbustos de la península ibérica y Baleares. G. López González. Ediciones Mundi-Prensa. ISBN 84-8476-210-6
+# LOS BOSQUES IBÉRICOS. Una interpretación geobotánica. Varios autores. Ed. Planeta. ISBN 84-08-05820-7
+# Árboles y arbustos de la España Peninsular. Juan Ruiz de la Torre. Ed. Fundación Conde del Valle de Salazar (ETSIM). ISBN 84-600-1541-6
+
+== Enlaces externos ==
+{{wikispecies}}
+* [http://www.arbolesornamentales.com/Castaneasativa.htm] Castanea jaja
+
+* [https://web.archive.org/web/20081202072427/http://jquiles.webs.upv.es/botanica/silvestres/Fagaceae/Castanea_sativa.htm] Castanea sativa
+
+{{control de autoridades}}
+[[Categoría:Castanea|sativa]]
+[[Categoría:Plantas medicinales]]
+[[Categoría:Nueces y semillas oleaginosas]]
+[[Categoría:Árboles de clima templado marítimo]]
+[[Categoría:Plantas descritas en 1768]]
+[[Categoría:Plantas descritas por Miller]]

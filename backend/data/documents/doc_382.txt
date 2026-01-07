@@ -1,0 +1,52 @@
+{{Ficha de taxón
+| name = Ctenopsis
+| image = 
+| image_caption = 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Pooideae]] 
+| tribus = [[Poeae]] 
+| subtribus = [[Loliinae]]
+| alliance = 
+| genus = '''Ctenopsis'''
+| genus_authority = [[De Not]]
+| species = '''''Ctenopsis garcini'''''
+| species_authority = ([[L.]]) [[Naudin]]
+Ver texto.
+}}
+
+'''''Ctenopsis garcini''''' es la única especie del [[Genus|género]] [[monotípico]] de plantas [[herbácea]]s perteneciente a la [[familia (biología)|familia]] de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/ctenopsi.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=26 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originaria del [[Mar Mediterráneo|Mediterráneo]] y [[Asia]] occidental.
+
+== Descripción ==
+Es una planta anual [[cespitosa]] con tallos de 10-40 cm de alto; herbácea. Culmo con nodos glabros. Entrenudos huecos. Las hojas basales no agregadas; no auriculadas. Láminas de las hojas lineales; estrechas; setaceas; (enrolladas); sin venación. Lígula persistente como una membrana de 0,7-1 mm de largo. Plantas bisexual, con espiguillas bisexuales; con flores hermafroditas. Inflorescencia en un solo racimo, o paniculada (a veces escasamente ramificada). Espiguilla fértil con ejes persistentes. Espiguillas solitarias; pediceladas. Espiguillas femeninas fértiles de 3,5-12 mm de largo, comprimidos lateralmente, desarticulándose por encima de las glumas.
+
+== Taxonomía ==
+''Ctenopsis garcini'' fue descrita por ([[L.]]) [[Naudin]] y publicado en ''[[Annales des Sciences Naturelles; Botanique, sér. 5]]'', 6: 13. 1866.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/50235469 |título= ''Ctenopsis garcini'' |fechaacceso=17 de enero de 2014 |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref>
+;[[Etimología]]:
+El nombre del género deriva del [[idioma griego|griego]] ''ktenos'' (peine) y ''opsis'' (aspecto), aludiendo a una [[inflorescencia]] forma de [[peine]].<ref name = Poa/> 
+;[[Citología]]:
+Número de la base del [[cromosoma]], x = 7. 2n = 14.<ref name = Poa/>
+;[[sinonimia (biología)|Sinonimia]]:
+* ''Sicyos garcini'' L.<ref>[http://www.theplantlist.org/tpl/record/kew-2746646 ''Ctenopsis garcini'' en PlantList]</ref><ref>{{cita web|url=http://apps.kew.org/wcsp/namedetail.do?name_id=2746646 |título=''Ctenopsis garcini'' |obra=World Checklist of Selected Plant Families|fechaacceso=16 de enero de 2014}}</ref>
+
+== Véase también ==
+* [[Terminología descriptiva de las plantas]]
+* [[Anexo:Cronología de la botánica]]
+* [[Historia de la Botánica]]
+* [[poaceae#Descripción|Características de las poáceas]]
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{wikispecies}}
+* {{en}} [http://www.kew.org/data/grasses-db/www/gen00159.htm Grassbase - The World Online Grass Flora]
+* [http://images.google.co.uk/images?q=Ctenopsis&safe=active Imágenes en Google]
+
+{{Control de autoridades}}
+[[Categoría:Loliinae]]
+[[Categoría:Plantas herbáceas]]
+[[Categoría:Plantas descritas en 1866]]

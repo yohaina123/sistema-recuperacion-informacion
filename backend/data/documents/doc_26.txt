@@ -1,0 +1,117 @@
+{{Ficha de taxón
+| name = Anacardiáceas
+| image = Gui1 cashewfruit2.jpg
+| image_caption = ''[[Anacardium occidentale]]''
+| regnum = [[Plantae]]
+| divisio  = [[Magnoliophyta]]
+| classis  = [[Magnoliopsida]]
+| ordo = [[Sapindales]]
+| familia = '''Anacardiaceae'''
+| familia_authority = [[Robert Brown|R.Br.]]
+| subdivision_ranks = Géneros
+| subdivision = 
+Ver texto
+}}
+'''Anacardiaceae''' es una [[familia (biología)|familia]] de [[Plantae|plantas]] esencialmente [[árbol|arbóreas]] y [[arbusto|arbustivas]] perteneciente al [[Orden (biología)|orden]] [[Sapindales]]. La constituyen 77 [[género (biología)|géneros]] con unas 700 especies aceptadas, de las casi 3000 descritas, propias de países tropicales, cálidos y templados.<ref>[http://www.theplantlist.org/1.1/browse/A/Anacardiaceae/ Anacardiaceae en The Plant List, vers. 1.1, 2013]</ref>
+
+== Descripción ==
+Son árboles, arbustos, raramente subarbustos o [[trepadora]]s, frecuentemente con [[savia]] [[veneno]]sa. Son plantas [[dioica]]s, [[monoica]]s, andromonoicas, polígamas o [[hermafrodita]]s. Tienen [[hoja]]s alternas, raramente opuestas o verticiladas, simples o pinnaticompuestas, [[peciolo|pecioladas]] o sésiles, generalmente sin [[estípula]]s; cuando son compuestas, los [[folíolo]]s son opuestos o a veces alternos, de márgenes enteros, serrados o crenados. Las [[inflorescencia]]s son terminales y/o axilares, [[Tirso (inflorescencia)|tirsoides]], [[panícula|paniculadas]], [[racimo|racemosas]] o [[espiga|espigadas]], con [[bráctea]]s y [[bractéola]]s caducas o persistentes, petaloides o foliosas, de [[flor]]es [[actinomorfa]]s, unisexuales o bisexuales, con [[hipanto]] a veces presente y [[perianto]] generalmente de 2 verticilos. El [[fruto]] es [[drupa|drupáceo]] o [[Sámara (fruto)|samaroide]], carnoso o seco, a veces con un ala lateral o marginal, ocasionalmente con el [[cáliz]] subyacente agrandado (''[[Astronium]]'') o unido a un hipocarpo carnoso (''[[Anacardium]]''). Las [[semilla]]s, en número de 1–12, poseen [[endosperma]] escaso o ausente, un embrión curvado o recto, los [[cotiledón|cotiledones]] generalmente libres, bilobados, iguales o plano-convexos.<ref name = Trop/>
+
+== Taxonomía ==
+'''Anacardiaceae''' fue descrita por [[Robert Brown]] y publicado en ''[[Narrative of an Expedition to Explore the River Zaire]]'', p. 431, 1818.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/42000260 |título= Anacardiaceae|fechaacceso=13 de julio de 2013 |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref>
+
+== Géneros ==
+{{lista de columnas|3|
+* ''[[Abrahamia]]''
+* ''[[Actinocheita]]''
+* ''[[Amphipterygium]]''
+* ''[[Anacardium]]''
+* ''[[Androtium]]''
+* ''[[Antrocaryon]]''
+* ''[[Apterokarpos]]''
+* ''[[Astronium]]''
+* ''[[Baronia (Anacardiaceae)|Baronia]]''
+* ''[[Bonetiella]]''
+* ''[[Bouea]]''
+* ''[[Buchanania (Anacardiaceae)|Buchanania]]''
+* ''[[Campnosperma]]''
+* ''[[Cardenasiodendron]]''
+* ''[[Choerospondias]]''
+* ''[[Comocladia]]''
+* ''[[Cotinus]]''
+* ''[[Cyrtocarpa]]''
+* ''[[Dracontomelon]]''
+* ''[[Drimycarpus]]''
+* ''[[Ebandoua]]''
+* ''[[Euleria]]''
+* ''[[Euroschinus]]''
+* ''[[Faguetia]]''
+* ''[[Fegimanra]]''
+* ''[[Gluta]]''
+* ''[[Haematostaphis]]''
+* ''[[Haplorhus]]''
+* ''[[Harpephyllum]]''
+* ''[[Heeria]]''
+* ''[[Holigarna]]''
+* ''[[Koordersiodendron]]''
+* ''[[Lannea]]''
+* ''[[Laurophyllus]]''
+* ''[[Lithrea]]''
+* ''[[Loxopterigium]]''
+* ''[[Loxostylis]]''
+* ''[[Mangifera]]''
+* ''[[Mauria (Anacardiaceae)|Mauria]]''
+* ''[[Melanochyla]]''
+* ''[[Metopium]]''
+* ''[[Micronychia (Anacardiaceae)|Micronychia]]''
+* ''[[Montagueia]]''
+* ''[[Mosquitoxylum]]''
+* ''[[Nothopegia]]''
+* ''[[Ochoterenaea]]''
+* ''[[Operculicarya]]''
+* ''[[Ozoroa]]''
+* ''[[Pachycormus]]''
+* ''[[Parishia]]''
+* ''[[Pegia]]''
+* ''[[Pentaspadon]]''
+* ''[[Pistacia]]''
+* ''[[Pleiogynium]]''
+* ''[[Poupartia]]''
+* ''[[Protorhus]]''
+* ''[[Pseudoprotorhus]]''
+* ''[[Pseudosmodingium]]''
+* ''[[Pseudospondias]]''
+* ''[[Rhodosphaera]]''
+* ''[[Rhus]]''
+* ''[[Schinopsis]]''
+* ''[[Schinus]]''
+* ''[[Sclerocarya]]''
+* ''[[Searsia (planta)|Searsia]]''
+* ''[[Semecarpus]]''
+* ''[[Smodingium]]''
+* ''[[Solenocarpus]]''
+* ''[[Sorindeia]]''
+* ''[[Spondias]]''
+* ''[[Swintonia]]''
+* ''[[Tapirira]]''
+* ''[[Thyrsodium]]''
+* ''[[Toxicodendron]]''
+* ''[[Trichoscypha]]''
+}}
+
+== Sinonimia ==
+* Blepharocaryaceae, Comocladiaceae, Julianiaceae, Lentiscaceae, Pistaciaceae, Schinaceae, Spondiadaceae, Vernicaceae.
+* Julianaceae.<ref>{{Enlace roto|1=[http://www.f-lohmueller.de/botany/fam/j/Julianaceae.htm, http://delta-intkey.com/angio/www/podoacea.htm Anacardiaceae en Delta-intkey] |2=http://www.f-lohmueller.de/botany/fam/j/Julianaceae.htm, |bot=InternetArchiveBot }}</ref>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{wikispecies|Anacardiaceae}}
+{{commonscat|Anacardiaceae}}
+* [https://web.archive.org/web/20060428185908/http://132.236.163.181/index.html Anacardiaceae en Plant Systematic]
+* [http://www.chileflora.com/Florachilena/FloraSpanish/PIC_FAMILIES_SIMPLE_Anacardiaceae.php Anacardiaceae de Chile, en Chileflora]
+* [http://www.botanical-dermatology-database.info/BotDermFolder/ANAC-1.html Anacardiaceae] en [http://www.botanical-dermatology-database.info/index.html BoDD – Botanical Dermatology Database]
+
+{{Control de autoridades}}
+[[Categoría:Anacardiaceae| ]]

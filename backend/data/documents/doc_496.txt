@@ -1,0 +1,282 @@
+__NOTOC__
+
+=[[Física]] (22)=
+
+==2201 [[Acústica]]==
+:01 Propiedades acústicas de los sólidos
+:02 Acústica arquitectónica
+:03 Física de la [[audición]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/24 Ciencias de la Vida#2411 Fisiología Humana (ver 2410.10)|2411.13]])''
+:04 Física de la [[música]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/62 Ciencias de las artes y las letras#6203 Teoría análisis y critica de las bellas artes|6203.06]])''
+:05 [[Ruido]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/25 Ciencias de la Tierra y el Espacio#2501 Ciencias de la Atmósfera (ver 2502 y 2509)|2501.04]])''
+:06 Ondas de choque
+:07 [[Sonar]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3307 Tecnología electrónica (ver 2202, 2203, 3311.07 y 3325)|3307.15]])''
+:08 Física de la [[dicción]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/57 Lingüística#5701 Lingüística aplicada|5701.10]] y [[:Wikipedia:Clasificación Unesco de 6 dígitos/57 Lingüística#5705 Lingüística sincrónica|5705.06]])''
+:09 [[Ultrasonido]]s ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3307 Tecnología electrónica (ver 2202, 2203, 3311.07 y 3325)|3307.22]])''
+:10 Sonidos [[subacuático]]s ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/25 Ciencias de la Tierra y el Espacio#2510 Oceanografía|2510.11]])''
+:11 [[Vibración|Vibraciones]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3301 Ingeniería y tecnología aeronáuticas|3301.11]])''
+:99 Otras (especificar)
+
+==2202 [[Electromagnetismo]]==
+:01 [[Conductividad eléctrica|Conductividad]]
+:02 Magnitudes eléctricas y medida
+:03 [[Electricidad]]
+:04 [[Onda electromagnética|Ondas electromagnéticas]] ''(ver [[#2212 Física Teórica|2212.13]])''
+:05 [[Rayos gamma]]
+:06 Radiación [[infrarrojo|infrarroja]], visible y [[ultravioleta]] ''(ver [[#2209 Óptica (ver 3311.11)|2209.09]], [[#2209 Óptica (ver 3311.11)|2209.22]] y [[#2209 Óptica (ver 3311.11)|2209.23]])''
+:07 Interacción de ondas electromagnéticas con la materia
+:08 [[Magnetismo]]
+:09 Propagación de ondas electromagnéticas ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/21 Astronomía y Astrofísica#2105 Radioastronomía (ver 2202.09)|2105]])''
+:10 [[Radioonda]]s y [[radiación microondas|microondas]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3307 Tecnología electrónica (ver 2202, 2203, 3311.07 y 3325)|3307.08]], [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3307 Tecnología electrónica (ver 2202, 2203, 3311.07 y 3325)|3307.11]] y [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3307 Tecnología electrónica (ver 2202, 2203, 3311.07 y 3325)|3307.12]])''
+:11 [[Superconductividad]] ''(ver [[#2211 Física del Estado Sólido (ver 2210.29)|2211.27]])''
+:12 [[Rayos X]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/21 Astronomía y Astrofísica#2101 Cosmología y Cosmogonía|2101.15]] y [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3307 Tecnología electrónica (ver 2202, 2203, 3311.07 y 3325)|3307.23]])''
+:99 Otras (especificar)
+
+==2203 [[Electrónica]]==
+:01 [[Circuito]]s ''(ver 3[[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3307 Tecnología electrónica (ver 2202, 2203, 3311.07 y 3325)|307.03]])''
+:02 Elementos de circuitos ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3307 Tecnología electrónica (ver 2202, 2203, 3311.07 y 3325)|3307.03]])''
+:03 Tubos electrónicos ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3307 Tecnología electrónica (ver 2202, 2203, 3311.07 y 3325)|3307.05)]]''
+:04 [[Microscopía]] electrónica
+:05 Estados del [[electrón]] ''(ver [[#2211 Física del Estado Sólido (ver 2210.29)|2211.10]])''
+:06 Transporte de electrones ''(ver [[#2211 Física del Estado Sólido (ver 2210.29)|2211.11]])''
+:07 [[Circuito integrado|Circuitos integrados]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3307 Tecnología electrónica (ver 2202, 2203, 3311.07 y 3325)|3307.03]])''
+:08 [[Fotoelectricidad]] ''(ver 09)''
+:09 [[Piezoelectricidad]]
+:99 Otras (especificar)
+
+==2204 [[Física de los fluidos]]==
+:01 [[Coloide]]s ''(ver 2210.04)''
+:02 [[Dispersión|Dispersiones]]
+:03 Flujo de fluidos
+:04 [[Mecánica de los fluidos]] ''(ver 2205.04)''
+:05 [[Gas|Gases]]
+:06 Fenómenos de alta presión ''(ver 2210.15 y 2213.03)''
+:07 [[Ionización]]
+:08 [[Líquido]]s ''(ver 2210.18)''
+:09 Dinámica de fluidos magnéticos ([[magnetofluidodinámica]])
+:10 Física de [[plasma]]s ''(ver 2208.09)''
+:11 Fluidos [[quantum|cuánticos]]
+:99 Otras (especificar)
+
+==2205 [[Mecánica]]==
+:01 Mecánica analítica
+:02 [[Mecánica de medios continuos]]
+:03 [[Elasticidad]]
+:04 [[Mecánica de fluidos]] ''(ver 2204.04)''
+:05 [[Fricción]] ''(ver [[#2211 Física del Estado Sólido (ver 2210.29)|2211.30]])''
+:06 Teoría de muchos cuerpos
+:07 Medida de propiedades mecánicas
+:08 [[Plasticidad]]
+:09 [[Mecánica de sólidos]]
+:10 [[Mecánica estadística]] ''(ver 1209)''
+:99 Otras (especificar)
+
+==2206 [[Física Molecular]]==
+:01 [[Radicales libres]] ''(ver 2306.09)''
+:02 Moléculas inorgánicas
+:03 [[Macromolécula]]s
+:04 Moléculas [[mesón]]icas y [[muon]]icas
+:05 Haces moleculares
+:06 [[Ion|Iones]] moleculares
+:07 Espectroscopia molecular
+:08 Estructura molecular ''(ver 2210.20)''
+::-1 Espectroscopia láser
+:09 Moléculas orgánicas
+:10 [[Polímero]]s
+:99 Otras (especificar)
+
+==2207 [[Física Atómica]] y [[Física Nuclear|Nuclear]] ''(ver 3320)''==
+:01 Haces atómicos
+:02 Iones atómicos
+:03 [[Física atómica]]
+:04 Átomos con Z > 2
+:05 Procesos de colisión
+:06 Haces de electrones
+:07 Resonancia paramagnética del electrón
+:08 Resonancia de [[espín]] electrónico
+:09 Conversión de energía
+:10 [[Fisión nuclear|Fisión (nuclear)]] ''(ver .04)''
+:11 Átomo de [[helio]]
+:12 Átomo de [[hidrógeno]]
+:13 [[Isótopo]]s ''(ver 2305.06 y 07 y 3320.01 y 02)''
+:14 Desintegración nuclear
+:15 [[Energía nuclear]]
+:16 [[Resonancia magnética nuclear]]
+:17 Reacción nuclear y dispersión
+:18 [[Reactor nuclear|Reactores nucleares]] ''(ver 3320.04 y 05)''
+:19 [[Estructura nuclear]]
+:20 [[Radioisótopo]]s ''(ver 3320.01 y 02)''
+:21 [[Fusión termonuclear]] ''(ver 2208.03, 3320.05)''
+:90 Física nuclear experimental de bajas energías
+:99 Otras (especificar)
+
+==2208 [[Nucleónica]]==
+:01 Manipulación de haces
+:02 Fuentes de haces
+:03 [[Reactor de fusión|Reactores de fusión]] ''(ver 2207.2l y 3320.05)''
+:04 [[Núcleo atómico|Núcleos]]
+:05 [[Acelerador de partículas|Aceleradores de partículas]]
+:06 [[Detector de partículas|Detectores de partículas]]
+:07 [[Física de partículas]] ''(ver [[#2212 Física Teórica|2212.02]])''
+:08 Fuentes de partículas
+:09 Confinamiento del plasma ''(ver 2240.10)''
+:99 Otras (especificar)
+
+==2209 [[Óptica]] ''(ver 3311.11)''==
+:01 Espectroscopia de absorción ''(ver 2301.01)''
+:02 [[Cinematografía]] ''(ver 3325.03 y [[:Wikipedia:Clasificación Unesco de 6 dígitos/62 Ciencias de las artes y las letras#6203 Teoría análisis y critica de las bellas artes|6203.01]])''
+:03 [[Colorimetría]]
+:04 Espectroscopia de emisión ''(ver 2301.05)''
+:05 [[Fibra óptica|Fibras ópticas]]
+:06 Óptica geométrica
+:07 [[Holografía]]
+:08 [[Iluminación]] ''(ver 3306.04)''
+:09 [[Radiación infrarroja]] ''(ver 2202.06)''
+:10 [[Láser|Láseres]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3307 Tecnología electrónica (ver 2202, 2203, 3311.07 y 3325)|3307.07]])''
+:11 [[Luz]] ''(ver 2209.23 y 24)''
+:12 [[Microscopio]]s ''(ver 2301.12)''
+:13 Óptica no lineal
+:14 Propiedades ópticas de los sólidos ''(ver [[#2211 Física del Estado Sólido (ver 2210.29)|2211.24]])''
+:15 [[Optometría]]
+:16 Instrumentos fotográficos ''(ver 3311.12)''
+:17 [[Fotografía]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/62 Ciencias de las artes y las letras#6203 Teoría análisis y critica de las bellas artes|6203.08]])''
+:18 [[Fotometría (óptica)|Fotometría]]
+:19 Óptica física
+:20 [[Radiometría]]
+:21 [[Espectroscopia]] ''(ver 2301)''
+:22 [[Rayo ultravioleta|Radiación ultravioleta]] ''(ver 2202.06)''
+:23 Radiación visible ''(ver 2202.06, 2209.11, [[#2212 Física Teórica|2212.11]])''
+:24 Física de la [[visión]] ''(ver 2209.11 y [[:Wikipedia:Clasificación Unesco de 6 dígitos/24 Ciencias de la Vida#2411 Fisiología Humana (ver 2410.10)|2411.15]])''
+:90 Tratamiento digital de imágenes
+:99 Otras (especificar)
+
+==2210 [[Química Física]]==
+:01 [[Catálisis]]
+::-1 Estructura y reactividad de catalizadores sólidos
+:02 Equilibrio químico y de fase
+:03 Cinética química
+:04 Química de [[coloide|coloides]] ''(ver 2204.01)''
+:05 [[Electroquímica]] ''(ver 3303.09, 3315.03 y 3316.04)''
+:06 [[Electrolito]]s
+:07 Espectroscopia electrónica
+:08 [[Emulsión|Emulsionespía]] electrónica ''(ver 2203)''
+:09 Transferencia de energía
+:10 Reacciones rápidas y [[explosivo]]s
+:11 [[Llama]]s ''(ver 3303.06)''
+:12 Teoría de las células de combustible
+:13 Sales fundidas
+:14 Física de la fase gaseosa
+:15 Química de las altas temperaturas ''(ver 2204.06 y 2213.04)''
+:16 Química de interfases
+:17 Intercambio [[iónico]]
+:18 [[Física del estado líquido]] ''(ver 2204.08)''
+:19 Fenómenos de [[membrana semipermeable|membrana]]
+:20 Espectroscopia molecular
+:21 [[Equilibrio de fases]]
+:22 [[Fotoquímica]]
+:23 Teoría [[quantum|cuántica]] ''(ver [[#2212 Física Teórica|2212.12]])''
+:24 [[Radioquímica]]
+:25 Procesos de relajación
+:26 Fenómenos de dispersión
+:27 Estados de la materia
+:28 [[Química del estado sólido]]
+::-1 Preparación y caracterización de materiales inorgánicos
+::-2 Estructura electrónica y enlaces químicos de sólidos
+:29 [[Física del estado sólido]] ''(ver [[#2211 Física del Estado Sólido (ver 2210.29)|2211]])''
+:30 [[Solución|Soluciones]]
+:31 [[Termoquímica]]
+:32 [[Termodinámica]]
+:33 Fenómenos de transporte
+:34 Teoría de la [[valencia (química)|valencia]]
+:90 Química física de [[polímero]]s
+:91 Química física: química de la fase gaseosa
+:93 [[Cristal líquido|Cristales líquidos]]
+:99 Otras (especificar)
+
+==2211 [[Física del Estado Sólido]] ''(ver 2210.29)''==
+:01 [[Aleación|Aleaciones]]
+:02 Materiales compuestos
+:03 Crecimiento de [[cristal]]es
+:04 [[Cristalografía]]
+:05 [[Estructura cristalina]]
+:06 [[Dendrita]]s
+:07 [[Dieléctrico]]s
+:08 Difusión en sólidos
+:09 Propiedades de los portadores electrónicos
+:10 Estados [[electrón|electrónicos]] ''(ver 2203.05)''
+:11 Propiedades del transporte de electrones ''(ver 2203.06)''
+:12 [[Imperfección|Imperfecciones]]
+:13 Interacción de la radiación con los sólidos
+:14 Interfases
+:15 Mecánica de redes
+:16 [[Luminiscencia]]
+:17 Propiedades magnéticas
+:18 [[Resonancia magnética]]
+::-1 Espectroscopia EPR
+:19 Propiedades mecánicas
+:20 [[Conductor]]es metálicos
+:21 [[Metalurgia]]
+:22 [[Metalografía]]
+:23 Estados no cristalinos
+:24 Propiedades ópticas ''(ver 2209.14)''
+:25 [[Semiconductor]]es ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3307 Tecnología electrónica (ver 2202, 2203, 3311.07 y 3325)|3307.14]])''
+:26 Dispositivos de estado sólido ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología#3307 Tecnología electrónica (ver 2202, 2203, 3311.07 y 3325)|3307.19]])''
+:27 [[Superconductor]]es ''(ver 2202.11)''
+:28 [[Área|Superficie]]s
+:29 Propiedades térmicas de los sólidos
+:30 [[Tribología]] ''(ver 2205.05 y 3310.04)''
+:90 Lámina delgada
+:91 Espectroscopia de sólidos
+:92 Interacción de electrones con sólidos
+:93 Transacciones de fase en cristales líquidos
+:94 Materiales piezoeléctricos
+:99 Otras (especificar)
+
+==2212 [[Física Teórica]]==
+:01 [[Campos electromagnéticos]]
+:02 [[Partícula elemental|Partículas elementales]] ''(ver 2208.07)''
+:03 Energía (física)
+:04 [[Campo]]s
+:05 [[Gravitación]] ''(ver [[:Wikipedia:Clasificación Unesco de 6 dígitos/21 Astronomía y Astrofísica#2101 Cosmología y Cosmogonía|2101.05]] y 2507.02)''
+:06 [[Campo gravitacional|Campos gravitacionales]]
+:07 [[Gravitón|Gravitones]]
+:08 [[Hadrón|Hadrones]]
+:09 [[Leptón|Leptones]]
+:10 [[Masa]]
+:11 [[Fotón|Fotones]] ''(ver 2209.23)''
+:12 Teoría cuántica de campos ''(ver 2210.23)''
+:13 [[Radiación electromagnética|Radiación (electromagnética)]] ''(ver 2202.04)''
+:14 [[Teoría de la relatividad]]
+:99 Otras (especificar)
+
+==2213 [[Termodinámica]]==
+:01 Cambios de estado
+:02 Física de la transmisión del [[calor]]
+:03 Altas presiones ''(ver 2204.06 y 2210.15)''
+:04 Altas temperaturas ''(ver 2210.15)''
+:05 [[Teoría cinética]]
+:06 Bajas temperaturas ''(ver 3328.26)''
+:07 Cambio de fase
+:08 Técnicas de medida del calor
+:09 [[Equilibrio termodinámico]]
+:10 Relaciones termodinámicas
+:11 Fenómenos de transporte
+:99 Otras (especificar)
+
+==2214 [[Unidad]]es y [[Constante]]s==
+:01 [[Constantes físicas]]
+:02 [[Metrología]]
+:03 [[Sistema de Unidades|Patrones]]
+:04 [[Calibración]] de unidades
+:05 [[Conversión de unidades]]
+:99 Otras (especificar)
+
+==2290 [[Física de Altas Energías]]==
+:01 Física teórica altas energías
+:02 Física experimental altas energías
+
+==2299 Otras especialidades físicas==
+
+
+'''Ver también:''' [[Clasificación Unesco]], [[Clasificación Unesco 4 dígitos]] y [[Clasificación Unesco 6 dígitos]]
+
+[[Categoría:Wikipedia:Clasificación Unesco de 6 dígitos|22]]

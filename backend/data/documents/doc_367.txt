@@ -1,0 +1,333 @@
+{{distinguir|Círculo}}[[File:KreisMittelpunktRadius.svg|mini|300px|Circunferencia con [[Centro (geometría)|centro]] en el punto '''M''' y [[Radio (geometría)|radio]] '''r''']]
+
+La '''circunferencia''' es una [[Curva|curva plana]] y cerrada tal que todos sus puntos están a igual distancia del centro.<ref>{{Cita DRAE|circunferencia|Circunferencia}}</ref>
+
+Está definida por los infinitos puntos de un plano que distan de un punto fijo (centro) en una magnitud constante denominada [[Radio (geometría)|radio]].
+{{Definición|Una '''circunferencia''' es el [[lugar geométrico]] de los [[Punto (geometría)|puntos]] de un [[Plano (geometría)|plano]] que [[Equidistante|equidistan]] a otro punto llamado [[Centro (Geometría)|centro]].}}
+
+Distíngase de [[círculo]], cuyo lugar geométrico queda determinado por una circunferencia, y la región del plano que encierra esta.
+[[Archivo:Ellipsoid_circular_sections.gif|miniaturadeimagen|Circunferencias producidas por la variación en la proyección de una esfera en un plano]]
+
+== Historia ==
+El interés por conocer la longitud de una circunferencia surge en [[Babilonia]]. Cuando usaban los carros con ruedas, era primordial relacionar el diámetro o radio con la circunferencia ayudando a mejorar la precisión a la hora de fabricación de las ruedas y a su vez facilitar el transporte .<ref>Boyer: Historia de la matemática</ref>
+
+== Partes ==
+[[Archivo:RadioDiametro.svg|right|150px]]
+Elementos relevantes de la circunferencia, heredados por el [[círculo]]:
+
+* El '''[[Centro (geometría)|centro]]''' es el punto equidistante a todos los puntos de una circunferencia. Señalado con el nombre <math>C</math> en la figura.
+* Un '''[[Radio (geometría)|radio]]''' es cualquier segmento que une el centro de la circunferencia con un punto cualquiera de la misma. El radio también es la longitud de los segmentos del mismo nombre. Señalado con el nombre <math>r</math> en la figura.
+* Un '''[[diámetro]]''' es cualquier segmento que une dos puntos de la circunferencia pasando por su centro. El diámetro también es la longitud del segmento del mismo nombre. Señalado con el nombre <math>d</math> en la figura.
+* El '''[[perímetro]]''' es el contorno de la circunferencia y su longitud. Señalado con el nombre <math>L</math> en la figura.[[Archivo:ArcoFlechaCuerda.svg|right|200px]]
+* Una '''[[Cuerda (geometría)|cuerda]]''' es cualquier segmento que une dos puntos de una circunferencia. El diámetro es una cuerda de máxima longitud. Segmento verde en la figura.
+* Un '''[[Arco (geometría)|arco]]''' es cualquier porción de circunferencia delimitada por dos puntos sobre esta. Se dice también que una cuerda subtiende cada arco que determinan sus extremos. Línea curva azul en la figura.
+* Una '''[[Cuerda (geometría)|flecha o sagita]]''' respecto una cuerda es el segmento de su [[mediatriz]] que hay entre esta cuerda y el arco que determina esta, sin pasar por el centro. Segmento rojo en la figura.
+* Una '''semicircunferencia''' es cualquier arco delimitado por los extremos de un diámetro.
+
+=== Perímetro ===
+La longitud de una circunferencia en función del radio <math>r</math> o del diámetro <math>d = 2\cdot r</math> es:
+
+:<math>\ell=2\pi\cdot r=</math> <math>\pi\cdot d</math>
+
+donde <math>\pi=3,14159\dots</math> es la [[número pi|constante pi]].
+
+=== Área ===
+{{AP|Círculo}}
+El [[área]] del círculo o de la región del plano delimitada por una circunferencia:
+
+:A =<math>\frac{\ell\cdot r}{2}=</math> <math>\pi\cdot r^2=</math> <math>\frac{\pi\cdot d^2}{4}</math>
+==== Propiedades ====
+{{Demostración|título=Solo las rectas que contengan el centro de la circunferencia pueden ser un eje de simetría de esta.|1=Los puntos de la circunferencia sobre cualquier perpendicular a las recta que pasa por el centro son equidistantes a esta. Al construir un triángulo isósceles con dos radios y la perpendicular queda probado que son equidistantes a la recta que ahora se le puede llamar recta de simetría.}}
+
+{{Demostración|título=Las circunferencias son invariantes a cualquier rotación con el eje en el centro de esta circunferencia.|1=Trivial después de entender que los radios sufren una rotación, por tanto, no modifican su longitud ni su origen común, ya que se trata de un desplazamiento del plano y por tanto una isometría.}}
+
+=== Posiciones relativas respecto la circunferencia ===
+{{VT|Círculo#Posiciones relativas respecto el círculo|l1=Posiciones relativas en el círculo}}
+==== Puntos ====
+[[Archivo:PosicionPuntoRCircunferencia.svg|100px|right]]
+Posiciones de los puntos respecto de la circunferencia:
+* Un '''punto exterior''' es el que está a una distancia mayor al radio de la circunferencia respecto la posición de su centro.
+* Un '''punto interior''' es el que está a una distancia menor al radio de la circunferencia respecto la posición de su centro.
+
+==== Rectas ====
+[[Archivo:Rectas y circunferencias 01.svg|right|150px]]
+Posiciones de las rectas respecto de la circunferencia:
+* Una '''recta exterior''' es cualquier recta que no tiene puntos en común con la circunferencia.
+* Una '''[[recta tangente]]''' es cualquier recta que toca la circunferencia en un único punto.
+* Una '''[[recta secante]]''' es cualquier recta que corta la circunferencia en dos puntos.<ref>De forma muy particular y para facilitar explicaciones didácticas en diferentes libros es posible encontrar por '''recta radial''' o '''recta diametral''' a las rectas que contienen al centro, un diámetro o un radio de una circunferencia.</ref>
+
+Se llama '''punto de tangencia''' cada uno de los puntos que comparte la circunferencia con los diferentes elementos tangentes, es decir, el punto donde se produce la tangencia. En todo punto de la circunferencia se pueden hacer tangencias.
+
+===== Propiedades =====
+{{Demostración|título=Toda recta tangente a una circunferencia es perpendicular al radio que contiene el punto de tangencia.|1=Por reducción al absurdo, se puede suponer que no es perpendicular, por tanto, se puede construir un triángulo isósceles con otro radio, probando así que hay otro punto de tangencia diferente al primero y como este debería ser único implica la negación de que no sean perpendiculares y por tanto es un ángulo recto.}}
+
+==== Entre circunferencias ====
+Posiciones entre circunferencias:
+[[Archivo:PosicionesCircunferencias.svg|200px|right]]
+
+* Una circunferencia es '''exterior''' a otra, si todos sus puntos son exteriores a esta otra. Véase la figura 1 y 8.
+* Una circunferencia es '''interior''' a otra, si todos sus puntos son interiores a esta otra. Véase la figura 5.
+* Una circunferencia es circundante a otra, si todos sus puntos no son interiores a esta otra que a su vez no es exterior a la primera. Véase las figuras 7 y 8.
+* Una circunferencia es '''tangente exterior''' a otra, si tienen un único punto común y todos los demás puntos de una son exteriores a la otra. Véase la figura 2.
+* Una circunferencia circundante es tangente exterior a otra, si tienen un único punto común. Véase la figura 7.
+* Una circunferencia es '''tangente interior''' a otra, si tienen un único punto común y todos los demás puntos de una son interiores a la otra.  Véase la figura 4.
+* Una circunferencia es '''secante''' a otra, si se cortan en dos puntos distintos. Véase la figura 3.
+* Una circunferencia es secante ortogonalmente a otra, si el ángulo de su intersección es recto, es decir, sus rectas tangentes en cada una de las intersecciones son perpendiculares.
+* Son '''excéntricas''' las circunferencias que no tienen el mismo centro.
+* Son '''concéntricas''' las circunferencias que tienen el mismo centro, es decir, las que no son excéntricas.
+* Son '''coincidentes''' las circunferencias que tienen el mismo centro y el mismo radio, es decir, que todos los puntos de una son los de la otra y viceversa. Véase la figura 6.
+
+===== Propiedades =====
+{{Demostración|título=Los centros de las circunferencias tangentes están alineados con el punto de tangencia.|1=Como la recta tangente en el punto es perpendicular al radio, implica que todos los radios son perpendiculares a dicha recta tangente en el mismo punto, es decir, todos los centros están alineados.}}
+
+==== Ángulos en una circunferencia ====
+[[Archivo:PosicionesAngulos.svg|200px|right]]
+Posición de los ángulos respecto de una circunferencia, puede ser:
+
+* Un '''[[ángulo central]]''' es el que tiene su vértice en el centro de la circunferencia.<ref name="RAC">{{cita libro | título=Diccionario Esencial de las Ciencias | editorial=Editorial Espasa Calpe, S.A. | editor=RACEFN | año=1999 | isbn=84-239-7921-0 | páginas=61 }}</ref> Véase la figura 1.
+* Un '''[[ángulo inscrito]]''' es el que tiene su vértice sobre la circunferencia cuyos lados determinan una cuerda cada uno en la dicha circunferencia.<ref name="RAC"/> Véase la figura 2.
+* Un '''ángulo semiinscrito''' es el que tiene su vértice sobre la circunferencia y uno de sus lados secantes determina una cuerda y el otro una recta tangente a la circunferencia, es decir, que el vértice es un punto de tangencia.<ref name="RAC"/> Véase la figura 3.
+* Un '''ángulo exinscrito''' es el que tiene su vértice sobre la circunferencia y uno de sus lados determina una cuerda y la prolongación del otro determina otra cuerda, es decir, es el [[Ángulo exterior de un polígono|ángulo exterior]] de un ángulo inscrito.<ref>Dibujo técnico I
+Escrito por CÉSAR CALAVERA OPI, ISABEL JIMÉNEZ RUIZ, pg 52</ref> Véase la figura 4.
+* Un '''ángulo interior''' es el que tiene su vértice en el interior de la circunferencia.<ref name="RAC"/> Véase la figura 5.
+* Un '''[[Ángulo exterior a una circunferencia|ángulo exterior]]''' es el que tiene su vértice en el exterior de la circunferencia y cada lado es tangente o secante a la circunferencia.<ref name="RAC"/> Véanse las figuras 6,7 y 8.
+
+===== Propiedades =====
+[[Archivo:AnguloCentralSimple.svg|right|150px]]
+En el ángulo central su amplitud <math>\alpha</math> y el radio <math>r</math> de la circunferencia, determina la longitud del arco <math>\ell,</math> resaltado en la figura en azul. Si el ángulo está en grados:
+
+{{Demostración|título=<math>\ell_{\alpha}=</math> <math>\frac{\alpha}{180^{\circ}}\cdot\pi\cdot r</math>|1=El ángulo central indica qué fracción de circunferencia que tiene el arco, así, si <math>\ell=2\pi\cdot r=</math> entonces:
+
+:<math>\ell_{\alpha}=\frac{\alpha}{360^{\circ}}\cdot 2\pi\cdot r</math>
+
+Es decir, el arco es directamente proporcional al ángulo central, y que simplificando queda la fórmula buscada.}}
+
+Si el ángulo está en [[Radián|radianes]]:
+
+::<math>\ell_{\alpha}=</math> <math>\alpha\cdot r</math>
+
+[[Archivo:RelacionAngulos.svg|right|150px]]
+{{AP|Arco capaz}}
+El [[arco capaz]] relaciona el ángulo central, inscrito, semiinscrito y exinscrito siempre que las intersecciones de los lados mantengan la misma distancia.
+
+Si el ángulo inscrito, semiinscrito y exinscrito tienen la misma amplitud <math>\alpha</math>, entonces, determinan la misma longitud de arco, de color azul en la imagen, sobre una misma circunferencia de radio <math>r</math>. Si el ángulo está en grados:
+
+{{Demostración|título=<math>\ell_{\alpha}=</math> <math>\frac{\alpha}{90^{\circ}}\cdot\pi\cdot r</math>|1=Como el ángulo central mide el doble que el ángulo inscrito, semiinscrito y exinscrito, este hecho se sustituye en la fórmula usada en el ángulo central quedando:
+
+::<math>\ell_{\alpha}=\frac{2\cdot\alpha}{360^{\circ}}\cdot 2\pi\cdot r</math>
+
+Simplificando queda la fórmula buscada.}}
+
+Si el ángulo está en radianes:
+
+::<math>\ell_{\alpha}=</math> <math>\alpha\cdot 2\cdot r</math>
+
+Diversos tipos de ángulos aparecen en el análisis de la [[potencia de un punto]] respecto de una circunferencia.
+
+=== Inscripción y circunscripción ===
+Diremos que una circunferencia está '''[[Circunferencia circunscrita|circunscrita]]''' a un polígono cuando todos los vértices de dicho polígono están sobre esta, se dice que este polígono está [[Figura inscrita|inscrito]].
+
+Diremos que una circunferencia está '''[[Figura inscrita|inscrita]]''' a un polígono cuando sea tangente a todos los lados de dicho polígono, se dice que este polígono está circunscrito.
+
+== Construcción con regla y compás ==
+Hay muchas [[Regla y compás|construcciones con regla y compás]] que resultan en circunferencias.
+
+=== A partir del centro y un punto de la circunferencia ===
+Esta es la más sencilla. Basta colocar la aguja del [[Compás (instrumento)|compás]] en el centro de la circunferencia y el otro extremo en el otro punto y girar.
+
+=== A partir del diámetro ===
+
+# Construye el [[Punto medio#construcción geométrica|punto medio]] <math>M</math> del diámetro.
+# Construye la circunferencia con centro en <math>M</math> que pasa por los extremos del diámetro como se describe en el apartado anterior.
+
+[[Archivo:Circunferencia 10.svg|miniaturadeimagen|Construcción con regla y compás de la circunferencia que pasa por los puntos <math>A,B</math> y <math>C</math> encontrando las mediatrices (rojo) de los lados del triángulo <math>ABC</math> (azul). Sólo se necesitan dos para hallar el centro.]]
+
+=== A partir de tres puntos no alineados ===
+
+# Llama a los puntos <math>A, B</math> y <math>C</math>.
+# Construye el triángulo <math>ABC</math> construyendo los segmentos <math>AB, BC</math> y <math>CA</math>.
+# Construye la [[Bisección#Bisección de un segmento|mediatriz del segmento]] <math>AB</math>.
+# Construye la mediatriz del segmento <math>BC</math>.
+# Encuentra la intersección de estas dos mediatrices (existe porque <math>A, B</math> y <math>C</math> no están alineados) y llámala <math>M</math>. Esta intersección es el [[circuncentro]] de <math>ABC</math> y, por tanto, equidista de los tres vértices.
+# Construye como se describe en el primer apartado la circunferencia con centro <math>M</math> que pasa por alguno de los puntos <math>A, B</math> o <math>C</math> (también pasará por los otros dos por equidistar <math>M</math> de los tres vértices).
+
+== Representación de la circunferencia ==
+La circunferencia se puede representar mediante ecuaciones o funciones que determinan la posición de cada uno de sus puntos. Para ello solo hace falta garantizar que la distancia de cada punto <math>P</math> de la circunferencia a su centro <math>C</math> sea constante para cada una de las ecuaciones y funciones que se tenga.
+
+=== Ecuación de la circunferencia ===
+[[Archivo:Cartesian-coordinate-system-with-circle.svg|thumb|250px|circunferencia de radio dos en un sistema de coordenadas]]
+Una circunferencia queda determinada por un centro <math>C=(a,\,b)</math> y un radio <math>r</math>, por tanto, su ecuación queda determinada al imponer que la distancia de sus puntos, <math>P=(x,\,y)</math>, al centro sea constante, es decir, <math>\|P-C\|=r</math> dando la siguiente ecuación:<ref>Haaser, La Salle, Sulivan: Análisis Matemático I</ref><ref>Según la especialización del libro consultado, la barra simple o la doble barra vertical representa la distancia, en este caso corresponde a la [[distancia euclidiana]] donde la distancia entre dos puntos es <math>d(P,\,C)=</math> <math>\|P-C\|=</math> <math>\sqrt{(x-a)^2 + (y-b)^2}.</math></ref>
+
+:<math>(x-a)^2 + (y-b)^2 = r^2.</math>
+
+Su representación en un sistema de [[coordenadas cartesianas|coordenadas]] viene dada por cada punto de la forma <math>(x,\,y)</math> que satisfacen la [[ecuación]].
+
+La ecuación anterior es más sencilla si está centrada en el origen de coordenadas <math>C=(0,\,0):</math>
+
+:<math>x^2 + y^2 = r^2.</math>
+
+La circunferencia de centro en el [[origen de coordenadas]] y radio uno se denomina '''[[circunferencia unidad]]''' o '''[[circunferencia goniométrica]]''' y su ecuación es:<ref>"Introducción a la geometría" Eugenio Roanes Macías. Anaya editorial. 1.ª ed, 1980. ISBN 84-207-1478-X</ref><ref>"Geometría Diferencial" Antonio López de la Rica, Agustín de la Villa Cuenca. 1997. ISBN 84-921847-3-6</ref><ref>"Geometría analítica del plano y del espacio". Jesús M. Ruiz. Anaya, 1.ª ed, 2003. ISBN 84-667-2612-8</ref><ref>"Cálculus" (Volumen I). Tom M. Apostol. Segunda edición, 1991. Editorial Reverté, S.A. ISBN 84-291-5002-1</ref><ref>"Cálculo" (Volumen I) Ron Larson, Robert P. Hostetler, Bruce H. Edwards. McGraw-Hill, Octava edición, 2006. ISBN 970-10-5274-9 </ref>
+
+:<math>x^2 + y^2 = 1.</math>
+
+Su función implícita es <math>f(x,\,y)=x^2+y^2-1</math> y para representar la circunferencia se buscan los puntos del plano que cumplen la ecuación <math>f(x,\,y)=0.</math>
+
+==== Propiedades ====
+*Es posible usar cuadratura para hallar la ecuación de la circunferencia a partir de su ecuación extendida:
+
+{{Demostración|título=<math>x^2+y^2+Dx+Ey+F=0</math>|1=Aplicando cuadratura a <math>x^2+Dx</math> y <math>y^2+Ey</math> se deduce que:
+
+:<math>a = -\frac{D}{2}</math>
+
+:<math>b = -\frac{E}{2}</math>
+
+y por tanto <math>(x-a)^2+(y-b)^2=a^2 + b^2 -F</math> de donde:
+
+:<math>r = \sqrt{a^2 + b^2-F}.</math>
+}}
+
+*A partir de los puntos extremos de un diámetro, <math>(x_1,y_1)</math> y <math>(x_2,y_2)</math>, la ecuación de la circunferencia es:
+
+{{Demostración|título=<math>(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0.</math>|1=Solo hace falta extender el producto de la ecuación dada para identificar la circunferencia:
+
+<math>(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=</math> <math>x^2-x\cdot x_1-x\cdot x_2+x_1\cdot x_2+y^2-y\cdot y_1-y\cdot y_2+y_1\cdot y_2</math>
+
+Finalmente se debe observar que los dos puntos anulan la ecuación y probar que el punto medio es el centro.}}
+
+=== Función paramétrica ===
+La circunferencia con centro en <math>C=(a,\,b)</math> y radio <math>r</math> se puede [[Ecuación paramétrica|parametrizar]] usando funciones trigonométricas de un solo parámetro <math>\theta</math> para obtener una función paramétrica <math>r_C(\theta)=(x,\,y):</math>
+:<math>
+\begin{array}{l}
+x= a + r\,\cos \theta \\
+y= b + r\,\sen \theta
+\end{array}
+</math> <math>\theta\in[0,\,2\,\pi)</math>
+
+También se puede parametrizar con funciones [[función racional|funciones racionales]] como
+
+{{Demostración|título=
+<math>
+\begin{array}{l}
+x= a+r\left(\frac{1-t^2}{1+t^2}\right)\\
+y= b+r\left(\frac{2t}{1+t^2}\right)
+\end{array}
+</math> <math>t\in\bar{\mathbb{R}}</math>
+|1=Primero se utiliza un haz de rectas del tipo <math>y=ax</math> para proyectar los valores de <math>t</math> sobre la recta vertical <math>x=1</math> que serán de la forma <math>(1,\,t)</math> y proyectando serán de la forma <math>(a,\,a\cdot t)</math>.
+
+[[Archivo:Estereográfica1D.gif|200px|thumb|Proyección sobre recta horizontal.]]
+
+Si se sustituye sobre la circunferencia unidad <math>(x-1)^2+y^2=1,</math> nos dará la intersección de la proyección sobre esta circunferencia y por tanto los puntos de esta paramétricamente:
+
+:<math>(a-1)^2+(a\cdot t)^2=1\Leftrightarrow</math> <math>a^2\cdot (1+ t^2)=2\cdot a\Rightarrow</math> <math>a=\frac{2}{1+t^2}</math>
+
+finalmente sustituyendo sobre el haz y arreglando las fracciones queda <math>\left(\frac{1-t^2}{1+t^2},\,\frac{2\cdot t}{1+t^2}\right)</math>
+}}
+
+donde <math>\bar{\mathbb{R}}</math> incluye el [[punto en el infinito]].<ref>''Geometría analítica de Pastor'', [[Luis Santaló|Santaló]] y [[Manuel Balanzat|Balanzat]], página 76.</ref>
+
+=== Función paramétrica en el plano complejo ===
+En el [[plano complejo]], una circunferencia con centro <math>C=a+i\,b</math> y radio <math>r</math> a partir de la ecuación de la circunferencia <math>|z-c| = r</math> se obtiene la forma paramétrica:<ref><math>e^z</math> es una función analítica, usada para describir regiones circulares en plano complejo como arcos de circunferencias alrededor de un punto, por tanto, frecuente en diversa bibliografía de análisis.</ref><ref>{{cita libro | apellido=Weinberger | nombre=Hans F. | título=Ecuaciones diferenciales en derivadas parciales | título-trad=Partial differential equations | traductor=Dr. D. Francisco Vélez Cantarell | editorial=Ed Reverté, S.A. | año=1992 | isbn=84-291-5160-5 | páginas=a partir de la gágina 215 }}</ref>
+
+:<math>z = re^{i\theta}+C =</math> <math>r(\cos\theta + i \sen\theta)+a+i\,b</math>
+
+donde <math>\theta\in[0,\,2\,\pi).</math>
+
+=== Función vectorial ===
+Como en la función paramétrica, la circunferencia puede representarse en cualquier subespacio de dimensión dos de un [[espacio vectorial]] usando dos vectores ortonormales <math>\vec{u}</math> y <math>\vec{v}</math>, y por tanto generadores de dicho subespacio, permitiendo construir la circunferencia en cualquier plano oblicuo con centro <math>\vec{c}</math> y radio <math>r</math> que viene dada o descrita por la función vectorial:
+
+:<math>r(\theta)=</math> <math>\vec{c}+\vec{u}r\cos\theta+\vec{v}r\sen\theta</math> donde <math>\theta\in[0,\,2\pi).</math>
+
+=== Ecuación en coordenadas polares ===
+[[Archivo:Unit circle es.svg|right|250px|thumb|[[Circunferencia unitaria]].]]
+Toda curva plana dada en [[coordenadas polares]] es de la forma <math>\alpha(\theta)=</math> <math>(\rho(\theta)\cos\theta,\,\rho(\theta)\sen\theta)</math> donde <math>\rho(\theta)</math> es la distancia al centro o polo <math>O</math> y <math>\theta</math> el ángulo respecto el eje OX, por tanto la expresión de una circunferencia con centro en el polo y radio <math>r</math> es:
+
+{{Demostración|título=<math>\alpha(\theta)=</math> <math>(r\cos\theta,\,r\sen\theta)</math>|1=La curva <math>\alpha(\theta)</math> tiene que cumplir la ecuación:
+
+:<math>x^2 + y^2 = r^2.</math>
+
+Es decir:
+
+:<math>(\rho(\theta)\cos\theta)^2 + (\rho(\theta)\sen\theta)^2 = r^2.</math>
+
+De donde se deduce que <math>\rho(\theta)=r</math>}}
+
+Cuando el centro está en el punto <math>(d,0)</math> con radio <math>r</math> la circunferencia es:
+
+{{Demostración|título=<math>\alpha(\theta)=</math> <math>(\rho(\theta)\cos\theta,\,\rho(\theta)\sen\theta)</math> donde <math>\rho(\theta)=</math> <math>d\cos\theta+\sqrt{r^2-d^2\sen\theta}</math>|1=[[Archivo:CircunferenciaPolar.svg|derecha]]Extendiendo la ecuación de la circunferencia:
+
+:<math>(x-d)^2+y^2=r^2 \Rightarrow</math> <math>x^2-2x\cdot d+d^2+y^2=r^2 \Rightarrow</math> <math>x^2+y^2-2x\cdot d+d^2-r^2=0.</math>
+
+Se hace el cambio <math>x=\rho(\theta)\cos\theta</math> y <math>y=\rho(\theta)\sen\theta</math> y se simplifica como:
+
+:<math>\rho(\theta)^2-2\rho(\theta)d\cos\theta+d^2-r^2=0\Rightarrow</math> <math>\rho(\theta)=</math> <math>d\cos\theta\pm\sqrt{r^2-d^2\sen\theta}.</math>
+
+Finalmente se toma la raíz positiva para que <math>\rho(\theta)>0.</math> El polo no puede ser exterior a la circunferencia porque el dominio del parámetro no queda definido continuamente en la parametrización.}}
+
+==== Propiedad ====
+* Dados tres puntos cualesquiera no alineados <math>(x_1,\,y_1),\, (x_2,\,y_2)</math> y <math>(x_3,\,y_3)</math> existe una única circunferencia que contiene a estos tres puntos, es decir, esta circunferencia estará circunscrita al triángulo definido por estos puntos. La ecuación de la circunferencia está dada de por el determinante matricial:
+
+::<math>
+\det\begin{bmatrix}
+x & y & x^2 + y^2 & 1 \\
+x_1 & y_1 & x_1^2 + y_1^2 & 1 \\
+x_2 & y_2 & x_2^2 + y_2^2 & 1 \\
+x_3 & y_3 & x_3^2 + y_3^2 & 1 \\
+\end{bmatrix} = 0.
+</math>
+
+== Formas de identificar circunferencias ==
+Según el área que se trabaje, hay formas de identificar y usar una circunferencia implícitamente, además de sus funciones y ecuaciones.
+
+=== En topología ===
+En [[topología]], se denomina circunferencia a cualquier curva cerrada simple que sea [[homeomorfismo|homeomorfa]] a la circunferencia usual de la geometría (es decir, la esfera 1–dimensional). Se la puede definir como el [[Espacio cociente (topología)|espacio cociente]] determinado al identificar como uno los dos extremos de un [[Intervalo (matemática)|intervalo]] cerrado. Sin embargo, los geómetras llaman [[2-esfera]] a la circunferencia, mientras que los topólogos se refieren a ella como 1-esfera y la indican como <math>S^1\,\!</math>, dando lugar a posibles confusiones.<ref>{{MathWorld|Circle|Circle|añoacceso=2016}}</ref>
+
+La dimensión de la circunferencia es 1. De igual modo, la dimensión de una recta no acotada, o de un arco — esto es de un conjunto homeomorfo con un intervalo cerrado — y de una curva cerrada simple, i.e. un conjunto homeomorfo con una circunferencia, es igual a 1.<ref>Kazimierz Kuratowski: ''Introducción a la teoría de conjuntos y a la topología'',  Editorial Vicens Vives, Barcelona, España, 1966</ref> También el caso de una poligonal cerrada.
+
+=== En ecuaciones diferenciales ===
+En el tema de ecuaciones diferenciales, una circunferencia puede determinarse mediante una curva integral de una [[ecuación diferencial]] como:
+
+::<math>\begin{array}{l}
+x'=- y \\
+y'=\,x
+\end{array}</math>
+
+=== En [[geometría diferencial de curvas]] ===
+En teoría local de la curva, se considera como circunferencia una curva de ''curvatura'' constante sin ''torsión''.
+
+== Circunferencias particulares ==
+=== Circunferencias de Cardanus ===
+Un par de circunferencias que se desplazan, tangencial e interiormente, una sobre la otra guardando una razón entre sus radios de 1:2. Investigadas, originalmente, por el matemático italiano, Girolamo de Cardano<ref name="Diccionarios RIODUERO_1">Diccionarios RIODUERO. Matemáticas. ISBN 84-220-0832-7</ref>
+
+=== Circunferencia directriz ===
+Usada en una alternativa definitoria de la elipse y de la hipérbola, siendo estas el lugar de los centros de las circunferencias tangentes a la llamada «circunferencia directriz».<ref name="Diccionarios RIODUERO_1"/>
+
+=== Circunferencia osculatriz ===
+Al tratar de la curvatura de una curva o de una superficie, en el punto de contacto, además de la tangente se toma en cuenta la circunferencia de la curvatura, llamada «[[circunferencia osculatriz]]».<ref name="Diccionarios RIODUERO_1"/><ref>Cf. Barrett '''O'Neill'''. Elementos de Geometría Diferencial pág. 80 Limusa Wiley</ref>
+
+== Véase también ==
+* [[Círculo]]
+* [[Disco (topología)]]
+* [[Circunferencia de Apolonio]]
+* [[3-esfera]] | [[n-esfera]]
+* [[Sección cónica]]
+* [[Elipse]] | [[Parábola (matemática)|Parábola]] | [[Hipérbola]]
+* [[Teorema de Tales#Segundo teorema|Teorema segundo de Tales]]
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+{{commonscat|Circle_geometry|círculos y circunferencias}}
+{{wikiversidad}}
+* [http://www.wikimatematica.org/index.php?title=La_circunferencia Ejercicios resueltos y video tutoriales sobre la circunferencia]
+* [http://descartes.cnice.mec.es/materiales_didacticos/poligonos_areas_dbc/2.htm Círculo y circunferencia, en ''Descartes''. Centro Nacional de Información y Comunicación Educativa. '''Ministerio de Educación''', Política Social y Deporte de España]
+* [http://descartes.cnice.mec.es/materiales_didacticos/Circunferencia/La%20circunferencia.htm Materiales didácticos: Circunferencia, en ''Descartes'']
+* [http://webdelprofesor.ula.ve/nucleotrujillo/alperez/teoria/cap_01a-conceptos_geometricos/05-superficie.htm Círculo y circunferencia en webdelprofesor.ula.ve, de la '''Universidad de Los Andes''', Venezuela]
+* {{MathWorld |id=Circumference |title=Circunferencia "Circumference"}}
+
+{{Control de autoridades}}
+[[Categoría:Medición geométrica]]
+[[Categoría:Curvas]]
+[[Categoría:Secciones cónicas]]
+[[Categoría:Círculos]]
+[[Categoría:Formas elementales]]

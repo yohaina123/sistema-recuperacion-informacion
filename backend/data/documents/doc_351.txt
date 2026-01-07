@@ -1,0 +1,138 @@
+[[Archivo:17pml015 si-constants-card.jpg|miniaturadeimagen|Esta ficha presenta los valores de las siete constantes que forman la base del Sistema Internacional de Unidades.]]
+En [[ciencia]]s se llama '''constante física''' al valor de una [[magnitud física]] que, fijado un sistema de unidades, permanece invariable en los procesos [[Física|físicos]] a lo largo del tiempo. En contraste, una [[constante matemática]] representa un valor invariable que no está implicado directamente en ningún proceso físico.
+
+Existen muchas constantes físicas; algunas de las más conocidas son la [[constante reducida de Planck]] (<math> \hbar </math>), la [[constante de gravitación]] (<math> G </math>), la [[velocidad de la luz]] (<math> c </math>), la [[permitividad]] en el vacío (<math> \epsilon_0 </math>), la [[permeabilidad magnética]] en el vacío (<math> \mu_0 </math>) y la [[carga elemental]] (<math> e </math>). Todas estas, por ser tan fundamentales, son llamadas ''constantes universales''.
+
+Por otro lado, desde 1937 [[Paul Dirac]] y otros científicos han especulado que el valor de las constantes físicas podría decrecer en proporción a la edad del [[Universo]]. Hasta la fecha ningún experimento ha indicado que esto sea así, aunque se ha logrado calcular las cotas máximas de esa hipotética variación de las constantes. Las cotas máximas de variación anual resultan, en todo caso, muy pequeñas, siendo de 10<sup>-5</sup> para la estructura fina y 10<sup>-11</sup> para la constante de gravitación. El tema sigue siendo motivo de controversia actualmente.
+
+== Algunas consideraciones ==
+=== Constantes dimensionales y adimensionales ===
+Las constantes físicas pueden tener dimensiones como, por ejemplo, la velocidad de la luz en el vacío (que en el [[Sistema Internacional de Unidades|SI]] se expresa en [[metro]]s por [[Segundo (unidad de tiempo)|segundo]]), mientras que otras, como la [[constante de estructura fina]] (<math> \alpha </math>) que caracteriza la interacción entre [[electrón|electrones]] y [[fotón|fotones]], es [[Magnitud adimensional|adimensional]].
+
+A menos que se usen [[unidades naturales]], el valor de las constantes que tengan dimensiones dependerá del [[sistema de unidades]] usado. Por el contrario, las constantes adimensionales son independientes del sistema de unidades usado y se las conoce como [[constante física fundamental|constantes físicas fundamentales]]. La [[constante de estructura fina]] es, probablemente, la mejor conocida de estas constantes adimensionales. Las razones de las masas (u otras propiedades) de las [[partícula subatómica|partículas]] son también constantes físicas fundamentales.
+
+=== Las constantes físicas y la vida en el Universo ===
+En muchas de estas constantes ocurre un ajuste preciso que hace compatible la existencia del ser [[humano]] en el [[cosmos]]. Si el valor de ciertas de esas constantes fuese tan solo ligeramente diferente al que poseen, el Universo debería ser radicalmente distinto, haciendo imposible que la [[vida]], tal como la conocemos, pudiese emerger. El hecho de que el Universo esté debidamente calibrado y ajustado para acoger vida inteligente ha intrigado a muchos y ha sido también motivo de debate científico y filosófico. Quizá una de las mejores respuestas que explica el ajuste de las constantes es la que da el [[principio antrópico]]. Este afirma que dado que el ser humano está aquí, el Universo ha de ser un universo capaz de albergarlo y, por tanto, no cabe preguntarse sobre la posibilidad de que dichos valores fuesen distintos ya que, de ser así, no habría nadie que pudiese preguntárselo.
+
+== Tablas de constantes físicas ==
+:''NOTA: A pesar que muchas propiedades de materiales y partículas son constantes, no se muestran en las tablas ya que son específicas de los respectivos materiales o partículas.''
+
+=== Tabla de constantes universales ===
+{| class="wikitable" border="1" style="margin: 0 auto;"
+|- style="background:#A0E0A0;"
+!Cantidad!!Símbolo!!Valor!!Error relativo
+|- 
+|[[Impedancia característica del vacío]]||<math>Z_0 = \mu_0 c \,</math>||376,730 313 461… Ω||definida
+|-
+|[[Permitividad eléctrica]] del [[Vacío (física)|vacío]]||<math>\epsilon_0\,</math>||8,854 187 817… × 10<sup>-12</sup> F·m<sup>-1</sup>||definida
+|-
+|[[Permeabilidad magnética]] del vacío||<math> \mu_0 \,</math>||4π × 10<sup>-7</sup> N·A<sup>-2</sup> = 1,2566 370 614… × 10<sup>-6</sup> N·A<sup>-2</sup>||definida
+|-
+|[[Constante de gravitación universal]]||<math>G \,</math>||6,671 91(99) × 10<sup>-11</sup> N·m²/kg<sup>2</sup>||1,5 × 10<sup>-6</sup>
+|-
+|[[Constante de Planck]]||<math>h \,</math>||6,626 070 15 × 10<sup>-34</sup> J·s||definida
+|-
+|[[Constante de Planck|Constante reducida de Planck]]||<math>\hbar = \frac {h} {2 \pi}</math>||1,054 571 817 646 16 × 10<sup>-34</sup> J·s||exacto
+|-
+|[[Velocidad de la luz]] en el vacío||<math>c = \frac {1} {\sqrt{\mu_0 \epsilon_0}}\,</math>||299 792 458 m·s<sup>-1</sup>||definida
+|-
+|Constante de Coulomb
+|<math>K = \frac {1} {4 \pi \epsilon_0}\, = c^{2} * 1,0 * 10^{-7} </math>
+|8,987 551 846 127 499… x 10<sup>9</sup> N·m<sup>2</sup>·C<sup>-2</sup>  
+|definida
+|}
+
+=== Tabla de constantes electromagnéticas ===
+{| class="wikitable" border="1" style="margin: 0 auto;"
+|- style="background:#A0E0A0;"
+!Cantidad!!Símbolo!!Valor<sup>1</sup> (unidades [[Sistema Internacional de Unidades|SI]])!!Error relativo
+|- 
+|[[Magnetón de Bohr]]||<math>\mu_B = e \hbar / 2 m_e</math>||9,27400949(80) × 10<sup>-24</sup> J·T<sup>-1</sup>||8,6 × 10<sup>-8</sup>
+|-
+|[[Magnetón nuclear]]||<math>\mu_N = e \hbar / 2 m_p</math>||5,050 783 43(43) × 10<sup>-27</sup> J·T<sup>-1</sup>||8,6 × 10<sup>-8</sup>
+|-
+|[[Resistencia cuántica]]||<math>R_0 = h / 2 e^2 \,</math>||12 906,403 729 652 3 Ω||exacto
+|-
+|Constante de [[von Klitzing]]||<math>R_K = h / e^2 \,</math>||25 812,807 459 304 5 Ω||exacto
+|}
+
+=== Tabla de constantes atómicas y nucleares ===
+{| class="wikitable" border="1" style="margin: 0 auto;"
+|- style="background:#A0E0A0;" align="center"
+| colspan=2| '''Cantidad'''||'''Símbolo'''||'''Valor<sup>1</sup> (unidades [[Sistema Internacional de Unidades|SI]])'''||'''Error relativo'''
+|- 
+| colspan=2 |[[Radio de Bohr]]||<math>a_0 = \alpha / 4 \pi R_\infin \,</math>||0,529 177 2108(18) × 10<sup>-10</sup> m||3,3 × 10<sup>-9</sup>
+|-
+|colspan=2| [[Constante de Fermi|Constante de acoplamiento de Fermi]]||<math>G_F / (\hbar c)^3</math>||1,166 39(1) × 10<sup>-5</sup> GeV<sup>-2</sup>||8,6 × 10<sup>-6</sup>
+|-
+|colspan=2 |[[Constante de estructura fina]]||<math>\alpha = \mu_0 e^2 c / (2 h) = e^2 / (4 \pi \epsilon_0 \hbar c) \,</math>||7,297 352 568(24) × 10<sup>-3</sup>||3,3 × 10<sup>-9</sup>
+|-
+|colspan=2 |[[Energía de Hartree]]||<math>E_h = 2 R_\infin h c \,</math>||4,359 744 17(75) × 10<sup>-18</sup> J||1,7 × 10<sup>-7</sup>
+|-
+|colspan=2 |[[Quantum of circulation]]||<math>h / 2 m_e \,</math>||3,636 947 550(24) × 10<sup>-4</sup> m² s<sup>-1</sup>||6,7 × 10<sup>-9</sup>
+|-
+|colspan=2 |[[Constante de Rydberg]]||<math>R_\infin = \alpha^2 m_e c / 2 h \,</math>||10 973 731.568 525(73) m<sup>-1</sup>||6,6 × 10<sup>-12</sup>
+|-
+|colspan=2 |[[Sección eficaz]] de Thomson||<math>(8 \pi / 3)r_e^2</math>||0,665 245 873(13) × 10<sup>-28</sup> m²||2,0 × 10<sup>-8</sup>
+|-
+|colspan=2 |[[Ángulo de Weinberg]]||<math>\sin^2 \theta_W = 1 - (m_W / m_Z)^2 \,</math>||0,222 15(76)||3,4 × 10<sup>-3</sup>
+|}
+
+=== Tabla de constantes físico-químicas ===
+{| class="wikitable" border="1" style="margin: 0 auto;"
+|- style="background:#A0E0A0;" align="center"
+|colspan=2|'''Cantidad'''||'''Símbolo'''||'''Valor<sup>1</sup> (unidades [[Sistema Internacional de Unidades|SI]])'''||'''Error relativo'''
+|-
+|colspan=2|[[Constante de masa atómica]]||<math>m_u = 1 \ u \,</math>||1,660 538 86(28) × 10<sup>-27</sup> kg||1,7 × 10<sup>-7</sup>
+|-
+|colspan=2|[[Número de Avogadro]]||<math>N_A, L \,</math>||6,022 140 76 × 10<sup>23</sup>||definida
+|-
+|colspan=2|[[Constante de Boltzmann]]||<math>k = R / N_A \,</math>||1,380 649 × 10<sup>-23</sup> J·K<sup>-1</sup>||definida
+|-
+|colspan=2|[[Constante de Faraday]]||<math>F = N_A e \,</math>||96 485,332 123 310 018 4 C·mol<sup>-1</sup>||exacto
+|-
+|rowspan=2|[[Primera constante de radiación]]|| ||<math>c_1 = 2 \pi h c^2 \,</math>||3,741 771 852 191 76 × 10<sup>-16</sup> W·m²||exacto
+|-
+|para radiancia espectral||<math>c_{1L} \,</math>||1,191 042 82(20) × 10<sup>-16</sup> W · m² sr<sup>-1</sup>||1,7 × 10<sup>-7</sup>
+|-
+|[[Número de Loschmidt]]||a <math>T</math>=273,15 K y <math>p</math>=101,325 kPa||<math>n_0 = N_A / V_m \,</math>||2,686 7773(47) × 10<sup>25</sup> m<sup>-3</sup>||1,8 × 10<sup>-6</sup>
+|-
+|colspan=2|[[Constante universal de los gases ideales]]||<math>R \,</math>||8,314 462 618 153 24 J·K<sup>-1</sup>·mol<sup>-1</sup>||exacto
+|-
+|colspan=2|[[Constante molar de Planck]]||<math>N_A h \,</math>||3,990 312 712 893 431 4 × 10<sup>-10</sup> J · s · mol<sup>-1</sup>||exacto
+|-
+|rowspan=2|Volumen molar de un [[gas ideal]]||a <math>T</math>=273,15 K y <math>p</math>=100 kPa||rowspan=2|<math>V_m = R T / p \,</math>||22,710 981(40) × 10<sup>-3</sup> m³ · mol<sup>-1</sup>||1,7 × 10<sup>-6</sup>
+|-
+|a <math>T</math>=273.15 K y <math>p</math>=101,325 kPa||22,413 996(39) × 10<sup>-3</sup> m³ · mol<sup>-1</sup>||1,7 × 10<sup>-6</sup>
+|-
+|rowspan=2 align="center"|[[Ecuación de Sackur-Tetrode|Constante de Sackur-Tetrode]]||a <math>T</math>=1 K y <math>p</math>=100 kPa||rowspan=2|<math>S_0 / R = \frac{5}{2}</math> <br /><math> + \ln\left[ (2\pi m_u k T / h^2)^{3/2} k T / p \right]</math>||-1,151 7047(44)||3,8 × 10<sup>-6</sup>
+|-
+|a <math>T</math>=1 K y <math>p</math>=101,325 kPa||-1.164 8677(44)||3,8 × 10<sup>-6</sup>
+|-
+|colspan=2|Segunda constante de radiación||<math>c_2 = h c / k \,</math>||1,438 776 877 503 93 × 10<sup>-2</sup> m·K||exacto
+|-
+|colspan=2|[[Constante de Stefan-Boltzmann]]||<math>\sigma = (\pi^2 / 60) k^4 / \hbar^3 c^2 </math>||5,670 374 419 184 43 × 10<sup>-8</sup> W·m<sup>-2</sup>·K<sup>-4</sup>||exacto
+|-
+|colspan=2|Constante de la [[ley de desplazamiento de Wien]]||<math>b_{energia} = (h c / k) / \,</math> 4,965 114 231…||2,897 7685(51) × 10<sup>-3</sup> m · K||1,7 × 10<sup>-6</sup>
+|- 
+|colspan=2|Valor convencional de la [[constante de Josephson]]<sup>2</sup>||<math>K_{J-90} \,</math>||483 597,9 × 10<sup>9</sup> Hz · V<sup>-1</sup>||definida
+|}
+
+== Notas ==
+<sup>1</sup>Los valores se dan en la llamada ''forma concisa''; El número entre paréntesis es el ''[[error absoluto]]'', que se obtiene de multiplicar el propio valor por el ''[[error relativo]]''.<br />
+<sup>2</sup>Este es el valor adoptado internacionalmente para realizar representaciones del [[voltio]] usando el [[efecto Josephson]].<br />
+<sup>3</sup>Este es el valor adoptado internacionalmente para realizar representaciones del [[ohmio]] usando el [[efecto cuántico de Hall]].<br />
+
+== Véase también ==
+* [[Constante de Hubble]]
+* [[Ley científica]]
+* [[CODATA]]
+* [[Unidades naturales]]
+* [[Velocidad de la luz variable]]
+
+== Referencias ==
+* [http://physics.nist.gov/cuu/Constants CODATA Recommendations] - Últimos valores recomendados para las constantes físicas por el CODATA (2002)
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Constantes físicas| ]]

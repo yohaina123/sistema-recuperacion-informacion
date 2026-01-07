@@ -1,0 +1,42 @@
+{{Ficha de taxón
+| name = ''Apocopis''
+| image = 
+| image_width = 250px
+| image_caption = 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Panicoideae]]
+| tribus = [[Andropogoneae]]
+| subtribus = [[Andropogoninae]]
+| alliance = 
+| genus = '''Apocopis'''
+| genus_authority = 
+| subdivision_ranks = [[Especie]]s
+| subdivision = <center>Ver texto.</center>
+| synonyms =
+* ''Amblyachyrum'' [[Steud.]]<ref name = Poa /> 
+}}
+'''''Apocopis''''' es un [[Genus|género]] de plantas [[herbácea]]s perteneciente a la familia de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/apocopis.htm|título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario de [[Birmania]], [[India]], [[China continental|China]] y el sudeste asiático.
+== Citología ==
+Su número de [[cromosoma]]s es de: 2n = 20 y 40. 
+== Especies seleccionadas ==
+* ''[[Apocopis anomalus]]
+* ''[[Apocopis beckettii]]
+* ''[[Apocopis borneensis]]
+* ''[[Apocopis breviglumis]]
+* ''[[Apocopis burmanicus]]
+* ''[[Apocopis wrightii]]'' Munro
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+
+{{commonscat}}
+** [http://images.google.co.uk/images?q=Apocopis&safe=active Imágenes en Google]
+* {{en}} [http://www.kew.org/data/grasses-db/www/gen00052.htm Grassbase - The World Online Grass Flora]
+
+{{Control de autoridades}}
+[[Categoría:Apocopis]]

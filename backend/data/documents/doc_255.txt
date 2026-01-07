@@ -1,0 +1,46 @@
+{{Ficha de taxón
+| name = ''Brachyelytrum''
+| image = Brachyelytrum erectum BB-1913.png
+| image_width = 
+| image_caption = ''Brachyelytrum erectum''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Apogonia]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Pooideae]]
+| tribus = [[Brachyelytreae]] 
+| genus = '''Brachyelytrum'''
+| genus_authority = [[P.Beauv.]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = 
+
+}}
+'''''Brachyelytrum''''' es un [[Genus|género]] de plantas [[herbácea]]s perteneciente a la familia de las [[poáceas]].<ref Name = Poa>(en inglés) {{cita web|url= http://delta-intkey.com/grass/www/brachyel.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario de [[América del Norte]], [[Japón]] y [[Corea]]. Es el único género de la tribu ''[[Brachyelytreae]]''.
+== Taxonomía ==
+El género fue descrito por [[Ambroise Marie François Joseph Palisot de Beauvois]] y publicado en ''[[Essai d'une Nouvelle Agrostographie]]'' 39, 155, pl. 9, f. 2. 1812.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/50235810 |título= ''Brachyelytrum''|fechaacceso=26 de mayo de 2014 |formato= |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> La [[especie tipo]] es: ''[[Brachyelytrum erectum]]'' (Schreb.) P.Beauv.
+;[[Citología]]:
+
+El [[cromosoma|número cromosómico]] básico del género es x =11, con números cromosómicos somáticos de 2n = 22. 2 ploide.<ref name = Poa/> 
+;[[Etimología]]:
+'''''Brachyelytrum''''': nombre genérico que deriva del [[idioma griego|griego]] ''brachus'' (corto) y ''elutron'' (cubierta, cáscara), aludiendo a sus [[gluma]]s cortas.<ref Name = Poa/>
+
+== Especies aceptadas ==
+A continuación se brinda un listado de las [[especie]]s del género ''Brachyelytrum'' aceptadas hasta mayo de 2014, ordenadas alfabéticamente. Para cada una se indica el [[nombre binomial]] seguido del [[autor de nombre científico|autor]], abreviado según las convenciones y usos.<ref>[http://www.theplantlist.org/tpl/search?q=Brachyelytrum ''Brachyelytrum'' en ''[[The Plant List]]'']</ref> 
+* ''[[Brachyelytrum aristosum]]'' (Michx.) Trel., Branner & Coville	 
+* ''[[Brachyelytrum erectum]]'' (Schreb.) P.Beauv.	 
+* ''[[Brachyelytrum japonicum]]'' (Hack.) Matsum. ex Honda
+== Referencias ==
+{{listaref}} 
+== Bibliografía ==
+# Clayton, W. D. & S. A. Renvoize. 1986. Genera graminum. Grasses of the world. Kew Bull., Addit. Ser. 13: 1–389.
+# Missouri Botanical Garden. MO Generic Names in Use
+# Saarela, J. M., P. M. Peterson & R. J. Soreng. 2003. Brachyelytrum. In Catalogue of New World Grasses (Poaceae): IV. Subfamily Pooideae. Contr. U.S. Natl. Herb. 48: 142–143. View in BotanicusView in Biodiversity Heritage Library
+# Soreng, R. J., G. Davidse, P. M. Peterson, F. O. Zuloaga, E. J. Judziewicz, T. S. Filgueiras & O. N. Morrone. 2003 and onwards. On-line taxonomic novelties and updates, distributional additions and corrections, and editorial changes since the four published volumes of the Catalogue of New World Grasses (Poaceae) published in Contr. U.S. Natl. Herb. vols. 39, 41, 46, and 48. http://www.tropicos.org/Project/CNWG:. In R. J. Soreng, G. Davidse, P. M. Peterson, F. O. Zuloaga, T. S. Filgueiras, E. J. Judziewicz & O. N. Morrone (eds.) Internet Cat. New World Grasses. Missouri Botanical Garden, St. Louis. 
+== Enlaces externos ==
+{{commonscat}}
+* [http://images.google.co.uk/images?q=Brachychloa&safe=active Imágenes en Google]
+
+{{Control de autoridades}}
+[[Categoría:Brachyelytrum]]

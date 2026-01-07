@@ -1,0 +1,317 @@
+{{Ayuda_de_edición}}
+Varios caracteres que no forman parte del repertorio [[Código ASCII|ASCII]] estándar resultan útiles —incluso necesarios— para las páginas Wiki, especialmente las páginas internacionales. En principio, si se usa la moderna codificación UTF-8 no debería dar problemas, e incluso permite en páginas escritas en varios idiomas simultáneos poder leerse sin problemas. No importa si tienen caracteres árabes o chinos, todos están incluidos. Si tienes tu sistema operativo actualizado para usar el UTF-8 podrás escribir sin problemas y podrás leer igualmente sin problemas. Si ves que queda alguna página antigua con cuadraditos en vez de letras acentuadas, ayúdanos a corregirlos.
+
+Así, si ves esta serie de acentos: áéíóú (aeiou acentuadas) en vez de cuadraditos o letras raras, es que puedes leer lo que esté en UTF-8. Si necesitas más información mira aquí:  [[UTF-8]]
+
+Esta página contiene recomendaciones sobre aquellos caracteres que se pueden utilizar con seguridad y cómo usarlos. Existen tres formas de ingresar un carácter no-ASCII en una página Wiki aparte de usar el UTF-8 que recomendamos:
+
+* Introduce el carácter directamente desde el teclado apropiado, o copiándolo de alguna aplicación tipo "mapa de caracteres" y luego pegándolo, o por medio de recursos especiales que pueda ofrecer su sistema operativo, o programa de edición de texto. El servidor web deberá entonces ser configurado para informar de qué juego de caracteres de 8-bits se debe usar.
+* Utiliza una entidad de referencia [[HTML]] conocida, como por ejemplo <code>&amp;agrave;</code>. Este es el método más seguro y compatible, y no resulta ambiguo aun cuando el servidor no anuncia el uso de algún juego de caracteres especial, e incluso cuando el carácter no se muestra apropiadamente en algunos navegadores.
+* Utiliza una entidad numérica de referencia HTML, como por ejemplo <code>&amp;#161;</code>. Esto no se recomienda, ya que muchos navegadores interpretan incorrectamente estas entidades como referencias al juego de caracteres nativo. Sin embargo, esta es la única forma de ingresar valores [[Unicode]] para los que no existe entidad alguna, como las letras del [[idioma turco]]. Note que debido a que los caracteres a los que apuntan los valores 128 al 159 no se usan tanto en ISO-8859-1 como en Unicode, las referencias en este rango como <code>&amp;#131;</code> son inválidas y ambiguas, aun cuando sean usadas con frecuencia por varios sitios web.
+
+==Caracteres ISO-8859-1==
+
+Los siguientes caracteres del conjunto [[ISO-8859-1]] (uno de los códigos [[ASCII extendido]]) se pueden usar con seguridad en todas las páginas Wiki. La siguiente tabla lista el carácter en sí, el código para cada carácter en decimal y en hexadecimal, el nombre de la entidad HTML, y el nombre común del carácter.
+
+{| class=wikitable
+! Literal !! Hex !! Dec !! Entidad !! Carácter
+|-
+| &times; || 009E || 0158 || <code>&amp;times;</code> || signo de multiplicar
+|-
+| &nbsp; || 00A0 || 0160 || <code>&amp;nbsp;</code> || espacio que no produce saltos de línea
+|-
+| ¡ || 00A1 || 0161 || <code>&amp;iexcl;</code> || exclamación de apertura
+|-
+| ¢ || 00A2 || 0162 || <code>&amp;cent;</code> || signo de centavo
+|-
+| £ || 00A3 || 0163 || <code>&amp;pound;</code> || signo de libra
+|-
+| ¤ || 00A4 || 0164 || <code>&amp;curren;</code> || signo internacional de moneda
+|-
+| ¥ || 00A5 || 0165 || <code>&amp;yen;</code> || signo de yen
+|-
+| § || 00A7 || 0167 || <code>&amp;sect;</code> || signo de sección
+|-
+| ¨ || 00A8 || 0168 || <code>&amp;uml;</code> || diéresis
+|-
+| © || 00A9 || 0169 || <code>&amp;copy;</code> || signo de copyright
+|-
+| ª || 00AA || 0170 || <code>&amp;ordf;</code> || indicador ordinal femenino
+|-
+| « || 00AB || 0171 || <code>&amp;laquo;</code> || comillas anguladas de apertura
+|-
+| ¬ || 00AC || 0172 || <code>&amp;not;</code> || signo de negación lógica
+|-
+| ® || 00AE || 0174 || <code>&amp;reg;</code> || signo de marca registrada
+|-
+| ¯ || 00AF || 0175 || <code>&amp;macr;</code> || raya alta
+|-
+| ° || 00B0 || 0176 || <code>&amp;deg;</code> || signo de grado
+|-
+| ± || 00B1 || 0177 || <code>&amp;plusmn;</code> || signo de [[±|más/menos]]
+|-
+| ´ || 00B4 || 0180 || <code>&amp;acute;</code> || acento agudo
+|-
+| µ || 00B5 || 0181 || <code>&amp;micro;</code> || signo de micro
+|-
+| ¶ || 00B6 || 0182 || <code>&amp;para;</code> || signo de fin de parágrafo
+|-
+| · || 00B7 || 0183 || <code>&amp;middot;</code> || punto medio (coma georgiana)
+|-
+| ¸ || 00B8 || 0184 || <code>&amp;cedil;</code> || cedilla
+|-
+| º || 00BA || 0186 || <code>&amp;ordm;</code> || indicador ordinal masculino
+|-
+| » || 00BB || 0187 || <code>&amp;raquo;</code> || comillas anguladas de cierre
+|-
+| ¿ || 00BF || 0191 || <code>&amp;iquest;</code> || signo de interrogación de apertura
+|-
+| À || 00C0 || 0192 || <code>&amp;Agrave;</code> || A con acento grave
+|-
+| Á || 00C1 || 0193 || <code>&amp;Aacute;</code> || A con acento agudo
+|-
+| Â || 00C2 || 0194 || <code>&amp;Acirc;</code> || A con acento circunflejo
+|-
+| Ã || 00C3 || 0195 || <code>&amp;Atilde;</code> || A con tilde
+|-
+| Ä || 00C4 || 0196 || <code>&amp;Auml;</code> || A con diéresis
+|-
+| Å || 00C5 || 0197 || <code>&amp;Aring;</code> || A con anillo
+|-
+| Æ || 00C6 || 0198 || <code>&amp;AElig;</code> || Ligadura AE
+|-
+| Ç || 00C7 || 0199 || <code>&amp;Ccedil;</code> || C cedilla
+|-
+| È || 00C8 || 0200 || <code>&amp;Egrave;</code> || E con acento grave
+|-
+| É || 00C9 || 0201 || <code>&amp;Eacute;</code> || E con acento agudo
+|-
+| Ê || 00CA || 0202 || <code>&amp;Ecirc;</code> || E con acento circunflejo
+|-
+| Ë || 00CB || 0203 || <code>&amp;Euml;</code> || E con diéresis
+|-
+| Ì || 00CC || 0204 || <code>&amp;Igrave;</code> || I con acento grave
+|-
+| Í || 00CD || 0205 || <code>&amp;Iacute;</code> || I con acento agudo
+|-
+| Î || 00CE || 0206 || <code>&amp;Icirc;</code> || I con acento circunflejo
+|-
+| Ï || 00CF || 0207 || <code>&amp;Iuml;</code> || I con diéresis
+|-
+| Ñ || 00D1 || 0209 || <code>&amp;Ntilde;</code> || N con tilde
+|-
+| Ò || 00D2 || 0210 || <code>&amp;Ograve;</code> || O con acento grave
+|-
+| Ó || 00D3 || 0211 || <code>&amp;Oacute;</code> || O con acento agudo
+|-
+| Ô || 00D4 || 0212 || <code>&amp;Ocirc;</code> || O con acento circunflejo
+|-
+| Õ || 00D5 || 0213 || <code>&amp;Otilde;</code> || O con tilde
+|-
+| Ö || 00D6 || 0214 || <code>&amp;Ouml;</code> || O con diéresis
+|-
+| Ø || 00D8 || 0216 || <code>&amp;Oslash;</code> || O con barra
+|-
+| Ù || 00D9 || 0217 || <code>&amp;Ugrave;</code> || U con acento grave
+|-
+| Ú || 00DA || 0218 || <code>&amp;Uacute;</code> || U con acento agudo
+|-
+| Û || 00DB || 0219 || <code>&amp;Ucirc;</code> || U con acento circunflejo
+|-
+| Ü || 00DC || 0220 || <code>&amp;Uuml;</code> || U con diéresis
+|-
+| ß || 00DF || 0223 || <code>&amp;szlig;</code> || [[eszett|doble s]] (alemán)
+|-
+| à || 00E0 || 0224 || <code>&amp;agrave;</code> || a con acento grave
+|-
+| á || 00E1 || 0225 || <code>&amp;aacute;</code> || a con acento agudo
+|-
+| â || 00E2 || 0226 || <code>&amp;acirc;</code> || a con acento circunflejo
+|-
+| ã || 00E3 || 0227 || <code>&amp;atilde;</code> || a con tilde
+|-
+| ä || 00E4 || 0228 || <code>&amp;auml;</code> || a con diéresis
+|-
+| å || 00E5 || 0229 || <code>&amp;aring;</code> || a con anillo
+|-
+| æ || 00E6 || 0230 || <code>&amp;aelig;</code> || diptongo (ligadura) ae
+|-
+| ç || 00E7 || 0231 || <code>&amp;ccedil;</code> || c cedilla
+|-
+| è || 00E8 || 0232 || <code>&amp;egrave;</code> || e con acento grave
+|-
+| é || 00E9 || 0233 || <code>&amp;eacute;</code> || e con acento agudo i co
+|-
+| ê || 00EA || 0234 || <code>&amp;ecirc;</code> || e con acento circunflejo
+|-
+| ë || 00EB || 0235 || <code>&amp;euml;</code> || e con diéresis
+|-
+| ì || 00EC || 0236 || <code>&amp;igrave;</code> || i con acento grave
+|-
+| í || 00ED || 0237 || <code>&amp;iacute;</code> || i con acento agudo
+|-
+| î || 00EE || 0238 || <code>&amp;icirc;</code> || i con acento circunflejo
+|-
+| ï || 00EF || 0239 || <code>&amp;iuml;</code> || i con diéresis
+|-
+| ñ || 00F1 || 0241 || <code>&amp;ntilde;</code> || n con tilde
+|-
+| ò || 00F2 || 0242 || <code>&amp;ograve;</code> || o con acento grave
+|-
+| ó || 00F3 || 0243 || <code>&amp;oacute;</code> || o con acento agudo
+|-
+| ô || 00F4 || 0244 || <code>&amp;ocirc;</code> || o con acento circunflejo
+|-
+| õ || 00F5 || 0245 || <code>&amp;otilde;</code> || o con tilde
+|-
+| ö || 00F6 || 0246 || <code>&amp;ouml;</code> || o con diéresis
+|-
+| ÷ || 00F7 || 0247 || <code>&amp;divide;</code> || signo de división
+|-
+| ø || 00F8 || 0248 || <code>&amp;oslash;</code> || o con barra
+|-
+| ù || 00F9 || 0249 || <code>&amp;ugrave;</code> || u con acento grave
+|-
+| ú || 00FA || 0250 || <code>&amp;uacute;</code> || u con acento agudo
+|-
+| û || 00FB || 0251 || <code>&amp;ucirc;</code> || u con acento circunflejo
+|-
+| ü || 00FC || 0252 || <code>&amp;uuml;</code> || u con diéresis
+|-
+| ÿ || 00FF || 0255 || <code>&amp;yuml;</code> || y con diéresis
+|-
+| ₫ || 20AB || 20AB || <code>&amp;dong;</code> || dong 
+|}
+
+
+Estos caracteres son un subconjunto de los símbolos más frecuentemente usados en [[Internet]] del juego de caracteres [[ASCII extendido]], [[ISO]] 8859-1. Las páginas de Wikipedia son identificadas por el servidor como páginas con texto ISO-8859-1. Los caracteres mencionados anteriormente son un grupo seleccionado para mejorar la compatibilidad con otras máquinas.
+
+Por ejemplo, el [[Apple Macintosh]] se utiliza con frecuencia para su uso en Internet, no se encuentra limitado a ningún idioma en especial, y su juego de caracteres nativo (que no es ISO-8859-1) contiene muchos de los caracteres internacionales. Varios navegadores para Macintosh traducen correctamente texto ISO en el juego de caracteres nativo, siempre y cuando los caracteres usados estén disponibles. Así que la tabla descrita antes es un subconjunto de caracteres ISO-8859-1 que también se encuentran disponibles en el juego de caracteres nativo de Macintosh. El documento de código estándar 1252 de [[Microsoft Windows]] es un conjunto ampliado de ISO-8859-1, así que estos caracteres también están disponibles en máquinas Windows. Los juegos de caracteres latinos más comunes aparte del ISO-8859-1 son el documento de código MS-DOS 437 (pre-Windows), el Macintosh Roman, y otros conjuntos ISO como el ISO-8859-2. El número de máquinas pre-Windows MS-DOS con navegadores web es reducido y con frecuencia son máquinas dedicadas a un propósito específico que no usarían Wikipedia de todas formas, así que es razonablemente seguro sacrificar la compatibilidad con aquellas máquinas a favor de los caracteres extranjeros necesitados. Otros conjuntos ISO por lo general están orientados para ser leídos por otros navegadores que usan el mismo juego de caracteres en un mismo país, y por lo tanto esas páginas deberían utilizar un juego de caracteres específico a tal idioma.
+
+Estos caracteres pueden ingresarse bien sea usando referencias a entidades HTML conocidas como <code>&amp;agrave;</code>, directamente por medio de algunos teclados, o por medio de cualquier tipo de recurso que esté disponible al autor de páginas Wiki que necesite ingresar estos caracteres. Por ejemplo, autores Wiki que usan máquinas Windows pueden ingresar estos caracteres manteniendo pulsada la tecla Alt mientras que escriben el código decimal de 4 dígitos correspondientes al carácter en el sector numérico del teclado. Es importante que todos los 4 dígitos (incluyendo el 0 del comienzo) se ingresen; usando un código de 3 dígitos producirá que se ingresen caracteres de la obsoleta codificación 437. Autores Wiki que usan máquinas Macintosh deben tener cuidado de usar recursos especiales para ingresar estos caracteres en formato ISO-8859-1 en lugar de hacerlo con el juego de caracteres nativo, o bien puede usar las referencias a entidades HTML conocidas. Note que algunos usuarios de Windows pueden experimentar problemas con versiones del navegador Microsoft Internet Explorer que utilizan "Alt-Flecha Izquierda" y "Alt-Flecha Derecha" para el desplazamiento entre páginas. Estas combinaciones interfieren con el ingreso de códigos que contienen los dígitos 4 y 6. En este caso use referencias a entidades HTML.
+
+Los caracteres de la tabla descrita pueden ser utilizados directamente como caracteres 8-bit en todas las páginas Wiki, y son suficientes para todas las páginas escritas principalmente en inglés, español, francés, alemán e idiomas que no requieren caracteres especiales aparte de aquellos (como el catalán). A pesar de su seguridad general, en este momento, no es posible utilizar estos caracteres en títulos de páginas Wiki en la Wikipedia en inglés, aunque algunas de las Wikipedias se encuentran configuradas para aceptarlos.
+
+==Caracteres no-ISO posiblemente utilizables==
+
+Desde hace ya muchos años la web está basada en el repertorio de caracteres Unicode. Se pueden tomar muchos caracteres de este conjunto extendido, ingresándolos ya sea como referencias a entidades HTML o directamente. Los navegadores web los reconocen e interpretan correctamente, quizás utilizando fuentes de carácter alternativas según se requiera. Todos estos caracteres deben ser considerados menos seguros que los mencionados antes, pero solo en el sentido de que puede que no se muestren apropiadamente en algunas máquinas, aunque en forma de referencias a entidades HTML no resultan ambiguos, y preservan la integridad de los datos.
+
+Para muchos de estos, se encuentran disponibles sustitutos adecuados y arreglos, y deberían ser utilizados cuando la importancia de hacer el texto adecuado para usuarios de máquinas y software antiguo sobrepasa la importancia que puede tener una buena presentación para aquellos con software más reciente (a juicio del autor o editor).
+
+==Letras griegas y símbolos matemáticos==
+
+Tradicionalmente para representar letras del alfabeto griego y otros símbolos matemáticos en el entorno Windows era común el uso de la tipografía Symbol. Con la adopción generalizada de Unicode este método es no sólo obsoleto sino erróneo. Para usar estos símbolos, ahora es necesario usar, como ya se dijo, entidades HTML o simplemente tipearlos (o copiarlos, ya que no suelen estar en los teclados).
+
+Las letras griegas mayúsculas y minúsculas simplemente usan sus nombres completos como entidades. Estos caracteres deberían, por supuesto, ser utilizados únicamente para representar letras griegas ocasionales en texto principalmente latino. Texto realmente griego debería ser escrito utilizando un juego de caracteres griego para evitar archivos sobrecargados y de pobre respuesta. Aquí hay algunos ejemplos:
+
+
+{| class=wikitable
+|-
+| α || &amp;alpha;
+|-
+| Γ || &amp;Gamma;
+|-
+| β || &amp;beta;
+|-
+| Λ || &amp;Lambda;
+|-
+| γ || &amp;gamma;
+|-
+| Σ || &amp;Sigma;
+|-
+| π || &amp;pi;
+|-
+| Π || &amp;Pi;
+|-
+| σ || &amp;sigma;
+|-
+| Ω || &amp;Omega;
+|-
+| ς || &amp;sigmaf; (sigma "final", únicamente en minúscula)
+|}
+
+Otros símbolos matemáticos comunes:
+
+{| class=wikitable
+|-
+| < || &amp;lt;
+|-
+| > || &amp;gt;
+|-
+| ≠ || &amp;ne;
+|-
+| ′ || &amp;prime;
+|-
+| ≤ || &amp;le;
+|-
+| ″ || &amp;Prime;
+|-
+| ≥ || &amp;ge;
+|-
+| ∂ || &amp;part;
+|-
+| ≡ || &amp;equiv;
+|-
+| ∫ || &amp;int;
+|-
+| ≈ || &amp;asymp;
+|-
+| ∑ || &amp;sum;
+|-
+| ∞ || &amp;infin;
+|-
+| ∏ || &amp;prod;
+|-
+| √ || &amp;radic;
+|}
+
+Muchos de los símbolos en la fuente de carácter de Windows "Symbol" usados para interpretar símbolos matemáticos (como  los segmentos de corchetes expandibles) no están presentes en muchas otras máquinas, y ni siquiera están presentes en el [[Unicode]] 3.1 o como entidades HTML (aunque se encuentran planeados para Unicode 3.2). Estos son utilizados en productos como [[TtH]] para interpretar ecuaciones. No es posible hoy en día utilizar estos caracteres en páginas web de forma compatible para todos los lectores.
+
+==Otros símbolos comunes==
+
+Algunos caracteres como la viñeta, el signo de la moneda [[euro]], y el signo de marca registrada son casos especiales. Es muy factible que sean asimilados e interpretados de alguna manera en muchos navegadores. Debido a que son importantes para el comercio internacional, muchos sistemas los agregan a fuentes de carácter en alguna ubicación no-estándar y los interpretan cuando se solicitan, o de lo contrario simplemente los interpreta en modos especiales que no requieren que se encuentren presentes en alguna fuente. Consulte la tabla a continuación para ver cómo interpreta su navegador los siguientes símbolos:
+
+{| class=wikitable
+|-
+| • || &amp;bull; || Viñeta
+|-
+| € || &amp;euro; || Signo de la moneda euro
+|-
+| ™ || &amp;trade; || Signo de marca registrada
+|}
+
+Entre otros símbolos un poco menos comunes se encuentran los siguientes:
+
+{| class=wikitable
+|-
+| † || &amp;dagger; || cruz
+|-
+| ‡ || &amp;Dagger; || doble cruz
+|-
+| ◊ || &amp;loz; || diamante
+|-
+| ‰ || &amp;permil; || signo ''por mil''
+|-
+| ← || &amp;larr; || flecha hacia la izquierda
+|-
+| ↑ || &amp;uarr; || flecha hacia arriba
+|-
+| → || &amp;rarr; || flecha hacia la derecha
+|-
+| ↓ || &amp;darr; || flecha hacia abajo
+|-
+| ♠ || &amp;spades; || pinta negra de picas
+|-
+| ♣ || &amp;clubs; || pinta negra de tréboles
+|-
+| ♥ || &amp;hearts; || pinta negra de corazones
+|-
+| ♦ || &amp;diams; || pinta negra de diamantes
+|-
+| ‹ || &amp;lsaquo; || comilla angulada sencilla de apertura
+|-
+| › || &amp;rsaquo; || comilla angulada sencilla de cierre
+|}
+El uso de estos símbolos debe considerarse inseguro, excepto quizá en páginas orientadas a una audiencia específica que muy probablemente utilice software bastante actualizado sobre máquinas populares.
+
+[[Categoría:Ayuda:Editando Wikipedia|Caracteres especiales]]

@@ -1,0 +1,73 @@
+{{atajos|[[WP:AS]]|[[WP:SOL]]}}
+{{Wikipedia:Artículos solicitados/Solicitudes/Plantilla}}
+
+== Por temática ==
+
+{{Plegable
+| color = #cedff2
+|título    = <p align="left">[[Wikipedia:Artículos solicitados/Solicitudes/Arte|Arte]] · <small><span class=plainlinks>[http://es.wikipedia.org/w/index.php?title=Wikipedia:Artículos_solicitados/Solicitudes/Arte&action=watch (vigilar esta sección)]</span></small></p>
+|contenido = {{Wikipedia:Artículos solicitados/Solicitudes/Arte}}
+|sangrado = left
+|plegada= si
+}}
+
+{{Plegable
+| color = #cedff2
+|título    = <p align="left">[[Wikipedia:Artículos solicitados/Solicitudes/Ciencias sociales|Ciencias jurídicas y sociales]] · <small><span class=plainlinks>[http://es.wikipedia.org/w/index.php?title=Wikipedia:Artículos_solicitados/Solicitudes/Ciencias_sociales&action=watch (vigilar esta sección)]</span></small></p>
+|contenido = {{Wikipedia:Artículos solicitados/Solicitudes/Ciencias sociales}}
+|sangrado = left
+|plegada= si
+}}
+
+{{Plegable
+| color = #cedff2
+|título    = <p align="left">[[Wikipedia:Artículos solicitados/Solicitudes/Ciencias puras|Ciencias puras]] · <small><span class=plainlinks>[http://es.wikipedia.org/w/index.php?title=Wikipedia:Artículos_solicitados/Solicitudes/Ciencias_puras&action=watch (vigilar esta sección)]</span></small></p>
+|contenido = {{Wikipedia:Artículos solicitados/Solicitudes/Ciencias puras}}
+|sangrado = left
+|plegada= si
+}}
+
+{{Plegable
+| color = #cedff2
+|título    = <p align="left">[[Wikipedia:Artículos solicitados/Solicitudes/Deportes|Deportes]] · <small><span class=plainlinks>[http://es.wikipedia.org/w/index.php?title=Wikipedia:Artículos_solicitados/Solicitudes/Deportes&action=watch (vigilar esta sección)]</span></small></p>
+|contenido = {{Wikipedia:Artículos solicitados/Solicitudes/Deportes}}
+|sangrado = left
+|plegada= si
+}}
+
+{{Plegable
+| color = #cedff2
+|título    = <p align="left">[[Wikipedia:Artículos solicitados/Solicitudes/Humanidades|Humanidades]] · <small><span class=plainlinks>[http://es.wikipedia.org/w/index.php?title=Wikipedia:Artículos_solicitados/Solicitudes/Humanidades&action=watch (vigilar esta sección)]</span></small></p>
+|contenido = {{Wikipedia:Artículos solicitados/Solicitudes/Humanidades}}
+|sangrado = left
+|plegada= si
+}}
+
+{{Plegable
+| color = #cedff2
+|título    = <p align="left">[[Wikipedia:Artículos solicitados/Solicitudes/Tecnología|Tecnología]] · <small><span class=plainlinks>[http://es.wikipedia.org/w/index.php?title=Wikipedia:Artículos_solicitados/Solicitudes/Tecnología&action=watch (vigilar esta sección)]</span></small></p>
+|contenido = {{Wikipedia:Artículos solicitados/Solicitudes/Tecnología}}
+|sangrado = left
+|plegada= si
+}}
+
+{{Plegable
+| color = #cedff2
+|título    = <p align="left">[[Wikipedia:Artículos solicitados/Solicitudes/Miscelánea|Miscelánea]] · <small><span class=plainlinks>[http://es.wikipedia.org/w/index.php?title=Wikipedia:Artículos_solicitados/Solicitudes/Miscelánea&action=watch (vigilar esta sección)]</span></small></p>
+|contenido = {{Wikipedia:Artículos solicitados/Solicitudes/Miscelánea}}
+|sangrado = left
+|plegada= si
+}}
+
+== Listas relacionadas ==
+Wikipedia dispone de varios proyectos internos para mejorar los artículos de ciertas temáticas, estos proyectos a su vez solicitan artículos de las temáticas que tratan, aquí tienes un enlace a la [[:Categoría:Wikiproyectos|categoría de Wikiproyectos]].
+
+*[[Wikiproyecto:Enciclopedia Británica 1911]]
+*[[Usuario:Platonides/Encarta/Artículos|Enciclopedia Encarta]]
+*[[Usuario:Emijrp/MiPortal/Lemario|80&nbsp;000 palabras en español]]
+*[[Usuario:Emijrp/Artículos que faltan|Artículos que faltan]]
+*[[Portal:Egiptología/Solicitados|Artículos solicitados del Portal de Egiptología]]
+*[[Wikiproyecto:África/Por país|Artículos solicitados del Portal África]] (separados por país)
+*[[Wikiproyecto:Corona de Aragón/Tareas|Artículos solicitados del Proyecto Corona de Aragón]]
+*[[Wikiproyecto:Patrimonio de la Humanidad/Crear|Artículos solicitados del Proyecto Patrimonio de la Humanidad]]
+[[Categoría:Wikipedia:Mantenimiento|Articulos solicitados]]

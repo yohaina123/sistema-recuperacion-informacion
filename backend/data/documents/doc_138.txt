@@ -1,0 +1,91 @@
+{{multiple image
+| align     = right
+| direction = vertical
+| width     = 300
+| image1    = <!-- Ruby-Lossless-Tiny.png -->
+| caption1  = Imagen original <small>([[lossless data compression|lossless]] [[Portable Network Graphics|PNG]], 60.1 [[kilobyte|KB]] size)</small> — uncompressed is 261 KB
+| image2    = Ruby-LowCompression-Tiny.jpg
+| caption2  = Compresión baja (alta calidad) JPEG
+| image3    = 
+| caption3  = 
+| image4    = Ruby-HighCompression-Tiny.jpg
+| caption4  = Compresión alta (baja calidad) JPEG}}
+'''Algoritmo de compresión con pérdida''' se refiere a cualquier procedimiento de codificación que tenga como objetivo representar cierta cantidad de información utilizando una menor cantidad de la misma, siendo imposible una reconstrucción exacta de los datos originales. Esto es porque, en lugar de guardar una copia exacta, solo se guarda una aproximación. Esta aproximación se aprovecha de las limitaciones de la percepción humana para esconder la distorsión introducida.
+
+Estos algoritmos son de gran utilidad para guardar imágenes fotográficas que de otra manera ocuparían mucho espacio dificultando su transmisión y almacenamiento.<ref>Lossy Image Compression: Domain Decomposition-Based Algorithms. K K Shukla, M.V. Prasad. Springer Science & Business Media, agosto de 2011</ref>
+Un ejemplo de algoritmo con pérdida de calidad es JPEG. Otros ejemplos son JPEG2000 y [[BTTC]] (Bynary tree triangular coding).
+== Visión general ==
+La compresión con pérdida solo es útil cuando la reconstrucción exacta no es indispensable para que la información tenga sentido. La información reconstruida es solo una aproximación de la información original. Suele restringirse a información analógica que ha sido digitalizada (imágenes, audio, video, etc.), donde la información puede ser "parecida" y, al mismo tiempo, ser subjetivamente la misma. Su mayor ventaja reside en las altas razones de compresión que ofrece en contraposición a un [[algoritmo de compresión sin pérdida]].
+
+La compresión con pérdida acepta una pérdida de datos para poder mejorar el factor de compresión. Se aplica generalmente al almacenamiento digital de datos analógicos como ficheros de gráficos y de sonidos.
+La gran ventaja de comprensión con pérdida es alcanzar una tasa de compresión más elevadas a costa de sufrir una pérdida de información sobre la imagen original. 
+
+== Visión detallada ==
+=== Métodos de compresión con pérdida ===
+==== Compresión de imagen con pérdida ====
+* Un método consiste en reducir el espacio de color de la imagen a los colores más comunes dentro de la misma imagen. Esto se utiliza a menudo en imágenes con formato [[GIF]] y, a veces en imágenes [[PNG]] para dar lugar a archivos más pequeños. Cuando se utiliza en el tipo correcto de imágenes y es combinado con tramado, puede dar lugar a imágenes casi idénticas a los originales.
+* [[Compresión fractal]]
+* [[JPEG]]
+* [[Compresión Wavelet]]
+
+==== Compresión de vídeo con pérdida ====
+* [[Macromedia Flash|Flash]] (también admite sprites JPEG)
+* [[H.261]]
+* [[H.263]]
+* [[H.264/MPEG-4 AVC]]
+* [[Multiple-image Network Graphics|MNG]] (admite sprites JPEG)
+* [[Motion JPEG]]
+* [[MPEG-1]]
+* [[MPEG-2]]
+* [[MPEG-4]]
+* [[OGG]]
+* [[Theora]]
+* [[códec]] para video [[Sorenson]] 
+* [[VC-1]]
+* [[MP4]]
+
+==== Compresión de audio con pérdida ====
+===== Audio =====
+* [[Advanced Audio Coding|AAC]]
+* [[ADPCM]]
+* [[ATRAC]]
+* [[Dolby AC-3]]
+* [[DTS]]
+* [[MP2]]
+* [[MP3]]
+* [[Musepack]]
+* [[OGG]]
+* [[Vorbis]]
+* [[Windows Media Audio|WMA]]
+* [[Opus (códec)|Opus]] (CELT)
+
+===== Habla/Diálogo =====
+* [[CELP]]
+* [[G.711]]
+* [[G.726]]
+* [[HILN]]
+* [[Speex]]
+* [[AMR]]
+*[[Opus (códec)|Opus]] (SILK)
+
+== Véase también ==
+* [[Wavelet]]s
+*[[Formato de compresión ZIP|zip]]
+*[[RAR]]
+*[[cabinet|CAB]]
+*[[LHA]]
+*[[DGCA]]
+*[[GCA (formato de archivos)|GCA]]
+
+==Referencias==
+{{listaref}}
+
+== Enlaces externos ==
+*[https://web.archive.org/web/20070716001504/http://www.xiph.org/vorbis/listen.html Comparativa de diferentes códecs]
+*[https://web.archive.org/web/20051024011803/http://www.genbeta.com/archivos/2005/07/07-formatos-de-audio-como-nunca-.php Repaso a formato de audio con pérdida]
+
+{{Control de autoridades}}
+[[Categoría:Algoritmos de compresión]]
+[[Categoría:Algoritmos de compresión con pérdida| ]]
+
+[[fr:Compression de données#Compression avec pertes]]

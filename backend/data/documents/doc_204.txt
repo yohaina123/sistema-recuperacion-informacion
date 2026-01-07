@@ -1,0 +1,10 @@
+[[Archivo:Alfombra Bienvenida Wikipedia.svg|right|250px]]
+
+Te damos la bienvenida a [[Wikipedia en español]], una [[enciclopedia]] de [[contenido libre]] cuyo objetivo es reunir todo el conocimiento humano y presentarlo en nuestro idioma. Se creó el 20 de mayo de 2001 y ya cuenta con '''{{NUMBEROFARTICLES}} artículos'''.
+
+Wikipedia crece cada día gracias a la participación de [[Wikipedia:Wikipedistas|voluntarios]] de todo el mundo. Es el mayor proyecto de recopilación de conocimiento jamás realizado en la historia de la humanidad. Nuestros artículos presentan la información desde un [[Wikipedia:Punto de vista neutral|punto de vista neutral]] y tienen [[Wikipedia:Verificabilidad|referencias para verificar]] cada dato.
+
+Estamos orgullosos de nuestro trabajo y esperamos que disfrutes leyendo nuestros artículos. Pero además [[#Cómo puedes colaborar|te invitamos a colaborar]] en tareas de mantenimiento, haciendo sugerencias, mejorando los artículos con nuevas fuentes o, si ya tienes experiencia y eres neutral, creando alguno de los que faltan.
+
+Quizás te dediques a la [[Wikipedia:Bienvenidos profesores|'''enseñanza''' o a la investigación]], o estés buscando datos para elaborar [[Wikipedia:Bienvenidos alumnos|un '''proyecto escolar''']], o tengas muy buena [[ortografía]], o puedas acceder a información sobre la [[historia]] de tu ciudad, sobre algún [[deporte]] que te encanta, o sobre alguna [[serie de televisión]] o banda de [[música]] de la que eres fiel seguidor{{U@||a}}. Hay miles de posibilidades; seas quien seas, <span style="font-size: 120%;">'''tú'''</span> puedes contribuir en esta monumental obra.
+{{Wikipedia:Acerca de}}

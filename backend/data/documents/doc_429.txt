@@ -1,0 +1,50 @@
+{{Ficha de taxón
+| name = ''Calamovilfa''
+| image = Calamovilfa arcuata.jpg 
+| image_caption = ''Calamovilfa arcuata''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Chloridoideae]] 
+| tribus = [[Eragrostideae]]
+| subtribus = 
+| alliance = 
+| genus = '''Calamovilfa'''
+| genus_authority = ([[A.Gray]]) [[Hack.]] ex [[Scribn.]] & [[Southw.]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = 
+Ver texto.
+}}
+
+'''''Calamovilfa''''' es un [[genus|género]] de plantas [[herbácea]]s perteneciente a la familia de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/calamovi.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario de [[Norteamérica]]. Comprende 6 [[especies]] descritas y de estas, solo 5 aceptadas.<ref>{{cita web |url= http://www.theplantlist.org/tpl/search?q=Calamovilfa |título= ''Calamovilfa''|formato= |obra= [[The Plant List]] |fechaacceso=5 de noviembre de 2014}}</ref>
+
+== Taxonomía ==
+El género fue descrito por ([[A.Gray]]) [[Hack.]] ex [[Scribn.]] & [[Southw.]] y publicado en ''[[The True Grasses]]'' 113. 1890.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40034386 |título= ''Calamovilfa''|fechaacceso=5 de noviembre de 2014 |formato= |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> La [[especie tipo]] es: ''[[Calamovilfa brevipilis]]''
+;[[Etimología]]:
+El nombre del género deriva del [[idioma griego|griego]] ''kalamos'' ( caña) y ''[[Vilfa]]'', un sinónimo de un género de la familia.
+;[[Citología]];
+Número de la base del [[cromosoma]], x = 10. 2n = 40. 
+== Especies aceptadas ==
+A continuación se brinda un listado de las [[especie]]s del género ''Calamovilfa'' aceptadas hasta noviembre de 2014, ordenadas alfabéticamente. Para cada una se indica el [[nombre binomial]] seguido del [[autor de nombre científico|autor]], abreviado según las convenciones y usos.	
+* ''[[Calamovilfa arcuata]]''
+* ''[[Calamovilfa brevipilis]]''
+* ''[[Calamovilfa curtissii]]''
+* ''[[Calamovilfa gigantea]]''
+* ''[[Calamovilfa longifolia]]''
+== Véase también ==
+* [[Terminología descriptiva de las plantas]]
+* [[Anexo:Cronología de la botánica]]
+* [[Historia de la Botánica]]
+* [[Poaceae#Descripción|Características de las poáceas]]
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+* [http://images.google.co.uk/images?q=Calamovilfa&safe=active Imágenes en Google]
+* [http://www.kew.org/data/grasses-db/www/gen00099.htm Grassbase - The World Online Grass Flora]
+{{Commonscat}}
+
+{{Control de autoridades}}
+[[Categoría:Calamovilfa]]

@@ -1,0 +1,39 @@
+{{Ficha de taxón 
+| name = '''Begoniaceae'''
+| image = Begonia1.jpg 
+| image_caption = ''[[Begonia aconitifolia]]''
+| regnum  = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| ordo    = [[Cucurbitales]]
+| familia = '''Begoniaceae'''
+| familia_authority = C. Agardh.
+| subdivision_ranks = genus
+| subdivision = 
+* ''[[Begonia]]''
+* ''[[Hillebrandia]]''
+}}
+
+La familia de las '''begonias''' ('''Begoniaceae''') es una familia de [[Plantae|planta]]s con dos géneros, procedentes de todas las regiones húmedas tropicales a excepción de Australia y Polinesia. El género que contiene la mayor cantidad de especies es ''[[Begonia]]'', con alrededor de 1600 especies, muchas de ellas ornamentales.<ref>{{cita web|título=Begoniaceae|url=http://www.theplantlist.org/1.1/browse/A/Begoniaceae/|sitioweb=The plant List|fechaacceso=18 de agosto de 2020}}</ref>
+
+== Descripción ==
+Son [[herbácea]]s, algunas de porte semiarbustivo y  [[Planta perenne|perennes]], excepto en climas fríos, donde pierden toda su parte aérea hasta la estación cálida siguiente.<br />Poseen [[hoja]]s  simples y alternas, con una notable característica, su asimétría. En muchos de los especímenes lo llamativo es su follaje más que sus flores, que son unisexuales, de disposición [[Monoico|monoica]]; las masculinas con 2 [[pétalo]]s  y 2 sépalos petaloides; las femeninas con 2 - 5 [[wikt:sépalo|sépalo]]s libres y con ovario ínfero. [[Fruto]]s capsulares. En esta familia existen tres tipos básicos, dependiendo de la [[raíz (botánica)|raíz]]: ''fibrosas'', 
+''[[Rizoma (botánica)|rizomatosas]]'' y ''[[Tubérculo|tuberosas]]''.
+
+== Usos y cultivo ==
+
+Esta familia es muy apreciada y ampliamente utilizada en jardinería sobre todo en [[invernadero]]s, aunque en determinadas condiciones, en suelos turbosos húmedos con buen drenaje y sitios protegidos de vientos y soleados, sin exposición directa, pueden florecer. Su propagación se realiza por [[esqueje]]s. Como las flores de color carne de la [[Begonia grandis]].
+
+== Filogenia y citas ==
+
+La hipótesis filogenética más moderna del orden Cucurbitales y su clasificación en familias y géneros puede ser encontrada en Schaefer y Renner (2011<ref>[http://www.umsl.edu/~renners/Schaefer%26Renner_Cucs_Taxon2011.pdf Schaefer y Renner. 2011. Phylogenetic relationships in the order Cucurbitales and a new classification of the gourd family (Cucurbitaceae). ''Taxon'' 60]</ref>).
+
+Las familias de Cucurbitales están descriptas también en Kubitzki (2011<ref>Kubitzki, K. (ed.),The families and genera of vascular plants, vol. 10, Sapindales, Cucurbitales, Myrtaceae. Berlin: Springer.</ref>) y además, en lo que concierne a sus caracteres florales y vegetativos, en Matthews y Endress (2004<ref>[http://www.blackwell-synergy.com/links/doi/10.1111/j.1095-8339.2003.00281.x/pdf Matthews, M.L. y Endress, P.K. 2004. Comparative floral structure and systematics in Cucurbitales (Corynocarpaceae, Coriariaceae, Datiscaceae, Tetramelaceae, Begoniaceae, Cucurbitaceae, Anisophylleaceae). ''Bot. J. Linn. Soc.'' 145: 129–185.]</ref>) y en Zhang et al. (2006,<ref>Zhang, L.-B., Simmons, M.P., Kocyan, A. y Renner, S.S. 2006. Phylogeny of the Cucurbitales based on DNA sequences of nine loci from three genomes: Implications for morphological and sexual system evolution. ''Molec. Phylog. Evol.'' 39: 305–322</ref> 2007<ref>Zhang, L.-B., Simmons, M.P. y Renner, S.S. 2007. A phylogeny of Anisophylleaceae based on six nuclear and plastid loci: Ancient disjunctions and recent dispersal between South America, Africa, and Asia. ''Molec. Phylog. Evol.'' 44: 1057–1067</ref>), y estos trabajos también son una puerta de entrada hacia la vasta literatura morfológica de esas familias.
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{control de autoridades}}
+
+[[Categoría:Begoniaceae| ]]

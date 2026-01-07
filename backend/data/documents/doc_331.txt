@@ -1,0 +1,43 @@
+{{Ficha de taxón
+| name = Coriariaceae
+| image = Coriaria ruscifolia.jpg
+| image_width = 250px
+| image_caption = ''Coriaria ruscifolia''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| ordo = [[Cucurbitales]]
+| familia = '''Coriariaceae'''
+| familia_authority = 
+| subdivision_ranks = [[Género (biología)|Géneros]]
+| subdivision = 
+* '''''[[Coriaria]]'''''
+:* ''[[Coriaria myrtifolia]]'' L., emborrachacabras.
+:* ''[[Coriaria ruscifolia]]''
+----
+Reference: Kew (2004)
+}}
+'''Coriariaceae''' es una [[familia (biología)|familia]] de [[Vegetal|planta]]s [[dicotiledóneas]] perteneciente al orden [[Cucurbitales]], con un solo género '''''[[Coriaria]]'''''.
+
+== Descripción ==
+Plantas herbáceas perennes, arbustos leñosos, a veces árboles pequeños con rizomas. Las yemas agrupadas en las axilas de las hojas de los ejes principales; ramillas notablemente angulares que se convierten a teretes, algunas veces arqueadas a péndulas, con lenticelas suberosas, las ramas superiores opuestas y las inferiores opuestas o ternadas. Las hojas son simples, opuestas o verticiladas, sin estípulas, de ovadas a lineares angostas, la base cordada, truncada o redondeada, el ápice de rostrado a mucronado. Las nervaduras son reticuladas, con 3 a 9 nervaduras manifestas.Las inflorescencias se disponen en racimos alargados, péndulos, con 3 a 4 pares de brácteas pequeñas en la base del racimo, rara vez presentan flores solitarias. Las flores son pequeñas, bisexuales o en ocasiones unisexuales, proteróginas, pentámeras, actinomorfas o con cáliz ligeramente zigomorfo, con brácteas o sin ellas; sépalos imbricados, persistentes; pétalos valvados, carnosos, aquillados, más cortos que los sépalos, persistentes entre los carpelos maduros; estambres 10 (-11) en 2 verticilos, alternos, de 5 cada uno, opuestos a los pétalos, adnatos a la quilla de los pétalos; filamentos alargados, de 1.5-5 mm de largo, delgados; anteras sagitadas, exertas, 2 (-4)-loculares, introsas, atenuadas, con dehiscencia longitudinal; gineceo sincarpo, de 5 a 10 (-12) carpelos, libres en parte superior, pero unidos en la base; ovario súpero, unilocular; estilo libre, terminal, alargado, el estigma a lo largo de su parte ventral, por lo común divergente; óvulos solitarios, anátropos, péndulos, con placenta parietal; fruto una pseudo-drupa compuesta de 5 a 10 cocos o aquenios, aquillados en la parte dorsal, comprimidos en ambos lados y envueltos por los pétalos acrescentes; semillas comprimidas, con la testa membranosa, con 5 a 7 o más costillas longitudinales, con endospermo escaso, embrión recto.{{sinreferencias}}
+
+El número de cromosomas es de 2n = 40 (diploide), 2n = 60 o 2n = 80 (tetraploide).<ref>OGINUMA, K., M. NAKATA, M. SUZUKI AND H. TOBE. Karyomorphology of Coriaria (Coriariaceae): taxonomic implications. J. Pl. Research 104(4): 297–308, 1991.</ref><ref>OGINUMA, K., M. NAKATA, M. SUZUKI AND H. TOBE. Karyomorphology and taxonomy of Coriaria (Coriariaceae): a summary statement. In XV International Botanical Congress, Abstracts. 230 p., 1993.</ref>
+
+La hipótesis filogenética más moderna del orden Cucurbitales y su clasificación en familias y géneros puede ser encontrada en Schaefer y Renner (2011<ref>[http://www.umsl.edu/~renners/Schaefer%26Renner_Cucs_Taxon2011.pdf Schaefer y Renner. 2011. Phylogenetic relationships in the order Cucurbitales and a new classification of the gourd family (Cucurbitaceae). ''Taxon'' 60]</ref>).
+
+Las familias más pequeñas de Cucurbitales, como ésta, están descriptas en Kubitzki (2011<ref>Kubitzki, K. (ed.),The families and genera of vascular plants, vol. 10, Sapindales, Cucurbitales, Myrtaceae. Berlin: Springer.</ref>) y además, en lo que concierne a sus caracteres florales y vegetativos, en Matthews y Endress (2004<ref>[http://www.blackwell-synergy.com/links/doi/10.1111/j.1095-8339.2003.00281.x/pdf Matthews, M.L. y Endress, P.K. 2004. Comparative floral structure and systematics in Cucurbitales (Corynocarpaceae, Coriariaceae, Datiscaceae, Tetramelaceae, Begoniaceae, Cucurbitaceae, Anisophylleaceae). ''Bot. J. Linn. Soc.'' 145: 129–185.]</ref>), en Zhang et al. (2007<ref>Zhang, L.-B., Simmons, M.P. y Renner, S.S. 2007. A phylogeny of Anisophylleaceae based on six nuclear and plastid loci: Ancient disjunctions and recent dispersal between South America, Africa, and Asia. ''Molec. Phylog. Evol.'' 44: 1057–1067</ref>) y Renner et al. (2020<ref>[[Renner, S. S.]], V. D. Barreda, M. C. Tellería, L. Palazzesi, and T. M. Schuster. 2020. The evolution of Coriariaceae (Cucurbitales) in light of a new early Campanian (ca. 82 Mya) pollen record from Antarctica. Taxon 69(1): 87-99.</ref>), y estos trabajos también son una puerta de entrada hacia la vasta literatura morfológica de esas familias.
+
+== Clasificación ==
+
+La clasificación actual suele estar basada en el [[APG]].
+
+== Referencias ==
+{{Listaref}}
+
+== Enlaces externos ==
+
+* [http://www.chilebosque.cl/epiv/corusc.html Pictures of ''Coriaria ruscifolia'']
+{{control de autoridades}}
+
+[[Categoría:Coriariaceae| ]]

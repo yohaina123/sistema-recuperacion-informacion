@@ -1,0 +1,42 @@
+{{Ficha de taxón
+| name = ''Aniselytron''
+| image = 
+| image_width = 250px
+| image_caption = 
+| regnum = [[Plantae]]
+| subregnum = [[Tracheobionta]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo = [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Pooideae]]
+| tribus = [[Poeae]]
+| subtribus = [[Agrostidinae]]
+| genus = '''Aniselytron'''
+| genus_authority = [[Merr.]] 1910
+| subdivision_ranks = [[Especies]]
+| subdivision = <center>Ver texto.</center>
+| synonyms =
+* ''Aulacolepis'' [[Hack.]]
+* ''Neoaulacolepis'' [[Rauschert]]<ref name = Poa/> 
+}}
+'''''Aniselytron''''' es un [[Genus|género]] de plantas [[herbácea]]s de la familia [[Poaceae]].<ref name = Poa>{{cita web|url= http://delta-intkey.com/grass/www/aniselyt.htm|título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario de [[Sikkim]], norte de [[Birmania]], [[China continental|China]], [[Japón]], [[Taiwán]], isla de [[Luzón]] y [[Sabah]], al norte de [[Sumatra]].<ref name = Poa/> Comprende 15 [[especies]] descritas y de estas, solo 2 aceptadas.<ref>[http://www.theplantlist.org/tpl/search?q=Aniselytron ''Aniselytron'' en PlantList]</ref> 
+== Taxonomía ==
+El género fue descrito por [[Elmer Drew Merrill]] y publicado en ''[[Philippine Journal of Science]]'' 5: 328. 1910.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40014963 |título= ''Aniselytron''|fechaacceso=29 de junio de 2013 |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> La [[especie tipo]] es: ''[[Aniselytron agrostoides]]'' <small>[[Merr.]]</small>
+== Especies aceptadas ==
+A continuación se brinda un listado de las [[especie]]s del género ''Aniselytron'' aceptadas hasta julio de 2011, ordenadas alfabéticamente. Para cada una se indica el [[nombre binomial]] seguido del [[autor de nombre científico|autor]], abreviado según las convenciones y usos.
+* ''[[Aniselytron agrostoides]]'' <small>[[Merr.]]</small>
+* ''[[Aniselytron epileucum]]'' <small>([[Stapf]] ) [[Soják]]</small>
+
+== Referencias ==
+{{listaref}}
+== Bibliografía ==
+# Korthof, H. M. & J. F. Veldkamp. 1984. A revision of Aniselytron with some new combinations in Deyeuxia in SE. Asia (Gramineae). Gard. Bull. Singapore 37(2): 213–223.
+# Ma, H. Y. 2005. Taxonomic significance of leaf anatomy of Aniselytron (Poaceae) as an evidence to support its generic validity against Calamagrostis s.l. J. Pl. Res. 118(6): 401–414.
+== Enlaces externos ==
+* [http://images.google.co.uk/images?q=Aniselytron&safe=active Imágenes en Google]
+* [http://www.kew.org/data/grasses-db/www/gen00038.htm Grassbase - The World Online Grass Flora]
+
+{{Control de autoridades}}
+[[Categoría:Agrostidinae]]

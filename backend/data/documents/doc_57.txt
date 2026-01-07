@@ -1,0 +1,370 @@
+{{Ficha de taxón 
+| name = Aráceas
+| image         = Arum flower.jpg
+| image_width = 250 px
+| image_caption = Inflorescencia y espata de ''[[Xanthosoma roseum]]''
+| regnum        = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis       = [[Liliopsida]]
+| ordo          = [[Alismatales]]
+| familia       = '''Araceae''' (familia nº 30 en el LAPG III 2009<ref name="LAPG III 2009">Elspeth Haston, James E. Richardson, Peter F. Stevens, Mark W. Chase, David J. Harris. The Linear Angiosperm Phylogeny Group (LAPG) III: a linear sequence of the families in APG III Botanical Journal of the Linnean Society, Vol. 161, No. 2. (2009), pp. 128-131. doi:10.1111/j.1095-8339.2009.01000.x Key: citeulike:6006207</ref>)
+| subdivision_ranks = géneros
+| subdivision = '''[[Anexo:Géneros de Araceae]]'''
+}}
+[[Archivo:Alocasiamacrorrhiza1web.jpg|thumb|''Alocasia macrorrhiza''.]]
+
+Las '''aráceas''' ([[nombre científico]] '''Araceae''') son una [[familia (biología)|familia]] de plantas monocotiledóneas herbáceas que comprende unos 104 géneros y más de 3000 especies, fáciles de distinguir por su [[inflorescencia]] característica. Entre las aráceas se encuentran los conocidos aros o anturios (''[[Anthurium]]''), las calas (''[[Zantedeschia]]'') y los filodendros (''[[Philodendron]]''). Hoy en día también están anidadas en las aráceas las lentejas de agua (''[[Lemna]]'' y afines), tradicionalmente lemnáceas y aquí subfamilia [[Lemnoideae]]. Bastantes de las aráceas no lemnóideas son el grupo '''[[Aroideae|aroide]]''', las aráceas tradicionales. La familia es utilizada por sistemas de clasificación modernos como el [[sistema de clasificación APG III]] (2009<ref name="APG III 2009">{{cita publicación
+|autor=The Angiosperm Phylogeny Group III ("APG III", en orden alfabético: Brigitta Bremer, Kåre Bremer, Mark W. Chase, Michael F. Fay, James L. Reveal, Douglas E. Soltis, Pamela S. Soltis y Peter F. Stevens, además colaboraron Arne A. Anderberg, Michael J. Moore, Richard G. Olmstead, Paula J. Rudall, Kenneth J. Sytsma, David C. Tank, Kenneth Wurdack, Jenny Q.-Y. Xiang y Sue Zmarzty)
+|coautores=
+|año=2009
+|título=An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants: APG III.
+|revista=Botanical Journal of the Linnean Society
+|volumen=
+|número=161
+|páginas=105-121
+|id=
+|url=http://www3.interscience.wiley.com/journal/122630309/abstract
+|formato=pdf
+|fechaacceso=
+|publicación=
+|urlarchivo=https://wayback.archive-it.org/all/20170525104318/http://onlinelibrary.wiley.com/doi/10.1111/j.1095-8339.2009.00996.x/abstract
+|fechaarchivo=25 de mayo de 2017
+}}</ref>) y el [[Angiosperm Phylogeny Website|APWeb]] (2001 en adelante<ref name="APW">{{cita web
+|url =http://www.mobot.org/MOBOT/research/APweb/
+|título =Angiosperm Phylogeny Website (Versión 9, junio de 2008, y actualizado desde entonces)
+|fechaacceso = 12 de enero de 2009
+|apellido = Stevens
+|nombre =P. F.
+|año =2001 en adelante
+|idioma = inglés
+}}</ref>).
+
+Son plantas [[monocotiledónea]]s herbáceas, a veces arborescentes o como lianas (salvo en [[Lemnoideae]], donde el cuerpo vegetativo es reducido y globoso a taloide). [[Hoja]]s simples, enteras o lobuladas, en ocasiones fenestradas (con el limbo agujereado), a menudo grandes. La flor es en realidad la inflorescencia, las [[flor]]es son pequeñas, con perianto nulo o con 4-8 piezas escamosas. [[Inflorescencia]]s en espádice (espiga de eje carnoso, rodeada por una espata, que es la que suele ser confundida con el "pétalo" de la flor). 
+
+Esta familia es más diversa en las zonas tropicales del [[Nuevo Mundo]], aunque también están distribuidas por el [[Viejo Mundo]], en zonas cálidas.
+
+== Descripción ==
+:''Introducción teórica en [[Terminología descriptiva de las plantas]]
+
+[[Hierba]]s terrestres a acuáticas, o enredaderas con raíces aéreas, epífitas, o acuáticas flotantes, las últimas muchas veces muy reducidas con un cuerpo vegetativo más o menos taloide. Tallos muchas veces [[rizoma]]tosos, o [[cormo (tallo subterráneo)|cormos]], o tuberosos. 
+
+Cristales de [[rafidio]] ondulados de oxalato de calcio presentes en células especializadas, y con químicos asociados que causan irritación en boca y garganta si son ingeridos. [[Glucósido cianogenético|Compuestos cianogénicos]] muchas veces presentes, y a veces con [[alcaloide]]s. Muchas veces con laticíferos, canales de mucílago, o canales de resina, y [[látex]] acuoso o lechoso. 
+
+Las [[raíz (botánica)|raíces]] son muchas veces micorrícicas, sin pelos radicales.
+
+[[Tricoma|Pelos]] simples, pero muchas veces faltan.
+
+[[Hoja]]s alternas y espirales o dísticas, bifaciales, a veces basales, usualmente simples, la lámina muchas veces bien desarrollada, a veces fuertemente lobada, pinada o palmada compuesta o fenestrada, usualmente entera, con venación paralela, penni-paralela, o reticulada, envainadora en la base. Sin [[estípula]]s, pero pelos glandulares o pequeñas escamas a veces presentes en el nodo dentro de la vaina de la hoja.
+
+[[Inflorescencia]]s indeterminadas, usualmente terminales, formando una espiga de numerosas flores pequeñas empacadas dentro de un eje carnoso (un espádice), que puede ser estéril en el ápice, que usualmente tiene por debajo una gran bráctea como una hoja o un pétalo (una espata). La inflorescencia es reducida a 1-4 flores en un pequeño bolsillo en los taxones acuáticos flotantes ([[Lemnoideae]]).
+
+''[[Amorphophallus titanum]]'' es única en tener una de las inflorescencias más conspicuas de entre las angiospermas, mientras que ''[[Wolffia]]'' (una [[Lemnoideae]]) es única en tener las flores más pequeñas.
+
+[[Flor]]es pequeñas, bisexuales a unisexuales (plantas usualmente monoicas), radiales, sin brácteas individuales, sésiles, a veces olorosas. Normalmente se dispone las flores femeninas en forma proximal y las masculinas en forma distal en el espádice.
+
+[[Tépalo]]s usualmente 4-6 en 2 verticilos (raramente 8) o ausentes, separados a conados basalmente, inconspicuos y muchas veces carnosos, valvados o imbricados. [[Hipanto]] ausente.
+
+[[Estambre]]s 4, 6 u 8 (raramente 1-12), filamentos separados a conados, [[antera]]s a veces poricidas (abriéndose por poros), o de dehiscencia longitudinal o transversal, separadas a conadas. En flores bisexuales los estambres son antitépalos (las piezas están dispuestas en el mismo radio de los tépalos).
+
+[[Polen]] variado.
+
+[[Carpelo]]s usualmente 3 (raramente 1-cerca de 50), conados, [[ovario (Botánica)|ovario]] usualmente súpero, usualmente tantos lóculos como carpelos, placentación variada. 1 estilo y 1 estigma, puntado o capitado, corto, o ausente. 
+
+[[óvulo (Botánica)|Óvulos]] 1 a numerosos por carpelo, anátropos a ortótropos (usualmente anátropos y bitégmicos). 
+
+Sin [[nectario]]s.
+
+El [[fruto]] usualmente una baya (agrupadas en una infrutescencia), pero ocasionalmente utrícula, drupa, o como nuez. 
+
+Las [[semilla]]s son oleosas (a veces también con almidón), endospermadas (el [[endosperma]] a veces faltante), con una cubierta seminal a veces carnosa.
+
+== Ecología ==
+
+[[Cosmopolita]], pero mejor representado en regiones tropicales y subtropicales, muy común en bosques tropicales y tierras húmedas.
+
+Las inflorescencias de [[Araceae]] son [[polinización|polinizadas]] por muchos grupos de insectos, especialmente [[Coleoptera|escarabajos]], [[Diptera|moscas]] y [[Anthophila|abejas]]. La inflorescencia usualmente produce un fuerte olor y muchas veces también calor. El gineceo madura antes que el androceo, y cuando las flores son unisexuales, las flores femeninas maduran antes que las masculinas, facilitando la polinización cruzada.
+
+En ''[[Arisaema]]'', las plantas pequeñas (generalmente jóvenes) son masculinas y las más grandes (de más edad) son femeninas, con lo que se facilita la polinización cruzada.
+
+La [[dispersión (Botánica)|dispersión]] de las bayas verdes a brillantemente coloreadas es presumiblemente efectuada por pájaros o mamíferos. Los utrículos de ''[[Lemna]]'' y afines son dispersados por agua.
+
+== Filogenia ==
+:''Introducción teórica en [[Filogenia]]
+
+Unos pocos géneros de acuáticas flotantes muy reducidas, entre las que se incluyen ''[[Spirodela]], [[Landoltia]], [[Lemna]], [[Wolffia]]'', y ''[[Wolffiella]]'', fueron alguna vez segregadas en la familia [[Lemnaceae]] (ver Cronquist 1981,<ref name="Cronquist 1981">{{cita libro
+| apellido =Cronquist 
+| nombre =A.
+| título =An integrated system of classification of flowering plants.
+| url =https://archive.org/details/integratedsystem0000cron_x8b6
+| año =1981
+| editorial = [[Columbia University Press]]
+| ubicación =Nueva&nbsp;York
+}}</ref> Dahlgren ''et al.'' 1985,<ref name="Dahlgren et al. 1985">{{cita libro
+| apellido =Dahlgren 
+| nombre =R. M.
+| coautores =Clifford, H. T., Yeo, P. F.
+| título =The families of the monocotyledons.
+| url =https://archive.org/details/familiesofmonoco0000rmtd
+| edición =Springer-Verlag
+| año =1985
+| ubicación =Berlín
+}}</ref> den Hartog 1975,<ref name="den Hartog 1975">{{Cita publicación
+|autor =den Hartog, C.
+|año=1975
+|título=Thoughts about the taxonomical relationships within the Lemnaceae.
+|revista=Aquatic Bot.
+|número=1
+|páginas=407-416
+|fechaacceso= 25 de febrero de 2008
+}}</ref> Landolt 1980,<ref name="Landolt 1980">{{cita libro
+| apellido =Landolt
+| nombre =E.
+| título =Biosystematic investigation in the family of duckweeds (Lemnaceae), vol. 1, Key to the determination of taxa within the family of Lemnaceae.
+| año =1980
+| editorial = Veröff. Geobot. Inst. 
+| ubicación =ETH Stiftung Rübel Zürich
+| páginas =70: 13-21
+}}</ref> 1986,<ref name="Landolt 1986">{{cita libro
+| apellido =Landolt
+| nombre =E.
+| título =Bio-systematic investigation in the family of duckweeds (Lemnaceae), vol. 2, The family of Lemnaceae, a monographic study, vol. 1.
+| año =1986
+| editorial = Veröff. Geobot. Inst. 
+| ubicación =ETH Stiftung Rübel Zürich
+| páginas =71: 1-566
+}}</ref> Landolt y Kandeler 1987<ref name="Landolt y Kandeler 1987">{{cita libro
+| apellido =Landolt
+| nombre =E.
+| autor2 =Kandler, R.
+| título =Biosystematic investigation in the family of duckweeds (Lemnaceae), vol. 4, The family of Lemnaceae, a monographic study, vol. 2.
+| año =1987
+| editorial = Veröff. Geobot. Inst. 
+| ubicación =ETH Stiftung Rübel Zürich
+| páginas =95: 1-638
+}}</ref>), pero ahora son vistas como aráceas altamente modificadas (French ''et al.'' 1995,<ref name="French et al. 1995" /> Mayo ''et al.'' 1995,<ref name="Mayo et al. 1995" /> Stockey ''et al.'' 1997,<ref name="Stockey et al. 1997">{{Cita publicación
+ |autor        = Stockey, R. A.
+ |coautores    = Hoffman, G. L., Rothwell, G. W.
+ |año         = 1997
+ |título      = The fossil monocot ''Limnobiophyllum scutatum'': resolving the phylogeny of Lemnaceae.
+ |revista      = Amer. J. Bot.
+ |número      = 84
+ |páginas     = 355-368
+ |url          = http://www.amjbot.org/cgi/reprint/84/3/355
+ |formato      = pdf
+ |fechaacceso  = 25 de febrero de 2008
+ |publicación = 
+ |urlarchivo   = https://web.archive.org/web/20080706050216/http://www.amjbot.org/cgi/reprint/84/3/355
+ |fechaarchivo = 6 de julio de 2008
+}}</ref> Tam ''et al.'' 2004<ref name="Tam et al. 2004" />). En ''[[Lemna]], [[Landoltia]]'' y ''[[Spirodela]]'' la espata está representada por una vaina membranosa, mientras que falta completamente en ''[[Wolffia]] ''y'' [[Wolfiella]]''. 
+
+Si bien las secuencias de ''rbcL'' ubican a la aroidea acuática flotante mucho más grande ''[[Pistia]]'', en Aroideae, no está cercanamente emparentada con ''Lemna'' y demás (French ''et al.'' 1995<ref name="French et al. 1995" />).
+
+Araceae como aquí definido es considerado [[monofilético]] sobre la base de la morfología (Grayum 1990,<ref name="Grayum 1990">{{Cita publicación
+|autor =Grayum, M. H.
+|año=1990
+|título=Evolution and phylogeny of the Araceae.
+|revista=Ann. Missouri Bot. Gard.
+|número=77
+|páginas=628-697
+|url=http://links.jstor.org/sici?sici=0026-6493(1990)77%3A4%3C628%3AEAPOTA%3E2.0.CO%3B2-1&size=LARGE&origin=JSTOR-enlargePage.628-697
+|fechaacceso= 25 de febrero de 2008
+}}</ref> Mayo ''et al.'' 1995
+<ref name="Mayo et al. 1995">{{cita libro
+| apellido =Mayo 
+| nombre =S. J.
+| coautores =Bogner, J., Boyce, P.
+| editor =Rudall, P. J., Cribb, P. J., Cutler, D. F., y Humphries, C. J.
+| título =Monocotyledons: Systematics and evolution.
+| edición =Royal Botanic Gardens
+| año =1995
+| ubicación =Kew
+| páginas =277-286
+| capítulo =The Arales.
+}}</ref>) y secuencias de ADN cp (Chase ''et al.'' 1993,<ref name="Chase et al. 1993">{{Cita publicación
+|autor =Chase, M. W.
+|coautores=Soltis, D. E., Olmstead, R. G., Morgan, D., Les, D. H., Mishler, B. D., Duvall, M. R., Price, R. A., Hills, H. G., Qiu, Y.-L., Kron, K. A., Rettig, J. H., Conti, E., Palmer, J. D., Manhart, J. R., Sytsma, K. J., Michaels, H. J., Kress, W. J., Karol, K. G., Clark, W. D., Hedrén, M., Gaut, B. S., Jansen, R. K., Kim, K.-J., Wimpee, C. F., Smith, J. F., Furnier, G. R., Strauss, S. H., Xiang, Q.-Y., Plunkett, G. M., Soltis, P. S., Swensen, S. M., Williams, S. E., Gadek, P. A., Quinn, C. J., Eguiarte, L. E., Golenberg, E., Learn, G. H., Jr., Graham, S. W., Barrett, S. C. H., Dayanandan, S., y Albert, V. A.
+|año=1993
+|título=Phylogenetics of seed plants: An analysis of nucleotide sequences from the plastid gene ''rbcL''.
+|revista=Ann. Missouri Bot. Gard.
+|número=80
+|páginas=528-580
+|url=http://links.jstor.org/sici?sici=0026-6493(1993)80:3%3C528:POSPAA%3E2.0.CO;2-W
+|fechaacceso= 25 de febrero de 2008
+}}</ref> French ''et al.'' 1995<ref name="French et al. 1995">{{cita libro
+| apellido =French 
+| nombre =J. C.
+| coautores =Chung, M. G., Hur, Y. K.
+| editor =Rudall, P. J., Cribb, P. J., Cutler, D. F., y Humphries, C. J.
+| título =Monocotyledons: Systematics and evolution.
+| edición =Royal Botanic Gardens
+| año =1995
+| ubicación =Kew
+| páginas =255-275
+| capítulo =Chloroplast DNA phylogeny of the Ariflorae.
+}}</ref>). La familia probablemente es hermana del resto de las familias de [[Alismatales]] (Chase ''et al.'' 1995b,<ref name="Chase et al. 1995b">{{cita libro
+| apellido =Chase
+| nombre =M. W.
+| coautores =Stevenson, D. W., Wilkin, P., y Rudall, P. J.
+| editor =Rudall, P. J., Cribb, P. J., Cutler, D. F.
+| título =Monocotyledons: Systematics and evolution.
+| edición =Royal Botanic Gardens
+| año =1995b
+| ubicación =Kew
+| páginas =685-730
+| capítulo =Monocot systematics: A combined analysis.
+}}</ref> Dahlgren y Rasmussen 1983,<ref name="Dahlgren y Rasmussen 1983">{{Cita publicación
+|autor =Dahlgren, R. M. T.
+|autor2=Rasmussen, F. N.
+|año=1983
+|título=Monocotyledon evolution: Characters and phylogenetic estimation.
+|revista=Evol. Biol.
+|número=16
+|páginas=255-395
+|fechaacceso= 25 de febrero de 2008
+}}</ref> Dahlgren ''et al.'' 1985,<ref name="Dahlgren et al. 1985"/> Stevenson y Loconte 1995<ref name="Stevenson y Loconte 1995">{{cita libro
+| apellido =Stevenson 
+| nombre =D. W.
+| autor2 =Loconte, H.
+| editor =Rudall, P. J., Cribb, P. J., Cutler, D. F.
+| título =Monocotyledons: Systematics and evolution.
+| edición =Royal Botanic Gardens
+| año =1995
+| ubicación =Kew
+| páginas =543-578
+| capítulo =Cladistic analysis of monocot families.
+}}</ref>), por eso hoy en día se la ubica dentro de ese orden.
+
+Araceae fue dividida en muchas subfamilias sobre la base de la variación en hábito, arreglo de las hojas y morfología de las hojas, estructura de la inflorescencia, morfología floral, estructura del polen, anatomía, y número de cromosomas (Grayum 1990<ref name="Grayum 1990" />). Las relaciones filogenéticas también fueron hechas dentro de Araceae a través de secuencias de ''rbcL'' (French ''et al.'' 1995<ref name="French et al. 1995" />), de ''trnL-F'' (Tam ''et al.'' 2004<ref name="Tam et al. 2004">{{Cita publicación
+|autor =Tam, S.-M.
+|coautores=Boyce, P. C., Upson, T. M., Barabé, D., Bruneau, A., Forest, F., y Parker, J. S.
+|año=2004
+|título=Intergeneric and infrafamilial phylogeny of subfamily Monsteroideae (Araceae) revealed by chloroplast ''trnL-F'' sequences.
+|revista=Amer. J. Bot.
+|número=91
+|páginas=490-498
+|fechaacceso= 25 de febrero de 2008
+}}</ref>), y morfología (Mayo ''et al.'' 1998<ref name="Mayo et al. 1998">{{cita libro
+| apellido =Mayo
+| nombre =S. J.
+| coautores =Bogner, J., y Boyce, P. C.
+| editor =K. Kubitzki
+| título =The families and genera of vascular plants, vol. 4, Monocotyledons: Alismatanae and Commelinanae (except Gramineae).
+| año =1998
+| editorial = Springer-Verlag
+| ubicación =Berlin
+| páginas =26-74
+| capítulo =Araceae
+}}</ref>). 
+
+''[[Gymnostachys]], [[Orontium]], [[Symplocarpus]]'', y afines tienen tallos condensados que no son exactamente cormos pero son engrosados, y son hermanas del resto de la familia. La mayoría del resto de las aráceas están unidas por sus hojas con lámina expandida, un internodo grande en la inflorescencia entre la espata y la siguiente hoja por debajo de ella, la formación de una continuación del tallo en la axila de la penúltima hoja debajo de la espata, y más o menos basal la placentación. 
+
+Los taxones monoicos comprenden un gran clado, las '''[[Aroideae]]''', con 74 géneros (''[[Zamioculcas]], [[Dieffenbachia]], [[Spathicarpa]], [[Philodendron]], [[Caladium]], [[Syngonium]], [[Aglaonema]], [[Zantedeschia]], [[Amorphophallus]], [[Peltandra]], [[Asarum]], [[Arum]], [[Arisaema]], [[Alocasia]], [[Colocasia]]'', y ''[[Pistia]]'', Mayo ''et al.'' 1998<ref name="Mayo et al. 1998" />). 
+
+Un segundo gran clado, las '''[[Monsteroideae]]''', está delimitado en la base de una espata indiferenciada (es decir sin porción tubular) que es prontamente caduca o marcescente, con una zona de abscisión basal diferenciada. Este grupo incluye géneros como ''[[Monstera]], [[Scindapsus]]'', y ''[[Epipremnum]]''. ''[[Spathiphyllum]]'' y afines pueden estar emparentados con estos (French ''et al.'' 1995<ref name="French et al. 1995" />). 
+
+''[[Pothos (planta)|Pothos]]'' y parientes, y ''[[Anthurium]]'', forman las '''[[Pothoideae]]''', estas plantas se caracterizan por una venación de la hoja fina con venas secundarias y terciarias formando venas cruzadas a las primarias (Mayo ''et al.'' 1998<ref name="Mayo et al. 1998" />).
+
+== Taxonomía ==
+:''Introducción teórica en [[Taxonomía]]
+
+La familia fue reconocida por el APG III (2009<ref name="APG III 2009" />), el Linear APG III (LAPG III 2009<ref name="LAPG III 2009" />) le asignó el número de familia 30. La familia ya había sido reconocida por el APG II (2003<ref name="APG II 2003">{{Enlace roto|1={{Cita publicación
+ |autor       = APG II
+ |año        = 2003
+ |título     = An Update of the Angiosperm Phylogeny Group Classification for the orders and families of flowering plants: APG II.
+ |revista     = Botanical Journal of the Linnean Society
+ |número     = 141
+ |páginas    = 399-436
+ |url         = http://www.blackwell-synergy.com/doi/pdf/10.1046/j.1095-8339.2003.t01-1-00158.x
+ |formato     = pdf
+ |fechaacceso = 12 de enero de 2009
+}} |2=http://www.blackwell-synergy.com/doi/pdf/10.1046/j.1095-8339.2003.t01-1-00158.x |bot=InternetArchiveBot }}</ref>).
+
+109 géneros, 2.830 especies.
+
+Los géneros más representados son ''[[Anthurium]]'' (900 especies), ''[[Philodendron]]'' (500 especies), ''[[Arisaema]]'' (150 especies), ''[[Homalomena]]'' (140 especies), ''[[Amorphophallus]]'' (100 especies), ''[[Schismatoglottis]]'' (100 especies), ''[[Spathiphyllum]]'' (60 especies), ''[[Monstera]]'' (50 especies), ''[[Pothos (planta)|Pothos]]'' (50 especies), ''[[Xanthosoma]]'' (40 especies), ''[[Dieffenbachia]]'' (40 especies), y ''[[Syngonium]]'' (30 especies).
+
+Para una lista completa de géneros ver [[Anexo:Géneros de Araceae]]
+
+[[Sinonimia (biología)|Sinónimos]] según el [[Angiosperm Phylogeny Website|APWeb]]:<ref name="APW" /> '''Arisaraceae''' Rafinesque, '''Caladiaceae''' Salisbury, '''Callaceae''' Bartling, '''Pistiaceae''' C. Agardh
+
+== Importancia económica ==
+
+Los cormos con almidón de ''[[Alocasia]], [[Colocasia]]'' (''[[Colocasia esculenta]]'' es el taro) y ''[[Xanthosoma]]'' (la especie ''[[Xanthosoma sagittifolium]]'') son comestibles después de un tratamiento apropiado para remover los químicos irritantes.
+
+Las bayas de ''[[Monstera]]'' ocasionalmente se comen.
+
+Otro taxón que es importante fuente de alimentación en los trópicos ("rootstocks", hojas, semillas, o frutos) es por ejemplo, ''[[Amorphophallus]]''.
+
+Los indígenas utilizan algunas aráceas para medicinas, fibras (de las raíces), o para veneno para flechas.
+
+La familia contiene numerosas ornamentales, entre las que se incluyen ''[[Philodendron]], [[Zantedeschia]]'' ("lirio de agua", "cala"), ''[[Anthurium]], [[Caladium]]'' ("oreja de elefante"), ''[[Colocasia]], [[Dieffenbachia]], [[Epipremnum]], [[Monstera]], [[Spathiphyllum]], [[Syngonium]], [[Aglaonema]], [[Xanthosoma]], [[Scindapsus]], [[Spathicarpa]], ''y'' [[Zamioculcas]]''.
+
+== Bibliografía ==
+
+* {{cita libro
+| apellido =Judd
+| nombre =W. S.
+| coautores =C. S. Campbell, E. A. Kellogg, P. F. Stevens, M. J. Donoghue
+| título =Plant Systematics: A Phylogenetic Approach, Third edition.
+| año =2007
+| editorial = Sinauer Associates
+| ubicación =Sunderland, Massachusetts
+| id = ISBN 978-0-87893-407-2
+| páginas =250-252
+| capítulo =Araceae
+}}
+
+* {{cita libro
+| apellido =Simpson
+| nombre =Michael G.
+| título =Plant Systematics.
+| año =2005
+| editorial = Elsevier Inc.
+| id = ISBN 0-12-644460-9 ISBN 978-0-12-644460-5
+| páginas =160
+| capítulo =Araceae
+}}
+
+* {{cita web
+|url =http://www.mobot.org/MOBOT/research/APweb/
+|título =Angiosperm Phylogeny Website (Versión 9, junio de 2008, y actualizado desde entonces)
+|fechaacceso = 12 de enero de 2009
+|apellido = Stevens
+|nombre =P. F.
+|año =2001 en adelante
+|idioma = inglés
+}}
+
+=== Referencias citadas ===
+
+{{Listaref|2}}
+
+== Enlaces externos ==
+* {{cita web
+ |url          = http://delta-intkey.com/angio/www/araceae.htm
+ |título      = Araceae
+ |fechaacceso  = 12 de febrero de 2008
+ |apellido     = Watson
+ |nombre       = L.
+ |autor2       = Dallwitz, M. J.
+ |obra         = [http://web.archive.org/web/http://delta-intkey.com/angio/www/index.htm The families of flowering plants: descriptions, illustrations, identification, and information retrieval.]  Version: 1st June 2007.
+ |idioma       = inglés
+ |urlarchivo   = https://web.archive.org/web/20080210155839/http://delta-intkey.com/angio/www/araceae.htm
+ |fechaarchivo = 10 de febrero de 2008
+}}
+
+* {{cita web
+ |url          = http://delta-intkey.com/angio/www/lemnacea.htm
+ |título      = Lemnaceae
+ |fechaacceso  = 12 de febrero de 2008
+ |apellido     = Watson
+ |nombre       = L.
+ |autor2       = Dallwitz, M. J.
+ |obra         = [http://web.archive.org/web/http://delta-intkey.com/angio/www/index.htm The families of flowering plants: descriptions, illustrations, identification, and information retrieval.]  Version: 1st June 2007.
+ |idioma       = inglés
+ |urlarchivo   = https://web.archive.org/web/20080213083915/http://delta-intkey.com/angio/www/lemnacea.htm
+ |fechaarchivo = 13 de febrero de 2008
+}}
+
+{{Control de autoridades}}
+[[Categoría:Araceae| ]]

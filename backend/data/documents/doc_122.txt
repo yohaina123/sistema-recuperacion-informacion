@@ -1,0 +1,93 @@
+{{Ficha de taxón
+| name = ''Arthrostylidium''
+| image = 
+| image_width = 250px
+| image_caption = 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Bambusoideae]]
+| tribus = [[Bambuseae]]
+| subtribus = [[Arthrostylidiinae]]
+| alliance = 
+| genus = '''Arthrostylidium'''
+| genus_authority = [[Rupr.]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = 
+Ver texto.
+}}
+
+'''''Arthrostylidium''''' es un [[Genus|género]] de plantas [[herbácea]]s perteneciente a la familia de las [[poáceas]].<ref>(en inglés) {{cita web |url=http://delta-intkey.com/grass/www/arthrost.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World |fechaarchivo=7 de octubre de 2008 |urlarchivo=https://web.archive.org/web/20081007111437/http://delta-intkey.com/grass/www/arthrost.htm |deadurl=yes }}</ref> Es originario de [[América]] donde se encuentra en el [[Caribe (zona)|Caribe]], [[Venezuela]] y [[Surinam]], región del [[Amazonas (Brasil)|Amazonas]] y los [[Andes]].<ref>[http://www.theplantlist.org/tpl/search?q=Arthrostylidium ''Arthrostylidium'' en PlantList]</ref>
+== Descripción ==
+Son [[bambú]]es cortos a medianos, sin espinas; con [[rizoma]]s paquimorfos. Tallos leñosos, cilíndricos, casi sólidos a generalmente fistulosos, erectos o semitrepadores e inclinados; nudos cerca de la mitad del tallo ramificando desde una sola yema, cubierta por un par de brácteas aplanadas; rama primaria con una prominencia en el entrenudo por debajo de la inserción de la rama; ramas escasas a numerosas en un grupo flabelado desde los nudos medios y superiores del tallo, raramente solitarias, la primaria generalmente más larga. Hojas de tallos con las láminas erectas. Hojas de las ramas con seudopecíolos cortos, aplanados; láminas aplanadas, lanceoladas, sin nervaduras pronunciadas en las comisuras. [[Inflorescencia]] generalmente un racimo bilateral, raramente una panícula unilateral racemosa. Espiguillas sésiles o subsésiles; [[gluma]]s 1 o 2; [[flósculo]] más inferior estéril; flósculos fértiles varios, bisexuales, hendidos; raquilla terminando en un flósculo estéril reducido; lodículas 3; estambres 3; estigmas 2. Fruto una [[cariópside]].<ref name = Trop/>
+
+== Taxonomía ==
+El género fue descrito por [[Franz Josef Ruprecht]] y publicado en ''[[Bambuseae (revista)|Bambuseae]]'' 27. 1839.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40020278 |título= ''Arthrostylidium''|fechaacceso=24 de enero de 2013 |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> La [[especie tipo]] es: ''[[Arthrostylidium cubense]]''
+== Especies ==
+{|
+|-valign=top
+|
+* ''[[Arthrostylidium angustifolium]]''
+* ''[[Arthrostylidium auriculatum]]''
+* ''[[Arthrostylidium banaoense]]''
+* ''[[Arthrostylidium canaliculatum]]''
+* ''[[Arthrostylidium chiribiquetense]]''
+* ''[[Arthrostylidium cubense]]''
+* ''[[Arthrostylidium distichum]]''
+* ''[[Arthrostylidium ecuadorense]]''
+* ''[[Arthrostylidium ekmanii]]''
+* ''[[Arthrostylidium excelsum]]''
+* ''[[Arthrostylidium farctum]]''
+* ''[[Arthrostylidium fimbriatum]]''
+* ''[[Arthrostylidium fimbrinodum]]''
+* ''[[Arthrostylidium grandifolium]]''
+* ''[[Arthrostylidium haitiense]]''
+* ''[[Arthrostylidium judziewiczii]]''
+|
+* ''[[Arthrostylidium longiflorum]]''
+* ''[[Arthrostylidium merostachyoides]]''
+* ''[[Arthrostylidium multispicatum]]''
+* ''[[Arthrostylidium obtusatum]]''
+* ''[[Arthrostylidium pubescens]]''
+* ''[[Arthrostylidium punctulatum]]''
+* ''[[Arthrostylidium reflexum]]''
+* ''[[Arthrostylidium sarmentosum]]''
+* ''[[Arthrostylidium scandens]]''
+* ''[[Arthrostylidium schomburgkii]]''
+* ''[[Arthrostylidium simpliciusculum]]''
+* ''[[Arthrostylidium urbanii]]''
+* ''[[Arthrostylidium venezuelae]]''
+* ''[[Arthrostylidium virolinense]]''
+* ''[[Arthrostylidium youngianum]]''
+|}
+== Véase también ==
+* [[Terminología descriptiva de las plantas]]
+* [[Anexo:Cronología de la botánica]]
+* [[Historia de la Botánica]]
+* [[Poaceae#Descripción|Características de las poáceas]]
+* [[Anexo:Taxonomía de Bambuseae]]
+== Referencias ==
+{{listaref}}
+== Bibliografía ==
+# Forzza, R. C. & et al. 2010. 2010 Lista de especies Flora do Brasil. https://web.archive.org/web/20150906080403/http://floradobrasil.jbrj.gov.br/2010/. 
+# Hitchcock, A. S. 1909. Catalogue of the Grasses of Cuba. Contr. U.S. Natl. Herb. 12(6): 183–258, vii–xi. 
+# Idárraga-Piedrahíta, A., R. D. C. Ortiz, R. Callejas Posada & M. Merello. (eds.) 2011. Fl. Antioquia: Cat. 2: 9–939. Universidad de Antioquia, Medellín.
+# Judziewicz, E. J. 2000. Arthrostylidium. In Catalogue of New World Grasses (Poaceae): I. Subfamilies Anomochlooideae, Bambusoideae, Ehrhartoideae, and Pharoideae. Contr. U.S. Natl. Herb. 39: 13–17. 
+# Luteyn, J. L. 1999. Páramos, a checklist of plant diversity, geographical distribution, and botanical literature. Mem. New York Bot. Gard. 84: viii–xv, 1–278.
+# McClure, F. A. 1955. Bamboos. In: J. R. Swallen, (ed.), Flora of Guatemala. Fieldiana, Bot. 24(2): 38–331.
+# Missouri Botanical Garden. MO Generic Names in Use
+# Morales, J. F. 2003. Poaceae. En: Manual de Plantas de Costa Rica. Vol. 3. B.E. Hammel, M.H. Grayum, C. Herrera & N. Zamora (eds.). Monogr. Syst. Bot. Missouri Bot. Gard. 93: 598–821.
+# Pohl, R. W. & G. Davidse. 1994. 7. Arthrostylidium Rupr. Fl. Mesoamer. 6: 197–198.
+# Soreng, R. J., G. Davidse, P. M. Peterson, F. O. Zuloaga, E. J. Judziewicz, T. S. Filgueiras & O. Morrone. 2003 and onwards. On-line taxonomic novelties and updates, distributional additions and corrections, and editorial changes since the four published volumes of the Catalogue of New World Grasses (Poaceae) published in Contr. U.S. Natl. Herb. vols. 39, 41, 46, and 48. http://www.tropicos.org/Project/CNWG:. In R. J. Soreng, G. Davidse, P. M. Peterson, F. O. Zuloaga, T. S. Filgueiras, E. J. Judziewicz & O. Morrone Internet Cat. New World Grasses. Missouri Botanical Garden, St. Louis. 
+# Stevens, W. D., C. Ulloa Ulloa, A. Pool & O. M. Montiel Jarquin. 2001. Flora de Nicaragua. Monogr. Syst. Bot. Missouri Bot. Gard. 85: i–xlii,.
+
+== Enlaces externos ==
+{{wikispecies|Arthrostylidium}}
+* [http://images.google.co.uk/images?q=Arthrostylidium&safe=active Imágenes en Google]
+* {{en}} [http://www.kew.org/data/grasses-db/www/gen00061.htm Grassbase - The World Online Grass Flora]
+
+{{Control de autoridades}}
+[[Categoría:Arthrostylidiinae]]

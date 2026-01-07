@@ -1,0 +1,353 @@
+{{Ficha de taxón
+| name = Agavoideae
+| image = Curtis's botanical magazine (Plate 2774) (8611175240).jpg
+| image_caption = ''[[Camassia scilloides]]''
+| regnum  = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Monocotyledoneae]]
+| ordo    = [[Asparagales]]
+| familia = [[Asparagaceae]]
+| subfamilia = '''Agavoideae'''
+| subdivision_ranks = genus
+| subdivision = Ver texto
+}}
+
+Las '''agavóideas''' ([[nombre científico]] '''Agavoideae''') forman una [[familia (biología)|subfamilia]] de plantas [[monocotiledónea]]s distribuidas más o menos por todo el mundo y especialmente diversas en [[México]], donde ''[[Agave]]'' tiene importantes usos económicos (por ejemplo es utilizado para elaborar [[tequila]] y [[mezcal]]). Muchos miembros de esta subfamilia son arborescentes, como el [[árbol de Josué]] (una especie de ''[[Yucca]]''). Las [[hoja]]s son muchas veces grandes, xeromórficas, fibrosas o raramente suculentas, en rosetas en la base o el final de las ramas. Las flores presentan 6{{esd}}tépalos y 6{{esd}}estambres, y el [[ovario (Botánica)|ovario]] es súpero o ínfero. La subfamilia fue reconocida por sistemas de clasificación modernos como el [[sistema de clasificación APG III]] (2009)<ref name="APG III 2009">{{cita publicación
+|autor=The Angiosperm Phylogeny Group III ("APG III", en orden alfabético: Brigitta Bremer, Kåre Bremer, Mark W. Chase, Michael F. Fay, James L. Reveal, Douglas E. Soltis, Pamela S. Soltis y Peter F. Stevens, además colaboraron Arne A. Anderberg, Michael J. Moore, Richard G. Olmstead, Paula J. Rudall, Kenneth J. Sytsma, David C. Tank, Kenneth Wurdack, Jenny Q.-Y. Xiang y Sue Zmarzty)
+|coautores=
+|año=2009
+|título=An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants: APG III.
+|revista=Botanical Journal of the Linnean Society
+|volumen=
+|número=161
+|páginas=105-121
+|id=
+|url=http://www3.interscience.wiley.com/journal/122630309/abstract
+|formato=pdf
+|fechaacceso=
+|publicación=
+|urlarchivo=https://wayback.archive-it.org/all/20170525104318/http://onlinelibrary.wiley.com/doi/10.1111/j.1095-8339.2009.00996.x/abstract
+|fechaarchivo=25 de mayo de 2017
+}}</ref> y el [[Angiosperm Phylogeny Website|APWeb]] (2001 en adelante),<ref name="APW">{{cita web
+|url =http://www.mobot.org/mobot/research/apweb/
+|título =Angiosperm Phylogeny Website (Versión 9, junio de 2008, y actualizado desde entonces)
+|fechaacceso = 12 de enero de 2009
+|apellido = Stevens
+|nombre =P. F.
+|año =2001 en adelante
+|idioma = inglés
+}}</ref> y ya había sido reconocida por el [[APG II]] que dejaba como opción excluirla de un Asparagaceae ''sensu stricto'' como la familia Agavaceae (ver [[Asparagales]] para una discusión sobre estos [[clado]]s).
+
+== Descripción ==
+Usualmente [[hierba]]s grandes arrosetadas, o [[árbol]]es, o [[arbusto]]s, o subarbustos. Rizomatosas, algunas con tallos con crecimiento secundario anómalo. Presentan cristales de oxalato de calcio de tipo [[rafidio]] y [[saponina]]s esteroideas. [[tricoma|Pelos]] simples. Son acaulescentes (carecen de tallo salvo el que da las flores y frutos), o poseen rizoma, o bulbo, o son arborescentes. En los taxones con tallos, son ramificados simpodiales.
+
+[[Hoja]]s muchas veces grandes, xeromórficas, fibrosas o raramente suculentas, alternas y espirales, en rosetas en la base o el final de las ramas, simples, de margen entero a espinoso-serrado, y usualmente con una espina aguda en el ápice, con venación paralela, los haces vasculares asociados con fibras gruesas y fuertes, envainadoras en la base, sin [[estípula]]s.
+
+La [[inflorescencia]] es una panícula, un racimo, o una espiga en algunas que producen plántulas vegetativas.
+
+[[Flor]]es usualmente bisexuales, radiales a ligeramente bilaterales, muchas veces vistosas, bracteadas, hipóginas o epíginas. 
+
+El perianto es biseriado (posee dos verticilos), homoclamídeo (6{{esd}}[[tépalo]]s iguales dispuestos en dos verticilos de 3{{esd}}piezas cada uno), separados a connados, y perianto entonces tubular a acampanado, imbricado, petaloideos, no punteados, y usualmente blancos a amarillos. [[Hipanto]] presente en algunas.
+
+6{{esd}}[[estambre]]s, filamentos separados, a veces adnatos al perianto, filamentos largos y delgados a cortos y gruesos. Anteras dorsifijas, versátiles, de dehiscencia longitudinal e introrsa, tetrasporangiadas, ditecas.
+
+[[Polen]] monosulcado.
+
+3{{esd}}[[carpelo]]s, connados, 3{{esd}}lóculos, ovario súpero o ínfero, con placentación axilar, estilo solitario, estigma diminuto, capitado a 3-lobado. Óvulos más o menos numerosos en cada lóculo y en 2{{esd}}filas por carpelo, anátropos, bitégmicos.
+
+Presentan [[nectario]]s en los septos del ovario.
+
+El [[fruto]] es una cápsula loculicida o septicida, o indehiscente, pero a veces es carnoso y de tipo baya.
+
+Las [[semilla]]s son aplanadas, la cubierta seminal con una costra negra (con [[fitomelanina]]s) y las capas interiores más o menos colapsadas.
+
+El [[cariotipo]] es usualmente de 5{{esd}}cromosomas grandes y 25{{esd}}cromosomas pequeños.
+
+Ver Verhoek (1998<ref name="Verhoek 1998">{{cita libro
+| apellido =Verhoek
+| nombre =S.
+| editor =Kubitzki, K.
+| título =The families and genera of vascular plants, vol 3, Monocotyledons: Lilianae (except Orchidaceae).
+| año =1998
+| editorial = Springer-Verlag
+| ubicación =Berlin
+| páginas =60-70
+| capítulo =Agavaceae
+}}</ref>) para información adicional sobre la familia.
+
+== Ecología ==
+[[Archivo:Agave chiapensis whole.jpg|thumb|left|''[[Agave chiapensis]]'' en floración.]]
+[[Archivo:Joshua tree 1.jpg|thumb|Hábito de ''[[Yucca]]'', el árbol de Josué.]]
+
+Ampliamente distribuidas en regiones templado-cálidas a tropicales del [[Nuevo Mundo]], y especialmente diversas en [[México]], pero introducidas en el [[Viejo Mundo]].
+
+Características de hábitats áridos y semiáridos. Muchas veces tienen fotosíntesis de tipo CAM.
+
+Las vistosas flores de ''[[Yucca]]'' y ''[[Hesperoyucca]]'' son visitadas por pequeñas polillas del género ''[[Tegeticula]]'' que tienen una relación simbiótica con estas plantas, las polillas hembra transportan el polen y oviponen en los ovarios (las larvas que se desarrollan dentro se comen algunas semillas). Otros géneros son polinizados por pájaros (muchas especies de ''[[Beschornea]]'') o murciélagos (muchas especies de ''[[Agave]]'') o abejas. 
+
+Las semillas negras son típicamente [[dispersión (Botánica)|dispersadas]] por viento, y las especies de frutos carnosos son dispersadas por animales.
+
+== Filogenia ==
+
+Agavoideae está relacionada con Scilloideae ([[Hyacinthaceae]]) y Brodiaeoideae ([[Themidaceae]]), y la posición filogenética de algunos géneros es problemática. Sin embargo, tanto los caracteres fenotípicos como del ADN sostienen la [[monofilia]] de la subfamilia (Bogler y Simpson 1995,<ref name="Bogler y Simpson 1995">{{Cita publicación
+|autor =Bogler, D. J.
+|autor2=Simpson, B. B.
+|año=1995
+|título=A chloroplast DNA study of the Agavaceae.
+|revista=Syst. Bot.
+|número=20
+|páginas=191-205
+|url=http://links.jstor.org/sici?sici=0363-6445(199504/06)20:2%3C191:ACDSOT%3E2.0.CO;2-L
+|fechaacceso= 25 de febrero de 2008
+}}</ref> 1996,<ref name="Bogler y Simpson 1996">{{Cita publicación
+|autor =Bogler, D. J.
+|autor2=Simpson, B. B.
+|año=1996
+|título=Phylogeny of Agavaceae based on ITS rDNA sequence variation.
+|revista=Amer. J. Bot.
+|número=83
+|páginas=1225-1235
+|url=http://links.jstor.org/sici?sici=0002-9122(199609)83:9%3C1225:POABOI%3E2.0.CO;2-6
+|fechaacceso= 25 de febrero de 2008
+}}</ref> Bogler ''et al.'' 2006,<ref name="Bogler et al. 2006">{{Cita publicación
+|autor =Bogler, D. J.
+|coautores=Pires, J. C., y Francisco-Ortega, J.
+|año=2006
+|título=:Phylogeny of Agavaceae based on ''ndhF, rbcL,'' and ITS sequences: implications of molecular data for classification.
+|revista=Aliso
+|número=22
+|páginas=313-328
+|fechaacceso= 25 de febrero de 2008
+}}</ref> Chase ''et al.'' 2000,<ref name="Chase et al. 2000">{{cita libro
+| apellido =Chase
+| nombre =M. W.
+| coautores =Soltis, D. E., Soltis, P. S., Rudall, P. J., Fay, M. F., Hahn, W. H., Sullivan, S., Joseph, J., Molvray, M., Kores, P. J., Givnish, T. J., Sytsma, K. J., y Pires, J. C.
+| editor =Wilson, K. L. y Morrison, D. A.
+| título =Monocots: Systematics and evolution.
+| edición =CSIRO Publ.
+| año =2000
+| ubicación =Collingwood, Australia
+| páginas =3-16
+| capítulo =Higher-level systematics of the monocotyledons: An assessment of current knowledge and a new classification.
+}}</ref> Pires ''et al.'' 2004).<ref name="Pires et al. 2004">{{Enlace roto|1={{Cita publicación
+ |autor       = Pires, J. C.
+ |coautores   = Maureira, I. J., Rebman, J. P., Salazar, G. A., Cabrera, L. I., Fay, M. F., y Chase, M. w.
+ |año        = 2004
+ |título     = Molecular data confirm the phylogenetic placement of the enigmatic ''Hesperocallis'' (Hesperocallidaceae) with ''Agave''.
+ |revista     = Madroño
+ |número     = 51
+ |páginas    = 307-311
+ |url         = http://apt.allenpress.com/perlserv/?request=get-abstract&doi=10.1043%2F0024-9637(2004)051%5B0307%3AMDCTPP%5D2.3.CO%3B2&ct=1
+ |fechaacceso = 25 de febrero de 2008
+}} |2=http://apt.allenpress.com/perlserv/?request=get-abstract&doi=10.1043%2F0024-9637(2004)051%5B0307%3AMDCTPP%5D2.3.CO%3B2&ct=1 |bot=InternetArchiveBot }}</ref> 
+
+''[[Camassia]], [[Hastingsia]]'', y ''[[Chlorogalum]]'' (usualmente tratadas en [[Hyacinthaceae]], como la subfamilia [[Chlorogaloideae]]) y ''[[Hosta]]'' (usualmente ubicada en [[Hostaceae]]) están incluidas aquí (ver Chase ''et al.'' 1995a,<ref name="Chase et al. 1995a">{{cita libro
+| apellido =Chase
+| nombre =M. W.
+| coautores =Duvall, M. R., Hills, H. G., Conran, J. G., Cox, A. V., Eguiarte, L. E., Hartwell, J., Fay, M. F., Caddick, L. R., Cameron, K. M., y Hoot, S.
+| editor =Rudall, P. J., Cribb, P. J., Cutler, D. F.
+| título =Monocotyledons: Systematics and evolution.
+| edición =Royal Botanic Gardens
+| año =1995
+| ubicación =Kew
+| páginas =109-137
+| capítulo =Molecular systematics of Lilianae.
+}}</ref> 2000,<ref name="Chase et al. 2000" /> Bogler y Simpson 1995,<ref name="Bogler y Simpson 1995" /> 1996,<ref name="Bogler y Simpson 1996" /> Bogler ''et al.'' 2006,<ref name="Bogler et al. 2006" /> Pfosser y Speta 1999).<ref name="Pfosser y Speta 1999">{{Cita publicación
+|autor =Pfosser, M.
+|autor2=Speta, F.
+|año=1999
+|título=:Phylogenetics of Hyacinthaceae based on plastid DNA sequences.
+|revista=Ann. Missouri Bot. Gard.
+|número=86
+|páginas=852-875
+|url=http://links.jstor.org/sici?sici=0026-6493(199923)86:4%3C852:POHBOP%3E2.0.CO;2-L
+|fechaacceso= 25 de febrero de 2008
+}}</ref> ''[[Hosta]]'' es un género de hierbas rizomatosas con hojas de lámina ancha con venas paralelas prominentes, racimos de un solo lado de flores de tipo lirio, y cápsulas con semillas negras. Estos 4 géneros también tienen un [[cariotipo]] distintivo bimodal.
+
+Los datos moleculares (Chase ''et al.'' 1995a,<ref name="Chase et al. 1995a" /> 2000,<ref name="Chase et al. 2000" /> Rudall ''et al.'' 1997b)<ref name="Rudall et al. 1997b">{{Cita publicación
+|autor =Rudall, P.
+|coautores=Chase, M. W., y Conran, J. G.
+|año=1997b
+|título=New circunscriptions and a new family of asparagoid lilies: genera formerly included in Anthericaceae.
+|revista=Kew Bull.
+|número=51
+|páginas=667-680
+|fechaacceso= 25 de febrero de 2008
+}}</ref> también sostienen la inclusión aquí de ''[[Anthericum]], [[Chlorophytum]]'' y afines (usualmente ubicados en [[Anthericaceae]]), un grupo de hierbas rizomatosas con hojas en roseta basal, lo que lleva a un Agavoideae "en sentido amplio", que no es fácil de caracterizar.
+
+Las agavóideas leñosas son usualmente divididas entre el clado de ''Yucca'' (que contiene por ejemplo a ''[[Yucca]], [[Hesperaloe]], [[Hesperoyucca]]'') con un ovario súpero y anteras pequeñitas, y el clado de ''Agave'' (que contiene por ejemplo a ''[[Agave]], [[Furcraea]], [[Manfreda]], [[Polianthes]]''), con un ovario ínfero y anteras elongadas (Dahlgren ''et al.'' 1985).<ref name="Dahlgren et al. 1985">{{cita libro
+| apellido =Dahlgren 
+| nombre =R. M.
+| coautores =Clifford, H. T., Yeo, P. F.
+| título =The families of the monocotyledons.
+| url =https://archive.org/details/familiesofmonoco0000rmtd
+| edición =Springer-Verlag
+| año =1985
+| ubicación =Berlín
+}}</ref> Los dos son [[monofilético]]s (Bogler y Simpson 1995,<ref name="Bogler y Simpson 1995" /> 1996).<ref name="Bogler y Simpson 1996" /> 
+
+La subfamilia muchas veces ha sido circunscripta de una forma más amplia (Cronquist 1981),<ref name="Cronquist 1981">{{cita libro
+| apellido =Cronquist 
+| nombre =A.
+| título =An integrated system of classification of flowering plants.
+| url =https://archive.org/details/integratedsystem0000cron_x8b6
+| año =1981
+| editorial = [[Columbia University Press]]
+| ubicación =Nueva&nbsp;York
+}}</ref> incluyendo géneros que aquí son incluidos en Nolinoideae (antes [[Ruscaceae]], ''[[Nolina]], [[Dasylirion]], [[Beaucarnea]], [[Dracaena]], ''y'' [[Sansevieria]]''), y ''[[Cordyline]]'' (en Lomandroideae, antes [[Laxmanniaceae]]). Una subfamilia así definida es morfológicamente heterogénea, unificada solo por el hábito leñoso, y claramente [[polifilético|polifilética]] (Dahlgren ''et al.'' 1985,<ref name="Dahlgren et al. 1985" /> Chase ''et al.'' 1995a,<ref name="Chase et al. 1995a" /> b,<ref name="Chase et al. 1995b">{{cita libro
+| apellido =Chase
+| nombre =M. W.
+| coautores =Stevenson, D. W., Wilkin, P., y Rudall, P. J.
+| editor =Rudall, P. J., Cribb, P. J., Cutler, D. F.
+| título =Monocotyledons: Systematics and evolution.
+| edición =Royal Botanic Gardens
+| año =1995b
+| ubicación =Kew
+| páginas =685-730
+| capítulo =Monocot systematics: A combined analysis.
+}}</ref> Bogler y Simpson 1995,<ref name="Bogler y Simpson 1995" /> 1996,<ref name="Bogler y Simpson 1996" /> Rudall ''et al.'' 1997a).<ref name="Rudall et al. 1997a">{{Cita publicación
+|autor =Rudall, P.
+|coautores=Furness, C. A., Chase, M. W., y Fay, M. F.
+|año=1997a
+|título=Microsporogenesis and pollen sulcus type in Asparagales (Lilianae).
+|revista=Canad. J. Bot.
+|número=75
+|páginas=408-430
+|url=http://cat.inist.fr/?aModele=afficheN&cpsidt=10769694
+|fechaacceso= 25 de febrero de 2008
+}}</ref>
+
+== Taxonomía ==
+
+La subfamilia fue reconocida por el APG III (2009).<ref name="APG III 2009" /> La subfamilia ya había sido reconocida por el APG II (2003)<ref name="APG II 2003">{{Enlace roto|1={{Cita publicación
+ |autor       = APG II
+ |año        = 2003
+ |título     = An Update of the Angiosperm Phylogeny Group Classification for the orders and families of flowering plants: APG II.
+ |revista     = Botanical Journal of the Linnean Society
+ |número     = 141
+ |páginas    = 399-436
+ |url         = http://www.blackwell-synergy.com/doi/pdf/10.1046/j.1095-8339.2003.t01-1-00158.x
+ |formato     = pdf
+ |fechaacceso = 12 de enero de 2009
+}} |2=http://www.blackwell-synergy.com/doi/pdf/10.1046/j.1095-8339.2003.t01-1-00158.x |bot=InternetArchiveBot }}</ref> que dejaba como opción excluirla de un Asparagaceae ''sensu stricto'' como la familia Agavaceae.
+
+[[Archivo:Pasithea.JPG|thumb|''[[Pasithea]]''.]]
+La subfamilia consta de 25{{esd}}géneros y 637{{esd}}especies (Judd ''et al.'' 2007). Los géneros más representados son ''[[Agave]]'' (300{{esd}}especies), ''[[Chlorophytum]]'' (150{{esd}}especies), ''[[Anthericum]]'' (65{{esd}}especies), ''[[Yucca]]'' (40{{esd}}especies) y ''[[Hosta]]'' (40{{esd}}especies).
+
+=== Géneros ===
+<div style="-moz-column-count:3; column-count:3;">
+* ''[[Agave]]
+* ''[[Allibertia]]
+* ''[[Anemarrhena]]
+* ''[[Anthericum]]
+* ''[[Behnia]]
+* ''[[Beschorneria]]
+* ''[[Bravoa]]
+* ''[[Calodracon]]
+* ''[[Camassia]]
+* ''[[Chamaescilla]]
+* ''[[Charlwoodia]]
+* ''[[Chlamydia (planta)|Chlamydia]]
+* ''[[Chlorogalum]]
+* ''[[Chlorophytum]]
+* ''[[Cohnia]]
+* ''[[Comospermum]]
+* ''[[Cordyline]]
+* ''[[Delpinoa]]
+* ''[[Dracaenopsis]]
+* ''[[Echeandia]]
+* ''[[Fourcroea]]
+* ''[[Furcraea]]
+* ''[[Furcroya]]
+* ''[[Ghiesbreghtia]]
+* ''[[Herreria]]
+* ''[[Hesperaloe]]
+* ''[[Hesperocallis]]
+* ''[[Hesperoyucca]]
+* ''[[Leucocrinum]]
+* ''[[Littaea]]
+* ''[[Manfreda]]
+* ''[[Pasithea]]
+* ''[[Polianthes]]
+* '' [[Prochnyanthes]]
+* ''[[Pseudobravoa]]
+* ''[[Yucca]]''
+</div>
+=== Sinonimia ===
+
+Estos nombres son [[Sinonimia (biología)|sinónimos]] de alguna de las tribus de Agavoideae, según el [[Angiosperm Phylogeny Website|APWeb]]<ref name="APW" /> (visitado en enero de 2009): Anemarrhenaceae, Anthericaceae, Behniaceae, Chlorogalaceae, Funkiaceae, Herreriaceae, Hesperocallidaceae, Hostaceae, Nolinaceae, Yuccaceae.
+
+== Importancia económica ==
+[[Archivo:Agave americana.jpg|miniaturadeimagen|Maguey manso o pulquero (''Agave salmiana'')]]
+Muchas especies de ''[[Agave]]'', ''[[Furcraea]]'', y ''[[Yucca]]'' son usadas como fuente de fibra, por ejemplo las hojas de ''[[Agave sisalana]]''.
+
+''[[Agave fourcroydes]]'' es la fuente del [[henequén]].
+
+Unas pocas especies de ''[[Agave]]'' se fermentan para producir [[tequila]] (los tallos con flores jóvenes fermentados y destilados de ''[[Agave tequilana]]'') y [[mezcal]]. ''[[Agave salmiana]]'' se fermenta para producir [[pulque]]. 
+
+Tanto ''[[Agave]]'' como ''[[Yucca]]'' son utilizadas en la manufactura de contraceptivos orales (debido a sus [[saponina]]s esteroideas). 
+
+Algunas culturas indígenas utilizan plantas de esta familia como fuente de fibra, alimentación, bebidas, jabón y medicinas.
+
+Finalmente, muchos géneros, como ''[[Agave]]'', ''[[Hosta]], [[Manfreda]], [[Polianthes]], ''y'' [[Yucca]]'', son utilizadas como ornamentales.
+
+== Bibliografía ==
+
+* {{cita libro
+| apellido =Judd
+| nombre =W. S.
+| coautores =C. S. Campbell, E. A. Kellogg, P. F. Stevens, M. J. Donoghue
+| título =Plant Systematics: A Phylogenetic Approach, Third edition.
+| año =2007
+| editorial = Sinauer Associates
+| ubicación =Sunderland, Massachusetts
+| isbn = 978-0-87893-407-2
+| páginas =268-269
+| capítulo =Agavaceae
+}}
+
+* {{cita libro
+| apellido =Simpson
+| nombre =Michael G.
+| título =Plant Systematics.
+| año =2005
+| editorial = Elsevier Inc.
+| isbn = 0-12-644460-9
+| id = {{ISBN|978-0-12-644460-5}}
+| páginas =165
+| capítulo =Agavaceae
+}}
+
+=== Referencias citadas ===
+
+{{Listaref|2}}
+
+== Enlaces externos ==
+
+* {{cita web
+ |url          = http://delta-intkey.com/angio/www/agavacea.htm
+ |título      = Agavaceae
+ |fechaacceso  = 25 de enero de 2009
+ |apellido     = Watson
+ |nombre       = L.
+ |autor2       = Dallwitz, M. J.
+ |obra         = [http://web.archive.org/web/http://delta-intkey.com/angio/www/index.htm The families of flowering plants: descriptions, illustrations, identification, and information retrieval.]  Version: 25th November 2008
+ |idioma       = inglés
+ |urlarchivo   = https://web.archive.org/web/20090201131947/http://delta-intkey.com/angio/www/agavacea.htm
+ |fechaarchivo = 1 de febrero de 2009
+}}
+* {{cita web
+ |url          = http://delta-intkey.com/angio/www/antheric.htm
+ |título      = Anthericaceae
+ |fechaacceso  = 25 de enero de 2009
+ |apellido     = Watson
+ |nombre       = L.
+ |autor2       = Dallwitz, M. J.
+ |obra         = [http://web.archive.org/web/http://delta-intkey.com/angio/www/index.htm The families of flowering plants: descriptions, illustrations, identification, and information retrieval.]  Version: 25th November 2008
+ |idioma       = inglés
+ |urlarchivo   = https://web.archive.org/web/20090201130649/http://delta-intkey.com/angio/www/antheric.htm
+ |fechaarchivo = 1 de febrero de 2009
+}}
+
+{{Control de autoridades}}
+[[Categoría:Agavoideae| ]]

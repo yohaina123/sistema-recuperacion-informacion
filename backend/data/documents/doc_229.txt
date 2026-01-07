@@ -1,0 +1,16 @@
+La '''baria''' (símbolo: '''baria''') es la unidad de [[presión]] del [[sistema cegesimal]]. 
+
+Se define como la presión ejercida por una fuerza de una [[dina (unidad de medida)|dina]] sobre una superficie de un [[centímetro cuadrado]].
+
+== Equivalencias ==
+: 1 baria = 1 dyn/cm² = 10 <sup>-6</sup> [[bar (unidad de presión)|bar]]
+: 1 baria = 0,1 Pa [[Pascal (unidad de presión)|pascal]]
+: 1 atm = 1 013 250 barias
+: 1 Pa = 10 barias
+
+== Enlaces externos ==
+* [http://www.bipm.org/utils/common/pdf/si_brochure_8_en.pdf Bureau International des Poids et Mesures] (inglés)
+
+{{Control de autoridades}}
+[[Categoría:Unidades de presión]]
+[[Categoría:Sistema Cegesimal de Unidades]]

@@ -1,0 +1,61 @@
+{{Ficha de taxón
+| name = Chaetium
+| image = 
+| image_width = 250px
+| image_caption = Nos falta una [[Wikipedia:Imágenes solicitadas|imagen]] para este artículo.
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Apogonia]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Panicoideae]]
+| tribus = [[Paniceae]]
+| subtribus = 
+| alliance = 
+| genus = '''Chaetium'''
+| genus_authority = [[Nees]]
+| subdivision_ranks = [[Especies]]
+| subdivision = Ver texto.
+| synonyms =
+* ''Berchtoldia'' [[J.Presl]]<ref name = Poa/>
+
+}}
+
+'''''Chaetium''''' es un [[Genus|género]] de plantas [[herbácea]]s perteneciente a la [[familia (biología)|familia]] de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/chaetium.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=22 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario tanto de [[Norteamérica]] como de [[Sudamérica]]. Comprende 4 [[especies]] descritas y de estas, solo 3 aceptadas.<ref>[http://www.theplantlist.org/tpl/search?q=Chaetium ''Chaetium'' en ''[[The Plant List]]'']</ref>
+
+Tiene hábito perenne. Los culmos son erectos (1/1); de 3–7 y excepcionalmente 12 [[dm]] de largo. La [[lígula]] tiene una membrana ciliada, o un rizo de pelos. La [[inflorescencia]] está compuesta de [[racimo]]s, a través de un eje central; erecta; unilateral. El raquis angular.
+== Descripción ==
+Son plantas perennes [[cespitosa]]s; tallos fistulosos, 40–100 cm de alto, erectos o ascendentes, simples o ramificados; entrenudos comprimidos, glabros; nudos barbados; plantas hermafroditas. Vainas escasamente carinadas, glabras excepto en los márgenes; [[lígula]] una membrana ciliada 0.3–0.4 mm de largo, los cilios 1.2–2.1 mm de largo; láminas lineares, 10–30 cm de largo y 3–7 mm de ancho, papiloso-pilosas. Inflorescencias terminales y axilares; [[panícula]]s 10–23 cm de largo y 1–2 cm de ancho; racimos erectos, adpresos; espiguillas pareadas, comprimidas dorsalmente, lanceoloides, aplanado-convexas, 8–10 mm de largo excluyendo las aristas, verdosas o purpúreas, con 2 flósculos; callo basal puntiagudo, 1.5–2.5 mm de largo, formado de la base de la gluma inferior y el entrenudo de la [[raquilla]]; desarticulación oblicua en la base del callo; glumas iguales, 6–10 mm de largo, más largas que los flósculos, herbáceas, 5–7-nervias, las aristas 20–35 mm de largo, flexuosas; [[flósculo]] inferior estéril; lema inferior 6–8 mm de largo, 3-nervia; pálea inferior ausente; flósculo superior bisexual; lema superior 6–8 mm de largo, lisa, atenuada o con una arista corta de hasta 2 mm de largo, los márgenes aplanados, cartácea; [[pálea]] superior atenuada en una arista corta; [[lodícula]]s 2; estambres 3, las anteras ca 1.5 mm de largo; estilos 2. Fruto una [[cariopsis]]; embrión ca 1/2 la longitud de la cariopsis; hilo ca 3/10 la longitud de la cariopsis, linear-oblongo.<ref name = Trop/>
+== Taxonomía ==
+El género fue descrito por [[Christian Gottfried Daniel Nees von Esenbeck]] y publicado en ''[[Flora Brasiliensis seu Enumeratio Plantarum]]'' 2(1): 269–270. 1829.<ref name="Trop">{{cita web |url=http://www.tropicos.org/Name/40005153 |título= ''Chaetium''|fechaacceso=17 de febrero de 2013 |obra=  Tropicos.org. [[Jardín Botánico de Misuri]]}}</ref> La [[especie tipo]] es: ''[[Chaetium festucoides]]'' [[Nees]]
+;[[Citología]]:
+Número de la base del [[cromosoma]], x = Aparentemente 13. 2n = 26. 2 [[ploidia]]s.<ref name = Poa/> 
+== Especies aceptadas ==
+A continuación se brinda un listado de las [[especie]]s del género ''Chaetium'' aceptadas hasta abril de 2014, ordenadas alfabéticamente. Para cada una se indica el [[nombre binomial]] seguido del [[autor de nombre científico|autor]], abreviado según las convenciones y usos.
+* ''[[Chaetium bromoides]]'' [[Benth.]]
+* ''[[Chaetium cubanum]]'' ([[C.Wright]]) [[Hitchc.]]
+* ''[[Chaetium festucoides]]'' [[Nees]]<ref>[http://www.theplantlist.org/tpl/search?q=Chaetium ''Chaetium'' en PlantList]</ref><ref>{{cita web|url=http://apps.kew.org/wcsp/namedetail.do?name_id=404194 |título=''Chaetium'' |obra= World Checklist of Selected Plant Families}}</ref>
+
+== Véase también ==
+* [[Terminología descriptiva de las plantas]]
+* [[Anexo:Cronología de la botánica]]
+* [[Historia de la Botánica]]
+* [[poaceae#Descripción|Características de las poáceas]]
+== Referencias ==
+{{listaref}}
+== Bibliografía ==
+# Forzza, R. C. & et al. 2010. 2010 Lista de espécies Flora do Brasil. https://web.archive.org/web/20150906080403/http://floradobrasil.jbrj.gov.br/2010/. 
+# Hitchcock, A. S. 1909. Catalogue of the Grasses of Cuba. Contr. U.S. Natl. Herb. 12(6): 183–258, vii–xi. 
+# McClure, F. A. 1955. Bamboos. In: J. R. Swallen, (ed.), Flora of Guatemala. Fieldiana, Bot. 24(2): 38–331.
+# Missouri Botanical Garden. MO Generic Names in Use
+# Morales, J. F. 2003. Poaceae. En: Manual de Plantas de Costa Rica. Vol. 3. B.E. Hammel, M.H. Grayum, C. Herrera & N. Zamora (eds.). Monogr. Syst. Bot. Missouri Bot. Gard. 93: 598–821.
+# Morrone, O., F. O. Zuloaga, M. O. Arriaga, R. Pozner & S. S. Aliscioni. 1998. Revisión sistemática y análisis cladístico del género Chaetium (Poaceae: Panicoideae: Paniceae). Ann. Missouri Bot. Gard. 85(3): 404–424. 
+# Pohl, R. W. 1994. 122. Chaetium Nees. Fl. Mesoamer. 6: 330–331.
+# Soreng, R. J., G. Davidse, P. M. Peterson, F. O. Zuloaga, E. J. Judziewicz, T. S. Filgueiras & O. Morrone. 2003 and onwards. On-line taxonomic novelties and updates, distributional additions and corrections, and editorial changes since the four published volumes of the Catalogue of New World Grasses (Poaceae) published in Contr. U.S. Natl. Herb. vols. 39, 41, 46, and 48. http://www.tropicos.org/Project/CNWG:. In R. J. Soreng, G. Davidse, P. M. Peterson, F. O. Zuloaga, T. S. Filgueiras, E. J. Judziewicz & O. Morrone Internet Cat. New World Grasses. Missouri Botanical Garden, St. Louis. 
+== Enlaces externos ==
+* [http://images.google.co.uk/images?q=Chaetium&safe=active Imágenes en Google]
+* [http://www.kew.org/data/grasses-db/www/gen00116.htm Grassbase - The World Online Grass Flora]
+
+{{Control de autoridades}}
+[[Categoría:Chaetium]]

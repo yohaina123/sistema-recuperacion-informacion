@@ -1,0 +1,47 @@
+{{Ficha de taxón
+| name = Chamaeraphis
+| image = 
+| image_width = 240px
+| image_caption = 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Apogonia]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Panicoideae]]
+| tribus = [[Paniceae]] 
+| genus = '''Chamaeraphis'''
+| genus_authority = [[R.Br.]]
+| species = '''''Chamaeraphis hordeacea'''''
+| species_authority = [[R.Br.]]
+| synonyms = 
+* ''Setosa'' [[Ewart]]<ref name = Poa /> 
+}}
+'''''Chamaeraphis''''' es un [[Genus|género]] [[monotípico]] de plantas [[herbácea]]s de la [[familia (biología)|familia]] de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/chamaera.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=23 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Su única [[especie]], '''''Chamaeraphis hordeacea''''', es originaria de [[Australia]].
+== Descripción ==
+Es una planta perenne. Con culmos de 25-60 cm de largo. La lígula es una membrana ciliolada.
+Inflorescencia compuesta de racimos que aparecen a lo largo de un eje central; en un falso pico bilateral; teniendo 1 espiguilla. Eje de la inflorescencia central aplanado. Raquis de hojas caducas; terminando en una extensión estéril; como una extensión de cerdas. Espiguillas solitarias y las fértiles sésiles. 
+== Taxonomía ==
+
+El género fue descrito por [[Robert Brown]] y publicado en ''[[Prodromus Florae Novae Hollandiae]]'' 1: 194. 1810.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/25520642 |título= ''Chamaeraphis hordeacea''|fechaacceso=23 de abril de 2014 |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> 
+;Sinonimia:
+* ''Panicum chamaeraphis'' Trin.	
+* ''Panicum hordeaceum'' (R.Br.) Raspail	
+* ''Setosa erecta'' Ewart & Cookson	
+* ''Setosa hordeacea'' (R.Br.) Ewart<ref>[http://www.theplantlist.org/tpl/record/kew-404376 ''Chamaeraphis hordeacea'' en PlantList]</ref><ref>{{cita web|url=http://apps.kew.org/wcsp/namedetail.do?name_id=404376 |título=''Chamaeraphis hordeacea'' |obra=World Checklist of Selected Plant Families|fechaacceso=23 de abril de 2014}}</ref>
+
+== Referencias ==
+{{listaref}}
+== Bibliografía ==
+# Sharp, D. & B. K. Simon. 2002. AusGrass: Grasses of Australia. CD-ROM, Version 1.0. CD–ROM.
+== Enlaces externos ==
+* [http://images.google.co.uk/images?q=Chamaeraphis&safe=active Imágenes en Google]
+* {{en}} [http://www.kew.org/data/grasses-db/www/gen00120.htm Grassbase - The World Online Grass Flora]
+
+{{Control de autoridades}}
+[[Categoría:Paniceae]]
+[[Categoría:Plantas herbáceas]]
+[[Categoría:Flora de Australia]]
+[[Categoría:Plantas descritas en 1810]]
+[[Categoría:Plantas descritas por Robert Brown]]

@@ -1,0 +1,9 @@
+{{museo}}
+Para crear un enlace puede poner entre dos corchetes, la [[URL]] y a continuación el texto a mostrar en la página, por ejemplo:
+
+ [ http://www.ati.es/novatica/glosario/glosario_internet.html#L enlaces ]
+   ____________________________________________________________ _______
+   |-> URL del enlace                                           |-> Texto a mostrar
+
+Note que para que esto sea efectivo tiene que eliminar los espacios que hay entre el texto y los corchetes, a excepción del existente entre la dirección y el texto a mostrar.
+Otra forma de incluir enlaces, es simplemente poniendo la [[URL]], y se formateará automáticamente al formato [[HTML]].

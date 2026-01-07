@@ -1,0 +1,125 @@
+{{Ficha de taxón
+| name = Butomáceas
+| image = Illustration Butomus umbellatus1.jpg
+| image_caption = '''''Butomus umbellatus'''''
+| image_width = 240px
+| regnum = [[Plantae]]
+| divisio  = [[Magnoliophyta]]
+| classis  = [[Monocotyledoneae]]
+| ordo = [[Alismatales]]
+| familia = '''Butomaceae''' (familia nº 33 en el LAPG III 2009<ref name="LAPG III 2009">Elspeth Haston, James E. Richardson, Peter F. Stevens, Mark W. Chase, David J. Harris. The Linear Angiosperm Phylogeny Group (LAPG) III: a linear sequence of the families in APG III Botanical Journal of the Linnean Society, Vol. 161, No. 2. (2009), pp. 128-131. doi:10.1111/j.1095-8339.2009.01000.x Key: citeulike:6006207 pdf: http://onlinelibrary.wiley.com/doi/10.1111/j.1095-8339.2009.01000.x/pdf</ref>)
+| familia_authority = Richard, ''nom. cons.''
+| genus = '''''Butomus''''' 
+| genus_authority =  [[Linneo|L.]], Sp. Pl.: 372 (1753).
+| species = '''B. umbellatus'''
+| binomial = Butomus umbellatus
+| binomial_authority = [[Linneo|L.]], Sp. Pl.: 372 (1753).
+}}
+
+Las '''butomáceas''' ([[nombre científico]] '''Butomaceae''' Mirb.) son una [[Familia (botánica)|familia]] de [[hierba]]s [[monocotiledónea]]s [[Planta perenne|perennes]], palustres o acuáticas, nativas de regiones templadas de [[Eurasia]] y naturalizadas en el noreste de [[Norteamérica]]. La familia está reconocida por sistemas de clasificación modernos como el [[sistema de clasificación APG III]] (2009<ref name="APG III 2009">{{cita publicación
+|autor=The Angiosperm Phylogeny Group III ("APG III", en orden alfabético: Brigitta Bremer, Kåre Bremer, Mark W. Chase, Michael F. Fay, James L. Reveal, Douglas E. Soltis, Pamela S. Soltis y Peter F. Stevens, además colaboraron Arne A. Anderberg, Michael J. Moore, Richard G. Olmstead, Paula J. Rudall, Kenneth J. Sytsma, David C. Tank, Kenneth Wurdack, Jenny Q.-Y. Xiang y Sue Zmarzty)
+|coautores=
+|año=2009
+|título=An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants: APG III.
+|revista=Botanical Journal of the Linnean Society
+|volumen=
+|número=161
+|páginas=105-121
+|id=
+|url=http://www3.interscience.wiley.com/journal/122630309/abstract
+|formato=pdf
+|fechaacceso=
+|publicación=
+|urlarchivo=https://wayback.archive-it.org/all/20170525104318/http://onlinelibrary.wiley.com/doi/10.1111/j.1095-8339.2009.00996.x/abstract
+|fechaarchivo=25 de mayo de 2017
+}}</ref>) y el [[Angiosperm Phylogeny Website|APWeb]] (2001 en adelante<ref name="APW">{{cita web
+|url =http://www.mobot.org/MOBOT/research/APweb/
+|título =Angiosperm Phylogeny Website (Versión 9, junio de 2008, y actualizado desde entonces)
+|fechaacceso = 12 de enero de 2009
+|apellido = Stevens
+|nombre =P. F.
+|coautores =
+|año =2001 en adelante
+|mes =
+|formato =
+|obra =
+|idioma = inglés
+|doi =
+|urlarchivo =
+|fechaarchivo =
+|cita =
+}}</ref>). En ellos la familia comprende un único [[género (biología)|género]], '''''Butomus''''', y una única [[especie]], '''''Butomus umbellatus''''', también conocida como '''junco florido'''. La familia puede ser reconocida por sus [[hoja]]s largas triangulares, y su [[inflorescencia]] bracteada, axilar, con escapo y en umbela. Las [[flor]]es son hermafroditas y hay dos verticilos de [[perianto]], si bien los dos son petaloideos. El [[fruto]] es un folículo.
+== Descripción ==
+Son hierbas perennes de hábitats húmedos, rizomatosas, con [[rizoma]] corto, con raíces fibrosas. Hojas basales o caulinares, revestimiento en la base, lineares, ensiformes o planas y dilatadas, todas, a menudo se estrechan arriba. Inflorescencia en forma de [[umbela]], fasciculadas en cimas terminales; involucro con 2 o 3 brácteas. Flores actinomorfas, por lo general largo pediceladas. Estambres generalmente 6-9, raramente 5 o numerosos, muy variables, los externos suelen ser estériles; filamentos aplanados o lineales, cortos o largos, libre, hipóginas; anteras basifijas, 2 unicelular, ovadas a oblongas, longitudinalmente dehiscentes, introrse. Carpelos (3 -) 9 (o muchos), superiores, verticiladas, libres o connados basalmente, sésiles en un recipiente plano, estilos muy cortos, la terminal en cada carpelo; óvulos numerosos, anátropos, placentas parietales. Fruto de 6-muchos folículos con semillas diminutas, suaves, exalbuminosa; embrión recto.
+== Taxonomía ==
+
+La familia fue descrita por [[Charles-François Brisseau de Mirbel]] y publicado en ''[[Histoire naturelle, générale et particulière, des plantes]]'' 8: 194. 1804.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/42000323 |título= ''Butomaceae''|fechaacceso=8 de octubre de 2013 |formato= |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> El [[género tipo]] es: ''[[Butomus]]'' L. 
+
+La familia fue reconocida por el [[APG III]] (2009<ref name="APG III 2009" />), el Linear APG III (2009<ref name="LAPG III 2009" />) le asignó el número de familia 33. La familia ya había sido reconocida por el APG II (2003<ref name="APG II 2003">{{enlace roto|1={{Cita publicación
+ |autor       = APG II
+ |año        = 2003
+ |título     = An Update of the Angiosperm Phylogeny Group Classification for the orders and families of flowering plants: APG II.
+ |revista     = Botanical Journal of the Linnean Society
+ |número     = 141
+ |páginas    = 399-436
+ |url         = http://www.blackwell-synergy.com/doi/pdf/10.1046/j.1095-8339.2003.t01-1-00158.x
+ |formato     = pdf
+ |fechaacceso = 12 de enero de 2009
+}} |2=http://www.blackwell-synergy.com/doi/pdf/10.1046/j.1095-8339.2003.t01-1-00158.x |bot=InternetArchiveBot }}</ref>).
+
+La familia como aquí circunscripta posee un único género y una única especie:
+
+* ''Butomus''
+** ''Butomus umbellatus'' [[L.]] - Junco florido<ref>Colmeiro, Miguel: «Diccionario de los diversos nombres vulgares de muchas plantas usuales ó notables del antiguo y nuevo mundo», Madrid, 1871.</ref>
+
+== Referencias ==
+
+* {{cita web
+|url =http://www.mobot.org/MOBOT/Research/APweb/orders/alismatalesweb.htm#Butomaceae
+|título =Butomaceae
+|fechaacceso = 12 de enero de 2009
+|apellido = Stevens
+|nombre =P. F.
+|coautores =
+|año =2001 en adelante
+|mes =
+|formato =
+|obra =[http://www.mobot.org/MOBOT/research/APweb/ Angiosperm Phylogeny Website (Versión 9, junio de 2008, y actualizado desde entonces)]
+|idioma = inglés
+|doi =
+|urlarchivo =
+|fechaarchivo =
+|cita =
+}}
+
+=== Referencias citadas ===
+
+{{listaref}}
+
+== Enlaces externos ==
+
+{{commonscat}}
+
+* {{cita web
+|url =http://delta-intkey.com/angio/www/butomace.htm
+|título =Butomaceae
+|fechaacceso =15 de enero de 2009
+|apellido =Watson
+|nombre =L.
+|coautores =M. J. Dallwitz
+|año =1992 en adelante
+|mes =
+|formato =
+|obra =[http://delta-intkey.com/angio/ The Families of Flowering Plants: Descriptions, Illustrations, Identification, and Information Retrieval. Versión: 25ava, noviembre de 2008]
+|idioma =inglés
+|doi =
+|urlarchivo =https://web.archive.org/web/20070103200438/http://delta-intkey.com/
+|fechaarchivo =3 de enero de 2007
+|cita =
+|deadurl =yes
+}}
+
+{{Control de autoridades}}
+[[Categoría:Alismatales]]
+[[Categoría:Familias de plantas]]
+[[Categoría:Plantas acuáticas]]

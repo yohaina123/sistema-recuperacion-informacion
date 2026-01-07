@@ -1,0 +1,136 @@
+{{Ficha de organización
+|nombre             = Amstrad Limited
+|eslogan            = 
+|logo               = Amstrad logo.svg
+|tipo               = [[Subsidiaria]]<ref>{{cita web|url=http://www.amstrad.com/about/profile.html|título=Amstrad Company Profile|editorial=|fechaacceso=10 de enero de 2016|urlarchivo=https://web.archive.org/web/20160112060340/http://www.amstrad.com/about/profile.html|fechaarchivo=12 de enero de 2016}}</ref>
+|símbolo_bursátil   = 
+|ISIN               = 
+|industria          = [[Electrónica]]
+|género             = <!-- solo usado en empresas de medios de comunicación y editoriales -->
+|fundación          = 1968
+|fundador           = [[Alan Sugar|Lord Sugar]]
+|nombres_anteriores = 
+|sede_central       = [[Brentwood (Essex)|Brentwood]], [[Essex]], [[Inglaterra]]
+|coordenadas        = <!-- {{coord}} coordenadas de la sede central -->
+|área_de_influencia = [[Europa]], [[Reino Unido]], [[Irlanda]]
+|título_líder1      = [[Director ejecutivo]]
+|nombre_líder1      = Simon Ball
+|título_líder2      = Managing Director
+|nombre_líder2      = Alun Webber
+|personas_clave     = 
+|productos          = 
+|producción         = 
+|marcas             = <!-- marcas registradas y/o comercializadas -->
+|servicios          = 
+|presupuesto        = 
+|ingresos           = {{profit}} 91.650.000 [[libra esterlina|£]] (2006)
+|beneficio_de_explotación = {{profit}} 26.940.000 [[libra esterlina|£]] (2006)
+|beneficio_neto     = {{profit}} 15.080.000 [[libra esterlina|£]] (2006)
+|activos            = 
+|capital_social     = 
+|matriz             = [[Sky plc|Sky]]
+|propietario        = [[Comcast]]
+}}
+
+'''Amstrad''' fue un fabricante de electrónica con base en [[Brentwood (Essex)|Brentwood]], [[Essex]], [[Inglaterra]], fundado en 1968 por [[Alan Sugar|Lord Alan Michael Sugar]] en el [[Reino Unido]]. El nombre es una contracción de '''A'''lan '''M'''ichael '''S'''ugar '''Trad'''ing. Entró en la [[Bolsa de Londres]] en 1980. A finales de la década de 1980 Amstrad logró hacerse con un 25% del mercado de [[Computadora|ordenadores]] en [[Europa]]. En la actualidad Amstrad no tiene actividad, aunque no se haya disuelto formalmente.<ref>{{cita web|título=Amstrad Ltd - Annual report and financial statements|url=https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/3IksXpYST_St5FCV8e4FiJvdqIWUuBqsnK3mKSHOfyc/application-pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAWRGBDBV3KN22CZMG%2F20200512%2Feu-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200512T090824Z&X-Amz-Expires=60&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEPj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMiJHMEUCIC9%2FKw3cSlk3dpZC5MCWY7U83OC1zUaqGaMUUWPvDkiFAiEAvzFNoPNDXNP2SRSY0dGmfqkysOiZ1ro3ipAm6gSERyAqtAMIQRACGgw0NDkyMjkwMzI4MjIiDCqVIvC5SLw%2FacRkeyqRA6eGOVtlODoZPjcUbfHBUmtzQ6LUgm5GH5U1fGdPhAxREaDHpSclNbPHrvT%2BCbY%2FMqKyHaX0UiN%2BiV0MOaKeHCWYFkroiSGJEKI9aNzM2A83lvV2RoZz9CK9JDbkmD4LCb0Tp2cQbWZrAFEd2zk5kOW50p7JGMJvHqSfqQI9q46Mr4BvZHF8pL5cyf%2FPBUBBrKwKgkd3uiZnZfMhMyzaFgdA3fZ7QEMBJW%2BE%2BP6Eegza4M8ARK%2FtpkmM8Ao5IF7PIwNgOxTWqjwQKarALWztGl7GkGHcLKu5u8D%2BL4rBokqba%2FcDbvYS1jAWt6F6QkC6CvJEptfMvJkfE93182pbg48zIRGLz0aRt5ILaHlAoJTSqAjNeqF1VWSIxoQVJhikVBKK46IxaEF2xs1WMOWNf0lXUcfW3jdSVnM2qqV5uVjVtKkBqL8pMZsQsTgNj%2BAcDaiDXrIkuYD9jLwsS7t3IEMu5dKXTvRjecM4LS5sO%2FvYK30DhZnKIh70WgDudjpQmOO5126eVTDzYK7Ia6ML6X5%2FMNad6fUFOusBrNJUEskgDLWdSSKNh503XdUtjlTf%2BcOty4AzPPfVhEpij3HOlagiK3EUqsnf5aHB2i7xFT5ftpXy6Ylss792XD1pp61bRJD%2B4jEEjLYp19O%2FoUN5ZEwl25WLIhC8wWgH6Emj%2FEMRD5KT%2FKY6pTylmCutcAH74dzf3pO2v0pFlV1XGPNB7xvCqyqjLxt%2BQiB4RLvklBfnqNFKnwQhBunVek%2FEUu%2B3%2Ft%2BvrvN%2BXB7yGnysHojw0EMmn3BAgY1%2Faj8Zg0ehVtWJc%2Fby5QCODxbxRea7Md5RkBvPN3QvqtqXY3ORBtZY4xlkXKcUWA%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=98c4112c785964937311794b70fc54ad1d0e77bba1f27a8c5f0392da6a9ec416|fecha=30 de junio de 2018}}</ref>
+
+== Historia ==
+
+=== Décadas de 1960 y 1970 ===
+Amstrad fue fundada en 1968 por quien sería su presidente durante cuarenta años, Alan Sugar, entrando en el mercado de electrónica de consumo. Durante la década de 1970 lideraron el segmento de Hi-Fi, TV y [[radiocasete]]s de bajo coste. Los precios bajos se conseguían fabricando las carcasas de platinas mediante plástico inyectado, reduciendo costes frente a la competencia, que usaba procesos mediante formación de vacío. Amstrad se expandió a la producción de amplificadores de audio y sintonizadores.
+
+=== Década de 1980 ===
+[[Imagen:Amstrad CPC464.jpg|right|thumb|250px|Ordenador Amstrad CPC 464.]]
+En 1980, Amstrad emitió acciones en la Bolsa de Londres, doblando el tamaño anualmente durante los primeros años. Amstrad comenzó a comercializar sus propios [[Ordenador personal|ordenadores personales]] en un intento por capturar el mercado de [[Commodore International|Commodore]] y [[Sinclair Research|Sinclair]] con el [[Amstrad CPC 464|CPC 464]] en 1984. El ordenador, basado en un [[Zilog Z80]] de 8 bits a 3,7 [[MHz]] y con 64 [[KiB]] de [[memoria RAM]] incluía además la unidad de cinta y un monitor (de fósforo verde o color) con la fuente de alimentación integrada. La gama CPC se lanzó en [[Reino Unido]], [[Francia]], [[Australia]], [[Alemania]] y [[España]], donde fue un éxito de ventas. No logra desbancar a sus competidores, pero en adelante todo [[videojuego]] para ordenador doméstico que tuviera aspiraciones de éxito de ventas se versionaría para este sistema.
+
+Le siguieron los modelos [[Amstrad CPC 664|CPC 664]], con unidad de disco de 3", y [[Amstrad CPC 6128|CPC 6128]] con 128 [[KiB]]  de RAM y un teclado más discreto y pretendidamente profesional, pero de idéntica fabricación al de los otros modelos. Las variantes posteriores CPC «Plus» (1990) intentaron alargar la vida del producto incrementando notablemente su funcionalidad e incluyendo la [[Amstrad GX4000]], primera incursión de Amstrad en el terreno de las [[videoconsola]]s (un CPC Plus sin teclado ni unidad de almacenamiento). Por desgracia, los CPC Plus no pudieron competir con los emergentes ordenadores de 16 bits y pasaron de puntillas por el mercado, extinguiéndose definitivamente muy poco tiempo después de su salida.
+
+En 1985 introdujo los [[Amstrad PCW]], que se comercializan como [[procesador de textos]] a un precio de 399 [[libra esterlina|libras esterlinas]] (sus competidores andaban por las 10{{esd}}000 libras), que literalmente arrasa el mercado objetivo, incluso desbordándolo, pues a fin de cuentas es un ordenador completo compatible con el [[sistema operativo]] [[CP/M]] y que incluye de serie el procesador de textos [[LocoScript]].
+
+[[Amsoft]], la división de [[software]] de Amstrad creada para arropar el lanzamiento del 464, fue tan eficaz en su labor de convertir al extraño formato '''Compact Floppy''' de [[disquete]] de 3 pulgadas la inmensa biblioteca de soft del CP/M, que era más fácil localizar en Europa un [[dBase|dBase II]] en ese formato que en el nativo de 5,25.
+
+Amstrad entró brevemente en el mercado de [[Consola de videojuegos|consolas de videojuegos]] con la [[Amstrad GX4000|GX4000]], basada en el [[CPC Plus]], que nunca alcanzó mucha popularidad. Realmente, la videoconsola era un CPC Plus carente de teclado y provisto tan solo de la unidad de cartuchos que equipaban tanto el CPC 464 Plus como el CPC 6128 Plus. Se vendían junto con los dos pads que también se distribuían oficialmente con los ordenadores. A pesar de su discretísima presencia en el mercado y bajo índice de ventas tuvo algunos juegos notables como Mystical o Switchblade.
+
+[[Imagen:ZX Spectrum Plus2.jpeg|250px|left|thumb|El ZX Spectrum +2. Este fue el primer modelo nuevo de Spectrum lanzado por Amstrad tras la compra de la gama.]]
+El 7 de abril de 1986, Amstrad anunció la compra de [[Sinclair Research Ltd|Sinclair Research]] «''...los derechos mundiales de venta y fabricación de todos los ordenadores de Sinclair hasta la fecha, junto con la marca registrada Sinclair y los derechos de propiedad intelectual referidos a ordenadores y accesorios''»,<ref>[http://www.crashonline.org.uk/28/news.htm SIR CLIVE SINCLAIR RESIGNS FROM THE HOME COMPUTER MARKET]</ref> que incluían el [[Sinclair ZX Spectrum|ZX Spectrum]], por 5 millones de libras. Amstrad lanzó tres nuevas variantes del Spectrum, el [[ZX Spectrum 128 +2]], basado en el [[ZX Spectrum + 128K]], con una [[unidad de cinta]] integrada (como el CPC 464); el [[ZX Spectrum 128 +3]], con una [[unidad de disco]] integrada (similar al CPC 664 y 6128), usando los mismos discos de 3" que otras máquinas de Amstrad, y una placa base completamente nueva; y el [[ZX Spectrum +2A/+2B]], que usaba la placa del +3 en una caja de un +2 con unidad de cinta.
+
+La compañía produjo una gama de ordenadores personales económicos basados en [[MS-DOS]] y posteriormente en [[Microsoft Windows]], el primero de los cuales fue el [[Amstrad PC 1512|PC1512]] por £399 en 1986. Fue un éxito, capturando más del 25% del mercado europeo. Un año más tarde, en 1987, lanzó el [[Amstrad PCW 8512|PCW 8512]] como ordenador dedicado a proceso de textos a un precio de £499. En 1988 intentó hacer el primer [[ordenador personal portátil]] con los [[Amstrad PPC 512|PPC 512 / 640]], presentado un año antes del [[Macintosh Portable]], a 8 MHz ejecutaba [[MS-DOS]] y [[Graphical Environment Manager|GEM]] con una variante de la [[tarjeta de vídeo]] [[Color Graphics Adapter|CGA]] que permitía a GEM mostrar gráficos en 16 colores.
+
+=== Década de 1990 a 2007 ===
+[[Archivo:Amstrad-GX4000-Console-Set.jpg|thumb|[[Amstrad GX4000]] de 1990]]
+A principios de la década de 1990 Amstrad empezó a centrarse en ordenadores portátiles más que en ordenadores de escritorio. Como se decía anteriormente, en 1990 Amstrad intentó entrar en el mercado de las videoconsolas con la [[Amstrad GX4000]], de forma similar a como lo había hecho [[Commodore International|Commodore]] con el [[Commodore 64|C64]] y el [[Commodore 64 GS|C64 GS]]. La máquina fue un fracaso comercial, siendo poco popular porque empleaba tecnología de [[8 bits]] frente a los [[16 bits]] de la [[Sega Mega Drive]] y la [[Super Nintendo]].
+
+Lanza un híbrido [[compatible IBM PC]]/[[Sega Mega Drive]], el [[Amstrad Mega PC]], un [[Amstrad PC7386]]<ref name="servicemanual">{{cita web |url=http://www.amstradcg.nl/mega.pdf |título=Amstrad Mega PC Service manual |fechaacceso=7 de marzo de 2016 |formato=PDF |apellido= |nombre= |fecha= |sitioweb= |editorial= |idioma= |urlarchivo=https://web.archive.org/web/20110719154701/http://www.amstradcg.nl/mega.pdf |fechaarchivo=19 de noviembre de 2011 |cita= }}</ref> en el que la tarjeta de sonido AdLib es sustituida por una placa ISA con el hardware de una Sega Mega Drive 1, con conector de Joystick PC y [[minijack]] de auriculares en la trasera y ranura de cartuchos y dos conectores de [[gamepad]] Mega Drive en el frontal. Pero la buena idea es un fracaso al escoger una CPU ya obsoleta y ser más caro el conjunto que comprar los dos aparatos por separado.
+
+[[Archivo:Amstrad PenPad PDA600.jpg|thumb|Amstrad PenPad de 1993]]
+En 1993 Amstrad lanzó el [[PenPad]], un [[PDA]] similar al [[Apple Newton]] lanzado solo unas semanas antes. También fue un fracaso comercial, padecía varios problemas técnicos y de usabilidad y carecía de la mayoría de las características que incluía el [[Apple Newton]], aunque tenía un precio más bajo (en torno a 450 [[dólar estadounidense|dólares]]).
+
+Durante estos años también lanzó varios modelos de cadenas musicales, con plato para discos y doble pletina en un pack integrado con el mueble. Destacaba su bajo precio y era de las primeras en incorporar al mercado la doble pletina. Otro producto innovador fue el lanzamiento de una pantalla de TV de 14" que incluía vídeo VHS, y un reproductor de VHS que incorporaba dos unidades (al estilo de los radio casetes de doble pletina). 
+
+Según Amstrad empezó a concentrarse más en comunicaciones y menos en ordenadores, compró varias empresas de [[telecomunicaciones]] incluyendo [[Betacom]], [[Dancall Telecom]], [[Viglen|Viglen Computers]] y [[Dataflex Design Communications]]. Amstrad ha sido uno de los principales proveedores de [[Set-top box|receptores de televisión]] para el operador de [[televisión por satélite]] británico [[British Sky Broadcasting|Sky]] desde su lanzamiento, en 1989. Amstrad fue clave en la implantación de Sky, ya que era el único fabricante capaz de producir receptores y antenas parabólicas en el momento del lanzamiento del sistema, y ha continuado fabricando receptores para Sky, desde analógicos a digitales, y ahora incluye el grabador de vídeo digital para [[Sky Plus|Sky+]].
+
+En 1997 Amstrad suministró receptores para el operador [[australia]]no [[Foxtel]], y en 2004 al [[italia]]no [[Sky Italia]]. En 2000 Amstrad lanzó el primero de sus dispositivos que combinan [[Teléfono|telefonía]] y [[correo electrónico]], llamado [[e-m@iler]]. Le siguió el [[e-m@ilerplus]] en 2002, y el [[E3 Videophone]] en 2004. Amstrad también produjo una variedad de productos de entretenimiento doméstico a lo largo de su historia, incluyendo aparatos de audio, televisores, videos, y reproductores de DVD. Siguiendo el éxito de la versión británica de la serie ''[[The Apprentice]]'', Amstrad también ha empezado a producir audio-[[Animatrónica|animatrónicas]].
+
+===2007-presente: BSkyB controla Amstrad===
+En julio de 2007, [[BSkyB]] anuncia la compra de Amstrad por £125m. BSkyB ha sido el principal cliente de Amstrad, representando el 75% de las ventas de su sector de Set-Top-Boxes. Amstrad ha sido proveedor de BSkyB desde 1988. El 2 de julio de 2008 Alan Sugar deja la presidencia de la compañía. En 2024 Sugar anunció que había recomprado los derechos de la marca Amstrad a Sky UK. Ahora esa marca pertenece a una empresa de marketing digital denominada Amstrad Digital, dirigida por el nieto de Sugar, Joe Baron.
+
+== Línea de productos ==
+* [[Amstrad CPC]]
+** [[Amstrad CPC 464]]
+** [[Amstrad CPC 472]]
+** [[Amstrad CPC 664]]
+** [[Amstrad CPC 6128]]
+
+* [[Amstrad CPC+]]
+** [[Amstrad CPC 464+]]
+** [[Amstrad CPC 6128+]]
+** [[Amstrad GX4000]] (videoconsola)
+
+* [[Amstrad PCW]]
+** [[Amstrad PCW 8256]]
+** [[Amstrad PCW 8512]]
+** [[Amstrad PCW 9512]] (1987)
+** [[Amstrad PcW9256]] (1991)
+** [[Amstrad PcW9512+]] (1991)
+** [[Amstrad PcW10]] (1993)
+** [[Amstrad PcW16]]
+
+* [[Amstrad NC]]
+** [[Amstrad NC 100]]
+** [[Amstrad NC 150]]
+** [[Amstrad NC 200]]
+* [[Amstrad Penpad]]
+
+* '''La gama Sinclair Spectrum'''
+** [[Sinclair Spectrum +2]]
+** [[Sinclair Spectrum +2a]]/b
+** [[Sinclair Spectrum +3]]
+
+* [[Amstrad PC1512]] (Intel 8086 CPU fabricado por AMD, 8MHz, 512Kb RAM, CGA/Plantronics Graphics)
+* [[Amstrad PC1640]] (Intel 8086 CPU fabricado por AMD, 8MHz, 640Kb RAM, EGA Color Graphics)
+* [[Amstrad PC2086]] (Intel 8086 CPU fabricado por AMD, 8MHz, 640Kb RAM, VGA Graphics) lanzado en 1989
+* [[Amstrad PC2286]] (Intel 80286 CPU, 12.5MHz, 1Mb RAM, VGA Graphics) lanzado en 1989
+* [[Amstrad PC2386]] (Intel 80386DX CPU, 20MHz, 4Mb RAM, VGA Graphics) lanzado 1989
+* Amstrad PPC 512 y 640 (Portátiles)
+* [[Amstrad Mega PC]]
+
+== Referencias ==
+
+{{listaref}}
+
+==Bibliografía ==
+* David Thomas, ''Alan Sugar - the Amstrad Story'' (1991), rústica, ISBN 0330319000.
+
+== Véase también ==
+* [[Amstrad CPC 464]]
+* [[Amstrad Action]]
+
+== Enlaces externos ==
+* [https://web.archive.org/web/20180101090856/http://www.amstrad.com/ Sitio oficial de Amstrad]
+
+{{Control de autoridades}}
+[[Categoría:Amstrad]]
+[[Categoría:Primeras microcomputadoras]]
+[[Categoría:Empresas de Reino Unido]]
+[[Categoría:Empresas de informática]]
+[[Categoría:Historia de la informática]]

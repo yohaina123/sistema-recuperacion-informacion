@@ -1,0 +1,79 @@
+{{Ficha de taxón
+| name = ''Crypsis''
+| image = Crypsis alopecuroides HC-1950.jpg
+| image_width = 250px
+| image_caption = ''Crypsis alopecuroides''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Chloridoideae]]
+| tribus = [[Eragrostideae]]
+| subtribus = 
+| alliance = 
+| genus = '''Crypsis'''
+| genus_authority = [[William Aiton|Aiton]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = <center>Ver texto.</center>
+| synonyms =
+*''Antitragus'' [[Gaertn.]]
+*''Ceytosis'' [[Munro]]
+*''Heleochloa'' [[Hort]] ex [[Roem.]]
+*''Pallasia'' [[Scop.]]
+*''Pechea'' [[Lapeyr.]]
+*''Raddia'' [[Mazziari]]
+*''Torgesia'' [[Bornm.]]<ref name = Poa/> 
+}}
+
+'''''Crypsis''''' es un [[Genus|género]] de plantas [[herbácea]]s perteneciente a la [[familia (biología)|familia]] de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/crypsis.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=26 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario de la región del [[Mar Mediterráneo|Mediterráneo]] hasta el norte de [[República Popular China|China]].
+== Descripción ==
+Son plantas anuales. Tiene la inflorescencia en [[panícula]] densa, capituliforme, o espiciforme, frecuentemente cubierta en la base por la vaina de 1 o más hojas superiores. Espiguillas muy comprimidas lateralmente, con 1 sola flor hermafrodita, articulada por encima o por debajo de las glumas. [[Gluma]]s subiguales, más cortas que la flor, uninervada. [[Lema]] membranosa, uninervada, mútica. [[Pálea]] con 1-2 nervios poco visibles, redondeada o con 1 quilla. [[Lodícula]]s generalmente ausentes. [[Androceo]] con 2 o 3 estambres. [[Cariopsis]] obovoideo u oblongoideo, con embrión casi de su misma longitud; pericarpo no soldado a la semilla. Hilo redondeado.<ref>[http://www.floravascular.com/index.php?genero=Crypsis ''Crypsis'' en Flora Vascular]</ref>
+ 
+== Taxonomía ==
+El género fue descrito por [[William Aiton]] y publicado en ''[[Hortus Kewensis]]''; or, a catalogue. . . 1: 48. 1789.<ref name="Trop">{{cita web |url=http://www.tropicos.org/Name/40017211 |título= ''Crypsis''|fechaacceso=14 de febrero de 2013 |formato= |obra=  Tropicos.org. [[Jardín Botánico de Misuri]]}}</ref> La [[especie tipo]] es: ''[[Crypsis aculeata]]''
+;[[Etimología]]:
+El nombre del género deriva del [[idioma griego|griego]] ''kryptos'' = (oculto, encubierto), refiriéndose a la parte de [[inflorescencia]] oculta.<ref name = Poa/> 
+;[[Citología]]:
+
+El [[cromosoma|número cromosómico]] básico del género es x = 8 y 9, con números cromosómicos somáticos de 2n = 16, 18, 32, 36 y 54, ya que hay especies [[diploide]]s y una serie [[poliploide]]. Cromosomas relativamente "pequeños".<ref name = Poa/>
+
+== [[Especies]] ==
+* ''[[Crypsis aculeata]]''
+* ''[[Crypsis acuminata]]''
+* ''[[Crypsis alopecuroides]]''
+* ''[[Crypsis factorovskyi]]''
+* ''[[Crypsis hadjikyriakou]]''
+* ''[[Crypsis minuartioides]]''
+* ''[[Crypsis schoenoides]]'' 
+* ''[[Crypsis turkestanica]]''
+* ''[[Crypsis vaginiflora]]'' 
+
+== Véase también ==
+* [[Terminología descriptiva de las plantas]]
+* [[Anexo:Cronología de la botánica]]
+* [[Historia de la Botánica]]
+* [[poaceae#Descripción|Características de las poáceas]]
+== Referencias ==
+{{listaref}}
+== Bibliografía ==
+# Barkworth, M. E., K. M. Capels, S. Long & M. B. Piep. 2003. Magnoliophyta: Commelinidae (in part): Poaceae, part 2. 25: i–xxv, 1–783. In Fl. N. Amer.. [[Oxford University Press]], New York.
+# Bor, N. L. 1960. Grass. Burma, Ceylon, India & Pakistan i–xviii, 1–767. Pergamon Press, Oxford.
+# Espejo Serna, A., A. R. López-Ferrari & J. Valdés-Reyna. 2000. Poaceae. Monocot. Mexic. Sinopsis Floríst. 10: 7–236 [and index].
+# Missouri Botanical Garden. MO Generic Names in Use
+# Nasir, E. & S. I. Ali (eds). 1980-2005. Fl. Pakistan Univ. of Karachi, Karachi.
+# Peterson, P. M. 2001. Crypsis. In Catalogue of New World Grasses (Poaceae): II. Subfamily Chloridoideae. Contr. U.S. Natl. Herb. 41: 56–57. 
+# Sharp, D. & B. K. Simon. 2002. AusGrass: Grasses of Australia. CD-ROM, Version 1.0. CD–ROM.
+# Soreng, R. J., G. Davidse, P. M. Peterson, F. O. Zuloaga, E. J. Judziewicz, T. S. Filgueiras & O. Morrone. 2003 and onwards. On-line taxonomic novelties and updates, distributional additions and corrections, and editorial changes since the four published volumes of the Catalogue of New World Grasses (Poaceae) published in Contr. U.S. Natl. Herb. vols. 39, 41, 46, and 48. http://www.tropicos.org/Project/CNWG:. In R. J. Soreng, G. Davidse, P. M. Peterson, F. O. Zuloaga, T. S. Filgueiras, E. J. Judziewicz & O. Morrone Internet Cat. New World Grasses. Missouri Botanical Garden, St. Louis. 
+# Valdes, B. & H. Scholz. 2006. The Euro+Med treatment of Gramineae - a generic synopsis and some new names. Willdenowia 36(2): 657–669.
+== Enlaces externos ==
+
+{{wikispecies}}
+* {{en}} [http://www.kew.org/data/grasses-db/www/gen00156.htm Grassbase - The World Online Grass Flora]
+* [http://images.google.co.uk/images?q=Crypsis&safe=active Imágenes en Google]
+* [http://ucjeps.berkeley.edu/cgi-bin/get_JM_treatment.pl?8738,8914 Jepson Manual Treatment]
+* [http://plants.usda.gov/java/profile?symbol=CRYPS USDA Plants Profile]
+
+{{Control de autoridades}}
+[[Categoría:Crypsis]]

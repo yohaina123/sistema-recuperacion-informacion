@@ -1,0 +1,211 @@
+[[Archivo:Aldehyde.png|thumb|Grupo funcional formilo. Los aldehídos poseen un [[grupo carbonilo]] (=C=O) unido a una [[cadena carbonada]] y a un átomo de hidrógeno.]]
+
+Los '''aldehídos 
+son [[Compuesto orgánico|compuestos orgánicos]] caracterizados por poseer el [[grupo funcional]] -CHO ('''[[Grupo carbonilo|carbonilo]]''').<ref>{{Cita libro|título=Diccionario de ciencias|url=https://books.google.es/books?id=_5-yHvJ61eQC&pg=PA31&dq=aldeh%C3%ADdos++compuestos+org%C3%A1nicos&hl=es&sa=X&ved=0ahUKEwj7hufNk8jXAhWC66QKHbExBg8Q6AEIMzAC#v=onepage&q=aldeh%C3%ADdos%20%20compuestos%20org%C3%A1nicos&f=false|fechaacceso=18 de noviembre de 2017|fecha=2000|editorial=Editorial Complutense|isbn=9788489784802|idioma=es}}</ref> Un grupo carbonilo es el que se obtiene separando un átomo de [[hidrógeno]] del [[formaldehído]]. Como tal no tiene existencia libre, aunque puede considerarse que todos los '''aldehídos''' poseen un grupo terminal carbonilo.
+
+Los aldehídos se denominan como los alcoholes correspondientes, cambiando la terminación -ol por -al.<ref>{{Cita libro|título=Química 2 (SEP)|url=https://books.google.es/books?id=PZmiJMkCig4C&pg=PA198&dq=aldeh%C3%ADdos+ol+por+al&hl=es&sa=X&ved=0ahUKEwiRhI_FycjXAhVJEewKHY9iAc0Q6AEILDAB#v=onepage&q=aldeh%C3%ADdos%20ol%20por%20al&f=false|fechaacceso=18 de noviembre de 2017|editorial=Ediciones Umbral|isbn=9789685607513|idioma=es}}</ref> [[Etimología|Etimológicamente]], la palabra aldehído proviene del [[latín científico]] ''al''cohol ''dehyd''rogenatum ([[alcohol]] [[deshidrogenación|deshidrogenado]]).<ref>{{Cita DLE|aldehído|fechaacceso=23 de junio de 2012}}</ref>
+
+== Estructura y enlace ==
+Los aldehídos presentan un carbono central que está unido por un doble enlace al oxígeno y un enlace sencillo al hidrógeno y un enlace sencillo a un tercer sustituyente, que es el carbono o, en el caso del formaldehído, el hidrógeno. El carbono central suele describirse como sp<sup>2</sup>-[[Hibridación (química)|hibridado]]. El grupo aldehído es algo [[molécula polar|polar]].  La longitud de enlace {{chem2|C\dO}} es de unos 120-122 [[picómetro]]s.<ref>{{cite book |title=El grupo carbonilo|chapter=Aspectos generales y teóricos del grupo carbonilo|author=G. Berthier, J. Serre |year=1966 |editor=Saul Patai |doi=10.1002/9780470771051.ch1|publisher=John Wiley & Sons|series=PATAI'S Chemistry of Functional Groups|volume=1|pages=1-77|isbn=9780470771051 }}</ref>
+== Propiedades ==
+=== Propiedades Físicas ===
+* La doble unión del grupo carbonilo se debe a que el grupo carbonilo está polarizado<ref>{{Cita libro|apellidos=Fieser|nombre=Louis F.|título=Química orgánica fundamental|url=https://books.google.es/books?id=KpTfbF6mguAC&pg=PA57&dq=grupo+carbonilo+polarizado&hl=es&sa=X&ved=0ahUKEwith5rJysjXAhVRpKQKHSJBD-gQ6AEIJjAA#v=onepage&q=grupo%20carbonilo%20polarizado&f=false|fechaacceso=18 de noviembre de 2017|fecha=1981|editorial=Reverte|isbn=9788429171617|idioma=es|apellidos2=Fieser|nombre2=Mary}}</ref> debido al fenómeno de [[resonancia (química)|resonancia]].
+* Los aldehídos con hidrógeno sobre un carbono sp³ en posición alfa al grupo carbonilo presentan [[isomería]] [[tautómero|tautomérica]]. Los aldehídos se obtienen de la deshidratación de un alcohol primario con permanganato de potasio, la reacción tiene que ser débil, las cetonas también se obtienen de la deshidratación de un alcohol, pero estas se obtienen de un alcohol secundario e igualmente son deshidratados con permanganato de potasio y se obtienen con una reacción débil, si la reacción del alcohol es fuerte, el resultado será un ácido carboxílico respectivamente.
+
+Los aldehídos tienen propiedades diversas que dependen del resto de la molécula. Los aldehídos más pequeños son más solubles en agua, [[formaldehído]] y [[acetaldehído]] completamente. Los aldehídos volátiles tienen olores penetrantes.
+
+Los aldehídos pueden identificarse por métodos espectroscópicos. Mediante [[espectroscopia IR]], muestran una banda <sub>CO</sub> fuerte cerca de 1700&nbsp;cm<sup>-1</sup>. En sus espectros de <sup>1</sup>H NMR, el centro de hidrógeno del formilo absorbe cerca de ''δ''<sub>H</sub>&nbsp;9,5 a 10, que es una parte distintiva del espectro. Esta señal muestra el acoplamiento característico a cualquier protón del carbono α con una pequeña constante de acoplamiento típicamente inferior a 3,0&nbsp;Hz. Los espectros <sup>13</sup>C NMR de aldehídos y cetonas dan una señal suprimida (débil) pero distintiva en <sup>C</sup>&nbsp;190 a 205.
+
+=== Propiedades Químicas ===
+* Se comportan como [[agente reductor|reductor]], por [[reducción-oxidación|oxidación]] el aldehído da [[ácido]]s con igual número de [[átomo]]s de [[carbono]].
+* La reacción típica de los aldehídos y las cetonas es la [[adición nucleófila|adición nucleofílica]].
+== Aplicaciones y aparición ==
+[[Archivo:Important Aldehyde Structures.svg|thumb|center|830px]] 
+Aldehídos importantes y compuestos relacionados. El '''grupo aldehído''' (o '''grupo formilo''') está coloreado en rojo. Desde la izquierda: (1) [[formaldehído]] y (2) su trímero [[1,3,5-trioxano]], (3) [[acetaldehído]] y (4) su enol [[alcohol vinílico]], (5) [[glucosa]] (forma piranosa como α-{{sc|D}}-glucopiranosa), (6) el saborizante [[cinamaldehído]], (7) [[retinal]], que se forma con [[opsina]]s [[proteína fotorreceptora|fotorreceptores]], y (8) la vitamina [[piridoxal]].
+
+=== Aldehídos naturales ===
+En los [[aceites esenciales]] se encuentran trazas de muchos aldehídos que a menudo contribuyen a sus olores favorables, por ejemplo, [[cinamaldehído]], [[cilantro]] y [[vainillina]]. Posiblemente debido a la alta reactividad del grupo formilo, los aldehídos no son comunes en varios de los bloques de construcción naturales: aminoácidos, ácidos nucleicos, lípidos. Sin embargo, la mayoría de los azúcares son derivados de aldehídos. Estas [[aldosa]]s existen como [[hemiacetal]]es, una especie de forma enmascarada del aldehído original. Por ejemplo, en solución acuosa sólo una pequeña fracción de la glucosa existe como aldehído.
+
+== Nomenclatura ==
+Se nombran sustituyendo la terminación -ol del nombre del [[alcohol]] por -al. Los aldehídos más simples ([[formaldehído|metanal]] y [[acetaldehído|etanal]]) tienen otros nombres que no siguen el estándar de la [[Unión Internacional de Química Pura y Aplicada|Unión Internacional de Química Pura y Aplicada (IUPAC)]] pero son más utilizados formaldehído y acetaldehído, respectivamente, estos últimos dos son [[Nomenclatura química de los compuestos orgánicos#Tipos de nombres qu.C3.ADmicos|nombres triviales]] aceptados por la IUPAC. La [[grupo funcional|serie homóloga]] para los siguientes aldehídos es: {{fquim|H-(CH|2|)|n|-CHO}} (n = 0, 1, 2, 3, 4, …)
+
+{| class="wikitable"
+! Número de carbonos !! Nomenclatura IUPAC !! Nomenclatura trivial !! Fórmula !! P.E.°C
+|-
+| 1 || [[Formaldehído|Metanal]] || Formaldehído || HCHO || -21
+|-
+| 2 || [[Acetaldehído|Etanal]] || Acetaldehído || {{fquim|CH|3|CHO}} || 20,2
+|-
+| 3 || [[Propanal]] || Propionaldehído<br />Propilaldehído || {{fquim|C|2|H|5|CHO}} || 48,8
+|-
+| 4 || [[Butanal]] || ''n''-Butiraldehído || {{fquim|C|3|H|7|CHO}} || 75,7
+|-
+| 5 || [[Pentanal]] || ''n''-Valeraldehído<br />Amilaldehído<br />''n''-Pentaldehído || {{fquim|C|4|H|9|CHO}} || 103
+|-
+| 6 || [[Hexanal]] || Capronaldehído<br />''n''-Hexaldehído || {{fquim|C|5|H|11|CHO}} ||100.2
+|-
+| 7 || [[Heptanal]] || Enantaldehído<br />Heptilaldehído<br />''n''-Heptaldehído || {{fquim|C|6|H|13|CHO}} ||48.3
+|-
+| 8 || [[Octanal]] || Caprilaldehído<br />''n''-Octilaldehído || {{fquim|C|7|H|15|CHO}} ||Entre 55.381 y 55.389 (Aproximadamente)
+|-
+| 9 || [[Nonanal]] || Pelargonaldehído<br />''n''-Nonilaldehído || {{fquim|C|8|H|17|CHO}} || 62.47
+|-
+| 10 || [[Decanal]] || Caprinaldehído<br />''n''-Decilaldehído || {{fquim|C|9|H|19|CHO}} ||10.2
+|}
+
+Para nombrar aldehídos como sustituyentes
+
+ [[Archivo:Aldehidos.PNG|center|600px|Nomenclatura aldehídos.]]
+
+Si es sustituyente de un sustituyente
+
+[[Archivo:Aldehido sustituyente.PNG|center|600px|nomenclatura si es sustituyente de un sustituyente.]]
+
+Los aldehídos son funciones terminales, es decir que van al final de las cadenas.
+
+'''Nomenclatura de ciclos'''
+
+{| class="wikitable"
+|-
+! Localizador !! Cadena Carbonada Principal !! Carbaldehido !! Ejemplo
+|-
+|1(se puede omitir)|| Benceno ||Carbaldehido || [[Archivo:Benzaldehyde.svg|100px]]
+|-
+| 2,3 || Naftaleno ||DiCarbaldehido ||[[Archivo:2,3-diformylnaphthalene.png|100px]]
+|}
+
+Si el ciclo presenta otros sustituyentes menos importantes se los nombre primeros, así:
+
+[[Archivo:Sustituyentes carb.JPG]]
+
+Para mayores detalles consulte [[Nomenclatura de funciones orgánicas con oxígeno#Aldehídos|Nomenclatura de aldehídos]]
+
+== Reacciones de los aldehídos ==
+{{AP|Reacciones de aldehídos}}
+Los aldehídos [[hidrocarburo aromático|aromáticos]] como el [[benzaldehído]] se dismutan en presencia de una base dando el [[alcohol]] y el [[ácido carboxílico]] correspondiente:
+
+2 {{fquim|C|6|H|5|CHO}} → {{fquim|C|6|H|5|CH|2|OH}} + {{fquim|C|6|H|5|CO|2|H}}
+
+Con [[amina]]s primarias dan las [[imina]]s correspondiente en una reacción exotérmica que a menudo es espontánea:
+
+R-CH=O + {{fquim|H|2|N-R}}' → R-CH=N-R'
+
+En presencia de sustancias reductoras como algunos [[hidruro]]s o incluso otros aldehídos pueden ser reducidos al alcohol correspondiente mientras que oxidantes fuertes los transforman en el correspondiente ácido carboxílico.
+
+Con [[cetona (química)|cetonas]] que portan un hidrógeno sobre un carbono sp³ en presencia de [[catálisis|catalizadores]] ácidos o básicos se producen condensaciones tipo aldol.
+
+Con alcoholes o [[tiol]]es en presencia de sustancias [[higroscopia|higroscópicas]] se pueden obtener [[acetal]]es por condensación. Como la reacción es reversible y los aldehídos se recuperan en medio ácido y presencia de agua esta reacción se utiliza para la protección del grupo funcional.
+
+== Síntesis ==
+[[Archivo:Obtención de aldehido con alcohol.png|miniatura|Formación de un aldehído a partir de la oxidación de alcohol primario.]]
+Existen varios métodos para preparar aldehídos, pero la tecnología dominante es la [[hidroformilación]].<ref name="Bertleff">Bertleff, W.; Roeper, M. y Sava, X. (2003) "Carbonylation" in ''Ullmann's Encyclopedia of Industrial Chemistry'', Wiley-VCH: Weinheim. {{doi|10.1002/14356007.a05_217.pub2}}</ref> Ilustrativa es la generación de [[butiraldehído]] por hidroformilación de [[propeno]]:
+:<chem>H2 + CO + CH3CH=CH2 -> CH3CH2CH2CHO</chem>
+* Por [[oxidación de alcoholes]] primarios
+Se pueden obtener a partir de la [[reducción-oxidación|oxidación]] suave de los [[alcohol]]es primarios. Esto se puede llevar a cabo calentando el alcohol en una disolución ácida de [[dicromato de potasio]] (también hay otros métodos en los que se emplea Cr en el estado de oxidación +6). El dicromato se reduce a {{fquim|Cr|3+}} (de color verde). También mediante la [[oxidación de Swern]], en la que se emplea [[dimetilsulfóxido]], (DMSO), [[dicloruro de oxalilo]], {{fquim|(CO)|2|Cl|2}}, y una base. Esquemáticamente el proceso de oxidación es el siguiente:<ref name="ReferenceA">{{OrgSynth | author = Ratcliffe, R. W. | title = Oxidation with the Chromium Trioxide-Pyridine Complex Prepared in situ: 1-Decanal | collvol = 6 | collvolpages = 373 | year = 1988 | prep = cv6p0373}}</ref>
+:<chem>[O] + CH3(CH2)9OH -> CH3(CH2)8CHO + H2O</chem>
+* Por carbonilación.
+* Por oxidación de halogenuros de alquilo ([[Oxidación de Kornblum]])
+* Por reducción de ácidos carboxílicos o sus derivados (ésteres, halogenuros de alquilo).
+
+=== Rutas oxidativas ===
+Los aldehídos se generan comúnmente por [[oxidación de alcoholes]]. En la industria, el formaldehído se produce a gran escala por oxidación del metanol. El oxígeno es el reactivo de elección, por ser "verde" y barato. En el laboratorio, se utilizan [[agentes oxidantes]] más especializados, pero los reactivos de cromo(VI) son muy populares. La oxidación puede conseguirse calentando el alcohol con una solución acidificada de [[dicromato potásico]]. En este caso, el exceso de [[Cromato|dicromato]] oxidará aún más el aldehído a un [[ácido carboxílico]], por lo que o bien el aldehído es [[destilado]] tal como se forma (si [[Presión de vapor|volátil]]) o se utilizan reactivos más suaves como el [[clorocromato de piridinio|PCC]].<ref name="ReferenceA"/>
+:<chem>[O] + CH3(CH2)9OH -> CH3(CH2)8CHO + H2O</chem>
+
+La oxidación de alcoholes primarios para formar aldehídos puede lograrse en condiciones más suaves y sin cromo empleando métodos o reactivos como [[ácido 2-isodoxibenzoico|ácido IBX]], [[periodinano de Dess-Martin]], [[oxidación de Swern]], [[TEMPO]] o la [[oxidación de Oppenauer]].
+
+Otra ruta de oxidación significativa en la industria es el [[proceso Wacker]], por el que el etileno se oxida a acetaldehído en presencia de catalizadores de cobre y paladio (el acetaldehído también se produce a gran escala por hidratación del acetileno).
+
+A escala de laboratorio, los [[Alfahidroxiácido|α-hidroxiácidos]] se utilizan como [[Precursor químico|precursores]] para preparar aldehídos mediante [[División de enlaces|escisión]] por [[Reacción redox orgánica|oxidativa]].<ref>{{cite journal|last1=Ōeda|first1=Haruomi|title=Oxidation of some α-hydroxy-acids with lead tetraacetate|journal=Bulletin of the Chemical Society of Japan|date=1934|volume=9|issue=1|pages=8–14|doi=|doi-access=}}</ref><ref>{{cite journal|last1=Nwaukwa|first1=Stephen|last2=Keehn|first2=Philip|title=Oxidative cleavage of α-diols, α-diones, α-hydroxy-ketones and α-hydroxy- and α-keto acids with calcium hypochlorite [Ca(OCl)2]|journal=Tetrahedron Letters|date=1982|volume=23|issue=31|pages=3135–3138|doi=}}</ref>
+
+=== Síntesis de aldehídos aromáticos ===
+* [[Reacción de Gattermann-Koch]]
+* [[Reacción de Hoesch]]
+*[[Reacción de Reimer–Tiemann|Reacción de Reimer-Tiemann]]
+*[[Reacción de Vilsmeier-Haack]]
+
+=== Métodos de especialidad ===
+{| class="wikitable sortable" style="background-color:white;float: center; border-collapse: collapse; margin: 0em 1em;" border="1" cellpadding="2" cellspacing="0"
+
+! width=200px|Nombre de la reacción !! Substrato !! class="unsortable" | Comentarios
+|-
+|valign=top | [[Ozonólisis]]
+|valign=top|[[Alqueno]]s
+| La ozonólisis de alquenos no totalmente sustituidos da lugar a aldehídos tras una [[Tratamiento (química)|elaboración]] reductora.
+|-
+|valign=top| [[Reducción orgánica]]
+|Ésteres
+| Reducción de un [[éster]] con hidruro de diisobutilaluminio ([[DIBAL-H]]) o [[hidruro de aluminio y sodio]].
+|-
+|valign=top| [[Reacción de Rosenmund]]
+|valign=top|[[Cloruro de acilo]]
+| Cloruros de acilo selectivamente [[reacción redox orgánica|reducidos]] a aldehídos. El hidruro de litio tri-''t''-butoxialuminio ({{chem2|LiAlH(O^{''t''}Bu)3}}) es un reactivo eficaz.{{citation needed|date=February 2016}}
+|-
+|valign=top| [[Reacción de Wittig]]
+|valign=top|[[Cetona]]s
+| Una reacción de Wittig modificada utilizando [[metoximetilentrifenilfosfina]] como reactivo.
+|-
+|valign=top| [[Reacción de formilación]]
+|valign=top| [[Nucleófilo]] [[Hidrocarburo aromático|arenos]]
+| Diversas reacciones, por ejemplo la [[reacción de Vilsmeier-Haack]].
+|-
+|valign=top| [[Reacción de Nef]]
+|valign=top| [[Nitrocompuesto]]s
+| La [[catálisis ácida|ácido]] [[hidrólisis]] de un [[Compuesto nitro primario (química)|primario]] para formar un aldehído.
+|-
+|valign=top| [[oxidación de Kornblum]]
+|valign=top| [[Haloalcano]]s
+| La oxidación de un haluro primario con [[dimetilsulfóxido]] para formar un aldehído.
+|-
+|valign=top| [[Reacción de Zincke]]
+|valign=top| [[Piridina]]s
+|- [[Aldehído de Zincke]]s formado en una variación de la reacción.
+|-
+|valign=top| [[Síntesis del aldehído de Stephen]]
+|valign=top| [[Nitrilo]]s
+| Hidrólisis de una sal de [[iminio]] generada por [[cloruro de estaño(II)]] y [[cloruro de hidrógeno|HCl]] para formar un aldehído.
+|-
+|valign=top| [[Hidrólisis de halogenuro de gemina]]
+|valign=top| [[Geminal]] [[halocarburo|dihaluro]]s
+| Hidrólisis de [[Primarios (química)|primarios]] dihaluros gemínicos para producir aldehídos.
+|-
+|valign=top| [[Síntesis de Meyers]]
+|valign=top| [[Oxazina]]s
+| [[Hemiaminal]] hidrólisis de oxazina con agua y [[ácido oxálico]] para producir un aldehído.
+|-
+|valign=top| Variación de la [[Transposición de Hofmann]]<ref>{{cite journal|last1=Weerman|first1=R.A.|title=Einwirkung von Natriumhypochlorit auf Amide ungesättigter Säuren|journal=Justus Liebigs Annalen der Chemie|date=1913|volume=401|issue=1|pages=1-20|doi=10.1002/jlac.19134010102 |url=https://zenodo.org/record/1427615}}</ref><ref>{{Cite book|last1=Everett|first1=Wallis|last2=Lane|first2=John|title=The Hofmann Reaction|journal=Organic Reactions|date=1946|volume=3|issue=7|pages=267–306|isbn=9780471005285|doi=10.1002/0471264180.or003.07}}</ref>
+|valign=top| [[Compuestos saturados e insaturados|insaturados]] o [[Carbono alfa y beta|α]]-[[Hidroxilo|hidroxi]] [[amidas]]
+| Aldehídos mediante la hidrólisis de un [[Intermedio de reacción|intermedio]] [[Ácido carbámico|carbamato]].
+|-
+|valign=top| [[Reacción de McFadyen-Stevens]]
+|valign=top| [[Hidrazida]]s
+| [[Base (química)|Base]]-[[Catálisis|catalizada]] [[Descomposición térmica]] de acilsulfonilhidrazidas.
+|-
+|valign=top| [[Biotransformación]]
+|valign=top| [[Alqueno]]s
+| [[Liofilizados]] cultivos celulares de ''[[Trametes hirsuta]]'' en presencia de oxígeno.<ref>{{cite book|author1=Sutton, Peter |author2=Whittall, John |title=Métodos prácticos para biocatálisis y biotransformaciones 2|date=2012|publisher=John Wiley & Sons, Ltd. |location=Chichester, West Sussex|isbn=9781119991397|pages=199–202|url=https://books.google.com/books?id=WlODZ-WX8vIC&q=9781119991397}}</ref>
+|}
+
+== Usos ==
+Los aldehídos se utilizan principalmente para la fabricación de [[resina]]s, [[plástico]]s, [[solventes]], [[pintura (material)|pinturas]], [[perfume]]s, [[aceite esencial|esencias]].
+
+Los aldehídos están presentes en numerosos productos naturales y grandes variedades de ellos son de la propia vida cotidiana. La [[glucosa]] por ejemplo existe en una forma abierta que presenta un grupo aldehído. El [[acetaldehído]] formado como intermedio en la metabolización se cree responsable en gran medida de los síntomas de la resaca tras la ingesta de bebidas alcohólicas y en efecto es el auténtico responsable de la [[Ebriedad|embriaguez]] ya que el alcohol etílico se transforma en este compuesto al metabolizarse dentro del organismo.
+
+El [[formaldehído]] es un conservante que se encuentra en algunas composiciones de productos cosméticos. Sin embargo esta aplicación debe ser vista con cautela ya que en experimentos con animales el compuesto ha demostrado un poder [[carcinógeno|cancerígeno]]. También se utiliza en la fabricación de numerosos compuestos químicos como la [[baquelita]], la [[melamina]], etc. Además, es el que se usa para la preservación de los cadáveres en los [[Funeraria|tanatorios]] y es altamente tóxico pudiendo causar la muerte si es ingerido. En efecto, si se ingiere [[Metanol|alcohol metílico]] se transforma en formaldehído (llamado también ''formol'') y es un veneno muy violento.
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+* {{Cita libro
+ |apellido=PETERSON
+ |nombre= W.R
+ |título= Formulación y Nomenclatura Química Orgánica
+|edición= 6ta
+ |editorial= Eunibar-editorial universitaria de Barcelona
+ |ubicación= Barcelona-España
+ |páginas= 98-101
+ }}
+
+{{Control de autoridades}}
+[[Categoría:Aldehídos| ]]
+[[Categoría:Grupos funcionales]]

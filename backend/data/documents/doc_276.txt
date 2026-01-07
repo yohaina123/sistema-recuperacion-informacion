@@ -1,0 +1,41 @@
+{{Ficha de taxón
+| name = zarigüeyas pigmeas
+| image = Cercartetus_nanus.jpg
+| image_width = 230px
+| image_caption = ''[[Cercartetus nanus]]''
+| regnum = [[Animalia]]
+| phylum = [[Chordata]]
+| classis = [[Mammalia]]
+| infraclassis = [[Marsupialia]]
+| ordo = [[Diprotodontia]]
+| familia = '''Burramyidae'''
+| familia_authority = [[Robert Broom|Broom]], 1898
+| subdivision_ranks = Géneros
+| subdivision = <div style="text-align:center">Véase el texto</div>
+}}
+Los '''burrámidos''' ('''Burramyidae''') son una [[familia (biología)|familia]] de pequeños [[marsupiales]] [[diprotodontos]] conocidos [[Nombre común|vulgarmente]] como '''zarigüeyas pigmeas'''. Son nativos de [[Australia]] y [[Nueva Guinea]].
+
+== Géneros y especies ==
+*'''Género''' ''[[Burramys]]''
+**''[[Burramys parvus]]''
+**''[[Burramys wakefieldi]]'' (extinta)
+**''[[Burramys tridactylus]]'' (extinta)
+**''[[Burramys brutyi]]'' (extinta)
+*'''Género''' ''[[Cercartetus]]''
+**''[[Cercartetus caudatus]]''
+**''[[Cercartetus concinnus]]''
+**''[[Cercartetus lepidus]]''
+**''[[Cercartetus nanus]]''
+
+== Referencias ==
+{{listaref}}
+* {{MSW3|id=11000017 |heading=Burramyidae}}
+
+== Enlaces externos ==
+{{Commonscat}}
+{{Wikispecies}}
+{{Control de autoridades}}
+
+[[Categoría:Burramyidae| ]]
+[[Categoría:Familias de mamíferos]]
+[[Categoría:Fauna endémica de Australasia]]

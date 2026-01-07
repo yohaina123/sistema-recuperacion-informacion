@@ -1,0 +1,72 @@
+{{Ficha de taxón
+| name = ''Cycas revoluta''
+| image = Palma cica1.jpg
+| image_caption = Una cica
+| status = NT
+| status_system = IUCN3.1
+| status_ref = <ref name=iucn>{{IUCN |asesores=Hill, K.D.|año=2009|edición IUCN=2010.4|consultado=20 de noviembre de 2010}}</ref>
+| regnum = [[Plantae]]
+| divisio = [[Tracheophyta]]
+| classis = [[Cycadopsida]]
+| ordo = [[Cycadales]]
+| familia = [[Cycadaceae]]
+| genus = [[Cycas]]
+| species = '''''C. revoluta'''''
+| binomial = ''Cycas revoluta''
+| binomial_authority = [[Thunb.]], 1782
+}}
+'''''Cycas revoluta''''' ('''palma sago''', '''palma de iglesia''',<ref>Nombre vulgar preferido en español, en ''Árboles: guía de campo''; Johnson, Owen y More, David; traductor: Pijoan Rotger, Manuel, ed. Omega, 2006. ISBN 978-84-282-1400-1. Versión en [[Idioma español|castellano]] de la ''Collins Tree Guide''.</ref> '''sagú verdadero de la India''',<ref>Colmeiro, Miguel: «Diccionario de los diversos nombres vulgares de muchas plantas usuales ó notables del antiguo y nuevo mundo», Madrid, 1871.</ref> '''falsa palmera''' o '''cica''' como nombre vulgar en castellano) es una planta [[Cycadaceae|cicadácea]] oriunda del sur de [[Japón]]. 
+
+== Descripción ==
+[[Archivo:Cycas inflorescence.jpg|thumb|Hojas y cono masculino de ''Cycas revoluta''.]]
+
+Esta planta sostiene una corona de hojas brillantes de color verde oscuro en un tronco grueso y peludo que normalmente mide unos 20{{esd}}cm de diámetro, a veces más anchos. El tronco es corto en las plantas jóvenes, pero se alarga  con la edad. En especímenes muy viejos puede llegar a medir unos 6-7{{esd}}m  de altura de tronco; sin embargo, la planta tiene un crecimiento muy lento y requiere alrededor de 50-100 años para alcanzar esta altura. Los troncos pueden ramificarse varias veces, produciendo así múltiples cabezas de hojas.
+
+Las hojas son de un verde satinado profundo y de unos 50-150{{esd}}cm (20-59 pulgadas) de largo cuando las plantas están en edad reproductiva. Crecen en una roseta parecida a plumas de 1 m (3,3 pies) de diámetro. Las estípulas de las hojas, apretadas, rígidas y estrechas tienen una longitud de 8-18{{esd}}cm (3.1-7.1 pulgadas) y tienen bordes fuertemente recurvados o revolutos. Las estípulas basales se parecen más a las espinas. Los pecíolos o tallos de la cícada sagú tienen una longitud de 6-10{{esd}}cm (2.4-3.9 pulgadas) y pequeñas púas protectoras.
+
+Las raíces forman lo que se denomina "coralloide", una simbiosis con la cianobacteria ''[[Anabaena]]'' (alga verde azulada), que fija el nitrógeno<ref>Ultrastructure and phenolic histochemistry of the ''Cycas revoluta-Anabaena'' symbiosis. M. Obukowicz, M. Schaller and G.S. Kennedy, New Phytologist, abril de 1981, Vol.{{esd}}87, N.º{{esd}} 4, pp.{{esd}}751-759, {{doi|10.1111/j.1469-8137.1981.tb01711.x}}</ref> y, en asociación con los tejidos de la raíz, producen aminoácidos beneficiosos como asparagina y citrulinao. Las células ricas en taninos se encuentran a ambos lados de la capa de algas para resistir la invasión de las algas.
+
+Como sucede con otras cícadaceas, es dioica, con los pies masculinos portando conos de polen (estróbilo) y las hembras con grupos de megasporófilos. La polinización se puede hacer de forma natural, por insectos o artificialmente.
+
+== Toxicidad ==
+[[Archivo:Cycas joven.jpg|thumb|Un ejemplar de ''Cycas revoluta'' bonsái.]]
+[[Archivo:Cycas revoluta 008.jpg|thumb|Detalle]]
+[[Archivo:Cycas revoluta Thunb. - šiška.JPG|thumb|Megaesporofilos]]
+[[Archivo:Cycas revoluta MHNT.BOT.2018.28.17.jpg|thumb|''Cycas revoluta'' - [[Museo de Historia Natural de Toulouse|MHNT]]]]
+Si se ingiere es extremadamente venenosa, tanto para los seres humanos como para los animales. Los [[Animal doméstico|animales domésticos]] tienen un mayor riesgo ya que encuentran la planta especialmente sabrosa.<ref>{{cita publicación|título=Suspected cycad (Cycas revoluta) intoxication in dogs|autor= Botha CJ, Naude TW, Swan GE, et al.|editor= J S Afr Vet Assoc |año= 1991 |idioma=en}}</ref> Los síntomas clínicos se desarrollan en las 12 horas posteriores a la ingestión y pueden incluir [[vómito]]s, [[diarrea]], debilidad, desvanecimientos, fallo hepático o toxicidad hepática caracterizada por [[ictericia]], [[cirrosis]] y [[ascitis]]. Los animales domésticos pueden aparecer como abatidos, sangrar por la nariz ([[epistaxis]]), tener [[Melena (medicina)|melena]] (sangre en los [[excremento]]s), hematoquecia y hemartrosis (sangre en las articulaciones). El Centro para el control de venenos para los animales (ASPCA en sus siglas en inglés) estima una proporción de mortalidad que se encuentra entre el 50 y el 75 por ciento cuando se ingiere la planta. La incidencia de su ingestión por animales domésticos se ha elevado en un 200% en los últimos cinco años. Si cualquier cantidad de la planta es ingerida, se debe contactar con un centro de toxicología inmediatamente. Los efectos de la ingestión pueden incluir daños internos permanentes y la muerte.<ref>{{cita publicación|título=Toxicology Brief: Cycad toxicosis in dogs|autor= Hany Youssef| editor=Veterinary Medicine | fecha=1 de mayo de 2008 |url= http://veterinarymedicine.dvm360.com/vetmed/Toxicology+Brief/Toxicology-Brief-Cycad-toxicosis-in-dogs/ArticleStandard/Article/detail/516497?contextCategoryId=46382 |idioma=en}}</ref>
+
+Todas las partes de la planta son tóxicas, sin embargo las semillas contienen el nivel más alto de la [[toxina]] "[[cicasina]]". La cicasina causa [[irritación gastrointestinal]], y en una alta dosis conduce al [[fallo hepático]].<ref>{{cita publicación| título= Selected poisonous plant concerns small animals|autor= Knight MW, Dorman DC |editor= Vet Med |año= 1997 ||volumen=92 |número=3 |páginas= 260-272|idioma= en}}</ref> Otras toxinas incluyen la [[Beta-metilamino-L-alanina]], un [[aminoácido]] neurotóxico, y una toxina no identificada que se ha comprobado que causa parálisis en el ganado.<ref>{{cita web |url=http://www.critterology.com/articles/cycas-revoluta-sago-palm-or-cycad-toxicity |nombre=Susan |apellido=Muller-Esneault |título=Cycas Revoluta: The Sago Palm, or Cycad Toxicity |año=2009 |editorial=Critterology.com |fechaacceso=21 de agosto de 2016 |urlarchivo=https://archive.today/20120605041620/http://www.critterology.com/articles/cycas-revoluta-sago-palm-or-cycad-toxicity |fechaarchivo=5 de junio de 2012 }}</ref>
+
+== Taxonomía ==
+''Cycas revoluta'' fue descrita por [[Thunb.|Carl Peter Thunberg]] y publicado en ''[[Verhandelingen uitgegeeven door de hollandse maatschappy der weetenschappen, te Haarlem]]'' 20 (2): 424, 426–427. 1782.<ref name = Trop>{{cita web |url= http://www.tropicos.org/Name/9600006 |título= Cycas revoluta|fechaacceso=25 de marzo de 2015 |formato= |obra= Tropicos.org. [[Missouri Botanical Garden]]}}</ref> 
+
+;Sinonimia:
+* ''Cycas inermis'' [[Oudem.]]
+* ''Cycas miquelii'' [[Warb.]]
+* ''Cycas revoluta var. revoluta''
+* ''Epicycas miquelii'' (Warb.) [[de Laub.]]<ref>{{cita web |url= http://www.theplantlist.org/tpl1.1/record/kew-2749629 |título= Cycas revoluta|formato= |obra= [[The Plant List]] |fechaacceso=25 de marzo de 2015}}</ref>
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+# Correa A., M.D., C. Galdames & M. Stapf. 2004. Cat. Pl. Vasc. Panamá 1–599. Smithsonian Tropical Research Institute, Panamá.
+# Flora of China Editorial Committee. 1999. Flora of China (Cycadaceae through Fagaceae). 4: 1–453. In C. Y. Wu, P. H. Raven & D. Y. Hong (eds.) Fl. China. Science Press & Missouri Botanical Garden Press, Beijing & St. Louis.
+# Hokche, O., P. E. Berry & O. Huber. (eds.) 2008. Nuevo Cat. Fl. Vasc. Venez. 1–859. Fundación Instituto Botánico de Venezuela, Caracas.
+# Holdridge, L. R. & L. J. Poveda Álvarez. 1975. Árboles Costa Rica 1: i–xiii, 1–546.
+# Idárraga-Piedrahíta, A., R. D. C. Ortiz, R. Callejas Posada & M. Merello. (eds.) 2011. Fl. Antioquia: Cat. 2: 9–939. Universidad de Antioquia, Medellín.
+# Jørgensen, P. M., M. H. Nee & S. G. Beck. 2014. Catálogo de las plantas vasculares de Bolivia. 127 (1–2): i–viii, 1–1744. In P. M. Jørgensen, M. H. Nee & S. G. Beck (eds.) Cat. Pl. Vasc. Bolivia, Monogr. Syst. Bot. Missouri Bot. Gard. Missouri Botanical Garden Press, St. Louis.
+# Nasir, E. & S. I. Ali (eds). 1980-2005. Fl. Pakistan Univ. of Karachi, Karachi.
+
+== Enlaces externos ==
+
+* [http://articulos.infojardin.com/plantas/cica-cyca-revoluta-sagu.htm Página de Infojardín.com con muchos detalles]
+
+{{Control de autoridades}}
+[[Categoría:Cycas]]
+[[Categoría:Flora de Japón]]
+[[Categoría:Plantas venenosas]]
+[[Categoría:Plantas de jardín]]
+[[Categoría:Bonsái]]
+[[Categoría:Plantas descritas en 1782]]
+[[Categoría:Plantas descritas por Thunberg]]

@@ -1,0 +1,267 @@
+{{referencias adicionales|t=20160421173728}}
+[[Archivo:OOo-2.0-Base-ca.png|350px|thumb|[[OpenOffice.org Base]] es un [[sistemas gestores de bases de datos|sistema de gestión de bases de datos]] de [[software libre]].|alt=sistema de gestión de bases de datos]]
+
+Una '''base de datos''' (del [[Idioma inglés|inglés]]: ''database'') se encarga no solo de almacenar datos, sino también de conectarlos entre sí en una unidad lógica. En términos generales, una base de datos es un conjunto de datos estructurados que pertenecen a un mismo contexto y, en cuanto a su función, se utiliza para administrar de forma electrónica grandes cantidades de información.<ref>{{Cita web|url=https://www.ionos.es/digitalguide/hosting/cuestiones-tecnicas/bases-de-datos/|título=Bases de datos: qué tipos hay y para qué se usan|fechaacceso=2022-04-19|sitioweb=IONOS Digitalguide|idioma=es}}</ref> En este sentido; una biblioteca puede considerarse una base de datos compuesta en su mayoría por documentos y textos impresos en papel e indexados para su consulta. Actualmente, y debido al desarrollo tecnológico de campos como la [[informática]] y la [[electrónica]], la mayoría de las bases de datos están en formato digital, siendo este un componente electrónico; por tanto, se ha desarrollado y se ofrece un amplio rango de soluciones al problema del [[almacenamiento de datos]].
+
+En las bases de datos, los datos deben estar estructurados e interrelacionados según un modelo que refleje el máximo contenido semántico. Esto significa que los datos se integran, estructuran, relacionan y comparten, y las interrelaciones deben almacenarse junto con los datos, lo que es una diferencia esencial en comparación con los archivos donde las interrelaciones no se almacenan. La redundancia de datos debe controlarse para evitar duplicidades perjudiciales, aunque se admite la redundancia física por motivos de eficiencia. En resumen, no debe existir redundancia lógica en las bases de datos.
+
+Hay [[Programa informático|programas]] denominados [[Sistema de gestión de bases de datos|sistemas gestores de bases de datos]], abreviado SGBD (del inglés ''Database Management System'' o DBMS), que permiten almacenar y posteriormente acceder a los datos de forma rápida y estructurada. Las propiedades de estos DBMS, así como su utilización y administración, se estudian dentro del ámbito de la informática.
+
+Las aplicaciones más usuales son para la gestión de empresas e instituciones públicas. También son ampliamente utilizadas en entornos científicos con el objeto de almacenar la información experimental.
+[[Archivo:Componentes de un base de datos.jpg|centre|thumb|Componentes de una base de datos]]
+Aunque las bases de datos pueden contener muchos tipos de datos, algunos de ellos se encuentran mutuamente protegidos por las leyes de varios países. Por ejemplo en España, los datos personales se encuentran protegidos por la [[Ley Orgánica de Protección de Datos de Carácter Personal]] (LOPD), en México por la [[Ley Federal de Transparencia y Acceso a la Información Pública Gubernamental]] y en Argentina por la [[Ley de protección de datos personales (Argentina)|Ley de Protección de Datos Personales]].<ref>{{cita web |url=http://www.infoleg.gov.ar/infolegInternet/anexos/60000-64999/64790/norma.htm|título=PROTECCION DE LOS DATOS|fechaacceso=10 de abril de 2016|fecha=4 de octubre de 2000}}</ref>
+
+En Argentina, el [https://www.argentina.gob.ar/normativa/nacional/ley-11179-16546 Código Penal] sanciona ciertas conductas relacionadas con una base de datos: acceder ilegítimamente a un banco de datos personales, proporcionar o revelar información registrada en un archivo o en un banco de datos personales cuyo secreto estuviere obligado a guardar por ley o insertar o hacer insertar datos en un archivo de datos personales. Si el autor es funcionario público, sufre además pena de inhabilitación especial.
+
+== Clasificación de bases de datos ==
+
+Las bases de datos pueden clasificarse de varias maneras, de acuerdo con el contexto que se esté manejando, la utilidad de las mismas o las necesidades que satisfagan.
+
+=== Según la variabilidad de la base de datos ===
+==== Bases de datos estáticas ====
+Son bases de datos únicamente de lectura, utilizadas principalmente para almacenar datos históricos que posteriormente se pueden utilizar para estudiar el comportamiento de un conjunto de datos a través del tiempo, realizar proyecciones, tomar decisiones y realizar [[análisis de datos]] para [[inteligencia empresarial]].
+
+==== Bases de datos dinámicas ====
+Son bases de datos donde la información almacenada se modifica con el tiempo, permitiendo operaciones como actualización, borrado y edición de datos, además de las operaciones fundamentales de consulta. Un ejemplo puede ser la base de datos utilizada en un sistema de información de un supermercado.<ref>[https://www.grapheverywhere.com/tipos-bases-de-datos-clasificación/ Tipos de bases de datos]</ref> 
+
+=== Según el contenido ===
+
+==== Bases de datos bibliográficas ====
+
+Solo contienen una subrogante (representante) de la fuente primaria, que permite localizarla. Un registro típico de una base de datos bibliográfica contiene información sobre el autor, fecha de publicación, editorial, título, edición, de una determinada publicación, etc. Puede contener un resumen o extracto de la publicación original, pero nunca el texto completo, porque si no, estaríamos en presencia de una base de datos a texto completo (o de fuentes primarias —ver más abajo). Como su nombre lo indica, el contenido son cifras o números. Por ejemplo, una colección de resultados de análisis de laboratorio, ayuda mucho a la redundancia de datos.
+
+==== Bases de datos de texto completo ====
+
+Almacenan las fuentes primarias, como por ejemplo, todo el contenido de todas las ediciones de una colección de revistas científicas.
+
+==== Directorios ====
+
+Un ejemplo son las [[guía telefónica|guías telefónicas]] en formato electrónica.
+
+Estos directorios se pueden clasificar en dos grandes tipos dependiendo de si son personales o empresariales (llamadas páginas blancas o amarillas respectivamente).
+
+Los directorios empresariales hay de tres tipos:
+# Tienen nombre de la empresa y dirección.
+# Contienen teléfono y los más avanzados contienen correo electrónico.
+# Contienen datos como facturación o número de empleados además de códigos nacionales que ayudan a su distinción.
+
+Los directorios personales solo hay de un tipo, ya que leyes como la [[LOPD]] en España protege la privacidad de los usuarios pertenecientes al directorio.
+
+La [[búsqueda inversa]] está prohibida en los directorios personales (a partir de un número de teléfono saber el titular de la línea).
+
+==== Bases de datos o "bibliotecas" de información química o biológica ====
+
+Son bases de datos que almacenan diferentes tipos de información proveniente de la [[química]], las [[ciencias de la vida]] o [[Medicina|médicas]].
+Se pueden considerar en varios subtipos:
+
+* Las que almacenan secuencias de nucleótidos o proteínas.
+* Las bases de datos de rutas metabólicas.
+* Bases de datos de estructura, comprende los registros de datos experimentales sobre estructuras 3D de biomoléculas.
+* Bases de datos clínicas.
+* Bases de datos bibliográficas (biológicas, químicas, médicas y de otros campos): [[PubChem]], [[Medline]], [[EBSCOhost]].
+
+== Sistema de Administración de Bases de Datos (DBMS) ==
+[[Archivo:201603_database.png|miniaturadeimagen|Bases de datos]]
+Las bases de datos requieren de un [[software]]  que permita la administración de dicha base de datos. Estos programas especializados sirven como interfaz para que los usuarios puedan, administrar como se estructura y optimiza toda la información recopilada. Un sistema de administración de bases de datos  también permite un gran número de operaciones relacionadas con la administración, tal como, supervisar  la productividad, ajustes,  [[Copia de seguridad|backups]] y restauración de los datos.
+
+Entre los gestores de bases de datos o [[DBMS]] más conocidos se encuentran [[Microsoft SQL Server]], [[MySQL]], [[Oracle Database]], [[Microsoft Access]], [[FileMaker]] y [[DBase|dBASE]].<ref>{{Cita web|url=https://www.oracle.com/ar/database/what-is-database/#link6|título=¿Qué es un sistema de administración de base de datos (DBMS)?}}</ref>
+
+== Diferencias entre bases de datos y hojas de cálculo ==
+Las '''bases de datos''' y las '''hojas de cálculo''' (por ejemplo las hojas de cálculo de los paquetes de [[ofimática]]) son formas convenientes de almacenar información. Las principales diferencias entre ambas son:<ref name=":0" />
+
+* La forma de manipular y guardar la información.
+* La cantidad de datos que se pueden almacenar.
+* La accesibilidad a esos datos almacenados.
+
+Las hojas de cálculo desde sus comienzos fueron diseñadas para un usuario, y puede ser observado en sus características. Son excelentes para uno o un pequeño número de usuarios que no necesitan utilizar un gran volumen de datos complejos. Las bases de datos, por otro lado, fueron creadas para almacenar gran cantidad de información organizada, enormes cantidades en ocasiones. Las bases de datos permiten consultas [[multiusuario]], que permite acceder y consultar los datos de forma rápida y segura a muchos usuarios al mismo tiempo, utilizando una lógica y un lenguaje altamente complejos.<ref name=":0">{{Cita web|url=https://www.oracle.com/ar/database/what-is-database/#link4|título=Diferencias entre Bases de Datos y Hojas de Cálculo}}</ref>
+
+== Modelos de bases de datos ==
+
+Además de la clasificación por la función de las bases de datos, estas también se pueden clasificar de acuerdo a su modelo de administración de datos.
+
+Un modelo de datos es básicamente una "descripción" de algo conocido como ''contenedor de datos'' (algo en donde se guardan los datos), así como de los métodos para almacenar y recuperar datos de esos contenedores. Los modelos de datos no son cosas físicas: son abstracciones que permiten la implementación de un sistema eficiente de ''base de datos''; por lo general se refieren a [[algoritmo]]s, y conceptos matemáticos.
+
+Algunos modelos con frecuencia utilizados en las bases de datos:
+
+=== Bases de datos jerárquicas ===
+
+{{AP|Base de datos jerárquica}}
+
+En este modelo los datos se organizan en forma de árbol invertido (algunos dicen raíz), en donde un ''nodo padre'' de información puede tener varios ''hijos''. El nodo que no tiene padres es llamado ''raíz'', y a los nodos que no tienen hijos se los conoce como ''hojas''.
+
+Las bases de datos jerárquicas son especialmente útiles en el caso de aplicaciones que manejan un gran volumen de información y datos muy compartidos permitiendo crear estructuras estables y de gran rendimiento.
+
+Una de las principales limitaciones de este modelo es su incapacidad de representar eficientemente la redundancia de datos.
+
+=== Base de datos de red ===
+
+{{AP|Base de datos de red}}
+
+Este es un modelo ligeramente distinto del jerárquico; su diferencia fundamental es la modificación del concepto de ''nodo'': se permite que un mismo nodo tenga varios padres (posibilidad no permitida en el modelo jerárquico). 
+
+Fue una gran mejora con respecto al modelo jerárquico, ya que ofrecía una solución eficiente al problema de redundancia de datos; pero, aun así, la dificultad que significa administrar la información en una base de datos de red ha significado que sea un modelo utilizado en su mayoría por programadores más que por usuarios finales.
+
+=== Bases de datos transaccionales ===
+
+Son bases de datos cuyo único fin es el envío y recepción de datos a grandes velocidades, estas bases son muy poco comunes y están dirigidas por lo general al entorno de análisis de calidad, datos de producción e industrial, es importante entender que su fin único es recolectar y recuperar los datos a la mayor velocidad posible, por lo tanto la redundancia y duplicación de información no es un problema como con las demás bases de datos, por lo general para poderlas aprovechar al máximo permiten algún tipo de conectividad a bases de datos relacionales.
+
+Un ejemplo habitual de transacción es el traspaso de una cantidad de dinero entre cuentas bancarias. Normalmente se realiza mediante dos operaciones distintas, una en la que se debita el saldo de la cuenta origen y otra en la que acreditamos el saldo de la cuenta destino. Para garantizar la atomicidad del sistema (es decir, para que no aparezca o desaparezca dinero), las dos operaciones deben ser atómicas, es decir, el sistema debe garantizar que, bajo cualquier circunstancia (incluso una caída del sistema), el resultado final es que, o bien se han realizado las dos operaciones, o bien no se ha realizado ninguna.
+
+=== Bases de datos relacionales ===
+
+{{AP|Modelo relacional}}
+{{AP|Base de datos relacional}}
+
+Este es el modelo utilizado en la actualidad para representar problemas reales y administrar datos dinámicamente. Tras ser postulados sus fundamentos en 1970 por [[Edgar Frank Codd]],<ref>{{Cita libro |título= Fundamentos de informática y programación en C |url= https://books.google.es/books?id=FfEfCB-hXCgC&pg=PT297&dq=base+datos+relacional+codd&hl=es&sa=X&ved=0ahUKEwjixfLYxcPXAhXMWhQKHQImAfUQ6AEIQjAF#v=onepage&q=base%20datos%20relacional%20codd&f=false |fechaacceso=16 de noviembre de 2017 |editorial= Paraninfo |autor = Diego Rafael Llanos Ferraris |isbn= 978-84-9732-792-3 }}</ref> de los laboratorios [[IBM]] en [[San José (California)]], no tardó en consolidarse como un nuevo paradigma en los modelos de base de datos. Su idea fundamental es el uso de "relaciones". Estas relaciones podrían considerarse en forma lógica como conjuntos de datos llamados "[[tupla]]s". Pese a que esta es la teoría de las bases de datos relacionales creadas por Codd, la mayoría de las veces se conceptualiza de una manera más fácil de imaginar. Esto es pensando en cada relación como si fuese una tabla que está compuesta por ''[[registro (base de datos)|registros]]'' (las filas de una tabla), que representarían las tuplas, y ''[[campo (base de datos)|campos]]'' (las columnas de una tabla).
+
+En este modelo, el lugar y la forma en que se almacenen los datos no tienen relevancia (a diferencia de otros modelos como el jerárquico y el de red). Esto tiene la considerable ventaja de que es más fácil de entender y de utilizar para un usuario esporádico de la base de datos. La información puede ser recuperada o almacenada mediante "consultas" que ofrecen una amplia flexibilidad y poder para administrar la información.
+
+El lenguaje más habitual para construir las consultas a bases de datos relacionales es [[SQL]], ''Structured Query Language'' o ''Lenguaje Estructurado de Consultas'', un estándar implementado por los principales motores o sistemas de gestión de bases de datos relacionales.
+
+Durante su diseño, una base de datos relacional pasa por un proceso al que se le conoce como [[normalización de una base de datos]].
+
+=== Bases de datos multidimensionales ===
+
+{{AP|Base de datos multidimensional}}
+
+Son bases de datos ideadas para desarrollar aplicaciones muy concretas, como creación de [[Cubo OLAP|Cubos OLAP]]. Básicamente no se diferencian demasiado de las bases de datos relacionales (una tabla en una base de datos relacional podría serlo también en una base de datos multidimensional), la diferencia está más bien a nivel conceptual; en las bases de datos multidimensionales los campos o atributos de una tabla pueden ser de dos tipos, o bien representan dimensiones de la tabla, o bien representan métricas que se desean aprender.
+
+'''Características principales'''
+
+* '''Estructura en cubos''': Los datos se organizan en cubos OLAP, donde cada dimensión representa un aspecto como tiempo, ubicación o producto.
+* '''Procesamiento analítico en línea (OLAP)''': Facilita consultas complejas y análisis de grandes volúmenes de datos.
+* '''Jerarquías y agregaciones''': Permiten visualizar datos en distintos niveles de detalle.
+* '''Optimización para análisis de datos''': Son ideales para reportes financieros, estudios de mercado y análisis de tendencias. 
+
+'''Aplicaciones actuales'''
+
+Las bases de datos multidimensionales se utilizan en sectores como:
+
+* '''Finanzas''': Para análisis de riesgos y reportes financieros.
+* '''Comercio''': Seguimiento de ventas y comportamiento del consumidor.
+* '''Salud''': Evaluación de datos clínicos y epidemiológicos.
+
+=== Bases de datos orientadas a objetos ===
+
+{{AP|Base de datos orientada a objetos}}
+
+Este modelo, bastante reciente, y propio de los [[Programación orientada a objetos|modelos informáticos orientados a objetos]], trata de almacenar en la base de datos los ''objetos'' completos (estado y comportamiento). 
+
+Una base de datos orientada a objetos es una base de datos que incorpora todos los conceptos importantes del paradigma de objetos:
+* [[Encapsulación (programación orientada a objetos)|Encapsulación]] - Propiedad que permite ocultar la información al resto de los objetos, impidiendo así accesos incorrectos o conflictos.
+* [[Herencia (programación orientada a objetos)|Herencia]] - Propiedad a través de la cual los objetos heredan comportamiento dentro de una jerarquía de clases.
+* [[Polimorfismo (informática)|Polimorfismo]] - Propiedad de una operación mediante la cual puede ser aplicada a distintos tipos de objetos. 
+
+En bases de datos orientadas a objetos, los usuarios pueden definir operaciones sobre los datos como parte de la definición de la base de datos. Una operación (llamada función) se especifica en dos partes. La interfaz (o signatura) de una operación incluye el nombre de la operación y los tipos de datos de sus argumentos (o parámetros). La implementación (o método) de la operación se especifica separadamente y puede modificarse sin afectar la interfaz. Los programas de aplicación de los usuarios pueden operar sobre los datos invocando a dichas operaciones a través de sus nombres y argumentos, sea cual sea la forma en la que se han implementado. Esto podría denominarse independencia entre programas y operaciones.
+
+[[SQL:2003]], es el estándar de SQL92 ampliado, soporta los conceptos orientados a objetos y mantiene la compatibilidad con SQL92.
+
+=== Bases de datos documentales ===
+
+{{AP|Base de datos documental}}
+Permiten la indexación a texto completo, y en líneas generales realizar búsquedas más potentes, sirven para almacenar grandes volúmenes de información de antecedentes históricos.
+Tesaurus es un sistema de índices optimizado para este tipo de bases de datos.
+
+=== Bases de datos deductivas ===
+
+Un sistema de base de datos deductiva, es un sistema de base de datos pero con la diferencia de que permite hacer deducciones a través de [[inferencia]]s. Se basa principalmente en reglas y hechos que son almacenados en la base de datos. Las bases de datos deductivas son también llamadas bases de datos lógicas, a raíz de que se basa en [[lógica matemática]].
+Este tipo de base de datos surge debido a las limitaciones de la base de datos relacional de responder a consultas recursivas y de deducir relaciones indirectas de los datos almacenados en la base de datos.
+
+==== Lenguaje ====
+
+Utiliza un subconjunto del lenguaje [[Prolog]] llamado Datalog el cual es declarativo y permite al ordenador hacer deducciones para contestar a consultas basándose en los hechos y reglas almacenados.
+
+==== Ventajas ====
+
+* Uso de reglas lógicas para expresar las consultas.
+* Permite responder consultas recursivas.
+* Cuenta con negaciones estratificadas
+* Capacidad de obtener nueva información a través de la ya almacenada en la base de datos mediante inferencia.
+* Uso de algoritmos que optimizan las consultas.
+* Soporta objetos y conjuntos complejos.
+* seguridad e integridad de los datos 
+* eliminación de datos inservibles rápidamente (duplicados, innecesarios datos extras)
+* facilidad en el mantenimiento 
+
+==== Fases ====
+
+* '''Fase de Interrogación:''' se encarga de buscar en la base de datos informaciones deducibles implícitas. Las reglas de esta fase se denominan reglas de derivación.
+* '''Fase de Modificación:''' se encarga de añadir a la base de datos nuevas informaciones deducibles. Las reglas de esta fase se denominan reglas de generación.
+
+==== Interpretación ====
+
+Encontramos dos teorías de interpretación de las bases de datos deductiva por lo cual
+consideramos las reglas y los hechos como axiomas. 
+Los hechos son axiomas base que se consideran como verdaderos y no contienen variables.
+Las reglas son axiomas deductivos ya que se utilizan para deducir nuevos hechos.
+* '''Teoría de Modelos:''' una interpretación es llamada modelo cuando para un conjunto específico de reglas, estas se cumplen siempre para esa interpretación. Consiste en asignar a un predicado todas las combinaciones de valores y argumentos de un dominio de valores constantes dado. A continuación se debe verificar si ese predicado es verdadero o falso.
+
+==== Mecanismos ====
+Existen dos mecanismos de inferencia:
+* '''Ascendente:''' donde se parte de los hechos y se obtiene nuevos aplicando reglas de inferencia.
+* '''Descendente:''' donde se parte del predicado (objetivo de la consulta realizada) e intenta encontrar similitudes entre las variables que nos lleven a hechos correctos almacenados en la base de datos.
+
+=== Sistema de Gestión de bases de datos distribuida (SGBD) ===
+
+La base de datos y el software SGBD pueden estar distribuidos en múltiples sitios conectados por una red. Hay de dos tipos:
+
+1. Distribuidos homogéneos: utilizan el mismo SGBD en múltiples sitios.
+
+2. Distribuidos heterogéneos: Da lugar a los SGBD federados o sistemas multibase de datos en los que los SGBD participantes tienen cierto grado de autonomía local y tienen acceso a varias bases de datos autónomas preexistentes almacenados en los SGBD, muchos de estos emplean una arquitectura [[cliente-servidor]].
+
+Estas surgen debido a la existencia física de organismos descentralizados. Esto les da la capacidad de unir las bases de datos de cada localidad y acceder así a distintas universidades, sucursales de tiendas, etc.
+
+=== Base de datos orientada a grafos ===
+
+{{AP|Base de datos orientada a grafos}}
+
+Una base de datos orientada a grafos (BDOG) representa la información como nodos de un [[Grafo (tipo de dato abstracto)|grafo]] y sus relaciones con las aristas del mismo, de manera que se pueda usar [[teoría de grafos]] para recorrer la base de datos ya que esta puede describir atributos de los nodos (entidades) y las aristas (relaciones).
+
+Una BDOG debe estar absolutamente [[Normalización de bases de datos|normalizada]], esto quiere decir que cada tabla tendría una sola columna y cada relación tan solo dos, con esto se consigue que cualquier cambio en la estructura de la información tenga un efecto solamente local.
+
+== Otros tipos de base de datos ==
+En la actualidad, existen muchos tipos de bases de datos, algunas menos comunes adaptadas a funciones financieras, funciones científicas y otras funciones altamente específicas, todo dependiendo de como va avanzando la tecnología. Entre algunas de ellas se pueden citar:<ref name=":1" />
+
+* '''Bases de datos en la nube.''' Una base de datos en [[Computación en la nube|la nube]] es una colección de [[Dato|datos]], pueden ser estructurados o no estructurados, que  se localiza en una plataforma de computación en la nube ''privada'', ''pública'' o una combinación de las dos anteriores (''híbrida''). Existen dos modelos de base de datos en la nube: tradicional y ''database as a service'' (DBaaS). Con DBaaS, donde las gestiones administrativas y el mantenimiento son realizados por un  proveedor de servicios.
+* '''De código abierto.''' Un sistema de base de datos de [[código abierto]] es aquel cuyo [[código fuente]] es de código abierto;  podrían ser bases de datos SQL o NoSQL.
+* '''Base de datos documental/JSON.'''  para gestionar información basada en documentos, las bases de datos documentales son una forma moderna de almacenar datos en formato [[JSON]] en lugar de filas y columnas.
+* '''Base de datos multimodelo.'''  combinan diferentes tipos de modelos de base de datos en un único [[Front end y back end|back-end]] integrado. de este modo  varios tipos de datos pueden convivir en una misma base de datos.
+* '''Bases de datos independientes.''' Las bases de datos independientes, es lo nuevo en base de datos, ( conocidas como bases de datos autónomas), se basan en la nube y utilizan el [[aprendizaje automático]] para automatizar el ajuste, la seguridad, las copias de seguridad, las actualizaciones y otras tareas de administración de rutina de las bases de datos que tradicionalmente realizan los administradores de bases de datos.<ref name=":1">{{Cita web|url=https://www.oracle.com/ar/database/what-is-database/#link5|título=Tipos de Base de Datos}}</ref>
+* '''Bases de datos empresariales'''. sistema organizado para recopilar, almacenar, gestionar y acceder a información estructurada sobre empresas, sus actividades, productos, servicios o clientes, con el fin de apoyar la toma de decisiones, análisis de mercado y operaciones comerciales.[https://www.mibasededatos.es]
+
+== Consulta a base de datos ==
+
+Una consulta es el método para acceder a la información en las bases de datos. Con las consultas se puede modificar, borrar, mostrar y agregar datos en una base de datos, también pueden utilizarse como origen de registro para [[Formulario|formularios]]. Para esto se utiliza un [[Lenguaje de consulta]].
+
+Las consultas a la base de datos se realizan a través de un [[Lenguaje de manipulación de datos]], el lenguaje de consultas a base de datos más utilizado es [[SQL]].
+
+== Investigación ==
+La tecnología de bases de datos ha sido un tema de investigación activo desde la década de 1960s, en el ámbito académico y en los grupos de investigación y desarrollo de la industria (por ejemplo [[IBM Research]]). Las actividades de investigación incluye teoría y desarrollo de prototipos. Temas de investigación notables han incluido [[Modelo de datos|modelos de datos]], el concepto de transacción atómica, técnicas de control de concurrencia, lenguajes de consulta y métodos de [[optimización de consultas]], [[RAID]] y más. El área de investigación de bases de datos tiene varias revistas académicas dedicadas (por ejemplo, [[ACM Transactions on Database Systems]], Data and Knowledge Engineering-DKE) y conferencias anuales (por ejemplo, [[Association for Computing Machinery|ACM]] SIGMOD, ACM PODS, VLDB, [[Institute of Electrical and Electronics Engineers|IEEE]] ICDE).
+
+== Véase también ==
+* [[almacén de datos]]
+* [[archivo maestro de productos]]
+* [[base de datos biológica]]
+* [[base de datos MNIST]]
+* [[base de datos orientada a objetos]]
+* [[base de datos probabilística]]
+* [[minería de datos]]
+* [[modelo entidad relación]]
+* [[modelo relacional]]
+* [[normalización de bases de datos]]
+* [[sistema de gestión de base de datos]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+
+{{commonscat|Database}}
+*[http://www.dmoz.org/Computers/Data_Formats/Database/ Base de datos en Open Directory Project]
+*[https://sites.google.com/a/unal.edu.co/introdato/ Introducción a la Ciencia de Datos y Herramientas de Análisis para Investigación] {{Wayback|url=https://sites.google.com/a/unal.edu.co/introdato/ |date=20161220054633 }}
+*[https://sites.google.com/view/enfoquepracticobd/basedatosmain Diseño de bases de datos]
+
+*[https://azure.microsoft.com/es-es/overview/what-is-the-cloud/ ¿Qué es la Nube ?]
+
+{{Control de autoridades}}
+[[Categoría:Bases de datos| ]]

@@ -1,0 +1,63 @@
+{{Ficha de taxón
+| name = ''Aulonemia''
+| image = Aulonemia effusa.jpg
+| image_width = 250px
+| image_caption = ''Aulonemia effusa''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Bambusoideae]]
+| supertribus = [[Bambusodae]]
+| tribus = [[Bambuseae]]
+| subtribus = [[Arthrostylidiinae]]
+| alliance = 
+| genus = '''Aulonemia'''
+| genus_authority = [[Goudot]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = <center>Ver texto.</center>
+| synonyms =
+* ''Matudacalamus'' [[Mackawa]]<ref name = Poa/> 
+}}
+
+'''''Aulonemia''''' es un [[Genus|género]] de plantas [[herbácea]]s perteneciente a la familia de las [[poáceas]].<ref name = Poa>{{cita web |url=http://delta-intkey.com/grass/www/aulonemi.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World |fechaarchivo=18 de noviembre de 2007 |urlarchivo=https://web.archive.org/web/20071118011812/http://delta-intkey.com/grass/www/aulonemi.htm |deadurl=yes }}</ref> es originario de [[Centroamérica]] desde [[México]] a [[Costa Rica]].<ref>[http://www.theplantlist.org/tpl/search?q=Aulonemia ''Aulonemia'' en PlantList]</ref>
+== Descripción ==
+Son [[bambú]]es cortos a medianos; con [[rizoma]]s paquimorfos. Tallos débilmente leñosos, cilíndricos, fistulosos; ramas una por nudo, frecuentemente tan gruesas como el tallo principal. Hojas del tallo con las vainas persistentes, seudopecioladas, con [[lígula]]s externas e internas; setas orales ausentes o presentes; láminas reflexas, deciduas. Hojas de las ramas seudopecioladas, con lígulas externas e internas, la interna membranácea; setas orales generalmente presentes, raramente ausentes; láminas anchas, generalmente ovadas, a veces lanceoladas o linear-lanceoladas, acuminadas. [[Inflorescencia]] una [[panícula]] abierta. Floración monocárpica, simultánea. Espiguillas pediceladas, con 2 a numerosos flósculos; desarticulación arriba de los [[flósculo]]s estériles y entre los fértiles; [[gluma]]s 2; flósculos 1-2 inferiores estériles, raramente fértiles; flósculos fértiles 1-varios, bisexuales; raquilla generalmente terminando en un flósculo estéril; lemas 7-13-nervias, agudas o aristadas; lodículas 3; estambres 3; estigmas 2. Fruto una cariopsis; hilo linear.<ref name = Trop/>
+== Taxonomía ==
+El género fue descrito por [[Justin Goudot]] y publicado en ''[[Annales des Sciences Naturelles; Botanique, sér. 3]]'' 5: 75. 1846.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40022928 |título= ''Aulonemia''|fechaacceso=24 de enero de 2013 |formato= |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> La [[especie tipo]] es: ''[[Aulonemia queko]]'' Goudot. 
+== Especies seleccionadas ==
+* ''[[Aulonemia cingulata]]'' McClure et L. B. Sm. 
+* ''[[Aulonemia fulgor]]'' Soderstr. 
+* ''[[Aulonemia intermedia]]'' McClure et L. B. Sm. 
+* ''[[Aulonemia jauaensis]]'' Judz. & Davidse 
+* ''[[Aulonemia longiaristata]]'' L. G. Clark et Londoño 
+* ''[[Aulonemia pumila]]'' L. G. Clark et Londoño 
+* ''[[Aulonemia robusta]]'' L. G. Clark et Londoño
+== Véase también ==
+* [[Terminología descriptiva de las plantas]]
+* [[Anexo:Cronología de la botánica]]
+* [[Historia de la Botánica]]
+* [[Poaceae#Descripción|Características de las poáceas]]
+* [[Anexo:Taxonomía de Bambuseae]]
+== Referencias ==
+{{listaref}}
+== Bibliografía ==
+# Forzza, R. C. & et al. 2010. 2010 Lista de espécies Flora do Brasil. https://web.archive.org/web/20150906080403/http://floradobrasil.jbrj.gov.br/2010/. 
+# Idárraga-Piedrahíta, A., R. D. C. Ortiz, R. Callejas Posada & M. Merello. (eds.) 2011. Fl. Antioquia: Cat. 2: 9–939. Universidad de Antioquia, Medellín.
+# Judziewicz, E. J. 2000. Aulonemia. In Catalogue of New World Grasses (Poaceae): I. Subfamilies Anomochlooideae, Bambusoideae, Ehrhartoideae, and Pharoideae. Contr. U.S. Natl. Herb. 39: 25–29. 
+# Longhi-Wagner, H. M., V. Bittich, M. d. L. Wanderley & G. J. Shepherd. 2001. Poaceae. Fl. Fanerogâm. Estado São Paulo 1: i–xxv, 1–292.
+# Luteyn, J. L. 1999. Páramos, a checklist of plant diversity, geographical distribution, and botanical literature. Mem. New York Bot. Gard. 84: viii–xv, 1–278.
+# McClure, F. A. & L. B. Smith. 1967. Gramíneas -- Suplemento. Bambúseas. 1(GRAM–Supl.): 1–78. In R. Reitz Fl. Il. Catarin.. Herbário "Barbarosa Rodrigues", Itajaí, Brasil.
+# Missouri Botanical Garden. MO Generic Names in Use
+# Morales, J. F. 2003. Poaceae. En: Manual de Plantas de Costa Rica. Vol. 3. B.E. Hammel, M.H. Grayum, C. Herrera & N. Zamora (eds.). Monogr. Syst. Bot. Missouri Bot. Gard. 93: 598–821.
+# Pohl, R. W. & G. Davidse. 1994. 8. Aulonemia Goudot. Fl. Mesoamer. 6: 198–199.
+# Soreng, R. J., G. Davidse, P. M. Peterson, F. O. Zuloaga, E. J. Judziewicz, T. S. Filgueiras & O. Morrone. 2003 and onwards. On-line taxonomic novelties and updates, distributional additions and corrections, and editorial changes since the four published volumes of the Catalogue of New World Grasses (Poaceae) published in Contr. U.S. Natl. Herb. vols. 39, 41, 46, and 48. http://www.tropicos.org/Project/CNWG:. In R. J. Soreng, G. Davidse, P. M. Peterson, F. O. Zuloaga, T. S. Filgueiras, E. J. Judziewicz & O. Morrone Internet Cat. New World Grasses. Missouri Botanical Garden, St. Louis.
+
+== Enlaces externos ==
+{{commonscat}}
+* [http://images.google.co.uk/images?q=Anthenantia&safe=active Imágenes en Google]
+
+{{Control de autoridades}}
+[[Categoría:Arthrostylidiinae]]

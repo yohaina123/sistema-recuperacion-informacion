@@ -1,0 +1,150 @@
+{{Ficha de taxón
+| name = Alisos
+| image = Tagalder8139.jpg
+| image_caption = ''Alnus serrulata'' (Aliso rojo)<br />Amentos masculinos (derecha),<br />amentos femeninos maduros (izquierda)
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| subclassis = [[Hamamelidae]]
+| ordo = [[Fagales]]
+| familia = [[Betulaceae]]
+| genus = '''Alnus'''
+| genus_authority = [[Mill.]], 1754
+| range_map = Alnus distribution.svg
+| subdivision_ranks = Especies
+| subdivision = <center>Ver texto</center>
+| synonyms = * ''Betula-alnus'' [[Humphrey Marshall|Marshall]] (1785).
+* ''Duschekia'' [[Opiz]] (1839).
+* ''Alnaster'' [[Spach]] (1841).
+* ''Clethropsis'' [[Spach]] (1841).
+* ''Semidopsis'' [[Zumagl.]] (1849), nom. superfl.
+* ''Alnobetula'' ([[W.D.J.Koch]] [[Philipp Johann Ferdinand Schur|Schur]] (1853), nom. superfl.
+* ''Cremastogyne'' ([[H.J.P.Winkl.]]) [[Czerep.]] (1955).<ref name = Kew>{{cita web |url=http://apps.kew.org/wcsp/synonomy.do?accepted_id=6245&repSynonym_id=-9998&name_id=6245&status=true |título= ''Alnus''|fechaacceso=26 de diciembre de 2009 |formato= |obra=  [[Real Jardín Botánico de Kew]]: World Checklist of Selected Plant Families}}</ref>
+}}
+[[Archivo:Lehto.JPG|thumb|Bosque de alisos en [[Helsinki]].]]
+'''''Alnus''''' es un [[Género (biología)|género]] de árboles de la familia [[Betulaceae]]. Contiene treinta especies de [[árbol]]es y [[arbusto]]s [[monoico]]s (muy pocos de los cuales llegan a alcanzar gran tamaño), denominados '''alisos''', distribuidos por todo el mundo. Presentan hojas ovadas y de borde [[dentado]] o serrado. Las [[flor]]es son en forma de [[amento]]s, los masculinos alargados y los femeninos cortos, ambos en la misma planta.<ref>[http://www.theplantlist.org/tpl/search?q=Alnus ''Alnus'' en PlantList]</ref>
+
+== Descripción ==
+
+Salvo algunas excepciones, los alisos son caducifolios y las hojas son alternas, simples y dentadas. Las flores son amentos con amentos masculinos alargados en la misma planta que amentos femeninos más cortos, a menudo antes de que aparezcan las hojas; son polinizadas principalmente por el viento, pero también son visitadas por las abejas en pequeña medida. Estos árboles se diferencian de los abedules (Betula, otro género de la familia) en que los amentos femeninos son leñosos y no se desintegran en la madurez, sino que se abren para liberar las semillas de forma similar a muchos conos de coníferas.
+
+Las especies más grandes son el aliso rojo (A. rubra), en la costa oeste de Norteamérica, y el aliso negro (A. glutinosa), nativo de la mayor parte de Europa y ampliamente introducido en otros lugares, ambos alcanzan más de 30 metros. En cambio, el Alnus alnobetula (aliso verde), muy extendido, rara vez supera los 5 m de altura.
+
+== Taxonomía ==
+El género fue descrito por [[Philip Miller]]  y publicado en ''[[The Gardeners Dictionary...Abridged...fourth edition]]'' vol. 1, en 1754.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40010579 |título= ''Alnus''|fechaacceso=2 de septiembre de 2013 |formato= |obra=  Tropicos.org. [[Jardín Botánico de Misuri]]}}</ref> La [[especie tipo]] es: ''[[Alnus glutinosa]]'' (L.) Gaertner 
+
+== Etimología ==
+''Alnus'' es el nombre genérico del [[latín clásico]] para este género.<ref>[http://www.calflora.net/botanicalnames/pageAB-AM.html {{en}} Nombres Botánicos]</ref>
+
+Según la Real Academia española el aliso es un árbol de la familia de las betuláceas, de unos diez metros de altura, copa redonda, hojas alternas, trasovadas y algo resinosas, flores blancas en corimbos y frutos comprimidos, pequeños y rojizos.<ref>{{cita web|título=aliso|url=https://dle.rae.es/aliso|obra=Asociación de Academias de la Lengua Española,   Diccionario de la lengua española,   Edición del Tricentenario, Actualización 2022|fechaacceso=21 de octubre de 2023}}</ref>
+
+== Clasificación ==
+El [[Genus|género]] se divide en tres subgéneros:
+
+'''Subgénero ''Alnus''.''' Árboles. Amentos masculinos y femeninos producidos en el otoño, pero permanecen cerrados durante el invierno, polinizando a finales del invierno o principios de la primavera. Alrededor de 15-25 especies, entre ellas:
+* ''[[Alnus acuminata]]'' Humb., Bonpl. & Kunth. Cordillera de los Andes, Sudamérica.
+* ''[[Alnus cordata]]'' Desf. Italia
+* ''[[Alnus cremastogyne]]'' Burk.
+* ''[[Alnus firma]]'' Sieb&Zucc; "Yashabushi". [[Kyūshū]] ([[Japón]])
+* ''[[Alnus glutinosa]]'' (L.) Gaertner; Aliso común, Aliso negro, el Aliso por excelencia en Europa, Alisa. Especie [[Europa|europea]].
+* ''[[Alnus incana]]'' (L.) Moench; Aliso gris. Eurasia. Hay una variedad especialmente apreciada para los jardines por su follaje amarillo, el ''Alnus incana 'Aurea''', Aliso dorado.
+** ''Alnus hirsuta'' (''A. incana'' subsp. ''hirsuta''). Noreste de [[Asia]], y Asia central en las montañas.
+** ''Alnus oblongifolia'' (''A. incana'' subsp. ''oblongifolia''). Suroeste de Norteamérica.
+** ''Alnus rugosa'' (''A. incana'' subsp. ''rugosa''). Noreste de Norteamérica.
+** ''Alnus tenuifolia'' (''A. incana'' subsp. ''tenuifolia''). Noroeste de Norteamérica.
+* ''[[Alnus japonica]]'' (Thunb.) Steud.; Aliso japonés. Japón
+* ''[[Alnus jorullensis]]'' Humb., Bonpl. & Kunth. [[México]], [[Guatemala]].
+* ''[[Alnus mandshurica]]'' (Call.) Hand. [[Extremo oriente ruso]], [[China continental|China]], [[Península de Corea]].
+* ''[[Alnus matsumurae]]'' Call.; "Yahazu-han-no-ki". [[Honshū]] ([[Japón]]).
+* ''[[Alnus nepalensis]]'' D. Don. Himalaya oriental, suroeste de China.
+* ''[[Alnus orientalis]]'' Decaisne. [[Turquía]] meridional, noroeste de [[Siria]], [[Chipre]].
+* ''[[Alnus pendula]]'' Matsumura; "Himeyashabushi". Japón, península de Corea.
+* ''[[Alnus rhombifolia]]'' Nutt; Aliso blanco. Interior del oeste de Norteamérica.
+* ''[[Alnus rubra]]'' Bong; Aliso rojo. Costa oeste de Norteamérica.
+* ''[[Alnus serrulata]]'' (Aiton) Willd. Este de Norteamérica.
+* ''[[Alnus sieboldiana]]'' Matsum.; "Ôbayashabushi". Honshū, Japón.
+* ''[[Alnus subcordata]]'' C. A. Meyer. [[Cáucaso]], [[Irán]].
+* ''[[Alnus trabeculosa]]'' Handel-Mazzet "Sakuraba-hannoki". China, Japón.
+
+'''Subgénero ''Clethropsis''.''' Árboles o arbustos. Amentos masculinos y femeninos producidos en otoño, expandiéndose y polinizando entonces. Tres especies:
+* ''[[Alnus formosana]]'' Mak.
+* ''[[Alnus maritima]]'' Nutt. Costa este de Norteamérica, más una población aislada en [[Oklahoma]].
+* ''[[Alnus nitida]]'' (Spach) Endl. [[Himalaya]] occidental.
+
+'''Subgénero ''Alnobetula''.''' Arbustos. Amentos masculinos y femeninos producidos a finales de la primavera (después de que aparezcan las hojas) y se expanden y se polinizan entonces. De una a cuatro especies:
+* ''[[Alnus viridis]]'' DC; Aliso verde. Subespecies:
+** ''Alnus viridis'' subsp. ''viridis''. Eurasia.
+** ''Alnus viridis'' subsp. ''maximowiczii'' (''A. maximowiczii''). Japón.
+** ''Alnus viridis'' subsp. ''crispa'' (''A. crispa''). Norteamérica septentrional.
+** ''Alnus viridis'' subsp. ''sinuata'' (''A. sinuata''). Norteamérica occidental, hasta el noreste de Siberia.
+
+== Filogenia ==
+
+El polen fósil más antiguo que puede identificarse como Alnus procede del norte de [[Bohemia]] y data de finales del Paleoceno, hace unos 58 millones de años.<ref>{{Cite journal |last1=Yang |first1=Xiao‐Yue |last2=Wang |first2=Ze‐Fu |last3=Luo |first3=Wen‐Chun |last4=Guo |first4=Xin‐Yi |last5=Zhang |first5=Cai‐Hua |last6=Liu |first6=Jian‐Quan |last7=Ren |first7=Guang‐Peng |date=September 2019 |title=Plastomes of Betulaceae and phylogenetic implications |url=https://onlinelibrary.wiley.com/doi/10.1111/jse.12479 |journal=Journal of Systematics and Evolution |language=en |volume=57 |issue=5 |pages=508–518 |doi=10.1111/jse.12479 |issn=1674-4918 |s2cid=91509152}}</ref><ref>{{Cite journal |last1=Chen |first1=Zhiduan |last2=Li |first2=Jianhua |date=March 2004 |title=Phylogenetics and Biogeography of ''Alnus'' (Betulaceae) Inferred from Sequences of Nuclear Ribosomal DNA ITS Region |url=https://www.journals.uchicago.edu/doi/10.1086/382795 |journal=International Journal of Plant Sciences |volume=165 |issue=2 |pages=325–335 |doi=10.1086/382795 |s2cid=85579093}}</ref>
+
+== Ecología ==
+
+Los alisos suelen encontrarse cerca de arroyos, ríos y humedales. A veces, donde la prevalencia de alisos es particularmente prominente, se denominan alisedas. En el noroeste del Pacífico de [[Norteamérica]], el aliso blanco ([[Alnus rhombifolia]]), a diferencia de otros alisos del noroeste, tiene afinidad por los climas cálidos y secos, donde crece a lo largo de cursos de agua, como en la parte baja del río Columbia, al este de las Cascadas, y el río Snake, incluido Hells Canyon.
+
+Numerosas mariposas y polillas utilizan las hojas y a veces los amentos del aliso como alimento.
+
+''Alnus glutinosa'' y ''Alnus viridis'' están clasificadas como malas hierbas medioambientales en [[Nueva Zelanda]].<ref>{{cite book|last=Clayson|first=Howell|title=Consolidated list of environmental weeds in New Zealand|publisher=Department of Conservation|location=Wellington|date=May 2008|isbn=978-0-478-14412-3}}</ref> Las hojas y, sobre todo, las raíces de los alisos son importantes para el ecosistema porque enriquecen el suelo con nitrógeno y otros nutrientes.
+
+=== Fijación del nitrógeno y sucesión de especies forestales ===
+[[Archivo:An alder root nodule gall.JPG|thumb|Un nódulo de la raíz de un Alder.]]
+[[Archivo:A sectioned alder root nodule gall.JPG|thumb|Un nódulo de la raíz de un Alder, seccionado.]]
+
+El aliso destaca especialmente por su importante relación simbiótica con [[Frankia alni]], una bacteria actinomiceto, filamentosa y fijadora de nitrógeno. Esta bacteria se encuentra en los nódulos de las raíces, que pueden ser tan grandes como un puño humano, con muchos lóbulos pequeños y de color marrón claro. La bacteria absorbe el nitrógeno del aire y lo pone a disposición del árbol. El aliso, a su vez, proporciona azúcares a la bacteria, que ésta produce mediante [[fotosíntesis]]. Como resultado de esta relación mutuamente beneficiosa, el aliso mejora la [[fertilidad del suelo]] donde crece y, como especie pionera, ayuda a proporcionar nitrógeno adicional a las especies sucesionales que le siguen.
+
+[[Archivo:Alnus_rubra_seeds.jpg|right|thumb|Una semilla de aliso rojo es una diminuta [[samara]], como las de todos los alisos]]
+
+Debido a su abundancia, el aliso rojo aporta grandes cantidades de nitrógeno para enriquecer los suelos forestales. Se ha comprobado que los rodales de aliso rojo aportan anualmente al suelo entre 130 y 320 kilogramos por hectárea (120 a 290 libras por acre) de nitrógeno. Desde Alaska hasta Oregón, el Alnus viridis subsp. sinuata (A. sinuata, aliso de Sitka o aliso de deslizamiento), es característico de los lugares frescos y gravosos al pie de los glaciares en retirada. Los estudios demuestran que el aliso de Sitka, una variedad más arbustiva del aliso, añade nitrógeno al suelo a una tasa media de 60 kg/ha (54 lb/acre) al año, ayudando a convertir el estéril terreno glaciar en un suelo capaz de sustentar un bosque de coníferas. Los alisos suelen ser de las primeras especies en colonizar zonas alteradas por inundaciones, vendavales, incendios, corrimientos de tierras, etc. Los bosques de alisos sirven a menudo de cortafuegos naturales, ya que estos árboles de hoja ancha son mucho menos inflamables que las coníferas. Su follaje y su hojarasca no arrastran bien el fuego, y su fina corteza es lo suficientemente resistente como para protegerlos de incendios superficiales ligeros. Además, el poco peso de las semillas de aliso -que son 1,5 millones por kilo o 680.000 por libra- permite su fácil dispersión por el viento. Aunque supera al abeto de Douglas (Pseudotsuga menziesii var. menziesii) costero durante los primeros 25 años, es muy intolerante a la sombra y rara vez vive más de 100 años. El aliso rojo es el aliso más grande del noroeste del Pacífico y el árbol de hoja ancha más abundante y comercialmente importante de la costa noroeste. Las arboledas de aliso rojo de 25 a 50 centímetros de diámetro se entremezclan con los bosques jóvenes de abeto Douglas al oeste de las Cascadas y alcanzan una altura máxima de 30 a 33 m en unos sesenta años, tras lo cual se ven afectadas por la podredumbre del corazón ([[Heart rot]]). Los alisos contribuyen en gran medida a crear condiciones favorables para las coníferas gigantes que los sustituyen.<ref name=":02">{{Cite book|last1=Arno|first1=Stephen F.|url=https://books.google.com/books?id=qDD4DwAAQBAJ|title=Northwest Trees: Identifying & Understanding the Region's Native Trees|last2=Hammerly|first2=Ramona P.|publisher=[[Mountaineers Books]]|year=2020|isbn=978-1-68051-329-5|edition=field guide|location=Seattle|pages=208–215|language=en|oclc=1141235469|año-original=1977}}</ref>
+
+== Usos ==
+
+[[Archivo:Wappen at grossarl.png|thumb|right|Escudo con aliso de la localidad de [[Grossarl]], [[Austria]].]]
+
+Los [[amento]]s de algunas especies de aliso son comestibles<ref name="Edible Alder Catkins">{{cite web|url=http://www.pfaf.org/user/DatabaseSearhResult.aspx|title=Plant Search Result, see e.g. Alnus rubra|website=pfaf.org |access-date=2020-11-17}}</ref> y pueden ser ricos en proteínas. Se dice que tienen un sabor amargo y desagradable, por lo que son más útiles casi solo para la supervivencia. La madera de algunas especies de aliso se utiliza a menudo para ahumar diversos alimentos, como café, salmón y  mariscos.
+
+La mayoría de los pilotes que forman los cimientos de Venecia se hicieron con alisos.<ref>{{cite web|last1=Nakasako|first1=Eric|title=A Look at Venice: Past and Present|url=http://illumin.usc.edu/130/a-look-at-venice-past-and-present/|website=Illumin|publisher=University of Southern California|access-date=2018-01-22}}</ref>
+
+La corteza de aliso contiene [[salicina]], un antiinflamatorio que el organismo metaboliza en [[ácido salicílico]].<ref>{{cite book |first=Susan |last=Ewing |title=The Great Alaska Nature Factbook: A Guide to the State's Remarkable Animals, Plants, and Natural Features |url=https://books.google.com/books?id=abLCCQAAQBAJ&pg=PT142 |date=2012 |publisher=Graphic Arts Books |isbn=978-0-88240-868-2 |pages=106, 142 |edition=2nd}}</ref> Algunas culturas nativas americanas utilizan la corteza de aliso rojo ([[Alnus rubra]]) para tratar el envenenamiento por roble, las picaduras de insectos y las irritaciones cutáneas. Los indios [[pies negros]] han utilizado tradicionalmente una infusión de corteza de aliso rojo para tratar los trastornos linfáticos y la [[tuberculosis]]. Estudios clínicos recientes han comprobado que el aliso rojo contiene betulina y [[lupeol]], compuestos que han demostrado su eficacia contra diversos tumores.<ref>{{cite book |title=Edible and Medicinal Plants of the West |url=https://archive.org/details/ediblemedicinalp0000tilf |first=Gregory L. |last=Tilford |year=1997 |isbn=0-87842-359-1}}</ref>
+
+La corteza interna del aliso, así como la del cornejo rojo o chokecherry ([[Prunus virginiana]]), es utilizada por algunos pueblos indígenas de América en mezclas para fumar, conocidas como kinnikinnick, para mejorar el sabor de la hoja de gayuba ([[Arctostaphylos]]).<ref>{{cite web |last=Staff |year=2009 |url=http://lewis-clark.org/content/content-article.asp?ArticleID=1355 |title=Bearberry |work=Discovering Lewis and Clark |publisher=The Lewis and Clark Fort Mandan Foundation |access-date=2011-04-29 |archive-url=https://web.archive.org/web/20101218093355/http://lewis-clark.org/content/content-article.asp?ArticleID=1355 |archive-date=2010-12-18 }}</ref>
+
+El aliso aparece en el escudo de armas de la ciudad austriaca de [[Grossarl]].
+
+El aliso negro se puede cultivar para la extracción de madera energética o para la producción de madera valiosa. La producción de madera de aliso es una forma de aprovechar los pantanos rehumedecidos ricos en nutrientes.<ref>{{cita libro||autor1=C. Oehmke, S. Abel |autor2=W. Wichtmann, C. Schröder, H. Joosten|título=Paludikultur - Bewirtschaftung nasser Moore: Klimaschutz - Biodiversität - regionale Wertschöpfung|isbn=978-3-510-65282-2|editorial=E. Schweizerbart´sche Verlagsbuchhandlung |ubicación=Stuttgart |fecha=2016 |ISBN=978-3-510-65282-2 |página=37|idioma=alemán}}</ref>
+
+Como madera dura, el aliso se utiliza en la fabricación de muebles, armarios y otros productos de carpintería. La madera de aliso pertenece al tipo de madera de peso medio y es fácil de trabajar, apenas se agrieta cuando está seca, pero sólo es moderadamente resistente a la intemperie. En el pasado, el carbón de aliso se utilizaba para fabricar pólvora. Debido a su dureza y al hecho de que se seca sin deformarse, la madera de aliso se utiliza a menudo en la fabricación de muebles como sustituto de la madera de cerezo, nogal o caoba. Es posible pulir o teñir cuando se procesa madera de aliso con superficies lisas.<ref name="holzlexikon">{{cita web  |url=https://www.moebel-selection.de/holzlexikon/#Holzart_Erle  |título=Verwendung von Erlenholz |fechaacceso=2020-05-24|idioma=alemán}}</ref> 
+
+Este tipo de madera también se suele elegir para la construcción de instrumentos de percusión (por ejemplo, sonajeros), instrumentos musicales de cuerda o pulsados. Las guitarras eléctricas, sobre todo las fabricadas por [[Fender Musical Instruments Corporation]], se construyen con cuerpo de aliso desde los años cincuenta. El aliso es apreciado por su tono, que se considera firme y equilibrado, especialmente en comparación con la [[caoba]], y ha sido adoptado por muchos fabricantes de guitarras eléctricas.{{cr}}
+
+La corteza y la madera del aliso (como las del [[roble]] y el [[Castanea|castaño]]) contienen [[tanino]] y se utilizan tradicionalmente para curtir el cuero.
+
+También se puede extraer un tinte rojo de la corteza exterior y un tinte amarillo de la corteza interior.<ref>{{cite web|url= http://www.fs.fed.us/wildflowers/ethnobotany/dyes.shtml|title=Native Plant Dyes|publisher=United States Department of Agriculture Forest Service|access-date=2014-12-17}}</ref>
+
+== Referencias ==
+[[Archivo:Illustration Alnus glutinosa0.jpg|thumb|Alnus glutinosa en ''Flora von Deutschland, Österreich und der Schweiz'', 1885, obra del Prof. Dr. Otto Wilhelm Thomé.]]  
+{{listaref}}
+
+==Bibliografía==
+#  Idárraga-Piedrahíta, A., R. D. C. Ortiz, R. Callejas Posada & M. Merello. (eds.) 2011. Fl. Antioquia: Cat. 2: 9–939. Universidad de Antioquia, Medellín.
+# Molina Rosito, A. 1975. Enumeración de las plantas de Honduras. Ceiba 19(1): 1–118.
+# Nasir, E. & S. I. Ali (eds). 1980-2005. Fl. Pakistán Univ. of Karachi, Karachi.
+# Nee, M. 1981. Betulaceae. Fl. Veracruz 20: 1–20.
+
+== Enlaces externos ==
+
+* [http://www.arbolesibericos.es/genero/alnus Alnus en Árboles Ibéricos]
+* [http://rbg-web2.rbge.org.uk/cgi-bin/nph-readbtree.pl/feout?FAMILY_XREF=&GENUS_XREF=Alnus&SPECIES_XREF=&TAXON_NAME_XREF=&RANK= Flora Europaea: ''Alnus'']
+* {{cita web|title=World Flora online: Alnus|author=Philip Miller, 1754|url=https://www.worldfloraonline.org/taxon/wfo-4000001331|fechaacceso=2023-09-24|idioma=inglés}}
+* [http://www.efloras.org/florataxon.aspx?flora_id=40&taxon_id=101157 Flora of Bolivia: ''Alnus'']
+* [http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=101157 Flora of China: ''Alnus'']
+* [http://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=101157 Flora of North America: ''Alnus'']
+* [http://www.efloras.org/florataxon.aspx?flora_id=5&taxon_id=101157 Flora of Pakistán: ''Alnus'']
+
+{{Control de autoridades}}
+[[Categoría:Alnus| ]]
+[[Categoría:Plantas descritas por Miller]]
+[[Categoría:Plantas descritas en 1754]]

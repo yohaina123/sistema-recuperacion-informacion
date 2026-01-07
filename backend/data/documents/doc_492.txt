@@ -1,0 +1,41 @@
+La navegación por Wikipedia usando la '''clasificación Unesco de 6 dígitos''' es parcial. Puesto que en Wikipedia se categorizan los artículos teniendo en cuenta diversos factores, algunas categorías no pueden incluirse dentro de la clasificación Unesco, y viceversa. 
+
+'''Nota:''' Los enlaces de esta página llevan a la clasificación en seis dígitos de la Unesco, y no al contenido en sí de la materia.
+
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/11 Lógica|11 Lógica]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/12 Matemáticas|12 Matemáticas]]
+
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/21 Astronomía y Astrofísica|21 Astronomía y Astrofísica]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/22 Física|22 Física]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/23 Química|23 Química]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/24 Ciencias de la Vida|24 Ciencias de la Vida]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/25 Ciencias de la Tierra y el Espacio|25 Ciencias de la Tierra y el Espacio]]
+
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/31 Ciencias Agronómicas|31 Ciencias Agronómicas]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/32 Ciencias Médicas|32 Ciencias Médicas]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/33 Ciencias de la tecnología|33 Ciencias de la tecnología]]
+
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/51 Antropología|51 Antropología]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/52 Demografía|52 Demografía]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/53 Ciencias de la economía|53 Ciencias de la economía]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/54 Geografía|54 Geografía]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/55 Historia|55 Historia]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/56 Derecho|56 Derecho]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/57 Lingüística|57 Lingüística]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/58 Pedagogía|58 Pedagogía]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/59 Ciencias políticas|59 Ciencias políticas]]
+
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/61 Psicología|61 Psicología]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/62 Ciencias de las artes y las letras|62 Ciencias de las artes y las letras]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/63 Sociología|63 Sociología]]
+
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/71 Ética|71 Ética]]
+:[[Wikipedia:Clasificación Unesco de 6 dígitos/72 Filosofía|72 Filosofía]]
+
+== Véase también ==
+* [[Clasificación Unesco]]
+* [[Clasificación Unesco 4 dígitos]]
+
+{{Control de autoridades}}
+[[Categoría:Estándares| ]]
+[[Categoría:Clasificación Unesco| ]]

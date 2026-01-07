@@ -1,0 +1,303 @@
+{{Ficha de partícula
+| nombre = Bosón de Higgs
+| imagen = CMS Higgs-event.jpg
+| tamaño_imagen = 300px
+| pie = Una traza hipotética del bosón de Higgs en una colisión simulada de [[protón|protón-protón]].
+| num_tipos = 1 en el [[Modelo estándar de física de partículas|modelo estándar]]; <br />5 o más en la [[Supersimetría]]
+| clasificación = 
+| composición = [[Partícula elemental]]
+| familia = [[Bosón]]
+| grupo = 
+| generación = 
+| interacción = 
+| partícula = 
+| antipartícula = 
+| estado = Parcialmente confirmada: descubierta en el CERN una nueva partícula con propiedades compatibles.<ref name="CERN-julio-2012" />
+| teorizada = [[Robert Brout|R. Brout]], [[François Englert|F. Englert]], [[Peter Higgs|P. Higgs]], [[Gerald Guralnik|G. S. Guralnik]], [[C. R. Hagen]] y [[T. W. B. Kibble]] (1964)
+| descubierta = Una partícula compatible ha sido hallada por [[Experimento ATLAS|ATLAS]] y [[Solenoide compacto de muones|CMS]] (4 de julio de 2012.<ref name="CERN-julio-2012" />)
+| símbolo = H<sup>0</sup>
+| masa = {{nowrap|125.3 ± 0.4 (estad.) ± 0.5 (sis.) GeV/''c''<sup>2</sup>}},<ref name=cms0731>{{Cita publicación |autor=CMS collaboration |título=Observation of a new boson at a mass of 125 GeV with the CMS experiment at the LHC |publicación=Physics Letters B |volumen=716 |número=1 |páginas=30-61 |año=2012|arxiv=1207.7235 |doi=10.1016/j.physletb.2012.08.021 |apellido2=Khachatryan |nombre2=V. |apellido3=Sirunyan |nombre3=A.M. |apellido4=Tumasyan |nombre4=A. |apellido5=Adam |nombre5=W. |apellido6=Aguilo |nombre6=E. |apellido7=Bergauer |nombre7=T. |apellido8=Dragicevic |nombre8=M. |apellido9=Erö |nombre9=J. |ref=harv}}</ref> {{nowrap|126.0 ± 0.4 (estad.) ± 0.4 (sis.) GeV/''c''<sup>2</sup>}}<ref name=atlas0731>{{Cita publicación |autor=ATLAS collaboration |título=Observation of a New Particle in the Search for the Standard Model Higgs Boson with the ATLAS Detector at the LHC |publicación=Physics Letters B |volumen=716 |número=1 |páginas=1-29 |año=2012|arxiv=1207.7214 |doi=10.1016/j.physletb.2012.08.020 |apellido2=Abajyan |nombre2=T. |apellido3=Abbott |nombre3=B. |apellido4=Abdallah |nombre4=J. |apellido5=Abdel Khalek |nombre5=S. |apellido6=Abdelalim |nombre6=A.A. |apellido7=Abdinov |nombre7=O. |apellido8=Aben |nombre8=R. |apellido9=Abi |nombre9=B. |ref=harv}}</ref><ref name="CERN-julio-2012" />
+| vida_media = 1.56×10<sup>−22</sup> s{{Refn|1=En el [[Modelo estándar de física de partículas|modelo estándar]], el total de la [[Distribución Breit-Wigner relativista|amplitud de decaimiento]] de un bosón de Higgs con una masa de 126 GeV/''c''<sup>2</sup> se espera que sea 4.21×10<sup>−3</sup> GeV.<ref>{{Cita publicación
+ |título=Handbook of LHC Higgs Cross Sections: 2. Differential Distributions
+ |autor=LHC Higgs Cross Section Working Group
+ |publicación=CERN Report 2 (Tables A.1 – A.20)
+|arxiv=1201.3084
+|bibcode = 2012arXiv1201.3084L
+ |ref=harv
+ |apellido2=Dittmaier
+ |apellido3=Mariotti
+ |apellido4=Passarino
+ |apellido5=Tanaka
+ |apellido6=Alekhin
+ |apellido7=Alwall
+ |apellido8=Bagnaschi
+ |apellido9=Banfi
+ |volumen=1201
+ |año=2012
+ |página=3084}}</ref> La vida media sigue la expresión: <math>\tau = \hbar/\Gamma</math>.|group="nota"|name="Vida media"}}
+| decaimiento_de_partícula = 
+| carga_eléctrica = 0
+| radio_de_carga = 
+| dipolo_eléctrico = 
+| polarizabilidad_eléctrica = 
+| momento_magnético = 
+| polarizabilidad_magnética = 
+| carga_de_color = 0
+| espín = 0 (parcialmente confirmado en 125 GeV)<ref name="CERN March 2013">{{Cita web |url=http://home.web.cern.ch/about/updates/2013/03/new-results-indicate-new-particle-higgs-boson |título=New results indicate that new particle is a Higgs boson |fechaacceso=14 de marzo de 2013 |apellido=Pralavorio |nombre=Corinne |fecha=14 de marzo de 2013 |editorial=CERN}}</ref> (predicho por el [[Modelo estándar de física de partículas|modelo estándar]])
+| num_estados_espín = 
+| número_leptónico = 
+| número_bariónico = 
+| extrañeza = 
+| encanto = 
+| inferioridad = 
+| superioridad = 
+| isospín = 
+| isospín_débil = 
+| hipercarga_fuerte = 
+| hipercarga_débil = 
+| paridad = +1 (parcialmente confirmado en 125 GeV)<ref name="CERN March 2013" />
+| paridad_c = 
+| paridad_g = 
+| paridad_r = 
+| simetrías_condensadas = 
+}}
+
+El '''bosón de Higgs''' o '''partícula de Higgs'''{{refn|group=nota|En los medios de comunicación, al bosón de Higgs a veces se le llama «'''partícula de Dios'''» en referencia al libro ''[[La partícula de Dios: si el universo es la respuesta, ¿cuál es la pregunta?|The God Particle]]'' (1993) del físico [[Leon M. Lederman|Leon Lederman]],<ref name="L&T" /> laureado con el Nobel de Física de 1988. Este nombre ha sido criticado y rechazado por los científicos,<ref name="ISample29052009" /><ref name="NatPost" /> entre ellos Higgs.<ref name="Reuters2008" />}} es una [[partícula fundamental]] propuesta en el [[modelo estándar de física de partículas]]. Recibe su nombre en honor a [[Peter Higgs]], quien, junto con otros, propuso en 1964 el hoy llamado ''[[mecanismo de Higgs]]'' para explicar el origen de la [[masa]] de las partículas elementales. El bosón de Higgs constituye el [[cuanto]] del [[campo de Higgs]] (la más pequeña excitación posible de este [[Campo (física)|campo]]). Según el modelo propuesto, no posee [[espín]], [[carga eléctrica]] o [[carga de color|color]], es muy inestable y se [[desintegración de partículas|desintegra]] rápidamente: su vida media es del orden del [[zeptosegundo]]. En algunas variantes del modelo estándar puede haber varios bosones de Higgs.<ref> Francisco Villatoro. [https://web.archive.org/web/20130424134751/http://feelsynapsis.com/jof/008/index.html?pageNumber=38 La caza del bosón de Higgs] ''Journal of Feelsynapsis (JoF)''. {{ISSN|2254-3651}}. 2013.(8): 38-48</ref>
+
+La existencia del bosón de Higgs y del [[campo de Higgs]] asociado serían el más simple de varios métodos del modelo estándar de física de partículas que intentan explicar la razón de la existencia de [[masa]] en las partículas elementales. Esta teoría sugiere que un [[Campo (física)|campo]] impregna todo el espacio y que las partículas elementales que [[Interacciones fundamentales|interactúan]] con él adquieren masa, mientras que las que no interactúan con él no la tienen. En particular, dicho mecanismo justifica la enorme masa de los [[bosón vectorial|bosones vectoriales]] [[bosones W y Z|W y Z]], como también la ausencia de masa de los [[fotón|fotones]]. Tanto las partículas W y Z como el fotón son [[bosones]] sin masa propia. Los primeros muestran una enorme masa porque interactúan fuertemente con el campo de Higgs, y el fotón no muestra ninguna masa porque no interactúa en absoluto con el campo de Higgs.
+
+El bosón de Higgs ha sido objeto de una larga búsqueda en [[física de partículas]].
+
+El 4 de julio de 2012, el [[CERN]] anunció la observación de una nueva partícula «consistente con el bosón de Higgs»; pero se necesitaría más tiempo y datos para confirmarlo.<ref name="CERN-julio-2012">{{Cita web |título=CERN Press Release: CERN experiments observe particle consistent with long-sought Higgs boson |url=http://cdsweb.cern.ch/journal/CERNBulletin/2012/28/News%20Articles/1459454?ln=en |fechaacceso=4 de junio de 2012 |fecha=4 de junio de 2012 |idioma=Inglés}}</ref> El 14 de marzo de 2013, el CERN, con dos veces más datos de los que disponía en su anuncio del descubrimiento en julio de 2012, se encontró que la nueva partícula se asemejaba aún más al bosón de Higgs. La manera en que interactúa con otras partículas y sus propiedades cuánticas, junto con las interacciones medidas con otras partículas, indican fuertemente que es un bosón de Higgs. Todavía permanece la cuestión de si es el bosón de Higgs del modelo estándar o quizás el más liviano de varios bosones predichos en algunas teorías que van más allá del modelo estándar.<ref>http://home.web.cern.ch/about/updates/2013/03/new-results-indicate-new-particle-higgs-boson</ref>
+
+El 8 de octubre de 2013 se concedió a Peter Higgs, junto a François Englert, el Premio Nobel de Física «por el descubrimiento teórico de un mecanismo que contribuye a nuestro entendimiento del origen de la masa de las partículas subatómicas, y que recientemente fue confirmado gracias al descubrimiento de la predicha partícula fundamental por los experimentos ATLAS y CMS en el [[Gran Colisionador de Hadrones|Colisionador de Hadrones]] del CERN».
+
+== Introducción general ==
+[[Archivo:Mecanismo de Higgs PH.png|miniaturadeimagen|Mecanismo de Higgs. Potencial de doble pozo en una [[teoría de campos]] con ruptura espontánea de simetría.]]
+En la actualidad, prácticamente todos los fenómenos subatómicos conocidos se explican mediante el [[Modelo estándar de física de partículas|modelo estándar]], una teoría ampliamente aceptada sobre las [[partículas elementales]] y las fuerzas entre ellas. Sin embargo, en la década de 1960, cuando dicho modelo aún se estaba desarrollando, se observaba una contradicción aparente entre dos fenómenos. Por un lado, la [[fuerza nuclear débil]] entre partículas subatómicas podía explicarse mediante leyes [[teoría gauge|similares]] a las del [[electromagnetismo]] (en su [[electrodinámica cuántica|versión cuántica]]). Dichas leyes implican que las partículas que actúen como intermediarias de la interacción, como el [[fotón]] en el caso del electromagnetismo y las partículas [[bosones W y Z|W y Z]] en el caso de la fuerza débil, deben ser no masivas. Sin embargo, sobre la base de los datos experimentales, los bosones W y Z, que entonces solo eran una hipótesis, debían ser masivos.<ref>Véase {{Harvsp|Kibble|2009}}.</ref>
+
+En 1964, tres grupos de físicos publicaron de manera independiente una solución a este problema, que reconciliaba dichas leyes con la presencia de la masa. Esta solución, denominada posteriormente [[mecanismo de Higgs]], explica la masa como el resultado de la [[Interacciones fundamentales|interacción]] de las partículas con un [[Campo (física)|campo]] que permea el [[vacío]], denominado [[campo de Higgs]]. [[Peter Higgs]] fue en solitario uno de los proponentes de dicho mecanismo. En su versión más sencilla, este mecanismo implica que debe existir una nueva partícula asociada con las vibraciones de dicho campo, el bosón de Higgs.
+
+El modelo estándar quedó finalmente constituido haciendo uso de este mecanismo. En particular, todas las partículas masivas que lo forman interaccionan con este campo, y reciben su masa de él. Hasta la década de 1980, no se pudo realizar ningún experimento en el que se utilizase la energía necesaria para comenzar a buscar dicho bosón, dado que la masa que se estimaba que podría tener era demasiado alta (unos cientos de veces la masa del [[protón]]).
+
+El [[Gran Colisionador de Hadrones]] (LHC) del [[Organización Europea para la Investigación Nuclear|CERN]] en [[Ginebra]], [[Suiza]], inaugurado en 2008 y cuyos experimentos empezaron en 2010, se construyó con el objetivo principal de encontrarlo, probar la existencia del bosón de Higgs y medir sus propiedades, lo que permitiría a los físicos confirmar esta piedra angular de teoría moderna. Anteriormente también se intentó en el [[LEP]] (un [[acelerador de partículas|acelerador]] previo del CERN) y en el [[Tevatron]] (de [[Fermilab]], situado cerca de [[Chicago]] en [[Estados Unidos]]).
+
+== Historia ==
+{| class="wikitable" style="float:right; margin:0em 0em 1em 1em;; font-size:85%; width:354px;"
+|-
+| {{nowrap|[[Archivo:AIP-Sakurai-best.JPG|x150px]]&nbsp;&nbsp;[[Archivo:Higgs, Peter (1929)3.jpg|x150px]]}}<br />
+Los seis autores de las ponencias PRL de 1964, quienes recibieron el [[Premio Sakurai]] por su trabajo. De izquierda a derecha: [[Tom Kibble|Kibble]], [[Gerald Guralnik|Guralnik]], [[Carl R. Hagen|Hagen]], [[François Englert|Englert]], [[Robert Brout|Brout]]. A la derecha: [[Peter Higgs|Higgs]]
+|}
+
+Los físicos de partículas sostienen que la [[materia]] está hecha de partículas fundamentales cuyas interacciones están mediadas por partículas de intercambio conocidas como [[Partícula portadora|partículas portadoras]]. A comienzos de la década de 1960 se habían descubierto o propuesto un número de estas partículas, junto con las teorías que sugieren cómo se relacionaban entre sí. Sin embargo era conocido que estas teorías estaban [[Teoría del campo unificado|incompletas]]. Una omisión era que no podían explicar los orígenes de la [[masa]] como una propiedad de la materia. El [[teorema de Goldstone]], relacionado con la [[simetría continua]] dentro de algunas teorías, también parecía descartar muchas soluciones obvias.
+
+El [[mecanismo de Higgs]] es un proceso mediante el cual los [[bosón vectorial|bosones vectoriales]] pueden obtener [[masa invariante]] sin [[Ruptura de simetría explícita|romper explícitamente]] la [[Teoría de campo de gauge|invariancia de gauge]]. La propuesta de ese mecanismo de [[Ruptura espontánea de simetría electrodébil|ruptura espontánea de simetría]] fue sugerida originalmente en 1962 por [[Philip Warren Anderson]] y, en 1964, desarrollada en un modelo [[relatividad especial|relativista]] completo de forma independiente y casi simultáneamente por tres grupos de físicos: por [[François Englert]] y [[Robert Brout]]; Las propiedades del modelo fueron adicionalmente consideradas por Guralnik en 1965 y Higgs en 1966. Los papeles mostraron que cuando una [[teoría de gauge]] se combina con un campo adicional que rompe espontáneamente la simetría del grupo, los bosones de gauge pueden adquirir consistentemente una masa finita. En 1967, [[Steven Weinberg]] y [[Abdus Salam]] fueron los primeros en aplicar el mecanismo de Higgs a la ruptura de la simetría electrodébil y mostraron cómo un mecanismo de Higgs podría incorporarse a la [[teoría electrodébil]] de [[Sheldon Glashow]], en lo que se convirtió en el [[modelo estándar de física de partículas]].
+
+Los tres artículos escritos en 1964 fueron reconocidos como un hito durante la celebración del aniversario 50.º de la [[Physical Review Letters]].<ref>{{Cite document
+ |url=http://prl.aps.org/50years/milestones#1964
+ |título=Physical Review Letters – 50th Anniversary Milestone Papers
+ |editorial=[[Physical Review Letters]]
+}}</ref> Sus seis autores también fueron galardonados por su trabajo con el Premio de [[Premio Sakurai|J. J. Sakurai para física teórica de partículas]]<ref>{{Cita web |url=http://www.aps.org/units/dpf/awards/sakurai.cfm |título=American Physical Society&nbsp;— J. J. Sakurai Prize Winners}}</ref> (el mismo año también surgió una disputa; en el evento de un [[Premio Nobel]], hasta 3 científicos serían elegibles, con 6 autores acreditados por los artículos).<ref>{{cita noticia |apellido=Merali |nombre=Zeeya |título=Physicists get political over Higgs |url=http://www.nature.com/news/2010/100804/full/news.2010.390.html |fechaacceso=28 de diciembre de 2011|periódico=[[Nature Magazine]] |fecha=4 de agosto de 2010}}</ref> Dos de los tres artículos del PRL (por Higgs y GHK) contenían ecuaciones para el hipotético [[Teoría cuántica de campos|campo]] que finalmente se conocería como el campo de Higgs y su hipotético [[cuanto]], el bosón de Higgs. El artículo subsecuente de Higgs, de 1966, mostró el mecanismo de decaimiento del bosón; solo un bosón masivo puede decaer y las desintegraciones pueden demostrar el mecanismo.
+
+En el artículo de Higgs el bosón es masivo, y en una frase de cierre Higgs escribe que "una característica esencial" de la teoría "es la predicción de multipletes incompletos de bosones escalares y vectoriales". En el artículo de GHK el bosón no tiene masa y está desacoplado de estados masivos. En los exámenes de 2009 y 2011, Guralnik afirma que en el modelo GHK el bosón es solo en una aproximación de orden más bajo, pero no está sujeta a ninguna restricción y adquiere masa a órdenes superiores y agrega que el artículo de GHK fue el único en mostrar que no hay ningún [[bosón de Goldstone]] sin masa en el modelo y en dar un completo análisis del mecanismo general de Higgs.<ref>{{Cita publicación |autor=G.S. Guralnik |título=The History of the Guralnik, Hagen and Kibble development of the Theory of Spontaneous Symmetry Breaking and Gauge Particles |publicación=[[International Journal of Modern Physics A]] |año=2009 |volumen=24 |número=14 |páginas=2601-2627 |doi=10.1142/S0217751X09045431 | arxiv=0907.3466|bibcode = 2009IJMPA..24.2601G }}</ref><ref>{{cite arxiv |title=Guralnik, G.S. The Beginnings of Spontaneous Symmetry Breaking in Particle Physics. Proceedings of the DPF-2011 Conference, Providence, RI, 8–13 August 2011 |publisher=Arxiv.org |date=11 de octubre de 2011|eprint=1110.2253v1 |author1=Guralnik |class=physics.hist-ph}}</ref>
+
+Además de explicar cómo la masa es adquirida por bosones de vector, el mecanismo de Higgs también predice la relación entre las masas de los [[bosones W y Z]], así como sus [[constante de acoplamiento|acoplamientos]] entre sí y con el modelo estándar de cuarks y leptones. Posteriormente, muchas de estas predicciones han sido verificados por precisas mediciones en los colisionadores [[Large Electron-Positron collider|LEP]] y [[Stanford Linear Collider|SLC]], confirmando abrumadoramente que algún tipo de mecanismo de Higgs tiene lugar en la naturaleza,<ref name="EWWG">{{Cita web |url=http://lepewwg.web.cern.ch/LEPEWWG/ |título=LEP Electroweak Working Group}}</ref> pero aún no se ha descubierto la manera exacta por la que sucede. Se espera que los resultados de la búsqueda del bosón de Higgs proporcione evidencia acerca de cómo se realiza esto en la naturaleza.
+
+=== Arrinconando al bosón de Higgs ===
+
+Antes del año 2000, los datos recogidos en el [[Large Electron-Positron collider]] (LEP) en el CERN para la masa del bosón de Higgs del modelo estándar, habían permitido un límite inferior experimental de 114.4 GeV/c<sup>2</sup> con un [[nivel de confianza]] del 95% (CL). El mismo experimento ha producido un pequeño número de eventos que podrían interpretarse como resultantes de bosones de Higgs con una masa de alrededor de 115 GeV, justo por encima de este corte, pero el número de eventos fue insuficiente para sacar conclusiones definitivas.<ref name="Yao 2006">{{Cita publicación
+ |autor=W.-M. Yao
+ |año=2006
+ |título=Review of Particle Physics
+ |url=http://pdg.lbl.gov/2006/reviews/higgs_s055.pdf Searches for Higgs Bosons
+ |publicación=[[Journal of Physics G]]
+ |volumen=33 |página=1|arxiv = astro-ph/0601168
+ |bibcode = 2006JPhG...33....1Y
+ |doi=10.1088/0954-3899/33/1/001
+ |author-separator=,
+ |display-authors=1
+ |autor2=<Please add first missing authors to populate metadata.>
+}}</ref>
+
+En el [[Tevatrón]] del [[Fermilab]], también hubo experimentos en curso buscando el bosón de Higgs. A partir de julio de 2010, los datos combinados de los experimentos del [[Detector de colosiones en el Fermilab|CDF]] y el [[Experimento D0|DØ]] en el Tevatron eran suficientes para excluir al bosón de Higgs en el rango de 158 -175 GeV/c<sup>2</sup> al 95% de CL.<ref name="Aaltonen 2010">{{Cita publicación
+ |autor=T. Aaltonen ([[Collider Detector at Fermilab|CDF]] and DØ Collaborations)
+ |año=2010
+ |título=Combination of Tevatron searches for the standard model Higgs boson in the W<sup>+</sup>W<sup>−</sup> decay mode
+ |publicación=[[Physical Review Letters]]
+ |volumen=104 |número=6
+ |arxiv=1001.4162
+ |bibcode=2010PhRvL.104f1802A
+ |doi=10.1103/PhysRevLett.104.061802
+ |author-separator=,
+ |display-authors=1
+}}</ref><ref name="fermilab 2010">{{Cita web
+ |url=http://www.fnal.gov/pub/presspass/press_releases/Higgs-mass-constraints-20100726-images.html
+ |título=Fermilab experiments narrow allowed mass range for Higgs boson
+ |fecha=26 de julio de 2010
+ |editorial=[[Fermilab]]
+ |fechaacceso=26 de julio de 2010
+}}</ref>
+Resultados preliminares a partir de julio de 2011 extendieron la región excluida para el rango de 156-177 GeV/c<sup>2</sup> al 95% de CL.<ref name="CDF & D0 v2">
+{{cite arxiv
+ |author=The CDF & D0 Collaborations
+ |date=27 de julio de 2011
+ |title=Combined CDF and D0 Upper Limits on Standard Model Higgs Boson Production with up to 8.6 fb-1 of Data
+ |class=hep-ex
+ |eprint=1107.5518
+}}</ref>
+<!--
+The limits on the production cross section of the Higgs boson set by the on-going Tevatron searches are now less than a factor of 1.5 away from Standard Model predictions in the mass range where the Higgs boson primarily decays to an on-shell W boson and an off-shell W boson.<ref>{{Cita web |url=http://www-d0.fnal.gov/Run2Physics/WWW/results/prelim/HIGGS/H42/ |título=Combined DØ and CDF Upper Limits on Standard-Model Higgs-Boson Production}}</ref> There have been optimistic articles about potential evidence of the Higgs Boson,<ref>Potential Higgs Boson discovery: [http://www.newscientist.com/channel/fundamentals/mg19325934.600-higgs-boson-glimpses-of-the-god-particle.html| Higgs Boson: Glimpses of the God particle]</ref> but no evidence is yet compelling enough to convince the scientific community as a whole.
+As of August of 2007, Tevatron results continue to hint at a Higgs mass near the low end of the allowed range, presenting a potentially awkward situation to the LHC project.
+-->
+
+La recopilación de datos y análisis en la búsqueda de Higgs se intensificaron desde el 30 de marzo de 2010, cuando el LHC comenzó a operar en 3,5 TeV.<ref>{{Cita web |url=http://cdsweb.cern.ch/journal/CERNBulletin/2010/18/News%20Articles/1262593?ln=en |título=''CERN Bulletin'' Issue No. 18-20/2010 |editorial=Cdsweb.cern.ch |fecha=3 de mayo de 2010 |fechaacceso=7 de diciembre de 2011}}</ref> Resultados preliminares de los experimentos [[Experimento ATLAS|ATLAS]] y [[Experimento CMS|CMS]] del LHC, a partir de julio de 2011, excluyen un bosón de Higgs de modelo estándar en el rango de masa 155-190 GeV/c<sup>2</sup><ref name="ATLAS July 2011 prelim">{{Cita web
+ |url=https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2011-112/
+ |título=Combined Standard Model Higgs Boson Searches in pp Collisions at root-s = 7 TeV with the ATLAS Experiment at the LHC
+ |id=ATLAS-CONF-2011-112
+ |fecha=24 de julio de 2011
+}}</ref>
+y 149-206 GeV/c<sup>2</sup>,<ref name="CMS July 2011 prelim">{{cita web
+ |url=http://cdsweb.cern.ch/record/1370076/
+ |título=Search for standard model Higgs boson in pp collisions at sqrt{s}=7 TeV
+ |id=CMS-PAS-HIG-11-011
+ |date=23 de julio de 2011
+}}</ref>
+respectivamente, en el 95% CL.
+
+A partir de diciembre de 2011 la búsqueda se había estrechado aproximadamente a la región de 115–130 GeV con un enfoque específico alrededor de 125 GeV, donde tanto el experimento del ATLAS y el CMS informan independientemente de un exceso de eventos,
+<ref name="ATLAS-13Dec2011">{{cita noticia |url=http://www.atlas.ch/news/2011/status-report-dec-2011.html |título=ATLAS experiment presents latest Higgs search status |editorial=CERN |fecha=13 de diciembre de 2011 |fechaacceso=13 de diciembre de 2011 |urlarchivo=https://web.archive.org/web/20120106070159/http://www.atlas.ch/news/2011/status-report-dec-2011.html |fechaarchivo=6 de enero de 2012 }}</ref><ref name="CMS_December 2011">{{cita noticia |url=http://cms.web.cern.ch/news/cms-search-standard-model-higgs-boson-lhc-data-2010-and-2011 |título=CMS search for the Standard Model Higgs Boson in LHC data from 2010 and 2011 |editorial=CERN |fecha=13 de diciembre de 2011 |fechaacceso=13 de diciembre de 2011}}</ref>
+. Esto significaba que, en este rango de energía, se detectaron, en un número mayor que el esperado, patrones de partículas compatibles con la desintegración de un bosón de Higgs. Los datos eran insuficientes para mostrar si estos excesos se debían a fluctuaciones de fondo (es decir, casualidad aleatoria u otras causas), y su significado estadístico no era lo suficientemente grande como para sacar conclusiones o ni siquiera para contar formalmente como una "observación". Pero el hecho de que dos experimentos independientes hubieran mostrado excesos alrededor de la misma masa  entusiasmó considerablemente la comunidad de la física de partículas.<ref>[http://www.bbc.co.uk/news/science-environment-16158374 LHC: Higgs boson 'may have been glimpsed' – BBC News, 13 December 2011] – ''"two experiments at the LHC see hints of the Higgs at the same mass, fuelling huge excitement"''... ''"the simple fact that both Atlas and CMS seem to be seeing a data spike at the same mass has been enough to cause enormous excitement in the particle physics community."''</ref>
+
+El 22 de diciembre de 2011, la colaboración de DØ también reportó limitaciones sobre el bosón de Higgs dentro del modelo estándar mínimamente supersimétrico (MSSM), una extensión del modelo estándar. Colisiones [[protón]]-[[antiprotón]] (pp) con una energía de masa de 1,96 TeV les había permitido establecer un límite superior para la producción del bosón de Higgs dentro de MSSM desde 90 hasta 300 GeV y excluyendo tan β > 20-30 para masas del bosón de Higgs por debajo de 180 GeV (tan β es la relación de los dos valores de la expectativa del vacío del doblete de Higgs).<ref name="pp 2011">{{cita noticia |url=http://arxiv.org/PS_cache/arxiv/pdf/1112/1112.5431v1.pdf |título=Search for Higgs bosons of the minimal supersymmetric standard model in p-{{overline|p}} collisions at sqrt(s)=1.96 TeV |editorial=[[DØ Collaboration]] |fecha=22 de diciembre de 2011 |fechaacceso=23 de diciembre de 2011}}</ref>
+
+Por todo esto, a finales de diciembre de 2011, se esperaba que el LHC pudiera proporcionar datos suficientes para excluir o confirmar la existencia del bosón de Higgs del modelo estándar para finales de 2012, cuando se hubiera examinado la colección de datos de 2012 (en energías de 8 TeV).<ref>[https://web.archive.org/web/20111214114551/http://press.web.cern.ch/press/PressReleases/Releases2011/PR25.11E.html CERN press release #25.11, 13 December 2011] – ''"the statistical significance is not large enough to say anything conclusive. As of today what we see is consistent either with a background fluctuation or with the presence of the boson. Refined analyses and additional data delivered in 2012 by this magnificent machine will definitely give an answer"''</ref>
+
+Durante la primera parte de 2012, los dos grupos de trabajo del LHC continuaron con las actualizaciones de los datos tentativos de diciembre de 2011, que en gran medida se estaban confirmando y desarrollando aún más. También estuvieron disponibles actualizaciones en el grupo que estaba analizando los datos finales desde el Tevatrón. Todo esto continuó para resaltar y estrechar la misma región de 125 GeV, que estaba mostrando características interesantes.
+
+El 2 de julio de 2012, la colaboración del ATLAS publicó análisis adicionales de sus datos de 2011, excluyendo los rangos de masas del bosón desde 111,4 GeV a 116,6 GeV, 119.4 GeV a 122.1 GeV, y 129.2 GeV a 541 GeV. Observaron un exceso de eventos correspondiente a las hipótesis de masas del bosón de Higgs de alrededor de 126 GeV con un significado local de [[desviación estándar|sigma]] 2,9.<ref name=atlas1207a>
+{{cite arxiv
+ | author = ATLAS Collaboration
+ | date = 2 de julio de 2012
+ | title = Combined search for the Standard Model Higgs boson in pp collisions at sqrt(s) = 7 TeV with the ATLAS detector
+ | class = hep-ex
+ | eprint = 1207.0319
+}}</ref>
+En la misma fecha, las colaboraciones del DØ y el CDF anunciaron más análisis, que aumentaron su confianza. El significado de los excesos de energías entre 115–140 GeV se cuantificó como de [[desviación estándar|desviaciones estándar]] de 2,9, correspondiente a una probabilidad de 1 en 550 de ser debido a una fluctuación estadística. Sin embargo, esto todavía quedó lejos de la confianza de sigma 5. Por tanto, los resultados de los experimentos LHC son necesarios para establecer un descubrimiento. Ellos excluyen los rangos de la masa de Higgs de 100–103 y 147–180 GeV.<ref name=tev12>{{Cita web
+ |título= Tevatron scientists announce their final results on the Higgs particle
+ |editorial= Fermilab press room
+ |url= http://www.fnal.gov/pub/presspass/press_releases/2012/Higgs-Tevatron-20120702.html
+ |fecha=2 de julio de 2012
+ |fechaacceso=2 de julio de 2012
+}}</ref><ref name="CDF&D012">
+{{cite arxiv
+ | author = The CDF & D0 Collaborations
+ | date = 2 de julio de 2012
+ | title = Updated Combination of CDF and D0 Searches for Standard Model Higgs Boson Production with up to 10.0 fb-1 of Data
+ | class = hep-ex
+ | eprint = 1207.0449
+}}</ref>
+
+=== Se descubre un nuevo bosón ===
+
+En una nota interna del [[CERN]], del 21 de abril de 2011, se contextualizaba el rumor de que los físicos del [[LHC]] habían detectado por primera vez el bosón de Higgs.
+
+La nota interna habla de ''la observación de una resonancia en los 125 [[GeV]]'', justo la clase de fenómeno que se esperaría detectar si se hubiera encontrado un bosón de Higgs en ese rango de energía. Sin embargo, el elevado número de eventos observados, hasta treinta veces más de los predichos en el [[modelo estándar de física de partículas]], sorprendía a los propios investigadores.<ref>{{Cita web |url=http://www.abc.es/blogs/nieves/public/post/se-ha-detectado-ya-el-boson-de-higgs-8753.asp |título=resonancia en los 125 GeV |autor=abc |fecha=27 de abril de 2011|fechaacceso=4 de mayo de 2011}}</ref>
+
+A finales de 2011, dos de los experimentos llevados a cabo en el LHC aportaron indicios de la existencia del bosón.
+
+El 22 de junio de 2012 el CERN anunció un seminario cubriendo las conclusiones provisionales para ese mismo año,<ref name="autogenerated1">{{Cita web |url= http://indico.cern.ch/conferenceDisplay.py?confId=196564 |título=Press Conference: Update on the search for the Higgs boson at CERN on 4 July 2012 |editorial=Indico.cern.ch |fecha=22 de junio de 2012 |fechaacceso=4 de julio de 2012}}</ref><ref name="autogenerated2">{{cita noticia |url=http://press.web.cern.ch/press/PressReleases/Releases2012/PR16.12E.html |título=CERN to give update on Higgs search |editorial=CERN |fecha=22 de junio de 2012 |fechaacceso=2 de julio de 2011 |urlarchivo=https://web.archive.org/web/20120624211614/http://press.web.cern.ch/press/PressReleases/Releases2012/PR16.12E.html |fechaarchivo=24 de junio de 2012 }}</ref>
+y poco después comenzaron a difundirse, en los medios de comunicación, rumores de que esto incluiría un anuncio importante, pero no estaba claro si se trataba de una señal más fuerte o de un descubrimiento formal.<ref name="timeslive1">{{Cita web |url= http://www.timeslive.co.za/scitech/2012/06/28/higgs-boson-particle-results-could-be-a-quantum-leap |título=Higgs boson particle results could be a quantum leap |editorial=Times LIVE |fecha=28 de junio de 2012 |fechaacceso=4 de julio de 2012}}</ref><ref>[http://www.abc.net.au/news/2012-07-04/cern-prepares-to-deliver-higgs-particle-findings/4108622 CERN prepares to deliver Higgs particle findings] – Australian Broadcasting Corporation – Retrieved 4 July 2012.</ref>
+
+El 4 de julio de 2012 fueron presentados por el CERN, con la presencia de varios científicos, incluyendo al propio teórico del tema Peter Higgs, los resultados preliminares de los análisis conjuntos de los datos tomados por el LHC en 2011 y 2012 en los dos principales experimentos del acelerador ([[Experimento ATLAS|ATLAS]] y [[Solenoide compacto de muones|CMS]]). El CMS anunció el descubrimiento de un bosón con masa 125.3 ± 0.6 GeV/c<sup>2</sup> a una [[significación estadística]] de sigma 4,9,<ref name=cms1207>{{Cita web
+ |url= http://cms.web.cern.ch/news/observation-new-particle-mass-125-gev
+ |título= Observation of a New Particle with a Mass of 125 GeV
+ |nombre= Lucas
+ |apellido= Taylor
+ |fecha=4 de julio de 2012
+ |obra= CMS Public Website
+ |editorial= CERN
+ |fechaacceso=4 de julio de 2012
+ |idioma=inglés}}</ref> y el ATLAS de un bosón con masa 126.5 GeV/c<sup>2</sup> de sigma 5.<ref name=atlas1207a /> Esto cumple con el nivel formal necesario para anunciar una nueva partícula que es "consistente con" el bosón de Higgs.<ref name=cern1207>{{Cita web |url=http://press.web.cern.ch/press/PressReleases/Releases2012/PR17.12E.html |título=CERN experiments observe particle consistent with long-sought Higgs boson |fechaacceso=4 de julio de 2012 |fecha=4 de julio de 2012 |editorial=CERN press release |urlarchivo=https://web.archive.org/web/20120705215550/http://press.web.cern.ch/press/PressReleases/Releases2012/PR17.12E.html |fechaarchivo=5 de julio de 2012 }}</ref>
+
+El estudio de las propiedades y características de la nueva partícula necesita aún más tiempo para poder confirmar si realmente se trata del bosón de Higgs del [[Modelo estándar de física de partículas|modelo estándar]] o uno de los bosones de Higgs que predicen las teorías [[Supersimetría|supersimétricas]] o si se trata de una nueva partícula desconocida.<ref name="CERN-julio-2012"/> Se espera que los datos recopilados en el [[Gran Colisionador de Hadrones]] del [[CERN]] puedan esclarecer la naturaleza de este nuevo bosón.
+
+En recientes conferencias, los datos estudiados arrojan más luz sobre la naturaleza del bosón y, al menos de momento, confirman que se trata de un bosón de Higgs aunque habrá que esperar para saber cuál es.
+
+== Propiedades ==
+[[Archivo:Elementary-particle-interactions-es.svg|thumb|300px|Resumen de las interacciones entre las partículas del [[Modelo estándar de física de partículas|modelo estándar]].]]
+Muchas de las propiedades del bosón de Higgs, como se describe en el modelo estándar, están totalmente determinadas. Como su nombre indica, es un [[bosón]], tiene [[espín]] 0 (lo que se denomina un bosón escalar). No posee [[carga eléctrica]] ni [[carga de color]], por lo que no interacciona con el [[fotón]] ni con los [[gluones]]. Sin embargo interacciona con todas las partículas del modelo que poseen masa: los [[cuarks]], los leptones cargados y los [[bosones W y Z]] de la interacción débil. Sus [[constante de acoplamiento|constantes de acoplamiento]], que miden cuán intensa es cada una de esas interacciones, son conocidas: su valor es mayor cuanto mayor es la masa de la partícula correspondiente. En la versión original del modelo estándar, no se incluía la masa de los [[neutrino]]s ni, por tanto, una interacción entre estos y el Higgs. Aunque esta podría explicar la masa de los neutrinos, en principio su origen puede tener una naturaleza distinta.<ref>Véase la introducción de {{Harvsp|Langacker|2010|loc=§7.7}}.</ref> El bosón de Higgs es además su propia [[antipartícula]].
+
+El modelo estándar no predice sin embargo la masa del Higgs, que ha de medirse experimentalmente; tampoco el valor de algunos parámetros que dependen de esta: las constantes de acoplamiento del Higgs consigo mismo –que miden cuan intensamente interaccionan dos bosones de Higgs entre sí– o su [[vida media]]. En primera aproximación, la masa del Higgs puede tomar cualquier valor. Sin embargo la consistencia matemática del modelo estándar impone cotas inferiores entre 85 y 130 GeV/''c''<sup>2</sup>, y cotas superiores entre 140 y 650 GeV/''c''<sup>2</sup>.<ref>Véase {{Harvsp|Langacker|2010|loc=§7.5.1}}.</ref> Los experimentos llevados a cabo en los aceleradores [[LEP]] y [[Tevatron]], y posteriormente en el [[LHC]], han impuesto cotas experimentales para el valor de la masa del Higgs –siempre asumiendo el comportamiento del modelo estándar–. En julio de 2012 los dos experimentos del LHC efectuando búsquedas del Higgs, [[Experimento ATLAS|ATLAS]] y [[Solenoide compacto de muones|CMS]], presentaron resultados que excluyen valores de la masa fuera del intervalo entre 123–130 GeV/''c''<sup>2</sup> según ATLAS, y 122,5–127 GeV/''c''<sup>2</sup> según CMS (ambos rangos con un 95% de [[nivel de confianza]]).<ref name="ATLAS-julio-2012">{{Cita web |url=http://www.atlas.ch/news/2012/latest-results-from-higgs-search.html |título=Latest Results from ATLAS Higgs Search |fecha=4 de julio de 2012 |idioma=inglés |obra=ATLAS Experiment |editor=[[CERN]] |urlarchivo=https://web.archive.org/web/20120707132113/http://www.atlas.ch/news/2012/latest-results-from-higgs-search.html |fechaarchivo=7 de julio de 2012 }}</ref><ref name="CMS-julio-2012">{{Cita web |url=http://cms.web.cern.ch/news/observation-new-particle-mass-125-gev |título=Observation of a New Particle with a Mass of 125 GeV |fecha=4 de julio de 2012 |idioma=inglés |obra=CMS Public Website |editor=[[CERN]]}}</ref> Además, anunciaron el descubrimiento de un bosón con propiedades compatibles con las del Higgs, con una masa de aproximadamente 125–126 GeV/''c''<sup>2</sup>. Su vida media con esa masa sería aproximadamente 10<sup>−22</sup> s, una parte en diez mil trillones de un segundo.<ref>Véase el valor para el ritmo de desintegración para un Higgs de 120 GeV/''c''<sup>2</sup> en {{Cita publicación |título=The Anatomy of Electro-Weak Symmetry Breaking. I: The Higgs boson in the Standard Model |url=http://arxiv.org/abs/hep-ph/0503172|apellidos=Djouadi |nombre=Abdelhak |fecha=22 de noviembre de 2007 |doi=10.1016/j.physrep.2007.10.004 |publicación=Physics Report |volumen=457 |número=1-4 |páginas=1-216}}</ref>
+
+=== Alternativas ===
+Desde los años en los que fue propuesto el bosón de Higgs han existido muchos mecanismos alternativos. Todas las otras alternativas usan una dinámica que interactúa fuertemente para producir un valor esperado del vacío que rompa la simetría electrodébil. Una lista parcial de esos mecanismos alternativos es:
+
+* [[Technicolor (Física)|Technicolor]];<ref>{{Cita publicación |autor= S. Dimopoulos and L. Susskind |título=Mass Without Scalars| revista=Nucl.Phys.B |año=1979 |volumen=155 |páginas=237-252}}</ref> es la clase de modelo que intenta imitar la dinámica de la [[fuerza fuerte]] como camino para romper la simetría electrodébil.
+* El modelo de Abbott-Farhi; de composición de los bosones de vectores W y Z.<ref>{{Cita publicación |autor= L. F. Abbott and E. Farhi |título=Are the Weak Interactions Strong? | revista=Phys.Lett.B |año=1981 |volumen=101 |página=69}}</ref>
+* [[Condensado de quarks cima|Condensados de quarks top]].
+
+== Literatura, ficción y música ==
+* A partir de la publicación del libro de divulgación científica ''[[La partícula de Dios: si el universo es la respuesta, ¿cuál es la pregunta?]]'' de [[Leon Lederman]],<ref name="L&T">{{Cita libro |título=The God Particle: If the Universe is the Answer, What is the Question |url=https://archive.org/details/godparticleifthe00lede |año=1993 |editorial=Houghton Mifflin Company |autor=Leon M. Lederman and Dick Teresi}}</ref> en la cultura popular, el bosón de Higgs es llamado a veces "''la partícula de Dios''",<ref name="ISample29052009">
+{{cita noticia
+ |nombre=Ian
+ |apellido=Sample
+ |fecha=29 de mayo de 2009
+ |título=Anything but the God particle
+ |url=http://www.guardian.co.uk/science/blog/2009/may/29/why-call-it-the-god-particle-higgs-boson-cern-lhc
+ |editorial=The Guardian
+ |ubicación=London
+ |fechaacceso=24 de junio de 2009
+}}</ref> aunque prácticamente todos los científicos, incluyendo Peter Higgs, lo consideran una exageración sensacionalista.<ref name="RDFRS">{{cita noticia
+ |fecha        = 10 de abril de 2013
+ |título      = Peter Higgs admite ser ateo
+ |url          = http://es.richarddawkins.net/news_articles/2013/4/10/peter-higgs-admite-ser-ateo-pide-que-dejemos-de-llamarle-la-part-cula-de-dios-al-bos-n-de-higgs-original-en-ingl-s
+ |editorial    = Richard Dawkins Foundation for Reason and Science
+ |fechaacceso  = 11 de abril de 2013
+ |urlarchivo   = https://web.archive.org/web/20160304225040/http://es.richarddawkins.net/news_articles/2013/4/10/peter-higgs-admite-ser-ateo-pide-que-dejemos-de-llamarle-la-part-cula-de-dios-al-bos-n-de-higgs-original-en-ingl-s
+ |fechaarchivo = 4 de marzo de 2016
+}}</ref><ref name="NatPost">{{Cita web |url=https://nationalpost.com/news/the-higgs-boson-why-scientists-hate-that-you-call-it-the-god-particle |título=The Higgs boson: Why scientists hate that you call it the 'God particle' |editorial=National Post |fecha=14 de diciembre de 2011|cita=“Calling it the ’God particle’ is completely inappropriate,” said the German physicist, who divides his time between CERN and teaching at London’s Imperial College. “It’s not doing justice to the Higgs and what we think its role in the universe is. It has nothing to do with God.”}}</ref><ref name="Reuters2008">[http://www.reuters.com/article/scienceNews/idUSL0765287220080407?sp=true Key scientist sure "God particle" will be found soon] Reuters news story. 7 April 2008.</ref><ref name=NS>"[http://www.newscientist.com/channel/opinion/mg19926732.100-interview-the-man-behind-the-god-particle.html Interview: the man behind the 'God particle']", [[New Scientist]] 13 Sept., 2008, pp. 44–5</ref> En la película ''[[Ángeles y demonios (película de 2009)|Ángeles y demonios]]'', basada en el libro del mismo nombre (del autor [[Dan Brown]]), se menciona al bosón de Higgs de dicha forma.
+* En la película ''[[Solaris (2002)|Solaris]]'' protagonizada por [[George Clooney]] y [[Natascha McElhone]] se teoriza que los visitantes que materializan el océano viviente del planeta estarían formados por partículas subatómicas estabilizadas por un campo de Higgs.
+* En el libro de ciencia ficción ''[[Flashforward (novela)|Flashforward]]'', escrita por [[Robert J. Sawyer]] (1999), dos científicos desatan una catástrofe a nivel mundial mientras tratan de encontrar el esquivo bosón de Higgs.
+* En el capítulo 21 de la 5.ª temporada (The Hawking Excitation) de la serie ''[[The Big Bang Theory]]'', [[Sheldon Cooper]] cree haber descubierto una prueba de la existencia del bosón de Higgs.
+* En la serie española ''[[El barco (serie de televisión)|El barco]]'', el [[Gran Colisionador de Hadrones]] (LHC) del [[Organización Europea para la Investigación Nuclear|CERN]] en [[Ginebra]], [[Suiza]] provoca, tras su puesta en marcha, el hundimiento de los continentes, dejando como únicos supervivientes a los tripulantes de ''Estrella Polar'' y con una sola esperanza de vida que se sitúa en un pequeño trozo de tierra perdido en la cara este del planeta.
+* El grupo musical madrileño ''[[Aviador Dro]]'' en su disco editado en junio de 2012 y titulado [[La Voz de la Ciencia (álbum)|La Voz de la Ciencia]] dedican un tema al Bosón de Higgs.
+* El artista gallego [[Iván Ferreiro]] en su último disco publicado en 2013 y con título "Val Miñor-Madrid: Historia y cronología del mundo" dedica un tema al famoso Bosón de Higgs.
+* En uno de los episodios de [[Los Pingüinos de Madagascar]], se hace referencia a dicho Bosón. Kowalski, uno de los integrantes dice que "Solo hay una como esa en todo el universo", y la utiliza para clonar dodos.
+* El artista australiano ''[[Nick Cave]]'' titula una de sus canciones Higgs Boson Blues en su disco ''[[Push the Sky Away]]'', del 2013.
+* ''BOSÓN D´HIGGS'' es una banda de Rock Vocal Neopsicodélico formada en Cuenca-Ecuador en 2014.  Actualmente sus integrantes son Esteban Cañizares (Voces, Guitarras, Composiciones y Arreglos Vocales), Paul Galán (Guitarras, Voces y Arreglos), Fernando Marín (Baterías y Percusiones), Danny Galán (Bajo, Voces y Arreglos) y Jorge Pezantes (teclados y arreglos).
+* La serie alemana original de Netflix ''[[Dark (serie de televisión)|Dark]]'' utiliza el bosón de Higgs como un dispositivo argumental que, tras su descubrimiento y estabilización, permite a los protagonistas viajar en el tiempo.
+*Uno de los antagonistas del videojuego The Death Stranding se hace llamar Higgs y dice ser la partícula divina ya que es capaz de controlar y crear entes de otra dimensión a voluntad,aparte de ser capaz de moverse entre dicha dimensión y la que sería la nuestra.
+*En la serie de manga japonés [[Dr. Stone]], se hace mención del campo de Higgs para explicar el funcionamiento de los dispositivos petrificadores o "Medusas". En el se explica que la petrificación sucede cuando los seres humanos entran en contacto con las ondas de estos aparatos capaces de modificar el campo de Higgs.
+*En la serie de manga japonés [[Sidonia no Kishi|Knights of Sidonia]], se utilizan las partículas de Higgs como fuente principal de energía para los robots gigantes o [[Mecha (ciencia ficción)|mechas]] que defienden la humanidad de su antagonista.
+
+== Véase también ==
+* [[Bosón]]
+* [[Campo de Higgs]]
+* [[Física de partículas]]
+* [[Interacción Yukawa]]
+* [[Superfuerza]]
+* [[CERN]]
+* [[E(38)]]
+
+== Notas ==
+{{Listaref|grupo="nota"}}
+
+== Referencias ==
+{{Listaref|2}}
+* <span id="CITAREFKibble2009">{{Cita web |autor=Tom W B Kibble |url=http://www.scholarpedia.org/article/Englert-Brout-Higgs-Guralnik-Hagen-Kibble_mechanism_(history) |obra=[[Scholarpedia]] |idioma=inglés |doi=10.4249/scholarpedia.8741 |año=2009 |título=Englert-Brout-Higgs-Guralnik-Hagen-Kibble mechanism (history) |urlarchivo=https://www.webcitation.org/68vq2w1T8?url=http://www.scholarpedia.org/article/Englert-Brout-Higgs-Guralnik-Hagen-Kibble_mechanism_(history) |fechaarchivo=5 de julio de 2012 }}</span>
+* {{Cita libro|apellidos=Langacker |nombre=Paul |título=The Standard Model and beyond |url=https://archive.org/details/standardmodelbey0000lang |editorial=CRC Press |isbn=978-1-4200-7906-7 |año=2010 |idioma=inglés}}
+* <span id="CITAREFGarcíaAlbia2012">{{Cita web |autor=Pablo García Abia |título=El bosón de Higgs para profanos |url=http://sociedad.elpais.com/sociedad/2012/07/04/actualidad/1341409952_000493.html |fechaacceso=5 de julio de 2012 |obra=[[El País]] |fecha=4 de julio de 2012 |urlarchivo=https://www.webcitation.org/68vphexvL?url=http://sociedad.elpais.com/sociedad/2012/07/04/actualidad/1341409952_000493.html |fechaarchivo=5 de julio de 2012 }}</span>
+
+== Enlaces externos ==
+{{commonscat|Higgs boson|Bosón de Higgs}}
+* [http://www.exploratorium.edu/origins/cern/ideas/higgs.html ''The Higgs boson''] en exploratorium.edu {{en idioma|en}}.
+* [http://www.i-cpan.es/boson-higgs.php El bosón de Higgs] en el Centro Nacional de Física de Partículas, Astropartículas y Nuclear ([http://www.i-cpan.es/index.php CPAN])
+
+
+{{Control de autoridades}}
+[[Categoría:Bosones|Higgs]]
+[[Categoría:Partículas elementales]]
+[[Categoría:Masa]]
+[[Categoría:Ciencia de 1964]]
+[[Categoría:Ciencia de 2012]]
+[[Categoría:CERN]]

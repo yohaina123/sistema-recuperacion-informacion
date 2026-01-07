@@ -1,0 +1,205 @@
+==2501 [[Ciencias de la atmósfera]] ''(ver 2502 y 2509)''==
+:01 [[Aeronomía]]
+:02 Resplandor celeste
+:03 Interacción mar-aire ''(ver 2510.08)''
+:04 Acústica atmosférica ''(ver 2201)''
+:05 Química atmosférica
+:06 Dinámica atmosférica
+:07 Electricidad atmosférica
+:08 Optica atmosférica ''(ver 2209)''
+:09 Radiactividad atmosférica ''(ver 2208.06 y 2212.13)''
+:10 Estructura atmosférica
+:11 Termodinámica atmosférica
+:12 Turbulencia atmosférica
+:13 [[Aurora]]s
+:14 Física de las [[nube]]s
+:15 [[Rayos cósmicos]] ''(ver 2101.03)''
+:16 Difusión (atmosférica)
+:17 Pulsaciones geomagnéticas
+:18 [[Ionosfera]]
+:19 Partículas magnetosféricas
+:20 Ondas magnetosféricas
+:21 Modelos numéricos
+:22 Física de las precipitaciones
+:23 Transferencia radiactiva
+:24 [[Viento solar]]
+:99 Otras (especificar)
+
+==2502 [[Climatología]] ''(ver 2501, 2505 y 2509)''==
+:01 Climatología analítica
+:02 Climatología aplicada
+:03 Bioclimatología
+:04 Microclimatología
+:05 Paleoclimatología
+:06 Climatología física
+:07 Climatología regional
+::-1 [[Montaña]]
+:99 Otras (especificar)
+
+==2503 [[Geoquímica]]==
+:01 Cosmoquímica ''(ver 2101 12, 2102.02 y 2104.04)''
+:02 Petrología experimental
+:03 Exploración geoquímica
+:04 Geocronología y radioisótopos
+:05 Geoquímica de altas temperaturas
+:06 Geoquímica de bajas temperaturas
+:07 Geoquímica orgánica
+:08 Isótopos estables
+:09 Distribución de oligoelementos
+:90 Geoquímica sedimentaria
+:99 Otras (especificar) 
+
+==2504 [[Geodesia]]==
+:01 Astronomía geodésica ''(ver 2103.01)''
+:02 Cartografía geodésica
+:03 Navegación geodésica
+:04 Fotogrametría geodésica
+:05 Agrimensura geodésica
+:06 Física geodésica
+:07 Geodesia por satélites ''(ver 3324.01)''
+:08 Geodesía teórica
+:90 Redes geodésicas y deformaciones
+:99 Otras (especificar) 
+
+==2505 [[Geografía]] ''([[Wikipedia:Clasificación_Unesco_de_6_dígitos/54_Geografía|ver 54]])''==
+:01 [[Biogeografía]] ''(ver 5403)''
+::-1 Fitogeografía
+::-2 Zoogeografía
+:02 Cartografía geográfica
+:03 Geografía de los recursos naturales
+::-1 Montaña
+:04 Utilización del terreno ''(ver 5401.03)''
+:05 Teoría de la localización
+:06 Geografía médica
+:07 [[Geografía física]]
+:08 Geografía topográfica
+:09 [[Geomorfología]]
+:10 [[Pedología]]
+:11 [[Paleogeografía]]
+:12 [[Hidrografía]]
+:13 [[Geografía matemática]]
+:99 Otras (especificar)
+
+==2506 [[Geología]]==
+:01 Geología regional
+:02 Geología del carbón ''(ver 3318.01 y 3321)''
+:03 Ingeniería geológica
+:04 Geología historica
+:05 Hidrogeología ''(ver 2508)''
+:06 Campañas geológicas
+:07 Cristalografia
+:08 Energía y procesos geotérmicos ''(ver 3322.05)''
+:09 Geología glacial ''(ver 2508.03)''
+:10 Yacimientos minerales
+:11 [[Mineralogía]]
+:12 Geología del [[petróleo]] ''(ver 3321)''
+:13 Petrología ígnea y metamórfica
+:14 Petrología sedimentaria
+::-1 Carbón 
+:15 [[Fotogeología]]
+:16 Teledetección (geología)
+:17 Mecánica de rocas
+:18 [[Sedimentología]]
+:19 [[Estratigrafía]]
+::-1 Paleontología estratigráfica 
+:20 Geología estructural
+:21 [[Vulcanología]]
+:22 Análisis de [[diagrafía]]s
+:99 Otras (especificar)
+
+==2507 [[Geofísica]]==
+:01 [[Geomagnetismo]] y prospección magnética
+:02 [[Gravedad]] (terrestre) y prospección gravimétrica ''(ver 2212.05)''
+:03 Flujos de calor (terrestre)
+:04 [[Paleomagnetismo]]
+:05 [[Sismología]] y exploración sísmica
+:06 Geofísica de la masa sólida terrestre
+:07 [[Tectónica]]
+:90 Estructura litosférica
+:99 Otras (especificar)
+
+==2508 [[Hidrología]] ''(ver 2505 y 2506.05)''==
+:01 [[Erosión]] (agua)
+:02 [[Evaporación]]
+:03 [[Glaciología]] ''(ver 2506.09 y 2508.07)''
+:04 Aguas subterráneas
+:05 [[Hidrobiología]]
+:06 [[Hidrogeología]]
+:07 [[Hielo]] ''(ver 2508.03 y 2510.09)''
+:08 [[Limnología]]
+:09 Nieves perpetuas ([[permafrost]])
+:10 [[Precipitación (meteorología)|Precipitación]]
+:11 Calidad de las aguas ''(ver 2303.31, 3308.06 y 3308.11)''
+:12 [[Nieve]]
+:13 Humedad del suelo
+:14 Aguas superficiales
+:15 [[Transpiración]]
+:99 Otras (especificar)
+
+==2509 [[Meteorología]] ''(ver 2501 y 2502)''==
+:01 Meteorología agrícola
+:02 Polución atmosférica ''(ver 3308.01)''
+:03 Previsión meteorológica a largo plazo
+:04 [[Hidrometeorología]] ''(ver 2508)''
+:05 Meteorología industrial
+:06 Meteorología marina
+:07 Mesometeorología
+:08 Micrometeorología
+:09 Predicción numérica meteorológica
+:10 Observación meteorológica a corto plazo
+:11 Predicción operacional meteorológica
+:12 Meteorología polar
+:13 Meteorología por radar
+:14 Radiometeorología
+:15 Meteorología con cohetes
+:16 Meteorología por satélites ''(ver 3324.01)''
+:17 Meteorología sinóptica
+:18 Meteorología tropical
+:19 Análisis del tiempo
+:20 Modificación del tiempo
+:99 Otras (especificar)
+
+==2510 [[Oceanografía]]==
+:01 Oceanografia biológica
+:02 Oceanografia quimica
+:03 Oceanografia descriptiva
+:04 Botánica marina ''(ver 2417.05)''
+:05 Zoologia marina ''(ver 2401.19)''
+:06 Procesos del fondo marino
+:07 Oceanografía física ''(ver 5603.04)''
+:08 Interacciones mar-aire ''(ver 2501.03 y 2509.06)''
+:09 Hielo marino ''(ver 2508.07)''
+:10 Procesos litorales o sublitorales
+:11 Acústica submarina
+:90 Geología marina
+::-1 Dinámica sedimentaria
+:91 Recursos renovables
+:92 Acuicultura marina
+:99 Otras (especificar)
+
+==2511 [[Edafología]] (Ciencias del Suelo) ''(ver 3103.12 y 3103.13)''==
+:01 Bioquímica de suelos
+:02 Biología de suelos
+:03 Cartografía de suelos
+:04 Química de suelos
+:05 Clasificación de suelos
+:06 Conservación de suelos
+:07 Ingeniería de suelos
+:08 Mecánica de suelos (agricultura)
+:09 Microbiología de suelos
+:10 Mineralogía de suelos
+:11 Génesis y morfología de suelos
+:12 Física de suelos
+:99 Otras (especificar)
+
+==2512 [[Ciencias del Espacio]] ''(ver 2102, 2104 y 3324)''==
+:01 [[Exobiología]]
+:02 Medicina espacial
+:03 Fisiología espacial ''(ver 2411)''
+:99 Otras (especificar)y todo mas
+
+==2599 Otras especialidades de la tierra, espacio o entorno==
+{{VT|clasificación Unesco|clasificación Unesco 4 dígitos|clasificación Unesco 6 dígitos}}
+
+
+[[Categoría:Wikipedia:Clasificación Unesco de 6 dígitos|25]] peep no se encuentra rodas las ciencias

@@ -1,0 +1,38 @@
+{{Ficha de taxón
+| name = ''Chikusichloa''
+| image = 
+| image_width = 250px
+| image_caption = 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Apogonia]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Ehrhartoideae]]
+| tribus = [[Oryzeae]]
+| subtribus = 
+| alliance = 
+| genus = '''Chikusichloa'''
+| genus_authority = [[Koidz.]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = 
+Ver texto
+}}
+
+'''''Chevalierella''''' es un [[Genus|género]] de plantas [[herbácea]]s perteneciente a la [[familia (biología)|familia]] de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/chikusic.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=23 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario de [[República Popular China|China]] y [[Ryukyu]] en [[Japón]].
+== [[Citología]] ==
+
+El [[cromosoma|número cromosómico]] básico del género es x = 12, con números cromosómicos somáticos de 2n = 24. [[diploide]].<ref name = Poa />
+== Especies ==
+* ''[[Chikusichloa aquatica]]''
+* ''[[Chikusichloa brachyathera]]''
+* ''[[Chikusichloa mutica]]'' Keng
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+* [http://www.kew.org/data/grasses-db/www/gen00125.htm Grassbase - The World Online Grass Flora]
+* [http://images.google.co.uk/images?q=Chikusichloa&safe=active Imágenes en Google]
+
+{{Control de autoridades}}
+[[Categoría:Chikusichloa]]

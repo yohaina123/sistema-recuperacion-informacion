@@ -1,0 +1,1873 @@
+{{Otros usos|América (desambiguación)|otro=Americano (desambiguación)}}
+{{Ficha de territorio
+|Mapa = {{Imagemap América}}
+|Superficie = 42{{esd}}549{{esd}}000
+|Población = 1&nbsp;036&nbsp;900&nbsp;579 (2023 est.)<ref name=":12">{{Cita web|url=https://ourworldindata.org/grapher/population-with-un-projections?tab=table&time=2023|título=Population, including UN proyections 2023|fechaacceso=2023-07-25|autor=Our World in Data|idioma=Inglés}}</ref>
+|Densidad = 22,8
+|Gentilicio = americano, -na
+|Subdivisiones = [[América Insular]]
+|Países = {{Lista desplegable|título=[[Anexo:División política de América|35 países]]
+|1 = {{bandera2|Antigua y Barbuda}}<br />{{bandera2|Argentina}}<br />{{bandera2|Bahamas}}<br />{{bandera2|Barbados}}<br />{{bandera2|Belice}}<br />{{bandera2|Bolivia}}<br />{{bandera2|Brasil}}<br />{{bandera2|Canadá}}<br />{{bandera2|Chile}}<br />{{bandera2|Colombia}}<br />{{bandera2|Costa Rica}}<br />{{bandera2|Cuba}}<br />{{bandera2|Dominica}}<br />{{bandera2|Ecuador}}<br />{{bandera2|El Salvador}}<br />{{bandera2|Estados Unidos}}<br />{{bandera2|Granada}}<br />{{bandera2|Guatemala}}<br />{{bandera2|Guyana}}<br />{{bandera2|Haití}}<br />{{bandera2|Honduras}}<br />{{bandera2|Jamaica}}<br />{{bandera2|México}}<br />{{bandera2|Nicaragua}}<br />{{bandera2|Panamá}}<br />{{bandera2|Paraguay}}<br />{{bandera2|Perú}}<br />{{bandera2|República Dominicana}}<br />{{bandera2|San Cristóbal y Nieves}}<br />{{bandera2|San Vicente y las Granadinas}}<br />{{bandera2|Santa Lucía}}<br />{{bandera2|Surinam}}<br />{{bandera2|Trinidad y Tobago}}<br />{{bandera2|Uruguay}}<br />{{bandera2|Venezuela}}
+}}
+|Dependencias = {{Lista desplegable|título=25 dependencias
+|1 = {{bandera2|Anguila}}<br />{{bandera2|Aruba}}<br />{{bandera2|Bermudas}}<br />{{bandera2|Bonaire}}<br />{{bandera2|Curazao}}<br />{{bandera2|Groenlandia}}<br />{{bandera2|Guadalupe}}<br />{{bandera2|Guayana Francesa}}<br />{{bandera2|Islas Caimán}}<br />{{CLI|Isla Clipperton}}<br />{{NAV}}<br />{{bandera2|Islas Georgias del Sur y Sandwich del Sur}}<br />{{FLK}}<br />{{bandera2|Islas Turcas y Caicos}}<br />{{bandera2|Islas Vírgenes Británicas}}<br />{{bandera2|Islas Vírgenes Estadounidenses}}<br />{{bandera2|Martinica}}<br />{{bandera2|Montserrat}}<br />{{bandera2|Puerto Rico}} (Estado libre asociado de [[Estados Unidos]])<br />{{NLD|BQ2}}<br />{{FRA|SB}}<br />{{bandera|San Pedro y Miquelón}} [[San Pedro y Miquelón]]<br />{{bandera2|San Eustaquio}}<br />{{bandera2|Sint Maarten}}<br />{{bandera2|San Martín (Francia)}}
+}}
+| Ciudades más pobladas =<ref>{{Cita web|url=https://www.statista.com/statistics/912263/population-of-urban-agglomerations-worldwide/|título=Largest urban areas globally by population 2022|fechaacceso=2023-01-25|sitioweb=Statista|idioma=en}}</ref><ref>{{Cita web|url=https://worldpopulationreview.com/world-cities|título=World City Populations 2023|fechaacceso=2023-01-25|sitioweb=worldpopulationreview.com}}</ref><br />1.{{bandera|BRA}} [[São Paulo]]<br />2.{{bandera|MEX}} [[Ciudad de México]]<br />3.{{bandera|USA}} [[Nueva York]]<br />4.{{bandera|ARG}} [[Buenos Aires]] <br />5.{{bandera|USA}} [[Los Ángeles]]<br />6.{{bandera|BRA}} [[Río de Janeiro]]<br />7.{{bandera|PER}} [[Lima]]<br />8.{{bandera|COL}} [[Bogotá]]<br />9.{{bandera|USA}} [[Chicago]]<br />10.{{bandera|USA}} [[Washington D.{{esd}}C.]]
+| Idiomas = <div style="text-align:left; text-indent:1em">[[Lenguas romances]], [[Lenguas indígenas de América|indígenas]] y [[lenguas germánicas|germánicas]]:</div>[[Español de América|español]], [[idioma inglés|inglés]], [[idioma portugués|portugués]], [[idioma francés|francés]], [[Idioma neerlandés|neerlandés]], [[Idioma danés|danés]], [[Lenguas quechuas|quechua]], [[idioma aimara|aimara]], [[Idioma guaraní|guaraní]], [[Idioma groenlandés|groenlandés]], [[criollo haitiano]], [[náhuatl]], [[Idioma mixteco|mixteco]], [[Idioma mapuche|mapudungun]], [[Idioma zapoteco|zapoteco]], [[Lenguas mayas|maya]], [[Idioma otomí|otomí]], etc.
+|Zona horaria = UTC{{esd}}−10 a UTC{{esd}}−2
+|IDH = 0,758<ref name="undp">{{cita web |url= http://hdr.undp.org/sites/default/files/hdr2020.pdf |título= Human Development Report 2020 |formato= PDF |editorial= Programa de las Naciones Unidas para el Desarrollo |idioma= inglés |fechaacceso= 16 de enero de 2021}}</ref>}}
+
+'''América''' es el segundo [[continente]] más grande de la [[Tierra]], después de [[Asia]]. Ocupa la gran parte del [[hemisferio occidental]] del planeta. Se extiende desde el [[océano Ártico]] por el norte hasta las [[islas Diego Ramírez]] por el sur, en la confluencia de los [[océanos]] [[Océano Atlántico|Atlántico]] y [[Océano Pacífico|Pacífico]], los cuales a su vez delimitan al continente por el este y el oeste, respectivamente. Con una superficie de más de 43{{esd}}316{{esd}}000{{esd}}[[kilómetro cuadrado|km²]], es la segunda masa de tierra más grande del globo (la primera es la parte no insular de [[Eurafrasia]]), cubriendo el 8{{esd}}% de la superficie total del [[planeta]] y el 28.4{{esd}}% de la tierra emergida, y además concentrando cerca del 12.5{{esd}}% de la población humana.
+
+Debido a su extensión y características geográficas, América se divide tradicionalmente en varias regiones continentales. [[Gerardus Mercator]] fue el primero en aplicar el nombre de América al conjunto del continente y en separarlo en dos grandes regiones, al norte y al sur, situando el límite entre los paralelos 7º y 9º, en torno al [[istmo de Panamá]]. A estas partes las denominó [[América Septentrional]] y [[América Meridional]], respectivamente. Las instituciones de los [[Estados Unidos]] actualmente la dividen en: [[América del Norte]], [[América Central]], las [[Antillas|islas del Caribe]] y [[América del Sur]].<ref>{{Cita web |url=http://lanic.utexas.edu/subject/countries/ |título=Countries in Latin America & the Caribbean |fechaacceso=11 de septiembre de 2015 |idioma=en |urlarchivo=https://web.archive.org/web/20140311080444/http://lanic.utexas.edu/subject/countries/ |fechaarchivo=11 de marzo de 2014 }}</ref> De modo que, América Central y el Caribe se consideran subregiones separadas de América del Norte. Atendiendo a unas características políticas, económicas y culturales, se distinguió entre [[América Anglosajona]] y [[América Latina]].<ref>{{Cita web|url=https://www.abc.com.py/articulos/america-latina-y-america-anglosajona-942699.html|título=América Latina y América Anglosajona - Articulos - ABC Color|fechaacceso=2023-08-21|sitioweb=www.abc.com.py|idioma=es}}</ref>
+
+América fue poblada desde el [[Asia Oriental|Asia oriental]] a través del [[Puente de Beringia]] y evolucionó durante decenas de miles de años sin tener contacto con otros continentes, estableciéndose diversas culturas a lo largo de todo su territorio y generando sus propias [[revolución neolítica|revoluciones neolíticas]]. A partir del [[Descubrimiento de América]] en 1492, y con la confirmación empírica de la [[esfericidad de la Tierra]], el continente quedó conectado con [[Eurafrasia]], lo que propició una reorganización global de las sociedades del planeta.<ref>{{cita web |apellidos=Bueno |nombre=Gustavo |título=La teoría de la esfera y el descubrimiento de América |url=https://filosofia.org/rev/bas/bas20101.htm |fecha=1989 |editor=El Basilisco}}</ref> Desde el {{siglo|XVI||s}}, las potencias europeas, enfrentadas entre ellas, establecieron [[Colonización europea de América|dominios en amplias áreas del continente americano]]. Entre finales del {{siglo|XVIII||s}}, con la [[Guerra anglo-española (1779-1783)]] y el XIX, con las [[guerras napoleónicas]], estos territorios se transformaron progresivamente en nuevos Estados.  El proceso de  [[Descolonización de América|Descolonización]] estuvo marcado por el surgimiento de [[Estados Unidos]] como potencia hemisférica frente a [[América Latina]], a través de políticas como la [[Doctrina Monroe]] (1823), el [[Destino Manifiesto]] (1845) y, el [[Corolario Roosevelt]] (1904) en el {{siglo|XX||s}}. 
+
+Con una población de más de mil millones de personas, América tiene treinta y cinco países independientes, y veinticinco territorios dependientes de cinco países: [[Estados Unidos]], [[Reino Unido]], [[Dinamarca]], [[Francia]] y [[Países Bajos]]. Y las ocho [[Megaciudad|megaciudades]] de América están en la [[Ciudad de México]], [[Nueva York|Ciudad de Nueva York]], [[São Paulo]], [[Los Ángeles]], [[Río de Janeiro]], [[Buenos Aires]], [[Lima]] y [[Bogotá]].
+
+== Toponimia ==
+{{main|Nombramiento de América}}
+[[Archivo:1500 map by Juan de la Cosa.jpg|miniaturadeimagen|[[Mapa de Juan de la Cosa]] (1500), fue el primer [[Mapamundi]] que contiene una representación del nuevo continente.]]
+[[Archivo:Waldseemuller map 2.jpg|miniaturadeimagen|''[[Universalis Cosmographia]]'', de [[Martín Waldseemüller]] (1507), fue el primer [[Mapamundi]] en denominar «América» a las nuevas tierras descubiertas. El [[:Archivo:Waldseemuller map closeup with America.jpg|mapa]] cartografía el [[océano Pacífico]] y el istmo centroamericano antes del «descubrimiento» atribuido a Balboa en 1513. El mapa es conocido como el ''Certificado de Nacimiento de América'' y se encuentra en la Galería de Tesoros de la Biblioteca del [[Congreso de los Estados Unidos]].]]
+
+En [[idioma castellano|castellano]], el macrotopónimo más usado para este continente es ''América''. La forma [[plural]] ''Américas'' no está desaconsejada por la [[ASALE|Asociación de Academias de la Lengua Española]].<ref>[[Diccionario panhispánico de dudas]] s.{{esd}}v. [https://www.rae.es/dpd/Am%C3%A9rica América]: "Debe evitarse la identificación del nombre de este continente con los Estados Unidos de América (→ Estados Unidos, 4), uso abusivo que se da sobre todo en España." La misma obra en la entrada "[https://www.rae.es/dpd/Estados%20Unidos Estados Unidos]" señala. "...debe evitarse el empleo de ''americano'' para referirse exclusivamente a los habitantes de los Estados Unidos, uso abusivo que se explica por el hecho de que los estadounidenses utilizan a menudo el nombre abreviado ''América'' (en inglés, sin tilde) para referirse a su país. No debe olvidarse que ''América'' es el nombre de todo el continente y son americanos todos los que lo habitan". No obstante el [[Diccionario de la lengua española|Diccionario de la Lengua]] en su edición en línea contempla "[https://dle.rae.es/americano?m=form americano]" en su cuarta acepción como gentilicio por estadounidense.</ref>  El [[gentilicio]] estándar en español es ''americano''. Al respecto, la [[ASALE]], en su «[[Diccionario panhispánico de dudas]]», recomienda evitar el uso de «americano» como sinónimo de «[[Estados Unidos de América|estadounidense]]».<ref>{{Cita web |url= http://www.lema.rae.es/dpd/?key=Norteamérica |título= Norteamérica |editor= [[Real Academia Española|RAE]] |urlarchivo= https://web.archive.org/web/20170821125609/http://lema.rae.es/dpd/?key=Norteam%C3%A9rica |fechaarchivo= 21 de agosto de 2017 }}</ref>
+
+El nombre ''[[Nuevo Mundo]]'' para este continente está actualmente restringido al lenguaje académico, especialmente en materias de historia<ref>{{Cita publicación|url=http://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0717-71942006000200006&lng=en&nrm=iso&tlng=en|título=EUROPA Y SU PERCEPCIÓN DEL NUEVO MUNDO A TRAVÉS DE LAS ESPECIES COMESTIBLES Y LOS ESPACIOS AMERICANOS EN EL SIGLO XVI|apellidos=Sanfuentes EcheverríA|nombre=Olaya|fecha=2006-12|publicación=Historia (Santiago)|volumen=39|número=2|páginas=531–556|fechaacceso=2024-03-26|idioma=en|issn=0717-7194|doi=10.4067/S0717-71942006000200006}}</ref> o biología.{{cr}} El nombre colonial ''[[Indias Occidentales]]'' ha pasado a ser desusado para referir a todo el continente, solamente utilizado en textos historiográficos para hablar de ese periodo histórico, aunque algunos lo usan modernamente para referir [[Indias Occidentales|exclusivamente a las islas del Caribe]].  Por su parte, algunos movimientos [[Indigenismo|indigenistas]] o [[Indianismo (política)|indianistas]] utilizan en español [[neologismo]]s adaptados de términos [[lenguas amerindias|indígenas]] para llamar al continente, especialmente ''[[Abya Yala]]''.<ref>{{Cita libro|título=Convergencia de tiempos: Estudios subalternos/contextos latinoamericanos estado, cultura, subalternidad|url=https://brill.com/view/title/31066|editorial=BRILL|fecha=2001-01-01|fechaacceso=2024-03-26|isbn=978-90-04-48935-6|doi=10.1163/9789004489356_015|nombre=Armando|apellidos=Muyolema|editor=Rodríguez, Ileana|páginas=327-363|capítulo=De la “cuestión indigena” a lo “indígena” co mo cuestionamiento. Hacia una crítica del latinoamericanismo, el indigenismo y el mestiz (o) aje.}}</ref><ref>{{Cita publicación|url=http://elojoquepiensa.cucsh.udg.mx/index.php/elojoquepiensa/article/download/400/417|título=Cine comunitario de pueblos originarios en Abya Yala, siglo XX|apellidos=Rodríguez|nombre=Paul Alexander Schroeder|fecha=2023|publicación=El Ojo que Piensa. Revista de Cine Iberoamericano|volumen=26|páginas=9-23}}</ref>
+
+=== América ===
+{{VT|Americano (palabra)}}
+En 1507, por primera vez se utiliza el nombre de «América» en un mapa, tal como descubrió [[Alexander von Humboldt]] para denominar lo que hoy se conoce como [[América del sur]] en el mapa de Waldseemüller. Generalmente se acepta que el nombre deriva del navegante y [[Cosmografía|cosmógrafo]] [[Florencia|florentino]] [[Américo Vespucio]] (1454-1512), para referirse a las costas de la actual [[América del Sur|Sudamérica]], consideradas como un [[Nuevo Mundo]] desconocido por los antiguos. Vespucio, navegante de origen [[Florencia|florentino]] que realizó algún viaje al servicio de [[Imperio español|España]], fue probablemente el primer europeo en sugerir que esas tierras eran en realidad un continente nuevo y no parte de [[Asia]] como pensaba [[Cristóbal Colón]]. Más tarde [[Gerardus Mercator]] en su mapa de 1538 extendería el nombre a todo el continente,<ref name="dup-0-55">{{Cita libro|título=Cosmography in the Age of Discovery and the Scientific Revolution|apellidos=Barrado Navascués|nombre=David|año=2023|página=80}}</ref> y este topónimo se aplicó al resto del continente.<ref>[http://etimologias.dechile.net/?Ame.rica Etimologías de Chile. América]</ref><ref>[http://www.agenciaelvigia.com.ar/paises_latinoamericanos.htm Agencia El vigía/ Países latinoamericanos: el origen de sus nombres]</ref><ref>Valera Bueno, Consuelo (1988). Amérigo Vespucci : un nombre para el Nuevo Mundo. Madrid: Anaya.</ref>
+
+La primera vez que se utilizó el nombre «América» en [[Europa]] para designar las tierras a las que llegó Colón fue en un tratado titulado ''Cosmographiae Introductio'', redactado por [[Mathias Ringmann]]<ref>Lester, Toby, (2009) "Putting America on the Map", En: ''Smithsonian'', Volumen 40, Número 9, p. 78,</ref> y otros para acompañar al planisferio mural [[Universalis Cosmographia]], dibujado por el [[cartografía|cartógrafo]] alemán [[Martín Waldseemüller]] en [[Saint-Dié-des-Vosges]] (noreste de [[Francia]]), en dicho mapa el nombre «''América''» aparecía sobre [[América del Sur]], todavía separada de [[América del Norte]] por un estrecho paso interoceánico. Más tarde [[Gerardus Mercator]] en su mapa de 1538 extendería el nombre a todo el continente.<ref name="dup-0-55" /> El continente aparecía rodeado por el mar y perfectamente diferenciado de Asia, con banderas [[Corona de Castilla|castellanas]] y leyendas que indicaban que aquellas tierras habían sido descubiertas ''per mandatum regis Castelle''. En el texto se corregían las concepciones [[Claudio Ptolomeo|ptolemaicas]] incorporando los descubrimientos de españoles y portugueses, y titulaba al nuevo continente América en honor a [[Américo Vespucio]] a quien tanto el tratado como el mapa atribuían el descubrimiento. Siguiendo la línea de los otros continentes con nombre femenino, se latinizó el nombre del explorador y se feminizó, resultando América.<ref>{{Cita web|url=http://www.usatoday.com/news/nation/2007-04-24-america-turns-500_N.htm?csp=34|título=Cartographer put 'America' on the map 500 years ago|fechaacceso=1 de febrero de 2008|autor=Brent Jones|fecha=24 de abril de 2007|idioma=inglés|formato=html|cita=“Europe and Asia have received names of women,” Waldseemueller wrote in the book, released to the public on April 25, 1507. “I see no reason why we should not call this other part 'Amerige,' that is to say the land of Americus, or America, after the sagacious discoverer.”}}</ref>
+Gracias al desarrollo de la [[imprenta]], las denominaciones de Waldseemüller se divulgaron rápidamente en los círculos científicos de Europa.<ref name="formisano">{{Cita libro|apellido=Formisano|nombre=Luciano|título=Letters from a New World: Amerigo Vespucci's Discovery of America|año=1992|editorial=New York: Marsilio|isbn=0-941419-62-2}}</ref><ref>{{Cita libro|apellido=Martín Fernández de Navarrete, Eustaquio Fernández de Navarrete,|título=Colección de opúsculos, Tomo I|año=1848|editorial=España: Impr. de la Viuda de Calero}}</ref><ref>{{Cita libro|apellido=VV. AA.|título=Cartografía histórica del encuentro de dos mundos|año=1992|editorial=Instituto Nacional de Estadística, Geografía e Informática de México e Instituto Geográfico Nacional de España, págs. 79-82|isbn=84-7819-044-9}}</ref>
+
+[[Archivo:America noviter delineata.jpg|miniaturadeimagen|izquierda|Mapa de América por el cartógrafo [[Jodocus Hondius]], realizado c.{{esd}}1640]]Para referirse a las islas y toda la masa continental del hemisferio occidental, el geógrafo de origen [[Región Flamenca|flamenco]] [[Gerardo Mercator|Gerardus Mercator]] usó la misma palabra América por primera vez en sus trabajos cartográficos con un mapa del mundo editado en el año 1538. Por otro lado, la [[Monarquía Española]] denominó jurídicamente a sus posesiones americanas como [[Reinos castellanos de Indias]]. La Corona británica las llamó [[Indias Occidentales]].
+
+==== Etimología de ''Américo'' ====
+En cuanto al nombre ''Américo'', en italiano ''Amerigo,'' es una variante del nombre germánico ''Emmerich'',<ref>{{Cita web|url=https://www.etymonline.com/word/America|título=America|fechaacceso=30 de agosto de 2020|sitioweb=Online Etymology Dictionary}}</ref> de [[etimología]] incierta. Su segundo [[lexema]] ''ric'', «poder», es común a otros nombres y no plantea dudas: El primer elemento puede ser ''ermen'' «entero», en este caso sería una forma de [[Ermenrico]], «el poderoso» o bien, ''amal'' «trabajo», una variante de Amalarico, «poderoso en su trabajo» o, incluso ''heim'', «hogar», «patria», en cuyo caso es otra forma del nombre [[Enrique]], «el jefe del hogar» (o «de la patria»).<ref>{{Cita web|url=https://www.behindthename.com/name/emmerich|título=Emmerich|sitioweb=Behind the Name}}</ref><ref>Marcou, Jules (1888). Nouvelles Recherches sur l'Origine du nom d'Amérique (en francés). Paris: Société de Géographie. p. 3. "</ref>
+
+==== Otras hipótesis ====
+Se han propuesto otros orígenes para el nombre América, pero carecen de evidencia y resultan improbables desde el punto de vista histórico o filológico.
+
+Las dos hipótesis más difundidas son que el nombre proviene de un mercader de Bristol, [[Richard Ap Meryk]], o Amerike, es decir «el hijo de Meurig», quien habría financiado el viaje de [[Juan Caboto]], a [[Isla de Terranova|Terranova]] en 1497<ref>Jones, Evan T. ''Cabot and Bristol's age of discovery''. University of Bristol. [[ISBN]] [[Especial:FuentesDeLibros/9780995619302|9780995619302]]. Capítulo 8.</ref><ref>{{Cita web |url=http://www.ancestry.com/learn/library/article.aspx?article=6501 |título=How America Got Its Name? |fechaacceso=16 de octubre de 2002 |formato=html |idioma=en}}</ref><ref>{{Cita web |url=http://www.bbc.co.uk/history/british/tudors/americaname_03.shtml |título=Richard Amerike |fechaacceso=1 de febrero de 2008 |autor=MacDonald, Peter |formato=html |obra=[http://www.bbc.co.uk/history/british/tudors/americaname_01.shtml The Naming of America] |página=3 |idioma=en}}</ref> o de una región llamada [[Cordillera de Amerrisque|Amerrique]], originalmente ''Amerristiquiqque'' «lugar de viento» en la [[Lenguas mayenses|lengua mayense]] de la región, ubicada en el interior de la actual [[Nicaragua]],<ref>{{Cita publicación |autor= Hurlbut, George C.|año= 1888 |título= The Origin of the Name “America” | revista = Journal of the American Geographical Society of New York |volumen=20 |páginas= 183-196 |url= http://links.jstor.org/sici?sici=1536-0407%281888%2920%3C183%3ATOOTN%22%3E2.0.CO%3B2-P|fechaacceso=3 de febrero de 2008 |idioma=en}}</ref> la cual poseía grandes recursos de [[oro]] que habrían descubierto tanto Colón como Américo Vespucio, y que incluso este último habría cambiado su nombre en honor a dicha zona ya que dicho nombre no figura en ningún registro antes del año 1500.<ref name="Hurlbut">{{cita libro|apellidos1=Hurlbut|nombre1=George C.|título=The Origin of the Name "America"|idioma=en|fecha=1888|editorial=Journal of the American Geographical Society of New York, vol. 20|páginas=183-196|edición=Vol 20|url=https://www.jstor.org/stable/196759?seq=2#metadata_info_tab_contents}}</ref>
+
+La creencia de que Richard Amerike fue uno de los principales financiadores del viaje de Caboto se difundió desde finales del {{siglo|XX||s}}, sin embargo no existe ninguna evidencia en tal sentido. Por el contrario, la investigación actual no posee un solo dato que lo relacione con el viaje o el barco de Caboto.<ref>[http://ehr.oxfordjournals.org/cgi/content/abstract/CXXI/492/778 Evan T. Jones, "The Matthew of Bristol and the financiers of John Cabot's 1497 voyage to North America", ''English Historical Review'' (2006)]</ref><ref name="Cohen">{{cita publicación |url=http://www.uhmc.sunysb.edu/surgery/america.html |título=The naming of America: Fragments we've shored against ourselves |autor=Jonathan Cohen |idioma=en |urlarchivo=https://web.archive.org/web/20100607150911/http://www.uhmc.sunysb.edu/surgery/america.html |fechaarchivo=7 de junio de 2010}}</ref><ref name="BBC Hist" >{{cita web |url=https://www.bbc.co.uk/history/british/tudors/americaname_01.shtml#three |título=The Naming of America |autor=Peter MacDonald |idioma=en |publicación=BBC - History |fecha=29 de marzo de 2011}}</ref><ref>{{cite book|last=Quinn|first=David B.|authorlink=David Beers Quinn|title=Explorers and Colonies: America, 1500–1625 |idioma=en |date=1990|publisher=A&C Black|isbn=9781852850241|page=398|url=https://books.google.com/?id=P7OuMkzGKw0C&pg=PA398&dq=hudd+america#v=onepage&q=hudd%20america&f=false|accessdate=12 de febrero de 2016}}</ref>
+
+En cuanto al nombre Amerrisque, parece ser posterior al mapa de Waldseemüller, no habiendo registro del mismo hasta el {{Siglo|XIX||s}}.
+
+=== En otros idiomas ===
+==== En lenguas amerindias ====
+Los indígenas americanos carecieron de un nombre para el continente, modernamente se han reivindicado antiguos nombres nativos como denominaciones autóctonas, entre ellos el mencionado ''[[Amerrisque]]'' en [[Idioma quiché|lengua quiché]]<ref name="Hurlbut" /> ''[[Abya Yala]]'', usado por la [[idioma guna|etnia Kuna]]<ref>{{Cita libro
+ |apellido= López Hernández, Miguel Ángel
+ |título= Encuentros en los senderos de Abya Yala
+ |url= http://books.google.com/books?id=L-fSX81wH8sC&printsec=frontcover&dq=Abya+Yala&hl=es&ei=rkllTMLaM8uSONrR-KgN&sa=X&oi=book_result&ct=result&resnum=5&ved=0CDwQ6AEwBA#v=onepage&q&f=false
+ |fechaacceso=17 de octubre de 2010
+ |edición= 1.ª
+ |año= 2004
+ |editorial= Ediciones ABYA YALA
+ |ubicación= Quito, Ecuador
+ |isbn= 9978-22-363-0
+ |página=4}}</ref> y ''[[Cem Ānáhuac]]'' por los [[mexica|aztecas]].<ref>{{Cita web |url=http://www.toltecayotl.org/tolteca/index.php?option=com_content&view=article&id=76:la-civilizacion-del-anahuac&catid=24:general&Itemid=61 |título=LA CIVILIZACIÓN DEL ANAHUAC |fechaacceso=17 de octubre de 2010 |autor=Marín, Guillermo |obra=[http://www.toltecayotl.org/tolteca/ toltecayotl.org]}}</ref> Algunos grupos hispanohablantes, sobre todo vinculados a movimientos pro [[derechos indígenas]], utilizan hoy en día preferentemente ''[[Abya Yala]]'' por sobre ''América''.
+
+==== El caso del idioma inglés ====
+
+Desde el {{siglo|XVIII||s}} en la literatura y la prensa de habla inglesa, comenzó a ser usado para designar a las [[Trece Colonias|Trece Colonias británicas de América]] y, desde 1776, a los [[Estados Unidos|Estados Unidos de América]]. En [[idioma inglés|inglés]] es frecuente distinguir entre ''America'', la mencionada nación estadounidense, y ''The Americas'' (plural), el continente en su conjunto. Esta distinción ha ido ganando usuarios en otras lenguas del mundo, por [[calco semántico]], incluso en español.<ref>"America." ''The Oxford Companion to the English Language'' (<nowiki>ISBN 0-19-214183-X</nowiki>). McArthur, Tom, ed., 1992. New York: Oxford University Press, p. 33: "del femenino de Americus, el nombre de pila latinizado del explorador Amerigo Vespucci (1454-1512). El nombre América apareció por primera vez en un mapa en 1507 por el cartógrafo alemán Martin Waldseemüller, refiriéndose al área ahora llamada Brasil. Desde el {{Siglo|XVI||s}}, es el nombre del hemisferio occidental, a menudo en plural Américas y más o menos sinónimo de Nuevo Mundo. Desde el {{Siglo|XVIII||s}}, nombre de los Estados Unidos de América. La segnda acepción es ahora la primera en inglés: ... Sin embargo, el término es impreciso: ... "[16c: from the feminine of ''Americus'', the Latinized first name of the explorer Amerigo Vespucci (1454–1512). The name ''America'' first appeared on a map in 1507 by the German cartographer Martin Waldseemüller, referring to the area now called Brazil. Since the 16c, a name of the western hemisphere, often in the plural ''Americas'' and more or less synonymous with ''the New World''. Since the 18c, a name of the United States of America. The second sense is now primary in English: ... However, the term is open to uncertainties: ..."</ref><ref>{{Cita libro|apellido=Valera Bueno|nombre=Consuelo|título=Amérigo Vespucci: un nombre para el Nuevo Mundo|año=1988|editorial=Madrid: Anaya|id={{OCLC|22295591}}}}</ref>
+
+== Historia ==
+{{AP|Historia de América}}
+[[Archivo:Spreading homo sapiens.svg|miniaturadeimagen|300px|Mapa de las [[Expansión de la humanidad|primeras migraciones humanas]] en función de la [[Teoría de la Emigración Africana]].<ref>{{Cita libro |nombre=Göran |apellido=Burenhult |título= Die ersten Menschen |publicación= Weltbild Verlag |año= 2000 |isbn= 3-8289-0741-5}}</ref>{{Leyenda|#ff0000|[[Homo sapiens]]}}
+{{Leyenda|#c2bf00|[[Homo neanderthalensis|Neandertales]]}}
+{{Leyenda|#61c000|Primeros homínidos}}
+]]
+Hasta las últimas décadas predominaba la [[teoría del poblamiento tardío]] que sostiene que el [[Poblamiento de América|ser humano llegó a América]] desde [[Siberia]] hace unos 12-14 mil años ingresando a través del [[Puente de Beringia]] durante las [[Último periodo glacial|glaciaciones wurmienses]]. Sin embargo, más recientemente científicos de distintas áreas han cuestionado cada vez con mayores evidencias la teoría anterior dando forma a una nueva [[teoría del poblamiento temprano]] que sostiene no solo un poblamiento muy anterior (probablemente entre 20{{esd}}000 y 50{{esd}}000 años{{esd}}a.{{esd}}C.), sino la utilización de otras rutas alternativas a Beringia para ingresar desde Siberia, [[Mongolia]]<ref name="ReferenceA">''Peopling the New World: a mitochondrial view'', D. Andrew Merriwether entrevistado por Sheri Fink, Academy Briefings, New York Academy of Sciences, 1 de diciembre de 2004</ref> e incluso otros lugares de origen.
+
+En América se produjeron dos [[neolitización|revoluciones neolíticas]] independientes de las sucedidas en África y Asia; una en [[Mesoamérica]] alrededor del año 8000{{esd}}a.{{esd}}C.,<ref>Mann, 2006:39</ref> y otra en la [[Antiguo Perú|región andina de Sudamérica]] en el 3500{{esd}}a.{{esd}}C.<ref>Mann, 2006:246</ref> Entre el 4000 y el 3000{{esd}}a.{{esd}}C. se formaron los grandes grupos lingüísticos indoamericanos.<ref name="ReferenceA" />
+
+[[Archivo:Copán Ballcourt.jpg|miniaturadeimagen|280px|izquierda|Juego de Pelota [[Cultura maya|Maya]] en [[Copán (sitio arqueológico)|Copán]], [[República de Honduras]].]]
+En América se desarrollaron importantes civilizaciones, como [[Civilización Caral|Caral]] (la civilización más antigua de América, la cual se desarrolló en la zona central de [[Perú]]), los [[anasazi]], los [[indios pueblo]], [[Quimbaya (etnia)|quimbaya]], [[Cultura Nazca|nazca]], [[cultura chimú|chimú]], [[cultura chavín|chavín]], [[cultura paracas|paracas]], [[cultura moche|moche]], [[cultura huari|huari]], [[Cultura Lima|lima]], [[Cultura zapoteca|zapoteca]], [[Cultura mixteca|mixteca]], [[Cultura totonaca|totonaca]], [[Cultura tolteca|tolteca]], [[olmeca]] y [[Muiscas|chibcha]], y las avanzadas civilizaciones correspondientes a los [[imperio]]s de [[Teotihuacán]], [[Tiahuanaco]], [[Cultura maya|maya]], [[Civilización mexica|azteca]] e [[Imperio incaico|inca]], entre muchos otros.
+
+[[Archivo:Authentic Viking recreation.jpg|miniaturadeimagen|Poblado vikingo de [[L'Anse aux Meadows]] ([[Isla de Terranova|Terranova]], [[Canadá]]), descubierto en 1960 y declarado [[Patrimonio de la Humanidad]] por la [[Unesco]].]]
+
+Existen constancias de la llegada y [[asentamientos vikingos en América|asentamiento de la cultura vikinga]] en [[L'Anse aux Meadows]], en la actual [[Isla de Terranova|Terranova]] alrededor del año 1000. Fue la primera proveniente del actual territorio europeo, aunque existen teorías que sostienen presencia anterior.<ref>{{Cita web |url=http://www.si.edu/resource/faq/nmnh/origin.htm |título=Smithsonian Institution, ''Paleoamerican Origins'' |urlarchivo=https://web.archive.org/web/20061017220217/http://www.si.edu/resource/faq/nmnh/origin.htm |fechaarchivo=17 de octubre de 2006 }}</ref> [[Erik el Rojo]] habría establecido las primeras colonias en [[Groenlandia]] en el año 985.
+
+[[Archivo:Columbus Taking Possession.jpg|miniaturadeimagen|[[Cristóbal Colón]] toma posesión de la isla [[Guanahani]].]]
+A partir de la [[Primer viaje de Colón|llegada]] de [[Cristóbal Colón]], la introducción de nuevas enfermedades como la [[viruela]] produjo una [[catástrofe demográfica en América tras la llegada de los europeos|catástrofe demográfica]] que algunos investigadores estiman hasta la muerte de un 93{{esd}}% de la población.<ref>Dobyns, H. F. (1983). Their number become thined: Native American population dynamics in Eastern North America, Knoxville (Tenn), University of Tennessee Press; Cook, S. F. y W. W. Borah (1963), The indian population of Central Mexico, Berkeley (Cal.), University of California Press.</ref> En ese marco, algunos imperios europeos conquistaron y colonizaron una parte del continente ocupada por culturas y civilizaciones ya asentadas. [[España]] derrotó a las grandes civilizaciones [[Mexica|Azteca]] e [[Imperio incaico|Inca]] y estableció su [[Imperio español|Imperio]] a lo largo de toda la costa del Pacífico y la cuenca del [[Río de la Plata]], mientras [[Portugal]] colonizaría la franja costera de lo que hoy es [[Brasil]]. [[Francia]] estableció algunas [[colonización francesa de América|colonias]] en la franja costera atlántica desde la actual [[Canadá]] hasta el norte de Brasil. El [[Reino Unido]] se estableció en la costa oriental de Norteamérica y en algunos sectores de la costa caribeña. [[Países Bajos]] y [[Dinamarca]] establecieron colonias en pequeñas islas del Caribe y [[Rusia]] finalmente conquistó la zona de [[Alaska]]. Los [[compañía de Jesús|jesuitas]] organizaron en la región del [[Río Paraná|Alto Paraná]] una red de [[misiones jesuíticas guaraníes|misiones-ciudades]], habitadas exclusivamente por sacerdotes e indígenas [[guaraníes]] con uso exclusivo del [[idioma guaraní]], de gran autonomía, que fueron consideradas como un Estado dentro del [[Imperio Español]].
+
+[[Archivo:Imperios Español y Portugués 1790.svg|thumb|Imperios español y portugués en 1790.]]
+
+Hay que señalar también que la conquista europea fue rechazada en diversas partes del continente. Varios pueblos originarios resistieron exitosamente las invasiones europeas sobre vastos territorios, y mantuvieron el dominio sobre ellos hasta fines del {{Siglo|XIX||s}}. La [[Araucanía (región histórica)|Araucanía]], la [[Patagonia]], la [[Región pampeana|llanura pampeana]], el [[Mato Grosso]], la [[Amazonia|región Amazónica]] y las grandes praderas del oeste norteamericano, permanecieron bajo el dominio de naciones como la [[Mapuches|Mapuche]], [[etnias urus|Uros]], [[Puelche|Het]], [[Ranquel]], [[Wichí]], [[pueblo toba|qom]], amazónicos, [[lenguas algonquinas|algonquinos]], [[Hopi]], [[comanche (etnia)|Comanche]], [[Esquimal|Inuit]], etc.
+
+Las enfermedades introducidas por los europeos, como la [[viruela]], causaron la mortandad masiva de las poblaciones originarias y un colapso demográfico que según algunos investigadores superó el 90{{esd}}% de la población total.<ref>Cook, S. F. y W. W. Borah (1963), ''The indian population of Central Mexico'', Berkeley (Cal.), University of California Press</ref>
+
+[[Archivo:SantaCruz-CuevaManos-P2210651b.jpg|miniaturadeimagen|izquierda|220px|[[Pinturas rupestres]] de la [[Cueva de las Manos]], [[Provincia de Santa Cruz|Santa Cruz]], [[Argentina]]. Estas pinturas rupestres, fechadas en el 7350&nbsp;a.&nbsp;C., se encuentran entre las expresiones artísticas más antiguas de América.]]
+También se instalaron en América del Sur [[república]]s de pueblos de origen [[África|africano]] que lograron huir de la [[esclavitud]] a la que habían sido reducidos por los [[Portugal|portugueses]], como el [[Palmares (quilombo)|Quilombo de los Palmares]] o el [[Quilombo de Macaco]].
+
+[[Archivo:United States Declaration of Independence.jpg|miniaturadeimagen|izquierda|[[Declaración de Independencia de los Estados Unidos]]. Abrió camino al fin del [[colonialismo]].]]
+Después de tres siglos de dominio colonial, los pueblos americanos comenzaron a declarar su [[independencia]] reclamando su derecho para organizarse como [[Estado nación|estados nacionales]], enfrentando militarmente a las potencias europeas, abriendo de ese modo el proceso mundial de [[descolonización de América|descolonización]]. Las primeras en hacerlo fueron las ''[[Trece Colonias]]'' británicas mediante la [[Revolución de las Trece Colonias|Revolución estadounidense]] que dio origen a los [[Estados Unidos de América]], en 1776, organizando un nuevo tipo de sociedad a partir de conceptos políticos novedosos como [[independencia]], [[constitución]], [[federalismo]] y [[derechos humanos|derechos del Hombre]].
+
+En 1804, los [[esclavitud|esclavos]] de origen [[África|africano]] de [[Haití]] se sublevaron contra los colonos [[Francia|franceses]], declarando la independencia de este país y creando el primer estado moderno con gobernantes afroamericanos.
+
+A partir de 1809,<ref>En 1809 se produjeron varias insurrecciones en las colonias españolas en América: el 25 de mayo y el 16 de julio se produjeron los alzamientos de la ciudad de [[Sucre|Chuquisaca]] y [[La Paz]], respectivamente, en el [[Virreinato del Río de la Plata]], y el 10 de agosto la [[Quito|Revolución Quiteña]] liderada por el marqués [[Juan de Montúfar]].</ref> los pueblos bajo dominio de [[España]] llevaron adelante una [[Guerras de independencia hispanoamericanas|Guerra de Independencia Hispanoamericana]], de alcance continental, que llevó, después de complejos procesos, al surgimiento de varias naciones: [[Argentina]], [[Bolivia]], [[Colombia]], [[Costa Rica]], [[Panamá]], [[Chile]], [[Ecuador]], [[El Salvador]], [[Guatemala]], [[Honduras]], [[México]], [[Nicaragua]], [[Paraguay]], [[Perú]], [[Uruguay]] y [[Venezuela]]. En 1844 y 1898 el proceso se completaría con la independencia de [[República Dominicana]] y [[Cuba]], respectivamente.
+
+En 1816, se conformó un enorme estado independiente sudamericano, denominado [[Gran Colombia]], y que abarcó los territorios de los actuales [[Panamá]], [[Colombia]], [[Venezuela]] y [[Ecuador]] y zonas de [[Brasil]], [[Costa Rica]], [[Guyana]], [[Honduras]], [[Nicaragua]] y [[Perú]]. La República se disolvió en 1830.
+
+En 1822, [[Brasil]] se organizó como monarquía independiente, el [[Imperio del Brasil]], al disolverse el [[Reino Unido de Portugal, Brasil y Algarve]], hasta 1889 cuando la monarquía fue abolida para establecer una [[república]]. Por su parte, [[Estados Unidos]] y [[Gran Bretaña]] negociaron en 1867 un proceso de independencia con restricciones para [[Canadá]], que se fue consolidando durante el {{siglo|XX||s}}.
+
+En la segunda mitad del {{siglo|XX||s}}, debido a la presión del proceso de [[descolonización]] impulsado por las [[Organización de las Naciones Unidas|Naciones Unidas]], [[Caribes|varios pueblos del Caribe]] obtuvieron su independencia de [[Gran Bretaña]]: [[Belice]], [[Antigua y Barbuda]], [[Bahamas]], [[Barbados]], [[Granada (país)|Granada]], [[Jamaica]], [[San Cristóbal y Nieves]], [[San Vicente y las Granadinas]], [[Santa Lucía]], [[Trinidad y Tobago]]. Simultáneamente, se independizaron [[Surinam]] de los [[Países Bajos]] y [[Guyana]] del [[Reino Unido]]. En la actualidad, aún existen varios pueblos y territorios bajo dominio colonial británico, francés, neerlandés y danés.
+
+Tras su emancipación los países de América han seguido un desarrollo dispar entre sí. Durante el {{Siglo|XIX||s}}, Estados Unidos se afianzó como una potencia de carácter mundial y reemplazó a Europa como poder dominante en la región.
+
+El {{siglo|XX||s}} vio incrementarse la diferencia en el desarrollo de [[América del Norte|Norteamérica]] con respecto al resto del continente. Así, mientras [[Estados Unidos]] se convirtió en [[superpotencia internacional|superpotencia mundial]] desde mediados de siglo, [[América Latina]] y el [[Caribe (región)|Caribe]] se conformó como la región con mayor [[Anexo:Países por igualdad de ingreso|desigualdad social del mundo]], incluyendo países, como [[Haití]] o [[Bolivia]], que registran índices de desarrollo que se encuentran entre los más bajos del planeta.
+
+Entre los acontecimientos políticos más importantes de la historia contemporánea de América se encuentran la [[Revolución Mexicana]] (1910-1917), la [[Guerra Fría]] (1945-1991) que opuso frontalmente a [[Estados Unidos]] y la [[Unión Soviética]] y llevó a una sucesión de [[dictadura]]s en América Latina, y la [[Revolución Cubana]] (1959). En las décadas de 1960 y 1970 la aparición del [[rock and roll]], como resultado de la fusión de culturas afroamericanas y su difusión mundial, y de [[movimientos juveniles]] radicales, llevaron a un profundo cambio cultural. A partir de la década de 1980 la concentración de empresas y universidades y las innovaciones tecnológicas producidas en el [[Silicon Valley]] en [[California]], convirtió a la región en eje de la [[Sociedad de la Información]].
+
+Desde fines del {{Siglo|XIX||s}}, los países de América buscaron conformar un sistema de unidad [[Panamericanismo|panamericana]] resultando en la creación de la [[Organización de los Estados Americanos|Organización de Estados Americanos]] (OEA) en 1948. Por otra parte, desde fines del {{siglo|XX||s}}, los países de América han intensificado esfuerzos para integrarse subregionalmente en diversas instancias como la [[Unión de Naciones Suramericanas|UNASUR]], el [[Mercosur]] (Mercado Común del Sur), la [[Comunidad Andina|Comunidad Andina de Naciones]] (CAN), el [[Sistema de la Integración Centroamericana]] (SICA), la [[Alianza Bolivariana para los Pueblos de Nuestra América - Tratado de Comercio de los Pueblos|Alianza Bolivariana para los Pueblos de Nuestra América-Tratado de Comercio de los Pueblos]] (ALBA), el [[Comunidad del Caribe|Caricom]] (Comunidad Caribeña) y el [[Tratado entre México, Estados Unidos y Canadá]] (T-MEC)
+
+== Geografía física ==
+
+{{AP|Geografía de América}}
+<div class="tright" style="width: 260px">
+{| class="toccolours" cellspacing="0"
+| class="toccolours" style="padding: 0; background: #FFFFFF; width: 160px;" |
+{| align=right width=152 cellpadding=0 cellspacing=0
+|-
+| [[Archivo:Topographic30deg N60W150.png|50px|N60-90, W150-180]]
+| [[Archivo:Topographic30deg N60W120.png|50px|N60-90, W120-150]]
+| [[Archivo:Topographic30deg N60W90.png|50px|N60-90, W90-120]]
+| [[Archivo:Topographic30deg N60W60.png|50px|N60-90, W60-90]]
+| [[Archivo:Topographic30deg N60W30.png|50px|N60-90, W30-60]]
+|-
+| [[Archivo:Topographic30deg N30W150.png|50px|N30-60, W150-180]]
+| [[Archivo:Topographic30deg N30W120.png|50px|N30-60, W120-150]]
+| [[Archivo:Topographic30deg N30W90.png|50px|N30-60, W90-120]]
+| [[Archivo:Topographic30deg N30W60.png|50px|N30-60, W60-90]]
+| [[Archivo:Topographic30deg N30W30.png|50px|N30-60, W30-60]]
+|-
+| [[Archivo:Topographic30deg N0W150.png|50px|N0-30, W150-180]]
+| [[Archivo:Topographic30deg N0W120.png|50px|N0-30, W120-150]]
+| [[Archivo:Topographic30deg N0W90.png|50px|N0-30, W90-120]]
+| [[Archivo:Topographic30deg N0W60.png|50px|N0-30, W60-90]]
+| [[Archivo:Topographic30deg N0W30.png|50px|N0-30, W30-60]]
+|-
+| [[Archivo:Topographic30deg S0W150.png|50px|S0-30, W150-180]]
+| [[Archivo:Topographic30deg S0W120.png|50px|S0-30, W120-150]]
+| [[Archivo:Topographic30deg S0W90.png|50px|S0-30, W90-120]]
+| [[Archivo:Topographic30deg S0W60.png|50px|S0-30, W60-90]]
+| [[Archivo:Topographic30deg S0W30.png|50px|S0-30, W30-60]]
+|-
+| [[Archivo:Topographic30deg S30W150.png|50px|S30-60, W150-180]]
+| [[Archivo:Topographic30deg S30W120.png|50px|S30-60, W120-150]]
+| [[Archivo:Topographic30deg S30W90.png|50px|S30-60, W90-120]]
+| [[Archivo:Topographic30deg S30W60.png|50px|S30-60, W60-90]]
+| [[Archivo:Topographic30deg S30W30.png|50px|S30-60, W30-60]]
+|}
+|-
+| style="font-size: 94%; line-height: 140%" |Mapa físico de América (clic para ver en detalle)
+|}
+</div>
+El continente americano corresponde a la segunda masa de tierra más grande del planeta, después de [[Eurasia]]. Tiene una extensión aproximada de 42{{esd}}978{{esd}}000{{esd}}[[kilómetros cuadrados|km²]]. Se extiende de norte a sur desde el [[cabo Columbia]] (87°{{esd}}N, [[Canadá]]) en el [[Océano Ártico|océano Glacial Ártico]] hasta las [[islas Diego Ramírez]] (57°{{esd}}S, [[Chile]]), ubicadas en el [[Pasaje de Drake|paso de Drake]] que separa al continente americano de la [[Antártida]]. Su punto más oriental corresponde a la [[Punta de Seixas]] en [[Brasil]] (34°{{esd}}W) mientras que el más occidental corresponde a la islas comendador bering en las [[islas Aleutianas]] (178°{{esd}}E), junto al [[estrecho de Bering]] que separa a [[Alaska]] del [[Asia|continente asiático]].
+
+Está compuesta por tres [[subcontinente]]s: [[América del Norte]], [[América Central]] y [[América del Sur]] y un arco insular conocido como [[Antillas|las Antillas]]. De acuerdo a las teorías de la [[deriva continental]] y de [[tectónica de placas]], lo que sería América del Norte y América del Sur habrían permanecido durante millones de años separadas. Después de la división de [[Gondwana]] y [[Laurasia]] ambos subcontinentes habrían viajado hasta sus actuales posiciones quedando unidos por Centroamérica, un [[puente de tierra]] surgido entre ellos por acción de las placas tectónicas, que fuera primero un [[arco insular]] y más tarde se convirtiera en tierra continua. El punto más delgado de esta unión lo constituye el [[istmo de Panamá]], formado hace tres millones de años. Otro arco insular, las [[Antillas]], constituyen una segunda conexión entre los subcontinentes.
+{{clear}}
+
+<gallery mode="packed" caption="Subdivisiones y zonas geográficas">
+Archivo:Grand Canyon Colorado.JPG|'''América del Norte:'''<br />[[Escudo Canadiense|Ártico Canadiense]]<br />[[Gran Cuenca]]<br />[[Grandes Llanuras]]<br />[[Grandes Lagos (América del Norte)|Grandes Lagos]]<br />[[Sierra Madre Occidental]]<br />[[Sierra Madre Oriental]]<br />[[Sierra Madre del Sur]]<br />[[Mesoamérica]]
+Archivo:Castillo del Morro Habana 2.JPG|'''Las Antillas:'''<br />[[Bahamas|Las Bahamas]]<br />[[Antillas Mayores|Grandes Antillas]]<br />[[Antillas Menores|Pequeñas Antillas]]
+Archivo:Panama Canal Gatun Locks.jpg|'''América Central:'''<br />[[Placa del Caribe]]<br />[[Cordillera Volcánica Central (Costa Rica)|Cordillera Central]]<br />[[Caribe estadounidense]]
+Archivo:Amazon.A2002182.1405.1km.jpg|'''América del Sur:'''<br />[[Desierto del Pacífico|Desiertos Sudamericanos]]<br />[[Caribe Sudamericano]]<br />[[Chocó biogeográfico]]<br />[[Llanos|Llanos del Orinoco]]<br />[[Cuenca del Amazonas|Llanura del Amazonas]]<br />[[Cordillera de los Andes|Andes]]<br />[[Altiplano]]<br />[[Gran Chaco]]<br />[[Escudo guayanés|Guayanas]]<br />[[Región pampeana|Pampa]]<br />[[Cono Sur]]<br />[[Patagonia]]<br />[[Cuyo]]<br />[[Cuenca del Plata]]<br />[[Macizo de Brasilia|Brasilia]]<br />[[Yungas]]<br />[[Diagonal árida de América del Sur|Diagonal árida de Sudamérica]]<br />[[Anexo:Islas del Atlántico Sur|Islas del Atlántico Sur]]
+</gallery>
+
+=== Relieve ===
+
+[[Archivo:Kerepakupai Vena (Salto Angel).JPG|miniaturadeimagen|El [[Salto Ángel]], ubicado en el [[parque nacional Canaima]] en [[Venezuela]], es la cascada o caída de agua más alta del mundo.]]
+[[Archivo:YellowstonefallJUN05.JPG|miniaturadeimagen|El [[parque nacional de Yellowstone]], ubicado en el oeste de los [[Estados Unidos]], fue el primer parque nacional creado en el mundo en 1872.]]
+
+En el territorio americano, las placas de la corteza terrestre (Norteamericana, del Caribe y Sudamericana) en su desplazamiento desde el centro del atlántico hacia el oeste, forman el cordón montañoso del borde occidental de América producto del proceso de subducción de la placa del Pacífico. Está compuesta básicamente por una serie de altas [[cordillera]]s en la costa occidental (principalmente las [[Montañas Rocosas]], la [[Sierra Madre Occidental]] y los [[Cordillera de los Andes|Andes]], todas parte del [[Cinturón de Fuego del Pacífico|Cinturón de fuego]]) producto del choque de las placas continentales con la [[Placa Pacífica|oceánica]] y [[llanura]]s en las zonas orientales donde se ubican las dos [[cuenca hidrográfica|cuencas]] fluviales más grandes del mundo: la del [[río Misisipi]] en [[América del Norte|Norteamérica]] y la del [[río Amazonas]] en [[América del Sur|Sudamérica]].
+
+La costa, aunque en gran parte es regular, presenta tramos desmembrados principalmente en sus extremos dando origen a las [[archipiélago Ártico Canadiense|islas del Ártico canadiense]] y [[Groenlandia]] en el norte, y [[Chile]] y [[Isla Grande de Tierra del Fuego|Tierra del Fuego]] en la zona austral. Otros grupos de islas importantes corresponden a las [[islas Aleutianas]] en el extremo noroccidental, las [[Antillas]] en el [[mar Caribe]], las [[islas Galápagos]] en medio del [[océano Pacífico]] y las [[islas Malvinas]] en el [[Océano Atlántico|Atlántico Sur]].
+
+Aparte del macizo brasileño y el escudo guayanés, el macizo montañoso, separado de una franja de relieve montañoso como es la cordillera de los Andes, el complejo montañoso de la [[Sierra Nevada de Santa Marta]] es considerado el macizo montañoso más grande del mundo ubicado cerca de un litoral costero, el cual se eleva abruptamente desde las costas del mar Caribe hasta alcanzar una altura de 5.775 metros en sus picos nevados, ubicados a tan solo 42 kilómetros de este.<ref name="test">[[Sierra Nevada de Santa Marta|Tomado de la referencia del artículo Sierra Nevada de Santa Marta sobre Macizo Montañoso más alto del mundo.]], Wikipedia Reference D. R. A.</ref>
+
+=== Hidrografía ===
+
+[[Archivo:Niagara Falls Side View 2005.JPG|miniaturadeimagen|Vista aérea de las [[cataratas del Niágara]], que conecta los lagos [[lago Ontario|Ontario]] y [[lago Erie|Eire]].]]
+[[Archivo:Lago Titicaca 001.jpg|miniaturadeimagen|El [[titicaca|lago Titicaca]] es el lago navegable a mayor altitud en el mundo.]]
+[[Archivo:Lake Nicaragua.jpg|miniaturadeimagen|El [[Lago Cocibolca]], en [[Nicaragua]], es el más grande de [[América Central]] y el segundo más grande de [[América Latina]].]]
+La mayoría de los ríos de América discurren de los sistemas montañosos de occidente y se distribuyen en las vertientes de los [[océano]]s [[Océano Ártico|Glacial Ártico]], [[océano Atlántico]] y [[Océano Pacífico|Pacífico]]. En la vertiente del Atlántico fluyen los ríos más largos formando importantes cuencas que favorecen en todas las maneras a los habitantes de esas zonas.
+[[Archivo:Lago Osdalia.jpg|thumb|Lago Osdalia en la Península de Vadalcadar]]
+
+En América del Norte se pueden identificar ríos de las tres vertientes existentes: el [[río Mackenzie]] que desemboca en la vertiente ártica, los ríos [[río Yukón|Yukón]], [[Río Colorado|Colorado]] y [[río Columbia|Columbia]] son los ríos más largos de la vertiente del océano Pacífico, mientras en la vertiente del Atlántico destacan el río [[Río Bravo|Bravo del Norte]], el sistema [[río Misisipi|Misisipi]]-[[río Misuri|Misuri]] y el río [[Río San Lorenzo|San Lorenzo]]. De todos ellos destaca el Misisipi por ser el más largo y con la cuenca más grande en esta zona del continente, siendo el principal río de los Estados Unidos. En los lagos, sobresalen los de la región de los [[Grandes Lagos (América del Norte)|Grandes Lagos]] donde se encuentran los lagos [[lago Superior|Superior]], [[lago Hurón|Hurón]], [[lago Míchigan|Míchigan]], [[lago Ontario|Ontario]] y [[lago Erie|Eire]]. Todos los lagos anteriores comparten un sistema lacustre de origen glacial, cuyas aguas se acumulan principalmente debido a los deshielos invernales. Estos lagos están comunicados por ríos, canales y [[esclusa]]s, desembocando en el Atlántico a través del río San Lorenzo.
+
+En América Central, los ríos son cortos y corresponden principalmente a la vertiente atlántica. Estos ríos cumplen varias funciones, sirviendo incluso como fronteras; tal es el caso de los ríos [[río Segovia|Segovia o Coco]] (entre Honduras y Nicaragua), el río Lempa (Guatemala, El Salvador y Honduras) y el [[Río San Juan (Nicaragua)|río San Juan]] (entre Costa Rica y Nicaragua). En esta zona, los lagos también son de menor extensión, destacando los lagos [[lago Cocibolca|Nicaragua]], [[Lago Xolotlán|Managua]] y [[lago Gatún|Gatún]], este último, construido por el hombre, ubicado en el [[Canal de Panamá]], al cual le proporciona el agua necesaria para que los barcos salven las diferencias de nivel.
+
+Ya en América del Sur, reaparece la vertiente del Pacífico, aun cuando los ríos de la vertiente del Atlántico son más largos e importantes. Destacan en la parte sur del continente los ríos [[río Orinoco|Orinoco]], el sistema [[río Paraná|Paraná]]-[[Río de la Plata]] y el [[río Amazonas|Amazonas]]. El río Amazonas es el río más caudaloso y más largo del mundo, y forma la [[cuenca hidrográfica]] más grande del planeta. Dentro de los lagos más importantes de América del Sur se cuenta con el [[lago de Maracaibo]], el [[Titicaca]], el [[lago Poopó|Poopó]] y el [[lago Buenos Aires/General Carrera|Buenos Aires/General Carrera]].
+
+Las Cataratas del Iguazú constituyen el sistema de cataratas más grande del mundo. El 80% de los saltos, incluida la Garganta del Diablo, se encuentran en territorio argentino. El 20% restante pertenece a Brasil.
+
+El [[acuífero guaraní]] es la reserva de agua subterránea de mayor superficie en todo el planeta, ubicado en grandes porciones territoriales de [[Brasil]], [[Argentina]], [[Paraguay]] y [[Uruguay]].
+
+{| border="2" cellpadding="4" cellspacing="0" style="margin: 0.5em 0.5em 0.5em 1em; padding: 0.5em; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;"
+|+ '''Ríos más largos de América'''
+! Río !! Longitud ([[kilómetro|km]]) !! Países atravesados
+|-
+| [[río Amazonas|Amazonas]] || 6968 || {{PER}},<br /> {{BRA}},<br /> {{COL}}
+|-
+| [[río Misisipi|Misisipi]]-[[río Misuri|Misuri]] || 6019 || {{USA}}
+|-
+| [[río Paraná|Paraná]] || 4880 || {{ARG}},<br /> {{BRA}},<br /> {{PAR}}
+|-
+| [[río Mackenzie|Mackenzie]] || 4240 || {{CAN}}
+|-
+| [[río Purús|Purús]] || 3590 || {{PER}},<br /> {{BRA}}
+|-
+| [[Río Madeira|Madera]] || 3239 || {{BOL}},<br /> {{BRA}}
+|-
+| [[Río San Francisco (Brasil)|San Francisco]] || 3201 || {{BRA}}
+|-
+| [[río Yukón|Yukón]] || 3185 || {{CAN}},<br /> {{USA}}
+|-
+| [[Río Bravo|Bravo del Norte o Grande]] || 3034 || {{MEX}},<br /> {{USA}}
+|-
+| [[Río Paraguay|Paraguay]] || 2860 || {{ARG}},<br /> {{BOL}},<br /> {{BRA}},<br /> {{PAR}}
+|-
+| [[río Saskatchewan|Saskatchewan]] || 2576 || {{CAN}}
+|-
+| [[Río Colorado|Colorado]] || 2334 || {{USA}},<br /> {{MEX}}
+|-
+| [[río Orinoco|Orinoco]] || 2150 || {{VEN}},<br /> {{COL}}
+|-
+| [[río Mamoré|Mamoré]] || 2002 || {{BOL}}
+|-
+| [[río Columbia|Columbia]] || 1953 || {{CAN}},<br /> {{USA}}
+|-
+| [[Río Ucayali|Ucayali]] || 1900 || {{PER}}
+|-
+| [[Río Xingú]] || 1870 || {{BRA}}
+|-
+| [[Río Putumayo|Putumayo]] || 1820 || {{COL}},<br /> {{ECU}},<br /> {{PER}},<br /> {{BRA}}
+|-
+| [[Río Uruguay|Uruguay]] || 1780 || {{ARG}},<br /> {{BRA}},<br /> {{URU}}
+|-
+| [[Río Marañón|Marañón]] || 1730 || {{PER}}
+|-
+| [[Río Pilcomayo|Pilcomayo]] || 1690 || {{ARG}},<br /> {{BOL}},<br /> {{PAR}}
+|-
+| [[Río Magdalena|Magdalena]] || 1543 || {{COL}}
+|-
+| [[Río Bermejo|Bermejo]] ||1456 || {{ARG}},<br /> {{BOL}}
+|-
+| [[Río Cauca|Cauca]] ||1350 || {{COL}}
+|-
+| [[Río Usumacinta|Usumacinta]] ||1203 || {{GUA}},<br /> {{MEX}}
+|}
+
+=== Flora y fauna ===
+
+La flora y la fauna de América es muy variada y diversa por su gran extensión territorial y diversos ecosistemas, climas y biodiversidad, siendo así el continente con mayor biodiversidad del planeta.
+
+'''América del Norte'''
+
+En cuanto a la flora de [[América del Norte]], espacio en el cual se encuentran los [[Estados Unidos]], [[Canadá]] y [[México]], podemos encontrar [[pino]], [[caoba]], [[cedro]], [[conífera]], [[Cactaceae|cactus]], [[agave]], en fin, más de 17{{esd}}000 especies de [[Tracheobionta|plantas vasculares]] y más de 1,800 especies de plantas con flores.<ref name="voyagesphotosmanu_1">{{Cita web |url=http://www.voyagesphotosmanu.com/fauna_norteamericana.html |título=http://www.voyagesphotosmanu.com/fauna_norteamericana.html |fechaacceso=24 de septiembre de 2014 |fechaarchivo=8 de noviembre de 2014 |urlarchivo=https://web.archive.org/web/20141108145654/http://voyagesphotosmanu.com/fauna_norteamericana.html |deadurl=yes }}</ref><ref name="voyagesphotosmanu_1"/>
+
+En lo que concierne a la fauna de [[América del Norte]], en este continente cuenta con una gran diversidad, en él se encuentran más de 400 especies de [[mamíferos]], casi 1000 especies de aves, más de 500 especies de reptiles y anfibios y unas 100{{esd}}000 especies de insectos. cabe destacar los [[Ursidae|osos]], [[Águilas Cibaeñas|águilas]], [[Meleagris gallopavo|pavos]], [[Phocidae|focas]], [[Bison bison|bisontes americanos]], [[Canis lupus|lobos]], [[Serpentes|serpientes]], entre otros.<ref name="elrenglon_1">{{Cita web |url=http://elrenglon.com/flora-y-fauna-de-america.php |título=http://elrenglon.com/flora-y-fauna-de-america.php |fechaacceso=24 de septiembre de 2014 |urlarchivo=https://web.archive.org/web/20140831124913/http://elrenglon.com/flora-y-fauna-de-america.php |fechaarchivo=31 de agosto de 2014 }}</ref>
+
+'''América Central Continental'''
+
+En [[América Central]], la flora está representada por representaciones de especies de [[América del Norte]] y de [[América del Sur]], además de especies endémicas y exclusivas del territorio, con más de 44{{esd}}000 especies de plantas, sus principales especies representadas en la flora son ''[[Annona macroprophyllata]], [[Gliricidia sepium]], [[Mammea americana]], [[Manilkara zapota]], [[Pithecellobium dulce]],'' ''[[Myrciaria floribunda]]'', [[Pinus|pinos]], [[caoba]], [[aguacate]], [[guayaba]], [[tamarindo]], [[palmeras]], [[Musa × paradisiaca|Guineos]], [[cereza]], [[piñas]], ''[[Couma macrocarpa]], [[Lepanthes guatemalensis]]'' y ''[[Tithonia rotundifolia]].''
+
+La fauna de [[América Central]] cuenta con grandes cantidades de mamíferos que son más comunes en [[Guatemala]] (230 especies), [[Panamá]] (229 especies), [[Nicaragua]] (225 especies), [[Costa Rica]] (211 especies), [[El Salvador]] (210 especies) y [[Honduras]] (207 especies). Principalmente se encuentran [[venados]], [[Panthera onca|jaguares]], [[Puma (género)|pumas]], [[colibríes]], [[torogozes]], [[Pharomachrus|quetzales]] (ave símbolo de Guatemala), [[Coragyps atratus|zopilotes]], [[tapires]] y [[guacamayas]]. Los animales más comunes en [[América Central]] son Quetzal (''[[Pharomachrus mocinno]]''), Rana verde (''[[Agalychnis callidryas]]''), Armadillo de nueve bandas (''[[Dasypus novemcinctus]]''), [[Cocodrilo americano]] (''[[Crocodylus acutus]]''), [[Mono aullador negro]] (''[[Alouatta palliata]]''), [[Panthera onca|jaguar]], ''[[Tapirus]]'', [[oso hormiguero]], águila harpía (''[[Harpia harpyja]]''), el puma y el tapir.<ref name="elrenglon_1"/><ref>[[Reserva de Bosawás]]</ref>
+
+'''El Caribe o Las Antillas'''
+
+En el Mar Caribe donde está ubicada la Isla de La Española ([[República Dominicana]] y [[Haití]]), [[Cuba]], [[Islas Bahamas|La Bahamas]], [[Dominica]], [[Granada (país)|Granada]], [[Trinidad y Tobago]], [[Puerto Rico]], [[Jamaica]], [[San Martín (Francia)|San Martín]] y otras islas. En cuanto a la flora del Caribe se encuentran especies de árboles y plantas que pasan los más de 13{{esd}}000 especies distintas, de los que 6500 son endémicas de la zona, las más conocidas son ''[[Olea europaea]]'', el ''[[Chrysophyllum cainito]]'', el [[guayacán]], la [[ceiba]], la [[caoba]] (Árbol Nacional de la [[República Dominicana]]). Originariamente Cuba se encontraba llena de una espesa vegetación, que ha sido degradada para desarrollar la agricultura. No obstante existen muchos programas para el cuidado y mantenimiento de estos bosques, que albergan gran diversidad. Las maderas preciosas de Cuba son muy cotizadas.
+
+La fauna del Caribe o las Antillas está compuesta por 450 especies de peces, 600 especies de aves, 500 especies de reptiles, 170 especies de anfibios y 90 especies de mamíferos. Los más conocidos son la [[barracuda]], el [[mero]], la [[Muraenidae|morena]], las [[cortacubas]], el canario del manglar y la garcita verde, la amazona puertorriqueña, la [[yacutinga]] y la [[paloma|paloma sabanera]], la iguana verde y la iguana azul, la iguana de Mona, la [[iguana rinoceronte]], la [[carey]], el [[coquí dorado]], el [[Delphinidae|delfín]], el [[manatí]], el [[almiquí]] (endémico de las [[Antillas]]) y diversas especies de [[murciélagos]], y la [[ballena jorobada]] como especie migratoria. Otras especies como la [[foca]] monje del [[El Caribe|Caribe]] se han extinguido durante los últimos siglos por la acción directa del hombre.
+
+'''América del Sur'''
+
+En la zona del Sur de América, se ubican los Andes y la Costa, la sierra de Perijá y el macizo de Guayana dentro de la cuenca del [[río Orinoco]], [[Cuenca del Amazonas|las amazonas]] y [[Gran Chaco]]. Esta zona del continente es sumamente rica en floras, cuenta con bosques seco, tropical, templado, árido y húmedos. Las especies más conocidas en Sudamérica son el alerce, ciprés de la cordillera, ciprés de las [[guaitecas]], el [[huililahuán]], el [[lleuque]], ''[[Saxegothaea]]'', y [[la araucaria]], [[Nothofagus]], entre ellos el [[coigüe]], el [[lenga]] y el [[ñire]], la [[Picea]], el [[Ciprés de las guaitecas|ciprés]], el [[pino]], la [[ceiba]], el [[Cecropia peltata|yagrumo]], el [[guamo]], el [[caobo]], [[bejucos]], especies de [[bromelias]] y otras de [[epifitas]]. En fin existen más de 44{{esd}}000 especies de plantas diferentes.
+
+También existen, en las zonas andinas del norte subcontinental ([[Colombia]], [[Ecuador]], [[Perú]] y [[Venezuela]]) zonas de [[Páramo andino|páramo]] que albergan especies vegetales nativas únicas en el mundo (como el frailejón —también conocido como [[espeletia]]—), [[bromeliáceas]], [[criptógamas]], arbustos como los [[sietecueros]], [[helechos]] y otros, que favorecen la conformación de cuerpos de agua, como lagos y lagunas, que sirven de ricos nacimientos de agua y alimentan cuencas y ríos tan importantes como la del [[Orinoco]] y el [[río Amazonas|Amazonas]].
+
+América del Sur alberga especies como [[pingüinos]], [[zorro colorado]], [[hornero]], [[Phoenicopterus|flamenco]], [[Eubalaena australis|ballena flanca austral]], [[Yaguareté]], [[Puma yagouaroundi|puma]], [[tucan]], ''[[Otaria flavescens]]'', [[Vultur gryphus|cóndor andino]], [[Hydrochoerus hydrochaeris|chigüires]], [[osos hormigueros]], [[Pecari tajacu|báquiros]], [[Pteronura brasiliensis|nutria gigante]], [[Crotalus|serpientes de cascabel]], [[Lachesis muta|cuaima-piña]], a la vez que iguanas, [[Chelonoidis carbonaria|morrocoy]], [[Toninas overas|toninas]], grandes reptiles como la [[anaconda verde]], el [[Crocodylus intermedius|cocodrilo del Orinoco]], el [[caimán de anteojos]], otros mamíferos como el [[Manatí (Atlántico)|manatí]], [[Trichechus inunguis|manatí amazónico]], [[Tremarctos ornatus|oso frontino]], [[Leopardus pardalis|ocelote]], [[Speothos venaticus|zorro vinagre]], [[zorros]], [[tapires]], [[Folivora|perezosos]], [[zarigüeyas]], [[Dasypodidae|armadillos]] y los [[venados]].
+
+=== Clima ===
+
+Debido a la extensión considerable de norte a sur, este a oeste, América cuenta con casi la totalidad de los climas existentes. Entre las costas de México, el oeste de Nicaragua y el sur de Brasil, se desarrolla el [[clima cálido]] en las llanuras costeras y laderas de montaña. El [[clima tropical|clima intertropical lluvioso]] y la [[selva]] son característicos de gran parte de Centroamérica, de la llanura amazónica y de las islas del Caribe, mientras en la costa atlántica de Colombia, Venezuela y Guyana se desarrolla una zona de [[sabana]].
+
+En las zonas subtropicales cercanas a la latitud 30° se ubican zonas [[clima árido|áridas]], de características [[desierto|desérticas]] como el [[desierto de Sonora]] (sur de Estados Unidos y norte de México) y el de [[desierto de Atacama|Atacama]] (en el norte de [[Chile]]), mientras en la [[Patagonia]] se desarrolla un clima desértico frío.
+
+El [[clima templado]] se extiende en las latitudes medias y subidas de montaña, principalmente en la vertiente atlántica. El clima templado con lluvias a lo largo del año se extiende en las franjas costeras de Canadá, Alaska y sur de [[Chile]], produciendo zonas de [[bosque]] mixto, mientras el templado con lluvias en verano es el clima más extendido sobre el continente, principalmente en la porción sudeste de Estados Unidos, centro de México y sudeste de Brasil. El [[clima mediterráneo]] se encuentra en [[California]] y el [[Zona Central de Chile|Valle Central chileno]], generando un estilo de vegetación conocido como [[chaparral]].
+
+Por último los climas fríos se extienden a lo largo de los extremos del continente en las cercanías de los polos, especialmente en Norteamérica. La [[tundra]] se encuentra a lo largo de gran parte de Alaska y Canadá, y en el extremo sur sudamericano; por efecto de altura en la [[Puna de Atacama|Puna andina]] y gran parte de las zonas montañosas. Finalmente, el [[clima polar]] se encuentra en Groenlandia y el clima frío por la altura en las zonas montañosas de las Rocosas y de los Andes.
+
+<gallery mode="packed">
+Archivo:Laguna Miramar en la Selva Lacandona.jpg|Laguna Miramar en la [[Selva Lacandona]] en [[Chiapas]], [[México]]
+Archivo:Amazon river.JPG|La [[Amazonia|selva amazónica]] Ejemplo de clima tropical húmedo
+Archivo:Laguna de Chiligatoro La esperanza Intibuca.jpg|La Laguna de Chiligatoro en [[Intibucá]] ejemplo de un [[Clima templado]]
+Archivo:Casona Artillería Nº 156.JPG|La ciudad patrimonial de [[Valparaíso]], localizada en un lugar de [[clima mediterráneo]]
+Archivo:Buffalo in Chihuahua.jpg|La [[Reserva de la Biosfera Janos]], en [[México]], es un ejemplo de clima [[Clima semiárido|semiárido]]
+Archivo:Yellowstonewinter.jpg|Invierno en el [[Parque nacional de Yellowstone]] en [[Estados Unidos]]
+</gallery>
+
+== Geografía política ==
+
+{{AP|Anexo:División política de América}}
+América políticamente se divide en 35 países independientes y 23 dependencias de países europeos ([[Dinamarca]], [[Reino Unido]], [[Francia]] y [[Países Bajos]]) y de Estados Unidos. Además hay 4 territorios integrados en Francia y que por tanto son parte de la [[Unión Europea]]. Los estados americanos nacen a finales del {{siglo|XVIII||s}} ([[Estados Unidos]]) y principios del {{Siglo|XIX}} ([[Iberoamérica]] y Haití) como resultado del proceso bélico de [[Descolonización de América|descolonización]] de potencias como [[Reino Unido]], [[Francia]], [[España]] y [[Portugal]]. Finalmente el territorio caribeño logró la independencia entre finales del {{Siglo|XIX||s}} (Cuba y República Dominicana) y el {{siglo|XX||s}} (resto de islas caribeñas).
+
+=== Organizaciones internacionales y regionales ===
+
+[[Archivo:Supranational Latin American and Caribbean Bodies-pt (1).svg|miniaturadeimagen|300px|[[Diagrama de Euler]] con las relaciones intergubernamentales en América del Sur {{en idioma|portugués}}]]
+Los estados americanos se hallan integrados en la ONU, siendo casi todos los estados americanos (salvo algunos estados del Caribe) miembros fundadores de dicha organización. En el ámbito económico los estados americanos son miembros del [[Fondo Monetario Internacional]], salvo Cuba, y de la [[Organización Mundial del Comercio]], aunque Bahamas tiene estatus de país observador. Ecuador (1973-1992, readmitida en 2007) y Venezuela (1960) forman parte de la [[Organización de Países Exportadores de Petróleo]] (OPEP)
+
+En materia de justicia y seguridad todos los países americanos están integrados en la [[INTERPOL]]. En el caso de la Justicia internacional tres países (Estados Unidos, Nicaragua y Cuba) no han firmado ni ratificado el [[Estatuto de Roma|Estatuto de Roma de la Corte Penal Internacional]]. Mientras son tres (República Dominicana, Bahamas y Jamaica) los firmantes que aún no lo han ratificado. En el resto de países acepta la jurisdicción de la [[Corte Penal Internacional]] para juzgar casos de crímenes contra la humanidad.
+
+En caso del [[Movimiento de Países No Alineados]] (1961), son 26 naciones americanas las que forman parte de esta organización en favor de la neutralidad.
+
+Como organizaciones transcontinentales entre América y Europa encontramos la [[Organización para la Seguridad y la Cooperación en Europa]] (1975) para fomentar la democracia, los derechos humanos, el control de armas y la seguridad. También la organización militar [[OTAN]] (1949), en ambos casos los países americanos miembros son Canadá y los Estados Unidos. Existen otras organizaciones de tipo transcontinental como la [[Organización para la Cooperación y el Desarrollo Económicos|OCDE]] en 1961 (países americanos, europeos y asiáticos) a la que se adhirieron países como Estados Unidos y Canadá (1961), México (1994), Chile (2010) y recientemente Colombia (2020) y Costa Rica (2021) o el [[Foro de Cooperación Económica Asia-Pacífico]] (1989) que aglutina a [[Estados Unidos]], [[Canadá]], [[México]], [[Perú]] y [[Chile]] por América. Así mismo, en este ámbito transcontinental destaca el [[Plan Colombo]] (1950) para fomentar el desarrollo económico y social de 27 países (Estados Unidos).
+
+Durante la Guerra Fría (1986) se creó la [[Zona de Paz y Cooperación del Atlántico Sur]], bajo el auspicio de Naciones Unidas, con el objetivo de mantener la seguridad y la paz en el Atlántico Sur, así por iniciativa de Brasil se unieron 3 sudamericanos (Argentina, Brasil y Uruguay) y 21 estados africanos más.
+
+En 1975 se creó [[Estados de África, del Caribe y del Pacífico]] (ACP) para, a través de varios acuerdos (el más reciente [[Acuerdo de Cotonú]] del año 2000) luchar contra la pobreza junto a la [[Unión Europea]] que trabaja por medio del [[Fondo Europeo de Desarrollo]]. Forman parte de esta organización todos los estados de la [[Comunidad del Caribe]] más República Dominica y Cuba. La Unión Europea trabaja a través de la firma de acuerdos económicos con el '''CARIFORUM''' exceptuando a Cuba.
+
+A nivel regional los estados americanos se agrupan en la [[Organización de los Estados Americanos]] (1948) con el objetivo de ser un foro político para la toma de decisiones, el diálogo multilateral y la integración de '''América'''. Cuba fue expulsada de la organización en 1962, tras el triunfo de la [[Revolución cubana]], en 2009 fue readmitida.
+
+En el aspecto económico existe dos instituciones regionales financieras importantes. Por un lado el [[Banco Interamericano de Desarrollo]] (1950) y por otra parte el [[Banco de Desarrollo del Caribe]] (1969).
+
+América se caracteriza por múltiples organismos regionales que buscan la integración económica, social y política; el problema radica en que muchos de esos organismos terminan por superponerse en las actividades que realizan y en los objetivos que persiguen:
+
+Destaca la [[Comunidad de Estados Latinoamericanos y Caribeños|CELAC]] (2010) que promueve la integración y el desarrollo de los países de América Latina y del Caribe, siendo interlocutor internacional en sus relaciones con la Unión Europea en las [[I Cumbre de la Comunidad de Estados Latinoamericanos y Caribeños y la Unión Europea|Cumbres CELAC-EU]]. También el continente cuenta con la [[Asociación Latinoamericana de Integración]] (Sudamérica más México y Cuba) fundada en 1980 con el objetivo de crear un mercado común. El [[Sistema Económico Latinoamericano y del Caribe]] (1975) para coordinar una política económica común frente a otros organismos internacionales. En 1964 se creó el [[Parlamento Latinoamericano]] para representar a todas las tendencias políticas democráticas del continente, está compuesto por todos los estados salvo los estados caribeños (menos Cuba y República Dominicana que si forman parte), Estados Unidos, Canadá y Guyana.
+
+Existen también dos organizaciones que se contraponen tanto en los principios económicos rectores como también podemos hablar de los principios políticos. Por un lado esta la Alianza del Pacífico (2011) formada por México, Chile, Perú y Colombia que buscan la vigencia del [[Estado de derecho]], de la [[democracia]], del orden [[Constitución|constitucional]] y del [[libre mercado]]. En contraposición esta la [[Alianza Bolivariana para los Pueblos de Nuestra América - Tratado de Comercio de los Pueblos|Alianza Bolivariana para los Pueblos de Nuestra América-Tratado de Comercio de los Pueblos]] ('''ALBA-TCP''') que es una [[organización internacional]] fundada en 2004, y formada por países de [[América Latina]] y el [[Antillas|Caribe]] que pone énfasis en la lucha contra la [[pobreza]] y la [[exclusión social]] con base en doctrinas de [[Izquierda política|izquierda]]. Forman parte de esta organización Venezuela, Cuba, Nicaragua, Bolivia, Antigua y Barbuda, Dominica, Ecuador, Granada, San Cristóbal y Nieves, Santa Lucía, Surinam y San Vicente y las Granadinas.
+
+En América podemos hablar de varios grupos regionales según el área geográfica. En [[América del Norte]] esta [[Tratado de Libre Comercio de América del Norte]] (1994) entre los tres estados más importantes de la zona: Canadá, Estados Unidos y México. En [[América Central]] existe un importante desarrollo de integración con la [[Organización de Estados Centroamericanos]] (1951) que fue ampliada al [[Mercado Común Centroamericano]] (1960) y al [[Sistema de la Integración Centroamericana]] (1993), incluida la República Dominicana, con mecanismos como el [[Parlamento Centroamericano]] (1986).
+
+El área caribeña esta centralizada por la [[Comunidad del Caribe]] (1973) que engloba a 15 naciones caribeñas cuyo objetivo es fomentar la creación de un mercado único y cooperación con otros estados vecinos. También existe una [[Asociación de Estados del Caribe]] (1994) al que pertenecen los 31 estados ribereños con el objetivo de fomentar la integración económica, la conservación natural del Caribe y el desarrollo de sus miembros. Finalmente esta la [[Organización de Estados del Caribe Oriental]] (1981) integrando a varios países antillanos que comparten el [[Dólar del Caribe Oriental]]. En [[América del Sur]] destaca principalmente [[Unasur]] (2011), que pretende conseguir una integración similar a la alcanzada en Europa en América del Sur, y que engloba a todos los estados suramericanos. También se halla [[Mercosur]] (1991) con el objetivo de crear un arancel común y una zona de libre comercio entre sus miembros: Brasil, Uruguay, Paraguay, Argentina y Venezuela (suspendida en 2016). Así mismo, está la [[Comunidad Andina]] (1969) que engloba a países con vínculos culturales andinos (Colombia, Ecuador, Perú y Bolivia) y que busca coordinar políticas económicas y sociales.
+
+Finalmente podemos hablar de organizaciones que comparten afinidades culturales como la [[Organización de Estados Iberoamericanos para la Educación, la Ciencia y la Cultura|Organización de Estados Iberoamericanos]] (1949) que engloba a los países iberoamericanos más [[España]] y [[Portugal]]. La relación de esta [[Comunidad Iberoamericana de Naciones]] viene definida por las [[Cumbre Iberoamericana|Cumbres Iberoamericanas]] que se celebran anualmente a partir de 1991, aunque desde 2014 son bianuales. O de desarrollo sostenible como la [[Organización del Tratado de Cooperación Amazónica]] (1995).
+
+=== Estados soberanos ===
+
+{| class="wikitable sortable references-small" style="white-space:nowrap; font-size:100"
+! Bandera
+! Escudo
+! Nombre/Nombre oficial
+! Establecido
+! [[Anexo:Países por superficie|Superficie]]<br />(km²)
+! [[Anexo:Países por población|Población]]
+! [[Anexo:Países por densidad de población|densidad]]
+! [[Ciudad capital|Capital]]
+! Idioma(s) oficial(es)
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Antigua_and_Barbuda.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Antigua and Barbuda.svg|104x104px]]
+| style="text-align:center;"| [[Antigua y Barbuda]]
+| style="text-align:center;"| 1981
+| style="text-align:right;"| {{formatnum|442}}
+| style="text-align:right;"| {{formatnum|95,581}}
+| style="text-align:right;"| {{formatnum|211.7}}
+| [[Saint John (Antigua y Barbuda)|Saint John's]]
+| [[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Argentina.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Argentina.svg|127x127px]]
+| style="text-align:center;"| [[Argentina]] <br /><small>República Argentina</small>
+| style="text-align:center;"| 1816
+| style="text-align:right;"| {{formatnum|2,780,400}}
+| style="text-align:right;"| {{formatnum|45,030,748}}
+| style="text-align:right;"| {{formatnum|15.7}}
+| [[Buenos Aires]]
+|[[Idioma español|Español]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Bahamas.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Bahamas.svg|110x110px]]
+| style="text-align:center;"| [[Bahamas]] <br /><small>Mancomunidad de las Bahamas</small>
+| style="text-align:center;"| 1973
+| style="text-align:right;"| {{formatnum|13,880}}
+| style="text-align:right;"| {{formatnum|328,316}}
+| style="text-align:right;"| {{formatnum|23.5}}
+| [[Nasáu]]
+| [[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Barbados.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Barbados.svg|90x90px]]
+| style="text-align:center;"| [[Barbados]]
+| style="text-align:center;"| 1966
+| style="text-align:right;"| {{formatnum|430}}
+| style="text-align:right;"| {{formatnum|292,495}}
+| style="text-align:right;"| {{formatnum|667.8}}
+| [[Bridgetown]]
+| [[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Belize.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Belize.svg|90x90px]]
+| style="text-align:center;"| [[Belice]]
+| style="text-align:center;"| 1981
+| style="text-align:right;"| {{formatnum|22,966}}
+| style="text-align:right;"| {{formatnum|356,858}}
+| style="text-align:right;"| {{formatnum|15.4}}
+| [[Belmopán]]
+| [[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Bolivia.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Escudo de Bolivia.svg|90x90px]]
+| style="text-align:center;"| [[Bolivia]] <br /><small>Estado Plurinacional de Bolivia</small>
+| style="text-align:center;"| 1825
+| style="text-align:right;"| {{formatnum|1,098,581}}
+| style="text-align:right;"| {{formatnum|11,969,649}}
+| style="text-align:right;"| {{formatnum|9.9}}
+| [[Sucre]]<ref>Capital constitucional según la Constitución boliviana en su artículo 6.I</ref>
+|[[Idioma español|Español]]<br>[[Idioma aimara|Aimara]]<br>[[lenguas quechuas|Quechua]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Brazil.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Brazil.svg|90x90px]]
+| style="text-align:center;"| [[Brasil]] <br /><small>República Federativa de Brasil</small>
+| style="text-align:center;"| 1822
+| style="text-align:right;"| {{formatnum|8,514,877}}
+| style="text-align:right;"| {{formatnum|211,823,665}}
+| style="text-align:right;"| {{formatnum|24.1}}
+| [[Brasilia]]
+|[[Idioma portugués|Portugués]]
+|-
+| style="text-align:center;"| [[Archivo:Flag of Canada.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Royal Coat of Arms of Canada.svg|125x125px]]
+| style="text-align:center;"| [[Canadá]]
+| style="text-align:center;"| 1867
+| style="text-align:right;"| {{formatnum|9,984,670}}
+| style="text-align:right;"| {{formatnum|37,411,590}}
+| style="text-align:right;"| {{formatnum|3.5}}
+| [[Ottawa]]
+|[[Idioma inglés|Inglés]]<br>[[Idioma francés|Francés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Chile.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Chile (c).svg|90x90px]]
+| style="text-align:center;"| [[Chile]] <br /><small>República de Chile</small>
+| style="text-align:center;"| 1818
+| style="text-align:right;"| {{formatnum|756,102}}
+| style="text-align:right;"| {{formatnum|18,650,114}}
+| style="text-align:right;"| {{formatnum|23.3}}
+| [[Santiago de Chile|Santiago]]
+|[[Idioma español|Español]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Colombia.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Colombia.svg|92x92px]]
+| style="text-align:center;"| [[Colombia]] <br /><small>República de Colombia</small>
+| style="text-align:center;"| 1810
+| style="text-align:right;"| {{formatnum|1,141,748}}
+| style="text-align:right;"| {{formatnum|50,220,856}}
+| style="text-align:right;"| {{formatnum|41.3}}
+| [[Bogotá]]
+|[[Idioma español|Español]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Costa_Rica.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Costa Rica.svg|98x98px]]
+| style="text-align:center;"| [[Costa Rica]] <br /><small>República de Costa Rica</small>
+| style="text-align:center;"| 1838
+| style="text-align:right;"| {{formatnum|51,100}}
+| style="text-align:right;"| {{formatnum|6,172,543}}
+| style="text-align:right;"| {{formatnum|95.3}}
+| [[San José (Costa Rica)|San José]]
+|[[Idioma español|Español]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Cuba.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Cuba.svg|101x101px]]
+| style="text-align:center;"| [[Cuba]] <br /><small>República de Cuba</small>
+| style="text-align:center;"| 1902
+| style="text-align:right;"| {{formatnum|110,860}}
+| style="text-align:right;"| {{formatnum|11,179,995}}
+| style="text-align:right;"| {{formatnum|100.8}}
+| [[La Habana]]
+|[[Idioma español|Español]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Dominica.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Dominica.svg|90x90px]]
+| style="text-align:center;"| [[Dominica]] <br /><small>Mancomunidad de Dominica</small>
+| style="text-align:center;"| 1978
+| style="text-align:right;"| {{formatnum|751}}
+| style="text-align:right;"| {{formatnum|74,757}}
+| style="text-align:right;"| {{formatnum|98.2}}
+| [[Roseau]]
+|[[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Ecuador.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Ecuador.svg|108x108px]]
+| style="text-align:center;"| [[Ecuador]] <br /><small>República del Ecuador</small>
+| style="text-align:center;"| 1830
+| style="text-align:right;"| {{formatnum|256,370}}
+| style="text-align:right;"| {{formatnum|17,080,778}}
+| style="text-align:right;"| {{formatnum|56.7}}
+| [[Quito]]
+|[[Idioma español|Español]]<br>[[lenguas quechuas|Quechua]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_El_Salvador.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of El Salvador.svg|90x90px]]
+| style="text-align:center;"| [[El Salvador]] <br /><small>República de El Salvador</small>
+| style="text-align:center;"| 1841
+| style="text-align:right;"| {{formatnum|21,041}}
+| style="text-align:right;"| {{formatnum|6,356,670}}
+| style="text-align:right;"| {{formatnum|292.6}}
+| [[San Salvador]]
+|[[Idioma español|Español]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_USA.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Great Seal of the United States (obverse).svg|90x90px]]
+| style="text-align:center;"| [[Estados Unidos]] <br /><small>Estados Unidos de América</small>
+| style="text-align:center;"| 1776
+| style="text-align:right;"| {{formatnum|9,371,174}}
+| style="text-align:right;"| {{formatnum|329,995,528}}
+| style="text-align:right;"| {{formatnum|34.5}}
+| [[Washington D.{{esd}}C.]]
+|[[Idioma inglés|Inglés]]<ref>Ninguno a nivel federativo, predominio del inglés</ref>
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Grenada.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Grenada.svg|90x90px]]
+| style="text-align:center;"| [[Granada (país)|Granada]]
+| style="text-align:center;"| 1974
+| style="text-align:right;"| {{formatnum|344}}
+| style="text-align:right;"| {{formatnum|111,229}}
+| style="text-align:right;"| {{formatnum|323.3}}
+| [[Saint George (Granada)|Saint George]]
+|[[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Guatemala.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Guatemala.svg|90x90px]]
+| style="text-align:center;"| [[Guatemala]] <br /><small>República de Guatemala</small>
+| style="text-align:center;"| 1840
+| style="text-align:right;"| {{formatnum|108,889}}
+| style="text-align:right;"| {{formatnum|15,289,958}}
+| style="text-align:right;"| {{formatnum|139.4}}
+| [[Ciudad de Guatemala]]
+|[[Idioma español|Español]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Guyana.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Guyana.svg|90x90px]]
+| style="text-align:center;"| [[Guyana]] <br /><small>República Cooperativa de Guyana</small>
+| style="text-align:center;"| 1966
+| style="text-align:right;"| {{formatnum|214,969}}
+| style="text-align:right;"| {{formatnum|1,035,909}}
+| style="text-align:right;"| {{formatnum|3.42}}
+| [[Georgetown]]
+|[[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Haiti.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Haiti.svg|90x90px]]
+| style="text-align:center;"| [[Haití]]<br /><small>República de Haití</small>
+| style="text-align:center;"| 1804
+| style="text-align:right;"| {{formatnum|27,750}}
+| style="text-align:right;"| {{formatnum|11,485,800}}
+| style="text-align:right;"| {{formatnum|377.8}}
+| [[Puerto Príncipe]]
+|[[Criollo haitiano|Haitiano]]<br>[[idioma francés|Francés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Honduras.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Honduras.svg|107x107px]]
+| style="text-align:center;"| [[Honduras]] <br /><small>República de Honduras</small>
+| style="text-align:center;"| 1838
+| style="text-align:right;"| {{formatnum|112,492}}
+| style="text-align:right;"| {{formatnum|8,893,259}}
+| style="text-align:right;"| {{formatnum|79.0}}
+| [[Tegucigalpa]]
+|[[Idioma español|Español]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Jamaica.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Jamaica.svg|93x93px]]
+| style="text-align:center;"| [[Jamaica]]
+| style="text-align:center;"| 1962
+| style="text-align:right;"| {{formatnum|10,991}}
+| style="text-align:right;"| {{formatnum|3,070,340}}
+| style="text-align:right;"| {{formatnum|270.2}}
+| [[Kingston]]
+|[[Idioma inglés|Inglés]]<br>[[Patois jamaiquino|Jamaiquino]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Mexico.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Mexico.svg|90x90px]]
+| style="text-align:center;"| [[México]] <br /><small>Estados Unidos Mexicanos</small>
+| style="text-align:center;"| 1821
+| style="text-align:right;"| {{formatnum|1,964,375}}
+| style="text-align:right;"| {{formatnum|128,166,749}}
+| style="text-align:right;"| {{formatnum|62.7}}
+| [[Ciudad de México]]
+||[[Idioma español|Español]]<br>[[lenguas de México]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Nicaragua.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Nicaragua.svg|90x90px]]
+| style="text-align:center;"| [[Nicaragua]] <br /><small>República de Nicaragua</small>
+| style="text-align:center;"| 1838
+| style="text-align:right;"| {{formatnum|130,370}}
+| style="text-align:right;"| {{formatnum|7,366,798}}
+| style="text-align:right;"| {{formatnum|45.7}}
+| [[Managua]]
+|[[Idioma español|Español]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Panama.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Panama.svg|99x99px]]
+| style="text-align:center;"| [[Panamá]] <br /><small>República de Panamá</small>
+| style="text-align:center;"| 1903
+| style="text-align:right;"| {{formatnum|75,420}}
+| style="text-align:right;"| {{formatnum|5,005,246}}
+| style="text-align:right;"| {{formatnum|49.1}}
+| [[Ciudad de Panamá]]
+|[[Idioma español|Español]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Paraguay.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Paraguay.svg|90x90px]]
+| style="text-align:center;"| [[Paraguay]] <br /><small>República del Paraguay</small>
+| style="text-align:center;"| 1811
+| style="text-align:right;"| {{formatnum|406,752}}
+| style="text-align:right;"| {{formatnum|7,162,812}}
+| style="text-align:right;"| {{formatnum|16.8}}
+| [[Asunción]]
+|[[Idioma español|Español]]<br>[[idioma guaraní|Guaraní]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Peru.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Escudo nacional del Perú.svg|103x103px]]
+| style="text-align:center;"| [[Perú]] <br /><small>República del Perú</small>
+| style="text-align:center;"| 1821
+| style="text-align:right;"| {{formatnum|1,285,216}}
+| style="text-align:right;"| {{formatnum|33,050,325}}
+| style="text-align:right;"| {{formatnum|23.9}}
+| [[Lima]]
+|[[Idioma español|Español]]<br>[[Idioma aimara|Aimara]]<br>[[lenguas quechuas|Quechua]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Dominican_Republic.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of the Dominican Republic.svg|90x90px]]
+| style="text-align:center;"| [[República Dominicana]]
+| style="text-align:center;"| 1844
+| style="text-align:right;"| {{formatnum|48,670}}
+| style="text-align:right;"| {{formatnum|10,606,865}}
+| style="text-align:right;"| {{formatnum|217.9}}
+| [[Santo Domingo]]
+|[[Idioma español|Español]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Saint_Kitts_and_Nevis.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Saint Kitts and Nevis.svg|102x102px]]
+| style="text-align:center;"| [[San Cristóbal y Nieves]] <br /><small>Federación de San Cristóbal y Nieves</small>
+| style="text-align:center;"| 1983
+| style="text-align:right;"| {{formatnum|261}}
+| style="text-align:right;"| {{formatnum|53,329}}
+| style="text-align:right;"| {{formatnum|200.4}}
+| [[Basseterre]]
+|[[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Saint_Vincent_and_the_Grenadines.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Saint Vincent and the Grenadines.svg|127x127px]]
+| style="text-align:center;"| [[San Vicente y las Granadinas]]
+| style="text-align:center;"| 1979
+| style="text-align:right;"| {{formatnum|389}}
+| style="text-align:right;"| {{formatnum|106,350}}
+| style="text-align:right;"| {{formatnum|263.11}}
+| [[Kingstown]]
+|[[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Saint_Lucia.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Saint Lucia.svg|90x90px]]
+| style="text-align:center;"| [[Santa Lucía]]
+| style="text-align:center;"| 1979
+| style="text-align:right;"| {{formatnum|616}}
+| style="text-align:right;"| {{formatnum|167,464}}
+| style="text-align:right;"| {{formatnum|226.9}}
+| [[Castries]]
+|[[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Suriname.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Suriname.svg|90x90px]]
+| style="text-align:center;"| [[Surinam]] <br /><small>República de Surinam</small>
+| style="text-align:center;"| 1975
+| style="text-align:right;"| {{formatnum|163,820}}
+| style="text-align:right;"| {{formatnum|595,824}}
+| style="text-align:right;"| {{formatnum|3.57}}
+| [[Paramaribo]]
+|[[Idioma neerlandés|Neerlandés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Trinidad_and_Tobago.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Trinidad and Tobago (2025).svg|90x90px]]
+| style="text-align:center;"| [[Trinidad y Tobago]] <br /><small>República de Trinidad y Tobago</small>
+| style="text-align:center;"| 1962
+| style="text-align:right;"| {{formatnum|5,128}}
+| style="text-align:right;"| {{formatnum|1,320,479}}
+| style="text-align:right;"| {{formatnum|238.0}}
+| [[Puerto España]]
+|[[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Uruguay.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Uruguay.svg|108x108px]]
+| style="text-align:center;"| [[Uruguay]]<br /><small>República Oriental del Uruguay</small>
+| style="text-align:center;"| 1828
+| style="text-align:right;"| {{formatnum|176,215}}
+| style="text-align:right;"| {{formatnum|3,286,314}}
+| style="text-align:right;"| {{formatnum|19.0}}
+| [[Montevideo]]
+|[[Idioma español|Español]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Venezuela.svg|centro|100x100px]]
+| style="text-align:center;"| [[Archivo:Coat of arms of Venezuela.svg|97x97px]]
+| style="text-align:center;"| [[Venezuela]] <br /><small>República Bolivariana de Venezuela</small>
+| style="text-align:center;"| 1811
+| style="text-align:right;"| {{formatnum|916,445}}
+| style="text-align:right;"| {{formatnum|28,500,302}}
+| style="text-align:right;"| {{formatnum|33.7}}
+| [[Caracas]]
+|[[Idioma español|Español]]
+|-class="sortbottom" style="font-weight:bold;"
+| colspan="3"|
+| style="text-align:center;"| Total
+| style="text-align:right;"| {{formatnum|39801695}}
+| style="text-align:right;"| {{formatnum|1003830249}}
+| style="text-align:right;"| {{formatnum|24.4}}
+| colspan="2" |
+|}
+<blockquote>Datos de superficie y población consultados en [https://www.cia.gov/library/publications/the-world-factbook/ The World Factbook] {{Wayback|url=https://www.cia.gov/library/publications/the-world-factbook/ |date=20130510200259 }}.</blockquote>
+
+=== Dependencias ===
+
+Los territorios aquí expuestos dependen de otra nación en áreas como defensa, relaciones exteriores o comerciales. Los territorios dependientes de países de la [[Unión Europea]] están catalogados como [[Geografía de la Unión Europea|países y territorios de ultramar]], que no forman parte de la Unión, sino que tienen un estatuto de asociados a los Estados miembros desde el [[Tratado de Lisboa]].
+
+{| class="wikitable sortable references-small" style="white-space:nowrap; font-size:100"
+! Bandera
+! Escudo
+! Nombre/Nombre oficial
+! Estatus
+! Estado
+! [[Anexo:Países por superficie|Superficie]]<br />(km²)
+! [[Anexo:Países por población|Población]]
+! [[Anexo:Países por densidad de población|Densidad]]
+! [[Ciudad capital|Capital]]
+! Idioma(s) oficial(es)
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Anguilla.svg|100px]]
+| style="text-align:center;"| [[Archivo:Coat_of_arms_of_Anguilla.svg|50px]]
+| style="text-align:center;"| [[Anguila (dependencia)|Anguila]]<br /><small>Territorio de ultramar</small>
+| style="text-align:center;"| 2002
+| style="text-align:center;"| {{bandera|Reino Unido}} [[Reino Unido]]
+| style="text-align:right;"| {{formatnum|91}}
+| style="text-align:right;"| {{formatnum|16,752}}
+| style="text-align:right;"| {{formatnum|184.0}}
+| [[El Valle (Anguila)|El Valle]]
+| [[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Aruba.svg|100px]]
+| style="text-align:center;"| [[Archivo:Coat_of_arms_of_Aruba.svg|50px]]
+| style="text-align:center;"| [[Aruba]]<br /><small>Nación constitutiva</small>
+| style="text-align:center;"| 1986
+| style="text-align:center;"| {{bandera|Países Bajos}} [[Países Bajos]]
+| style="text-align:right;"| {{formatnum|180}}
+| style="text-align:right;"| {{formatnum|113,648}}
+| style="text-align:right;"| {{formatnum|631.3}}
+| [[Oranjestad (Aruba)|Oranjestad]]
+|[[Idioma neerlandés|Neerlandés]]<br>[[Papiamento]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Bermuda.svg|100px]]
+| style="text-align:center;"| [[Archivo:Coat_of_arms_of_Bermuda.svg|50px]]
+| style="text-align:center;"| [[Bermudas]]<br /><small>Territorio de ultramar</small>
+| style="text-align:center;"| 2002
+| style="text-align:center;"| {{bandera|Reino Unido}} [[Reino Unido]]
+| style="text-align:right;"| {{formatnum|54}}
+| style="text-align:right;"| {{formatnum|70,537}}
+| style="text-align:right;"| {{formatnum|1306.2}}
+| [[Hamilton (Bermudas)|Hamilton]]
+| [[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Bonaire.svg|100px]]
+| style="text-align:center;"| [[Archivo:Blason_de_Bonaire_(Antilles_néerlandaises).svg|50px]]
+| style="text-align:center;"| [[Bonaire]]<br /><small>Municipio especial</small>
+| style="text-align:center;"| 2010
+| style="text-align:center;"| {{bandera|Países Bajos}} [[Países Bajos]]
+| style="text-align:right;"| {{formatnum|288}}
+| style="text-align:right;"| {{formatnum|18,905}}
+| style="text-align:right;"| {{formatnum|65.6}}
+| [[Kralendijk]]
+| [[Idioma neerlandés|Neerlandés]]<br>[[Papiamento]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_France.svg|100px]]
+| style="text-align:center;"| [[Archivo:No_flag.svg|50px]]
+| style="text-align:center;"| [[Isla Clipperton]]
+| style="text-align:center;"| 1931
+| style="text-align:center;"| {{bandera|Francia}} [[Francia]]
+| style="text-align:right;"| {{formatnum|6}}
+| style="text-align:right;"| {{formatnum|0}}
+| style="text-align:right;"| {{formatnum|0}}
+| -
+| -
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Curaçao.svg|100px]]
+| style="text-align:center;"| [[Archivo:Coat_of_arms_of_Curaçao.svg|50px]]
+| style="text-align:center;"| [[Curazao]]<br /><small>País constituyente</small>
+| style="text-align:center;"| 2010
+| style="text-align:center;"| {{bandera|Países Bajos}} [[Países Bajos]]
+| style="text-align:right;"| {{formatnum|444}}
+| style="text-align:right;"| {{formatnum|154,843}}
+| style="text-align:right;"| {{formatnum|348.7}}
+| [[Willemstad]]
+|[[Idioma neerlandés|Neerlandés]]<br>[[Papiamento]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Greenland.svg|100px]]
+| style="text-align:center;"| [[Archivo:Coat_of_arms_of_Greenland.svg|50px]]
+| style="text-align:center;"| [[Groenlandia]]<br /><small>Región autónoma</small>
+| style="text-align:center;"| 2009
+| style="text-align:center;"| {{bandera|Dinamarca}} [[Dinamarca]]
+| style="text-align:right;"| {{formatnum|2,166,086}}
+| style="text-align:right;"| {{formatnum|61,100}}
+| style="text-align:right;"| {{formatnum|0.02}}
+| [[Nuuk]]
+|[[Idioma groenlandés|Groenlandés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_the_Cayman_Islands.svg|100px]]
+| style="text-align:center;"| [[Archivo:Coat_of_arms_of_the_Cayman_Islands.svg|50px]]
+| style="text-align:center;"| [[Islas Caimán]] <br /><small>Territorio de ultramar</small>
+| style="text-align:center;"| 2002
+| style="text-align:center;"| {{bandera|Reino Unido}} [[Reino Unido]]
+| style="text-align:right;"| {{formatnum|264}}
+| style="text-align:right;"| {{formatnum|57,268}}
+| style="text-align:right;"| {{formatnum|216.9}}
+| [[George Town]]
+|[[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_South_Georgia_and_the_South_Sandwich_Islands.svg|100px]]
+| style="text-align:center;"| [[Archivo:Coat_of_arms_of_South_Georgia_and_the_South_Sandwich_Islands.svg|50px]]
+| style="text-align:center;"| [[Islas Georgias del Sur y Sandwich del Sur]] <br /><small>Territorio de ultramar</small>
+| style="text-align:center;"| 2002
+| style="text-align:center;"| {{bandera|Reino Unido}} [[Reino Unido]]
+| style="text-align:right;"| {{formatnum|3,903}}
+| style="text-align:right;"| {{formatnum|40}}
+| style="text-align:right;"| {{formatnum|0.01}}
+| [[King Edward Point]]
+|[[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_the_Falkland_Islands.svg|100px]]
+| style="text-align:center;"| [[Archivo:Coat_of_arms_of_the_Falkland_Islands.svg|50px]]
+| style="text-align:center;"| [[Islas Malvinas]] <br /><small>Territorio de ultramar</small>
+| style="text-align:center;"| 2002
+| style="text-align:center;"| {{bandera|Reino Unido}} [[Reino Unido]]
+| style="text-align:right;"| {{formatnum|12,173}}
+| style="text-align:right;"| {{formatnum|2,931}}
+| style="text-align:right;"| {{formatnum|0.24}}
+| [[Puerto Argentino/Stanley]]
+|[[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_the_Turks_and_Caicos_Islands.svg|100px]]
+| style="text-align:center;"| [[Archivo:Coat_of_arms_of_the_Turks_and_Caicos_Islands.svg|50px]]
+| style="text-align:center;"| [[Islas Turcas y Caicos]] <br /><small>Territorio de ultramar</small>
+| style="text-align:center;"| 2002
+| style="text-align:center;"| {{bandera|Reino Unido}} [[Reino Unido]]
+| style="text-align:right;"| {{formatnum|948}}
+| style="text-align:right;"| {{formatnum|51,430}}
+| style="text-align:right;"| {{formatnum|54.2}}
+| [[Cockburn Town]]
+|[[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_the_British_Virgin_Islands.svg|100px]]
+| style="text-align:center;"| [[Archivo:Coat_of_arms_of_the_British_Virgin_Islands.svg|50px]]
+| style="text-align:center;"| [[Islas Vírgenes Británicas]] <br /><small>Territorio de ultramar</small>
+| style="text-align:center;"| 2002
+| style="text-align:center;"| {{bandera|Reino Unido}} [[Reino Unido]]
+| style="text-align:right;"| {{formatnum|151}}
+| style="text-align:right;"| {{formatnum|34,232}}
+| style="text-align:right;"| {{formatnum|226.7}}
+| [[Road Town]]
+|[[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_the_United_States_Virgin_Islands.svg|100px]]
+| style="text-align:center;"| [[Archivo:Seal_of_the_United_States_Virgin_Islands.svg|50px]]
+| style="text-align:center;"| [[Islas Vírgenes de los Estados Unidos|Islas Vírgenes (EUA)]] <br /><small>Territorio no incorporado</small>
+| style="text-align:center;"| 1917
+| style="text-align:center;"| {{bandera|Estados Unidos}} [[Estados Unidos]]
+| style="text-align:right;"| {{formatnum|346}}
+| style="text-align:right;"| {{formatnum|102,951}}
+| style="text-align:right;"| {{formatnum|297.5}}
+| [[Carlota Amalia]]
+|[[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Montserrat.svg|100px]]
+| style="text-align:center;"| [[Archivo:Coat_of_arms_of_Montserrat.svg|50px]]
+| style="text-align:center;"| [[Montserrat]] <br /><small>Territorio de ultramar</small>
+| style="text-align:center;"| 2002
+| style="text-align:center;"| {{bandera|Reino Unido}} [[Reino Unido]]
+| style="text-align:right;"| {{formatnum|102}}
+| style="text-align:right;"| {{formatnum|5,267}}
+| style="text-align:right;"| {{formatnum|51.6}}
+| [[Brades]]
+|[[Idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_United_States.svg|100px]]
+| style="text-align:center;"| [[Archivo:No_flag.svg|50px]]
+| style="text-align:center;"| [[Isla de Navaza]] <br /><small>Territorio no incorporado</small>
+| style="text-align:center;"| 1857
+| style="text-align:center;"| {{bandera|Estados Unidos}} [[Estados Unidos]]
+| style="text-align:right;"| {{formatnum|5.4}}
+| style="text-align:right;"| {{formatnum|0}}
+| style="text-align:right;"| {{formatnum|0}}
+| -
+| -
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Puerto_Rico.svg|100px]]
+| style="text-align:center;"| [[Archivo:Coat_of_arms_of_Puerto_Rico.svg|50px]]
+| style="text-align:center;"| [[Puerto Rico]]<br /><small>Estado Libre Asociado</small>
+| style="text-align:center;"| 1952
+| style="text-align:center;"| {{bandera|Estados Unidos}} [[Estados Unidos]]
+| style="text-align:right;"| {{formatnum|8,870}}
+| style="text-align:right;"| {{formatnum|3,578,056}}
+| style="text-align:right;"| {{formatnum|403.3}}
+| [[San Juan (Puerto Rico)|San Juan]]
+|[[idioma español|Español]]<br>[[idioma inglés|Inglés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Saba.svg|100px]]
+| style="text-align:center;"| [[Archivo:Saba_wapen.svg|50px]]
+| style="text-align:center;"| [[Isla de Saba]] <br /><small>Municipio especial</small>
+| style="text-align:center;"| 2010
+| style="text-align:center;"| {{bandera|Países Bajos}} [[Países Bajos]]
+| style="text-align:right;"| {{formatnum|13}}
+| style="text-align:right;"| {{formatnum|1,424}}
+| style="text-align:right;"| {{formatnum|109.5}}
+| [[The Bottom]]
+|[[Idioma neerlandés|Neerlandés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Saint_Barthélemy_(local).svg|100px]]
+| style="text-align:center;"| [[Archivo:Blason_St_Barthélémy_TOM_entire.svg|50px]]
+| style="text-align:center;"| [[San Bartolomé (Francia)|San Bartolomé]] <br /><small>Colectividad de ultramar</small>
+| style="text-align:center;"| 2007
+| style="text-align:center;"| {{bandera|Francia}} [[Francia]]
+| style="text-align:right;"| {{formatnum|25}}
+| style="text-align:right;"| {{formatnum|9,131}}
+| style="text-align:right;"| {{formatnum|365.2}}
+| [[Gustavia]]
+|[[Idioma francés|Francés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Sint_Eustatius.svg|100px]]
+| style="text-align:center;"| [[Archivo:Sint_Eustatius_wapen.svg|50px]]
+| style="text-align:center;"| [[San Eustaquio]] <br /><small>Municipio especial</small>
+| style="text-align:center;"| 2010
+| style="text-align:center;"| {{bandera|Países Bajos}} [[Países Bajos]]
+| style="text-align:right;"| {{formatnum|21}}
+| style="text-align:right;"| {{formatnum|3,300}}
+| style="text-align:right;"| {{formatnum|154.1}}
+| [[Oranjestad (San Eustaquio)|Oranjestad]]
+|[[Idioma neerlandés|Neerlandés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_France.svg|100px]]
+| style="text-align:center;"| [[Archivo:Armoiries_SaintPierreetMiquelon.svg|50px]]
+| style="text-align:center;"| [[San Pedro y Miquelón]] <br /><small>Colectividad de ultramar</small>
+| style="text-align:center;"| 2003
+| style="text-align:center;"| {{bandera|Francia}} [[Francia]]
+| style="text-align:right;"| {{formatnum|242}}
+| style="text-align:right;"| {{formatnum|6,069}}
+| style="text-align:right;"| {{formatnum|25.0}}
+| [[San Pedro (San Pedro y Miquelón)|San Pedro]]
+||[[Idioma francés|Francés]]
+|-
+| style="text-align:center;"| [[Archivo:Flag_of_Sint_Maarten.svg|100px]]
+| style="text-align:center;"| [[Archivo:Coat_of_arms_of_Sint_Maarten.svg|50px]]
+| style="text-align:center;"| [[San Martín (Países Bajos)|San Martín]] <br /><small>País Constituyente</small>
+| style="text-align:center;"| 2010
+| style="text-align:center;"| {{bandera|Países Bajos}} [[Países Bajos]]
+| style="text-align:right;"| {{formatnum|34}}
+| style="text-align:right;"| {{formatnum|35,035}}
+| style="text-align:right;"| {{formatnum|1030.4}}
+| [[Philipsburg]]
+|[[Idioma neerlandés|Neerlandés]]
+|-class="sortbottom" style="font-weight:bold;"
+| colspan="3"|
+| style="text-align:center;"| Total
+| style="text-align:right;"| {{formatnum|2288105}}
+| style="text-align:right;"| {{formatnum|5434501}}
+| style="text-align:right;"| {{formatnum|2.3}}
+| colspan="2"|
+|}
+<blockquote>Datos de superficie y población consultados en {{enlace roto|1=[https://www.cia.gov/library/publications/the-world-factbook/%7CCIA The World factbook]|2=https://www.cia.gov/library/publications/the-world-factbook/%7CCIA|bot=InternetArchiveBot}} actualizados 1 junio de 2016.</blockquote>
+
+=== Territorios americanos integrados en estados no americanos ===
+
+Los territorios asignados a este grupo pertenecen a la [[Región Ultraperiférica de la Unión Europea]] como parte indivisible de un estado de la Unión Europea.
+
+{| class="references-small wikitable" style="white-space:nowrap; font-size:100"
+! Bandera
+! Nombre/Nombre oficial
+! Estatus
+! Estado
+! [[Anexo:Países por superficie|Superficie]]<br />(km²)
+! [[Anexo:Países por población|Población]]
+! [[Anexo:Países por densidad de población|Habitantes]]<br /> por [[kilómetro cuadrado]]
+! [[Ciudad capital|Capital]]
+! Idioma(s) oficial(es)
+|-
+!colspan="9" style="color:#00CC00;" | {{FRA}}
+|-
+| style="text-align:center;"| {{bandera|Guadalupe}} {{bandera|EUR}}
+| style="text-align:center;"| [[Guadalupe (Francia)|Guadalupe]]<br /><small>Departamento de ultramar</small>
+| style="text-align:center;"| 1946
+| style="text-align:center;"| {{bandera|Francia}} [[Francia]]
+| style="text-align:right;"| {{formatnum|1,706}}
+| style="text-align:right;"| {{formatnum|403,314}}
+| style="text-align:right;"| {{formatnum|236.4}}
+| [[Basse-terre]]
+|[[Idioma francés|Francés]]
+|-
+| style="text-align:center;"| {{bandera|Guayana Francesa}} {{bandera|EUR}}
+| style="text-align:center;"| [[Guayana Francesa]] <br /><small>Departamento de ultramar</small>
+| style="text-align:center;"| 1946
+| style="text-align:center;"| {{bandera|Francia}} [[Francia]]
+| style="text-align:right;"| {{formatnum|91,000}}
+| style="text-align:right;"| {{formatnum|259,109}}
+| style="text-align:right;"| {{formatnum|2.8}}
+| [[Cayena]]
+|[[Idioma francés|Francés]]
+|-
+| style="text-align:center;"| {{bandera|Martinica}} {{bandera|EUR}}
+| style="text-align:center;"| [[Martinica]] <br /><small>Departamento de ultramar</small>
+| style="text-align:center;"| 1946
+| style="text-align:center;"| {{bandera|Francia}} [[Francia]]
+| style="text-align:right;"| {{formatnum|1,100}}
+| style="text-align:right;"| {{formatnum|413,417}}
+| style="text-align:right;"| {{formatnum|375.8}}
+| [[Fort-de-France]]
+|[[Idioma francés|Francés]]
+|-
+| style="text-align:center;"| {{bandera|Francia}} {{bandera|EUR}}
+| style="text-align:center;"| [[San Martín (Francia)|San Martín]]<br /><small>Colectividad de ultramar</small>
+| style="text-align:center;"| 2007
+| style="text-align:center;"| {{bandera|Francia}} [[Francia]]
+| style="text-align:right;"| {{formatnum|53}}
+| style="text-align:right;"| {{formatnum|35,742}}
+| style="text-align:right;"| {{formatnum|674.3}}
+| [[Marigot (San Martín)|Marigot]]
+|[[Idioma francés|Francés]]
+|}
+<blockquote>Datos de superficie y población consultados en {{enlace roto|1=[https://www.cia.gov/library/publications/the-world-factbook/%7CCIA The World factbook]|2=https://www.cia.gov/library/publications/the-world-factbook/%7CCIA|bot=InternetArchiveBot}} actualizados 1 junio de 2016.</blockquote>
+
+== Demografía ==
+=== Población ===
+
+Es el tercer continente más poblado después de [[Asia]] y [[África]], también es uno de los menos densamente poblados, ello debido a su gran superficie. Tres cuartas partes de la población vive en ciudades.
+
+==== Proyecciones ====
+{| class="wikitable"
+!Año
+!Población Americana
+!Fuente
+|-
+|2030
+|{{Incremento}} {{formatnum|1108317015}}
+|<ref name=":02">{{Cita web|url=https://www.youtube.com/watch?v=PepBVOn-JUY|título=What Countries will be the Most Populous in Americas (2023 - 200,000) Americas Population|títulotrad=Qué países serán los más poblados de América (2023 - 200.000) Población de América|fechaacceso=2023-12-04|autor=GeMaLu Stats|idioma=Inglés}}</ref>
+|-
+|2040
+|{{Incremento}} {{formatnum|1175798360}}
+|<ref name=":02" />
+|-
+|2050
+|{{Incremento}} {{formatnum|1226844645}}
+|<ref name=":02" />
+|-
+|2060
+|{{Incremento}} {{formatnum|1271187625}}
+|<ref name=":02" />
+|-
+|2070
+|{{Incremento}} {{formatnum|1308262961}}
+|<ref name=":02" />
+|-
+|2080
+|{{Incremento}} {{formatnum|1337113297}}
+|<ref name=":02" />
+|-
+|2090
+|{{Incremento}} {{formatnum|1360608686}}
+|<ref name=":02" />
+|-
+|2100
+|{{Incremento}} {{formatnum|1388539180}}
+|<ref name=":02" />
+|}
+
+==== Características de la población ====
+
+La población en América varía según las condiciones de vida. La mayor parte de los habitantes de [[América Latina|Latinoamérica]] son jóvenes de entre los 15 y 24 años de edad, y la [[esperanza de vida]] ha aumentado considerablemente llegando a variar entre los 70 y 80 años de edad.{{citarequerida}} Además, más de la mitad de la población en la mayoría de los países es rural. [[Cuba]], [[Puerto Rico]], [[Chile]], [[Uruguay]], [[Costa Rica]] y [[Argentina]] son los países de [[América Latina]] con una estructura demográfica relativamente envejecida, pues la población de ''60 años o más'' es cercana, igual o superior al 10{{esd}}%. En países como [[Bolivia]], [[Haití]], [[Honduras]], [[Guatemala]], [[Paraguay]], [[Nicaragua]], [[Panamá]], [[República Dominicana]] y [[Venezuela]], existe una mayor población juvenil, predominando los jóvenes de entre los 20 y 25 años de edad. Mientras en [[Perú]], [[Ecuador]], [[México]], [[El Salvador]], [[Colombia]] y [[Brasil]] también la mayoría de sus habitantes son jóvenes, aunque en los últimos años se ha experimentado un progresivo envejecimiento poblacional relacionado con la disminución de la natalidad por debajo del reemplazo generacional.<ref>[https://datosmacro.expansion.com/demografia/natalidad Tasa de Natalidad por país 2024 - Datosmacro] recuperado el 29-06-2025.</ref> Lo mismo ocurre en los departamentos ultramarítimos de [[Guadalupe (Francia)|Guadalupe]], [[Guayana Francesa]] y [[Martinica]] (pertenecientes a [[Francia]]) y en países no latinos como [[Bahamas]], [[Belice]], [[Guyana]], [[Jamaica]], [[Surinam]], las [[Antillas Menores|Pequeñas Antillas]], [[Trinidad y Tobago]], incluyendo las dependencias [[Europa|europeas]] como las [[Antillas Neerlandesas]], [[Aruba]], [[Bermudas]] etc. En [[Estados Unidos]] y [[Canadá]] la mayor parte de sus habitantes es adulta, superando a la población juvenil, asemejándose al proceso ocurrido en [[Europa]], si bien en Canadá la situación es más pronunciada.<ref>Para entender parte de las afirmaciones aquí presentadas, independientemente de que si los valores numéricos son correctos o no, véase: [[Demografía]], [[Pirámide de población]], [[Índice de Friz]], [[Índice de Sundbärg]], [[Índice de Burgdöfer]], [[Índice de Swaroop]]</ref>
+
+==== Diversidad de género ====
+
+En América se presenta un equilibrio positivo entre [[hombres]] y [[mujeres]], siendo la tasa de mujeres un 3 o 5 % más que los hombres en la mayoría de los países.<ref>[http://datos.bancomundial.org/indicador/SP.POP.TOTL.FE.ZS?view=chart]</ref> En cuanto a la [[orientación sexual]], América presenta un panorama de opiniones y puntos de vista que en unos países difieren de otros; por ejemplo, en muchos de los países de las Antillas, y algunos no latinos como [[Belice]], [[Surinam]] y [[Guyana]] se manejan políticas donde los [[Homosexualidad|homosexuales]] son condenados a prisión, la única excepción es [[Puerto Rico]] que se halla dentro de los países más liberales y favorables en ese sentido, también en algunas dependencias de ultramar y en [[República Dominicana]] la homosexualidad es legal sin embargo este último no tiene leyes que los protejan. En el caso de Latinoamérica, en todos los países si es legal la diversidad sexual, aunque por un lado, en [[Panamá]], [[Perú]], [[Nicaragua]], [[Bolivia]], [[El Salvador]], [[Paraguay]], [[Guatemala]] y [[Honduras]] existen todavía actitudes [[Homofobia|homofóbicas]] y es aún considerado un ''tema tabú'' principalmente en los últimos, en cambio por otro lado en [[Uruguay]], [[Argentina]], [[Brasil]], [[Costa Rica]], [[Chile]], [[Colombia]], [[México]], [[Ecuador]] y [[Venezuela]] hay una mayor aceptación de la homosexualidad principalmente en los primeros; a nivel continental [[Canadá]] y la región norte de los [[Estados Unidos]] (donde los estados son más liberales) tienen la mayor diversidad de orientación sexual y aceptación de esta.<ref>{{cita web |url = http://old.ilga.org/Statehomophobia/ILGA_State_Sponsored_Homophobia_2012.pdf |título = State-sponsored Homophobia: A world survey of laws prohibiting same sex activity between consenting adults |apellido = Ottosson |nombre = Daniel |fecha = mayo de 2012 |editorial = International Lesbian and Gay Association (ILGA) |fechaacceso = 7 de mayo de 2013 |urlarchivo = https://web.archive.org/web/20121017205059/http://old.ilga.org/Statehomophobia/ILGA_State_Sponsored_Homophobia_2012.pdf |fechaarchivo = 17 de octubre de 2012 }}</ref> Actualmente, el [[matrimonio igualitario]] es legal en [[Canadá]], [[Argentina]], [[Brasil]], [[Chile]], [[Uruguay]], [[Puerto Rico]], [[Estados Unidos]], [[Ecuador]], [[Colombia]] y [[Costa Rica]], y también en algunos estados de [[México]].<ref>[http://www.elpais.com.co/elpais/colombia/noticias/estos-son-paises-han-aprobado-matrimonio-homosexual-mundo «Países donde es legal el matrimonio entre personas del mismo sexo.»] {{Wayback|url=http://www.elpais.com.co/elpais/colombia/noticias/estos-son-paises-han-aprobado-matrimonio-homosexual-mundo |date=20170220010925 }} ''ElPais'' (Colombia). 7 de junio del 2016.</ref>
+
+=== Etnografía ===
+
+La población americana está constituida por mil millones de habitantes aproximadamente, descendientes de tres grandes grupos étnicos, así como por el [[mestizaje]] entre estos: [[amerindio]]s y [[esquimal]]es (que constituyeron los habitantes autóctonos de América); [[Etnias de Europa|europeos]] (mayoritariamente de origen [[España|español]], [[Portugal|portugués]], [[Reino Unido|británico]], [[Francia|francés]], [[italia]]no, [[Alemania|alemán]], [[Países Bajos|neerlandés]], [[Dinamarca|danés]], [[pueblos eslavos|eslavo]] e [[Irlanda|irlandés]], entre otros, los cuales suman aproximadamente 573 millones de personas, equivalentes a un poco más del 50{{esd}}% de la población americana) y suponiendo a su vez, el mayor grupo étnico americano; y [[África|africanos]] [[África negra|subsaharianos]] descendientes de esclavos. Hay también descendientes de otros inmigrantes, más recientes, sobre todo [[Asia|asiáticos]], tanto del [[Oriente Medio|Medio]] como del [[Extremo Oriente]].
+
+Si bien es cierto, en mayor o en menor medida todos los países del continente poseen ascendencia europea, se considera culturalmente que esta es mayoritaria en países como [[Canadá]] y [[Estados Unidos]], [[Uruguay]], [[Argentina]], [[Costa Rica]]<ref>[http://www.redalyc.org/pdf/105/10503808.pdf Composición Étnica de las Tres Áreas Culturales del Continente Americano al Comienzo del Siglo XXI] {{Wayback|url=http://www.redalyc.org/pdf/105/10503808.pdf |date=20131022220348 }} p.197</ref>[[Cuba]], [[Puerto Rico]] y [[Brasil]].<ref name="ibge.gov.br 2010">{{cite web|url=http://www.ibge.gov.br/english/estatistica/populacao/censo2010/caracteristicas_da_populacao/tabelas_pdf/tab3.pdf|date=8 de noviembre de 2011|title=Censo Demográfi co 2010 Características da população e dos domicílios Resultados do universo|accessdate=12 de julio de 2014}}</ref> Sin embargo respecto los países latinoamericanos cuya mayoría de habitantes tienen fenotípicamente rasgos [[Blanco (persona)|europeos predominantes]], se ha observado que bajo pruebas genéticas poseen porcentajes notables de sangre amerindia y africana.<ref>{{cita publicación|apellidos1=Salzano|nombre1=Francisco M.|apellidos2=Sans|nombre2=M.|título=Interethnic admixture and the evolution of Latin American populations|publicación=PubMed|fecha=20 de marzo de 2013|doi=10.1590/s1415-47572014000200003|pmid=24764751|url=https://pmc.ncbi.nlm.nih.gov/articles/PMC3983580/|fechaacceso=29 de junio de 2025}}</ref> Los problemas raciales en América han ido descendiendo a lo largo de la historia, especialmente en forma legal, ya que la esclavitud ha sido totalmente abolida en todos los países. No obstante, existe racismo hacia minorías de origen [[amerindio]], [[Negro (persona)|africano]] o [[asiático]] en varios países de poblaciones predominantemente blancas.
+
+Por otro lado, los países donde la población mayoritaria es de ascendencia mixta o mestiza (entre europeos e indígenas y africanos) serían [[Paraguay]], [[El Salvador]], [[Honduras]], [[Panamá]], [[Nicaragua]], [[Ecuador]], [[México]], [[Chile]] y [[Colombia]]; en el caso de México y Honduras se suele tomar a la población indígena hispanizada o de ascendencia predominantemente indígena como mestizo. En [[Venezuela]] la población mestiza es casi la mitad de ese país, en otros países como [[Belice]], [[República Dominicana]], [[Perú]], [[Guatemala]], [[Brasil]] (pardos) y [[Bolivia]] los mestizos alcanzan dos quintos de la población de esos países.
+
+Los países donde el porcentaje de amerindios tienen una importante influencia en la población son de mayor a menor [[Bolivia]], [[Perú]], [[Guatemala]], [[Ecuador]] y [[México]].<ref>{{Cita web |url=http://www.infolatam.com/2014/10/14/ranking-infolatam-en-que-paises-viven-mas-indigenas-y-mejor-en-la-region/ |título=Página en infolatam.com |fechaacceso=10 de septiembre de 2016 |urlarchivo=https://web.archive.org/web/20160922231625/http://www.infolatam.com/2014/10/14/ranking-infolatam-en-que-paises-viven-mas-indigenas-y-mejor-en-la-region/ |fechaarchivo=22 de septiembre de 2016 }}</ref> En naciones como [[Uruguay]], [[Cuba]], [[República Dominicana]] y [[Haití]] casi no existen grupos indígenas nativos actualmente: el aporte indígena fue absorbido por la mayoría étnica de cada país en el momento de haber perdido la lengua materna. Por su parte, el aporte africano se encuentra presente con mayor fuerza en [[Haití]], [[Jamaica]], [[Trinidad y Tobago]], [[Cuba]], [[República Dominicana]], [[Belice]], [[Brasil]], [[Colombia]], [[Panamá]], [[Ecuador]] y [[Estados Unidos]]. Mientras tanto, en países como [[Chile]], [[El Salvador]], [[México]], [[Guatemala]], [[Paraguay]] y [[Argentina]] el aporte africano fue absorbido por la mayoría étnica de cada país, sin embargo conservan minorías importantes.
+
+Países como [[Estados Unidos]], [[Canadá]], [[Perú]] y [[Brasil]] poseen comunidades poblacionales de [[Asiáticos (Censo de los EE.UU.)|ascendencia asiática]] considerables (principalmente [[Pueblo chino|chinos]] y [[Pueblo filipino|filipinos]]),{{cr}} así ciudades como [[San Francisco (California)|San Francisco]], [[Los Ángeles]], [[Nueva York]], [[Seattle]], [[Vancouver]], [[Toronto]], [[Lima]] y [[San Pablo (Brasil)|San Pablo]] tienen [[Barrio chino|barrios]] enteros donde esta comunidad se consolida étnicamente. Por último países como [[Estados Unidos]], [[Brasil]], [[Ecuador]], [[Costa Rica]], [[Colombia]], [[Chile]], [[Venezuela]] y [[Argentina]] poseen comunidades de [[Pueblo árabe|origen árabe]] importantes, principalmente las que provienen de [[Líbano]], [[Siria]], [[Jordania]] y [[Sefardí|comunidades sefardíes]].{{cr}}
+
+=== Idiomas ===
+
+[[Archivo:Languages in America.png|miniaturadeimagen|derecha|Idiomas más hablados y más importantes de América]]
+El número total de idiomas de América sobrepasa con creces las cinco centenas, entre idiomas, dialectos y [[patois]]. Los principales idiomas son los correspondientes a los instaurados por los colonizadores europeos, seguidos por los [[lenguas indígenas de América|idiomas de las principales culturas indígenas americanas]].
+
+* El [[Idioma español|español]] es hablado por más de 400 millones de personas, concentrándose principalmente en [[México]], [[América Central|Centroamérica]] y [[América del Sur|Sudamérica]]. Existen además importantes comunidades hispanohablantes en [[Estados Unidos]], [[Canadá]] y un poco en [[Brasil]] y algunas [[Antillas|islas del Caribe]]. (''Véase [[distribución geográfica del idioma español]]'').
+* El [[Idioma inglés|inglés]] es hablado como lengua materna por más de 350 millones de personas. Es el idioma más hablado en [[Estados Unidos]], [[Canadá]], [[Jamaica]], [[Trinidad y Tobago]], [[Guyana]], y otras antiguas colonias o dependencias británicas en las [[Antillas Menores]] y el [[Océano Atlántico|Atlántico sur]]. Es oficial en [[Belice]] (hablado por solo un 3{{esd}}% de la población, pues el 50{{esd}}% de la misma es de habla española) y [[Puerto Rico]] donde está presente como segundo idioma oficial. En la costa caribeña de [[América Central]] es común encontrar dialectos de origen inglés, principalmente criollo, que son conocidos como ''patois'' o lenguas costeñas, algunos ejemplos son el [[mekatelyu|mekatelyu costarricense]], el [[Inglés criollo nicaragüense|kriol nicaragüense]] y el [[Criollo beliceño|beliceño]].<ref>{{cita web|apellidos1=Holm|nombre1=John|título=Central American English|url=https://benjamins.com/catalog/veaw.t2|editorial=John Benjamins Publishing Company|idioma=inglés|fecha=1983|fechaacceso=1 de julio de 2020}}</ref>
+* El [[Idioma portugués|portugués]] en América es el idioma oficial únicamente de [[Brasil]], con más de 200 millones de hablantes. Existen colonias importantes de inmigrantes brasileños y portugueses en [[Estados Unidos]], [[Canadá]] y [[Venezuela]] aunque muy minoritarios.
+* El [[Idioma francés|francés]] es hablado en América por más de 20 millones de francófonos (menos numerosos que en [[Europa]] o [[África]] pero distribuidos en las tres Américas). En [[Norteamérica]] se habla en [[Canadá]] en donde es idioma oficial, hablado principalmente en las provincias de [[Quebec]] (donde es mayoritario) y en [[Nuevo Brunswick]]; en las islas [[San Pedro y Miguelón]] en donde también es idioma oficial (colectividad territorial francesa); y en parte de los [[Estados Unidos]] (Estados de [[Maine]] y [[Luisiana]]). En la región de [[Centroamérica]] y el [[Caribe (región)|Caribe]]: es oficial en [[Haití]] y en varias islas de las [[Antillas Menores]] como en los departamentos franceses de [[Guadalupe (Francia)|Guadalupe]] y [[Martinica]], y en las islas de [[San Martín (Francia)|San Martín]] y [[San Bartolomé (Francia)|San Bartolomé]] (colectividades territoriales francesas), y además se habla en [[Dominica]] y [[Santa Lucía]]. En [[Sudamérica]]: es oficial en el departamento francés de la [[Guayana Francesa]].
+* El [[lenguas quechuas|quechua]] es la lengua indígena más hablada, con más de doce millones de personas. También es la más "internacional" de las lenguas originarias americanas, pues se habla en media docena de países. Es oficial en [[Bolivia]] y en el [[Perú]], en las zonas en que esta lengua predomina.<ref name="constitucion_peru">{{Cita web |url=http://pdba.georgetown.edu/Constitutions/Peru/per93reforms05.html |título=Constitución Política del Perú, 1993. Art. 48 |fechaacceso=24 de agosto de 2008 |cita=Son idiomas oficiales el castellano y, en las zonas donde predominen, también lo son el quechua, el aimara y las demás lenguas originarias del continente, según la ley}}</ref> También lo habla una considerable minoría en [[Ecuador]] (donde también es oficial a nivel territorial, junto al [[shuar]]), el sur de [[Colombia]], todo el norte de [[Argentina]] y el norte de [[Chile]].<ref name="eth">[http://www.ethnologue.com/show_country.asp?name=CL Chile profile], Ethnologue, retrieved October 10th, 2007</ref><ref>{{Cita web |url=http://www.sil.org/iso639-3/documentation.asp?id=cqu |título=SIL International |urlarchivo=https://web.archive.org/web/20080619064049/http://www.sil.org/iso639-3/documentation.asp?id=cqu |fechaarchivo=19 de junio de 2008 }}</ref>
+* Junto al quechua, el [[Idioma aimara|aimara]] es también oficial en Bolivia, mientras que en el Perú solo lo es donde prevalece.<ref>En el Perú no se ha desarrollado legislación que ponga en práctica la oficialidad constitucional del aimara, ni tiene uso oficial alguno en la administración del Estado, con una excepción: los programas rurales de [[Educación Bilingüe Intercultural|EBI]]</ref> Asimismo, el aimara constituye la primera lengua de un 18{{esd}}% de la población de Bolivia, y es el principal idioma [[amerindio]] del sur peruano y el norte chileno. También hay hablantes de esta lengua en el norte de Argentina.<ref name="eth" /><ref>(Hardman 2000: p. 1)</ref>
+* El [[criollo haitiano|creole]] es una [[lengua criolla]] basada principalmente en el francés, que es hablada en [[Haití]]. En [[Estados Unidos]], [[República Dominicana]], [[Bahamas]] y [[Islas Turcas y Caicos|Turcas y Caicos]] hay un número considerable de inmigrantes haitianos que lo hablan.
+* El [[idioma guaraní|guaraní]] es hablado por más de siete millones de personas, principalmente en [[Paraguay]], donde es idioma oficial.
+* Diversos idiomas nativos se hablan en la zona de [[Mesoamérica]], como el [[náhuatl]] (hablado por 1,5 millones de personas en [[México]]), el [[Idioma quiché|quiché]] (hablado por 1,8 millones de personas en [[Guatemala]] y [[México]]), las [[lenguas mayenses]] (en conjunto habladas por cinco millones de personas en [[México]] y [[América Central|Centroamérica]]), el zapoteco (hablado en [[Oaxaca]] por unas 800 mil personas, sobre todo del [[Istmo de Tehuantepec]], incluso muchas de ellas de origen europeo y árabe), el mixteco (hablado en [[Oaxaca]] y [[Estado de Guerrero|Guerrero]] por más de 500 mil personas) y el [[idioma purépecha|purépecha]] (el cual es hablado en Michoacán y es la lengua aislada de mayor número de hablantes en México, además de haber sido la lengua del antiguo imperio Tarasco), entre otras.
+* El [[idioma neerlandés|neerlandés]] es hablado en [[Surinam]] y es lengua oficial en las islas de [[Aruba]], [[Bonaire]], [[Curazao]], [[San Martín (Países Bajos)]], [[San Eustaquio]] e [[isla de Saba|Saba]].
+* En el territorio de [[Groenlandia]] es oficial el [[idioma groenlandés|groenlandés]].
+
+Algunas otras lenguas poseen un importante peso demográfico sin ser oficiales, entre ellas:{{cita requerida}}
+
+* El [[Idioma mapuche|mapudungún]] es la lengua nativa hablada por cerca de 440 mil [[mapuches]] en [[Chile]] y [[Argentina]].
+* El [[Idioma wayú|wayú]] o guajiro es una lengua indígena hablada por algo más de 400 mil personas en [[Colombia]] y [[Venezuela]].
+* El [[papiamento]] es una [[lengua criolla]] hablada en las islas de [[Aruba]], [[Bonaire]] y [[Curazao]].
+* Diversos idiomas, como el [[idioma alemán|alemán]] y el [[idioma italiano|italiano]], son aún hablados por los inmigrantes que llegaron a América durante fines del {{Siglo|XIX||s}} y a lo largo del {{siglo|XX||s}}. El [[idioma alemán|alemán]] es hablado predominantemente en la [[Región Sur de Brasil]], sur de [[Chile]] y en algunas regiones de la [[Argentina]], [[Costa Rica]] [[Perú]], [[Paraguay]], [[México]] y [[Venezuela]], entre otras. El [[bajo alemán]] es hablado en [[Paraguay]], [[Costa Rica]], [[México]], [[Estados Unidos]], [[Argentina]], [[Canadá]], [[Belice]] y [[Bolivia]]. El [[idioma italiano|italiano]] es hablado en [[Estados Unidos]], [[Canadá]], [[Costa Rica]], [[Argentina]], [[Brasil]], [[Perú]], [[Chile]], [[Uruguay]], [[Venezuela]], [[México]] y [[Ecuador]].
+* El [[idioma véneto|véneto]] es hablado principalmente en [[México]] y [[Brasil]].
+* El [[portuñol]] es un [[pidgin]] hablado en las zonas fronterizas de los países hispanohablantes con [[Brasil]]. La mezcla de los idiomas español y portugués dan lugar a la variante llamada ''[[Portuñol]]''.
+* El [[idioma japonés|japonés]] es hablado, en mayor grado, en [[Estados Unidos]], en el [[Brasil]] y en el [[Perú]], que son los países que albergan a la mayor cantidad de inmigrantes japoneses, aunque también lo hablan en los países con pequeñas colonias japonesas.
+* El [[idioma chino|chino]] es hablado, principalmente, en el [[Perú]], [[Estados Unidos]], [[Canadá]], [[Panamá]], [[Costa Rica]] y [[Venezuela]] (que son los países con mayor cantidad de inmigrantes) y, en menor medida, en otros países del continente, como [[Colombia]], [[Chile]], [[México]] y [[Argentina]].
+* El [[idioma galés|galés]] es hablado en la patagónica provincia [[argentina]] de [[Provincia del Chubut|Chubut]].
+* El [[idioma croata|croata]] es hablado en [[Chile]] por la gran comunidad de inmigrantes que habitan en las regiones de [[Región de Antofagasta|Antofagasta]] y [[Región de Magallanes y de la Antártica Chilena|Magallanes]].
+* El idioma auxiliar [[esperanto]] es hablado por unas 300 mil personas en países de todo el continente, con concentraciones notables en [[Brasil]], [[Argentina]], [[Perú]], [[Chile]], [[Costa Rica]], [[México]], [[Uruguay]], [[Paraguay]], [[Venezuela]], [[Colombia]], [[Estados Unidos]], [[Canadá]] y [[Cuba]].{{cr}}
+
+En América, los idiomas más estudiados como segunda lengua son: El inglés, en los países hispanófonos y francófonos; y, el español y francés, en los países anglófonos.
+
+=== Religión ===
+
+Históricamente, antes de la llegada de la colonización europea, la totalidad de la población era politeísta, con importantes rituales de origen maya, quechua, azteca, olmeca, etc. Con la llegada de los europeos, el cristianismo fue introducido en América, mientras el [[paganismo]] precolombino fue poco a poco desapareciendo, existen todavía Pequeñas minorías practicantes en países como [[México]], [[Perú]], [[Bolivia]] y [[Guatemala]]. No obstante a medida que los europeos traían esclavos africanos, se incorporaban otros rituales paganos como la [[santería]], el [[vudú]], etc., que tienen fuerte presencia en países como [[Estados Unidos]], [[Brasil]], [[Haití]], [[República Dominicana]], [[Cuba]], [[Colombia]] y [[Panamá]]. Desde las últimas décadas del {{Siglo|XIX||s}} la mayoría de los países no tienen religión oficial.
+
+Hoy en día, el cristianismo es la religión mayoritaria en todos los países del continente americano, pero con diferente manifestación. La religión principal dentro del cristianismo y de todo el contexto religioso de América, es el [[Iglesia católica|catolicismo]]. Históricamente, los países católicos han sido América Latina y del Caribe, mientras la América Anglosajona eran protestantes. Sin embargo, Canadá, pese a ser un país autodenominado «anglosajón», la religión católica es la mayoritaria porcentualmente. De mayor a menor, los países donde el catolicismo es profesado por más de un 60{{esd}}% de la población serían [[Paraguay]], [[Ecuador]], [[México]] y [[Perú]] (con más de 80{{esd}}%), [[Bolivia]], [[Venezuela]], [[Puerto Rico]], [[Argentina]], [[Colombia]] y [[Panamá]] (con más de 70{{esd}}%) [[República Dominicana]], [[Brasil]] y [[Costa Rica]] (con más de 60{{esd}}%), los países donde entre un 50-59{{esd}}% de su población es católica serían de mayor a menor [[Nicaragua]], [[Chile]], [[El Salvador]], [[Honduras]], y [[Haití]], si bien los países donde es la creencia más grande pero menos del 50{{esd}}% serían [[Guatemala]], [[Cuba]], [[Uruguay]], [[Belice]], y [[Canadá]]. En el caso de [[Estados Unidos]], la población católica representa un cuarto de la población de ese país.
+
+El segundo grupo cristiano más grande es el [[protestantismo]], y es la religión mayoritaria en [[Estados Unidos]], [[Jamaica]] y [[Guyana]]. En Estados Unidos los estados del suroeste pertenecen a la [[Iglesia Bautista]], mientras Nueva Inglaterra a la [[Iglesia Anglicana]], los estados de Dakota del Norte y Dakota del Sur a la [[Iglesia Metodista]] y el noroeste tiene presencia de Iglesias [[neopentecostales]]. Canadá fue en décadas anteriores un país [[protestante]] para la primera mitad del {{siglo|XX||s}}, aunque el [[catolicismo]] volvió a agarrar auge en la década de 1960, volviendo a ser un país [[católico]] como lo fue en el {{Siglo|XIX||s}}. Sin embargo, el [[protestantismo]] en ese país representa casi el 30{{esd}}%. En el caso de América Latina, la población protestante es minoría, aunque es creciente y agarra fuerza en esos países. Por ejemplo, [[Guatemala]] cuenta con un 40{{esd}}% de protestantes, seguido por [[Honduras]] con un 35{{esd}}%, [[Belice]] 33,2{{esd}}%, [[El Salvador]] 30{{esd}}% (países con más del 30{{esd}}% de protestantes) mientras países que superan el 20{{esd}}% serían [[Nicaragua]] 26,5{{esd}}%, [[Puerto Rico]] 24{{esd}}%, [[Haití]] 23{{esd}}%, [[Brasil]] 22,2{{esd}}% y [[Colombia]] 21{{esd}}%, caso contrario los países menos protestantes son [[Argentina]] con 9{{esd}}%, [[Paraguay]] 8{{esd}}%, [[México]] 7,4{{esd}}%, [[Ecuador]] 6{{esd}}% y [[Cuba]] 5{{esd}}%.
+
+En países como [[Brasil]], [[Haití]], [[Colombia]], [[Cuba]] y [[Panamá]] se suele mezclar los rituales del vudú y de la santería con el catolicismo, así como en [[México]], [[Ecuador]], [[Guatemala]], [[Perú]] y [[Bolivia]] se mezclan rituales indígenas junto con el catolicismo, denominando a cada uno un sincretismo religioso. Cabe mencionar que la [[secularización]] ha avanzado en la sociedad, principalmente en los países más desarrollados de la región o con alta democracia. Los países donde la población que se declara [[Ateísmo|atea]] o [[agnóstica]] esta elevada por más del 40{{esd}}% son [[Cuba]] 45{{esd}}% y [[Uruguay]] 40,5{{esd}}%, en [[Canadá]] alrededor del 30,7{{esd}}% se declara sin religión, mientras en [[Chile]] van casi por la cuarta parte de ese país. Otro país donde hay un incremento notable de número de ateos o no creyentes es [[Estados Unidos]] con un 18{{esd}}% seguido de cerca por [[Argentina]] donde una encuesta nacional (CONICET) dice que el 15{{esd}}% no tiene religión siendo el segundo grupo más grande después de los católicos. En contraste, los países donde casi toda su población (arriba del 95{{esd}}%) es religioso son [[Paraguay]] 98{{esd}}%, [[Puerto Rico]] 97{{esd}}%, [[Haití]] 96{{esd}}%, [[Bolivia]] 96{{esd}}%, [[Ecuador]] 95,5{{esd}}% y [[Perú]] 94,9{{esd}}%. Debido a la inmigración de [[Oriente Medio]] y [[Asia Oriental]], existen minorías de practicantes del [[islam]]ismo, [[judaísmo]], [[budismo]], [[confucianismo]], la Fe [[Baha'i]], entre otras religiones.
+
+== Economía ==
+En exportaciones e importaciones, en 2020, Estados Unidos fue el segundo exportador más grande del mundo (US $ 1,64 billones) y el mayor importador (US $ 2,56 billones). México fue el décimo mayor exportador e importador. Canadá fue el duodécimo exportador e importador más grande. Brasil fue el 24.º mayor exportador y el 28.º mayor importador. Chile fue el 45.º mayor exportador y el 47.º mayor importador. Argentina fue el 46.º mayor exportador y el 52.º mayor importador. Colombia fue el 54.º mayor exportador y el 51.º mayor importador; entre otros.<ref>[https://www.trademap.org/(X(1)S(wxymkd45vpinba45qduyc345))/Country_SelProduct.aspx?nvpm=1%7C%7C%7C%7C%7CTOTAL%7C%7C%7C2%7C1%7C1%7C2%7C1%7C1%7C2%7C1%7C1&AspxAutoDetectCookieSupport=1 Trade Map - List of exporters for the selected product in 2018 (All products)]</ref><ref>[https://en.abrams.wiki/products/market-intelligence Market Intelligence: Disclosing emerging opportunities and hidden risks]</ref><ref>{{Cite web|title=International Trade Statistics|url=https://www.trademap.org/tradestat/Country_SelProduct_TS.aspx?nvpm=1%7c%7c%7c%7c%7cTOTAL%7c%7c%7c2%7c1%7c1%7c1%7c2%7c1%7c2%7c1%7c1%7c1|access-date=2020-08-25|website=International Trade Centre}}</ref>
+
+La [[agricultura]] del continente es muy fuerte y variada. Países como [[Estados Unidos]], [[Brasil]], [[Canadá]], [[México]] y [[Argentina]] se encuentran entre los mayores productores agrícolas del planeta. En 2019, el continente dominó la producción mundial de [[soja]] (casi el 90% del total mundial, con Brasil, Estados Unidos, Argentina, Paraguay, Canadá y Bolivia entre los 10 más grandes del planeta), [[caña de azúcar]] (cerca del 55% del total mundial, con Brasil, México, Colombia y Guatemala entre los 10 más grandes del planeta), [[café]] (cerca del 55% del total mundial, con Brasil, Colombia, Honduras, Perú y Guatemala entre los 10 más grandes del planeta) y [[maíz]] (cerca del 48% del total mundial, con Estados Unidos, Brasil, Argentina y México entre los 10 más grandes del planeta). El continente también produce casi el 40% de [[Naranja (fruta)|naranja]] (con Brasil, EE. UU. Y México entre los 10 mayores productores), cerca del 37% de [[piña]] (con Costa Rica, Brasil, México y Colombia entre los 10 mayores productores), cerca del 35% de [[limón]] (con México, Argentina y Brasil entre los 10 mayores productores) y cerca del 30% de [[algodón]] (con EE. UU., Brasil, México y Argentina entre los 10 principales productores), entre varios otros productos.<ref>[http://www.fao.org/faostat/es/#data/QC/ Producción agrícola mundial 2019, de la FAO]</ref>
+
+En [[ganadería]], América también tiene producciones gigantes. En 2018, el continente produjo alrededor del 45% de la [[carne de vacuno]] del mundo (con EE. UU., Brasil, Argentina, México y Canadá entre los 10 mayores productores del mundo); aproximadamente el 36% de la [[carne de pollo]] del mundo (con EE. UU., Brasil y México entre los 10 mayores productores del mundo), y aproximadamente el 28% de la [[leche de vaca]] del mundo (con EE. UU. y Brasil entre los 10 mayores productores del mundo), entre otros productos.<ref>[http://www.fao.org/faostat/es/#data/QL/ Producción ganadera mundial en 2018, por la FAO]</ref>
+
+En términos industriales, el [[Banco Mundial]] enumera los principales países productores cada año, sobre la base del valor total de la producción. Según la lista de 2019, Estados Unidos tiene la segunda industria más valiosa del mundo (US $ 2,3 billones), México tiene la 12.ª industria más valiosa del mundo (US $ 217,8 mil millones), Brasil tiene la 13.ª industria más valiosa en del mundo (US $ 173,6 mil millones), Canadá tiene la 15.ª industria más valiosa del mundo (US $ 151,7 mil millones), Venezuela la 30 más grande (US $ 58,2 mil millones, pero depende del petróleo para obtener esta cantidad), Argentina fue la 31 más grande ($ 57.7 mil millones), Colombia el 46.º más grande ($ 35.4 mil millones), Perú el 50.º más grande ($ 28.7 mil millones) y Chile el 51.º más grande ($ 28, 3 mil millones), entre otros.<ref>[https://data.worldbank.org/indicator/NV.IND.MANF.CD?most_recent_value_desc=true Fabricación, valor agregado (US $ actuales)]</ref>
+
+En la producción de [[petróleo]], el continente tuvo 8 de los 30 mayores productores mundiales en 2020: Estados Unidos (1 °), Canadá (4 °), Brasil (8 °), México (14 °), Colombia (20 °), Venezuela (26 º), Ecuador (27 º) y Argentina (28 º).<ref>[https://www.eia.gov/international/data/world/petroleum-and-other-liquids/annual-petroleum-and-other-liquids-production Producción anual de petróleo y otros líquidos]</ref>
+
+En la producción de [[gas natural]], el continente tuvo 8 de los 32 mayores productores mundiales en 2015: Estados Unidos (1.º), Canadá (5.º), Argentina (18.º), Trinidad y Tobago (20.º), México (21.º), Venezuela (28.º), Bolivia (31.º) y Brasil (32.º).<ref>[http://www.iea.org/publications/freepublications/publication/KeyWorld2014.pdf IEA. Key World Energy Statistics 2014. Natural Gas.] {{Wayback|url=http://www.iea.org/publications/freepublications/publication/KeyWorld2014.pdf |date=20150405035039 }} Access date - 01/17/2021</ref><ref>{{Cita web |url=https://www.cia.gov/library/publications/the-world-factbook/rankorder/2249rank.html |título=CIA. The World Factbook. Natural gas - production. |fechaacceso=26 de abril de 2021 |fechaarchivo=15 de marzo de 2016 |urlarchivo=https://web.archive.org/web/20160315051210/https://www.cia.gov/library/publications/the-world-factbook/rankorder/2249rank.html |deadurl=yes }}</ref>
+
+En la producción de [[carbón]], el continente tuvo 5 de los 30 mayores productores mundiales en 2018: Estados Unidos (3.º), Colombia (12.º), Canadá (13.º), México (24.º) y Brasil (27.º).<ref>[https://www.bp.com/en/global/corporate/energy-economics/statistical-review-of-world-energy.html Revisión estadística de la energía mundial 2018]</ref>
+
+En la producción de [[Industria del automóvil|vehículos]], el continente tuvo 5 de los 30 mayores productores mundiales en 2019: Estados Unidos (2 °), México (7 °), Brasil (9 °), Canadá (12 °) y Argentina (28 °).<ref>[https://www.oica.net/category/production-statistics/2019-statistics/ Producción mundial de vehículos en 2019]</ref>
+
+En la producción de [[acero]], el continente tuvo 5 de los 31 mayores productores mundiales en 2019: Estados Unidos (4.º), Brasil (9.º), México (15.º), Canadá (18.º) y Argentina (31.º).<ref>{{Cita web |url=https://www.worldsteel.org/en/dam/jcr:391fbe61-488d-46d1-b611-c9a43224f9b8/2019%2520global%2520crude%2520steel%2520production.pdf |título=Producción mundial de acero bruto |fechaacceso=26 de abril de 2021 |fechaarchivo=30 de enero de 2020 |urlarchivo=https://web.archive.org/web/20200130161636/https://www.worldsteel.org/en/dam/jcr:391fbe61-488d-46d1-b611-c9a43224f9b8/2019%2520global%2520crude%2520steel%2520production.pdf |deadurl=yes }}</ref><ref>[https://www.worldsteel.org/media-centre/press-releases/2020/Global-crude-steel-output-increases-by-3.4--in-2019.html La producción mundial de acero bruto aumenta en 3,4% en 2019]</ref>
+
+En [[minería]], el continente tiene grandes producciones de [[oro]] (principalmente en Estados Unidos, Canadá, Perú, México, Brasil y Argentina);<ref>[https://pubs.usgs.gov/periodicals/ mcs2021 /mcs2021-gold.pdf Estadísticas de producción de oro del USGS]</ref> [[plata]] (principalmente en México, Perú, Chile, Bolivia, Argentina y EE. UU.)<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-silver.pdf Estadísticas de producción de plata del USGS]</ref> [[cobre]] (principalmente en Chile, Perú, EE. UU., México y Brasil);<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-copper.pdf Estadísticas de producción de cobre del USGS]</ref> [[platino]] (Canadá y EE. UU.)<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-platinum.pdf Estadísticas de producción de platino del USGS]</ref> [[mineral de hierro]] (Brasil, Canadá, EE. UU., Perú y Chile);<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-iron-ore.pdf Estadísticas de producción de mineral de hierro del USGS]</ref> [[zinc]] (Perú, EE. UU., México, Bolivia, Canadá y Brasil);<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-zinc.pdf Estadísticas de producción de zinc del USGS]</ref> [[molibdeno]] (Chile, EE. UU., Perú, México y Canadá);<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-molybdenum.pdf Estadísticas de producción de molibdeno del USGS]</ref> [[litio]] (Chile, Argentina, Brasil y Canadá);<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-lithium.pdf Estadísticas de producción de litio del USGS]</ref> [[plomo]] (Perú, EE. UU., México y Bolivia);<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-lead.pdf Estadísticas de producción de plomo del USGS]</ref> [[bauxita]] (Brasil, Jamaica, Canadá y EE. UU.)<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-bauxite-alumina.pdf Estadísticas de producción de bauxita del USGS]</ref> [[estaño]] (Perú, Bolivia y Brasil);<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-tin.pdf Estadísticas de producción de estaño del USGS]</ref> [[manganeso]] (Brasil y México);<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-manganese.pdf Estadísticas de producción de manganeso del USGS]</ref> [[antimonio]] (Bolivia, México, Guatemala, Canadá y Ecuador);<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-antimony.pdf Estadísticas de producción de antimonio del USGS]</ref> [[níquel]] (Canadá, Brasil, República Dominicana, Cuba y EE. UU.)<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-nickel.pdf Estadísticas de producción de níquel del USGS]</ref> [[niobio]] (Brasil y Canadá);<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-niobium.pdf Estadísticas de producción de niobio del USGS]</ref> [[renio]] (Chile y EE. UU.)<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-rhenium.pdf Estadísticas de producción de renio del USGS]</ref> [[yodo]] (Chile),<ref>[https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-iodine.pdf Estadísticas de producción de yodo del USGS]</ref> entre otros.
+
+{| class="wikitable"
+!'''[[Anexo:Países por PIB (PPA)|Países por PIB (PPA)]]2021'''<ref name=imf042021>{{cita web |url=https://www.imf.org/en/Publications/WEO/weo-database/2021/April/weo-report?c=512,914,612,614,311,213,911,314,193,122,912,313,419,513,316,913,124,339,638,514,218,963,616,223,516,918,748,618,624,522,622,156,626,628,228,924,233,632,636,634,238,662,960,423,935,128,611,321,243,248,469,253,642,643,939,734,644,819,172,132,646,648,915,134,652,174,328,258,656,654,336,263,268,532,944,176,534,536,429,433,178,436,136,343,158,439,916,664,826,542,967,443,917,544,941,446,666,668,672,946,137,546,674,676,548,556,678,181,867,682,684,273,868,921,948,943,686,688,518,728,836,558,138,196,278,692,694,962,142,449,564,565,283,853,288,293,566,964,182,359,453,968,922,714,862,135,716,456,722,942,718,724,576,936,961,813,726,199,733,184,524,361,362,364,732,366,144,146,463,528,923,738,578,537,742,866,369,744,186,925,869,746,926,466,112,111,298,927,846,299,582,487,474,754,698,&s=PPPGDP,&sy=2021&ey=2021&ssm=0&scsm=1&scc=0&ssd=1&ssc=0&sic=0&sort=country&ds=.&br=1 |título=''Report for Selected Country Groups and Subjects (PPP valuation of country GDP)''|obra=World Economic Outlook Database, Abril de 2021 |fechaacceso=8 de mayo de 2021 |formato=ASPX |autor=[[Fondo Monetario Internacional]] (FMI) |fecha=abril de 2021 |editorial=www.imf.org |idioma=en}}</ref>
+!'''[[Anexo:Países por PIB (PPA) per cápita|Países por PIB (PPA) per cápita]]Abril 2021'''<ref>{{Cita web|url=https://www.imf.org/en/Publications/WEO/weo-database/2021/April/weo-report|título=Report for Selected Countries and Subjects|fechaacceso=2021-06-03|sitioweb=IMF|idioma=en}}</ref>
+|-
+|
+{| class="wikitable"
+!Rango
+!País
+!Millones de USD
+|-
+|1
+|{{USA}}
+|22.675.271
+|-
+|2
+|{{BRA}}
+|3.328.459
+|-
+|3
+|{{MEX}}
+|2.613.797
+|-
+|4
+|{{CAN}}
+|1,978,816
+|-
+|5
+|{{ARG}}
+|1.015,008
+|-
+|6
+|{{COL}}
+|780,262
+|-
+|7
+|{{CHI}}
+|491,535
+|-
+|8
+|{{PER}}
+|439,262
+|-
+|9
+|{{DOM}}
+|208,957
+|-
+|10
+|{{ECU}}
+|201,194
+|-
+|11
+|{{GTM}}
+|158,570
+|-
+|12
+|{{VEN}} (2020)
+|144,737
+|-
+|13
+|{{PAN}}
+|131,807
+|-
+|14
+|{{CUB}} (2017)
+|128,500
+|-
+|15
+|{{CRI}}
+|107,095
+|-
+|16
+|{{BOL}}
+|105,063
+|-
+|17
+|{{PAR}}
+|98,929
+|-
+|18
+|{{URU}}
+|83,170
+|-
+|19
+|{{SLV}}
+|57,952
+|-
+|20
+|{{HND}}
+|57,649
+|-
+|21
+|{{NIC}}
+|36,964
+|-
+|22
+|{{TTO}}
+|36,413
+|-
+|23
+|{{HAI}}
+|34,189
+|-
+|24
+|{{JAM}}
+|28,209
+|-
+|25
+|{{GUY}}
+|18,357
+|-
+|26
+|{{BHS}}
+|13,254
+|-
+|27
+|{{SUR}}
+|8,992
+|-
+|28
+|{{BRB}}
+|4,136
+|-
+|29
+|{{BLZ}}
+|2,626
+|-
+|30
+|{{LCA}}
+|2,539
+|-
+|31
+|{{ATG}}
+|1,804
+|-
+|32
+|{{GRD}}
+|1,747
+|-
+|33
+|{{VCT}}
+|1,418
+|-
+|34
+|{{KNA}}
+|1,196
+|-
+|35
+|{{DMA}}
+|841
+|-
+|}
+|
+{| class="wikitable"
+!Rango
+!País
+!USD
+|-
+|1
+|{{USA}}
+|68,309
+|-
+|2
+|{{CAN}}
+|51,713
+|-
+|3
+|{{BHS}}
+|34,046
+|-
+|4
+|{{PAN}}
+|30,388
+|-
+|5
+|{{TTO}}
+|25,883
+|-
+|6
+|{{CHI}}
+|24,948
+|-
+|7
+|{{URY}}
+|23,474
+|-
+|8
+|{{GUY}}
+|23,258
+|-
+|9
+|{{ARG}}
+|22,141
+|-
+|10
+|{{KNA}}
+|20,730
+|-
+|11
+|{{CRI}}
+|20,667
+|-
+|12
+|{{MEX}}
+|20,266
+|-
+|13
+|{{DOM}}
+|19,800
+|-
+|14
+|{{ATG}}
+|18,126
+|-
+|15
+|{{BRA}}
+|15,643
+|-
+|16
+|{{COL}}
+|15,184
+|-
+|17
+|{{GRD}}
+|14,779 (2017)
+|-
+|18
+|{{SUR}}
+|14,703
+|-
+|19
+|{{BRB}}
+|14,329
+|-
+|20
+|{{LCA}}
+|13,942
+|-
+|21
+|{{bandera2|Paraguay}}
+|13,454
+|-
+|22
+|{{PER}}
+|12,985
+|-
+|23
+|{{VCT}}
+|12,811
+|-
+|24
+|{{ECU}}
+|11,331
+|-
+|25
+|{{DMA}}
+|11,231
+|-
+|26
+|{{JAM}}
+|10,294
+|-
+|27
+|{{SLV}}
+|8,891
+|-
+|28
+|{{BOL}}
+|8,832
+|-
+|29
+|{{GTM}}
+|8,648
+|-
+|30
+|{{BLZ}}
+|6,133
+|-
+|31
+|{{HND}}
+|5,700
+|-
+|32
+|{{NIC}}
+|5,648
+|-
+|33
+|{{HAI}}
+|2,962
+|-
+|34
+|{{VEN}}
+|*
+|-
+|35
+|{{CUB}}
+|*
+|}
+|}
+
+=== Monedas ===
+
+[[Archivo:Dollar11963A.JPG|miniaturadeimagen|Billete de un dólar estadounidense (utilizado en los Estados Unidos y otros países de América)]]
+
+[[Archivo:100 reais 2012 verso.png|miniaturadeimagen|Billete de 100 reales brasileños (utilizado en Brasil)]]
+
+{|class="wikitable sortable" style="text-align:left"
+|- align=center bgcolor=#ffffff style="color: black;"
+!width=30% style="sortable:#ffffff"| País
+!width=20% style="sortable:#ffffff"| Moneda
+|-
+| {{AIA}}, {{ATG}}, {{DMA}}, {{GRD}}, {{MSR}}, {{KNA}}, {{VCT}}, y {{LCA}}
+|[[Dólar del Caribe Oriental]] (EC$; XCD)
+|-
+| {{ARG}}
+| [[Peso (moneda de Argentina)|Peso argentino]] ($; ARS)
+|-
+| {{ABW}}
+| [[Florín arubeño]] (AWG)
+|-
+|{{BHS}}
+| [[Dólar bahameño]] (B$; BSD)
+|-
+|{{BRB}}
+|[[Dólar barbadense]] (Bds$; BBD)
+|-
+|{{BLZ}}
+|[[Dólar beliceño]] (Bz$; BZD)
+|-
+| {{BMU}}
+| [[Dólar bermudeño]] (BD$, BM$; BMD)
+|-
+| {{BOL}}
+| [[Boliviano (moneda de Bolivia)|Boliviano]] (Bs.; BOB)
+|-
+| {{BRA}}
+| [[Real brasileño|Real]] (R$; BRL)
+|-
+| {{CAN}}
+| [[Dólar canadiense]] (C$; CAD)
+|-
+| {{CHL}}
+| [[Peso (moneda de Chile)|Peso chileno]] ($; CLP)
+|-
+| {{COL}}
+|[[Peso colombiano]] ($, COL$; COP)
+|-
+| {{CRI}}
+| [[Colón (moneda de Costa Rica)|Colón]] (₡; CRC)
+|-
+| {{CUB}}
+| [[Peso cubano]] (CUP), [[Peso cubano convertible]] (CUC)
+|-
+| {{CUW}} {{SXM}}
+| [[Florín antillano neerlandés]]
+|-
+| {{DOM}}
+| [[Peso (moneda de República Dominicana)|Peso dominicano]] ($, RD$; DOP)
+|-
+| {{BES}} {{ECU}}, {{SLV}}, {{USA}}, {{TCA}}, {{VGB}}, {{VIR}}, y {{PRI}}
+| [[Dólar de los Estados Unidos|Dólar estadounidense]] ($; USD)
+|-
+| {{GRL}}
+| [[Corona danesa]] (DKK)
+|-
+| [[Archivo:Flag of Guadeloupe.svg|20px]] [[Guadalupe (Francia)|Guadalupe]], {{GUF}}, [[Archivo:Snake Flag of Martinique.svg|borde|20px]] [[Martinica]], [[Archivo:Flag of Saint Barthelemy.svg|20px]] [[San Bartolomé (Francia)|San Bartolomé]], [[Archivo:Flag of Saint-Martin.svg|20px]] [[Isla de San Martín|San Martín]] y {{bandera|San Pedro y Miquelón}} [[San Pedro y Miquelón]]
+| [[Euro]] (€; EUR)
+|-
+| {{GTM}}
+| [[Quetzal (moneda)|Quetzal]] (GTQ)
+|-
+| {{GUY}}
+| [[Dólar guyanés]] (GYD)
+|-
+| {{HTI}}
+| [[Gourde (moneda de Haití)|Gourde]] (HTG)
+|-
+| {{HND}}
+| [[Lempira (moneda)|Lempira]] (HNL)
+|-
+| {{CYM}}
+| [[Dólar de las Islas Caimán]]
+|-
+| {{SGS}}, e {{FLK}}
+| [[Libra malvinense]] (£, FL£; FKP)
+|-
+| {{JAM}}
+| [[Dólar jamaiquino]] ($, J$, JA$; JMD)
+|-
+| {{MEX}}
+| [[Peso (moneda de México)|Peso mexicano]] ($; MXN)
+|-
+| {{NIC}}
+| [[Córdoba (moneda de Nicaragua)|Córdoba]] (C$; NIO)
+|-
+| {{PAN}}
+| [[Balboa (moneda de Panamá)|Balboa]] (oficial) (B/.; PAB); [[Dólar de los Estados Unidos|Dólar estadounidense]] (curso legal) ($; USD)
+|-
+| {{PRY}}
+| [[Guaraní (moneda)|Guaraní]] (PYG)
+|-
+| {{PER}}
+| [[Sol (moneda de Perú)|Sol]] (S/; PEN)
+|-
+| {{SUR}}
+| [[Dólar surinamés]] (SRD)
+|-
+| {{TTO}}
+| [[Dólar trinitense]] ($, TT$; TTD)
+|-
+| {{URY}}
+| [[Peso uruguayo]] ($; UYU)
+|-
+| {{VEN}}
+| [[Bolívar (moneda)|Bolívar]] (Bs.S; VES)
+|}
+
+=== Población extranjera por país ===
+{{referencias|t=20200805}}
+{| class="wikitable"
+|-
+! País !! inmigrantes (cant.) !! inmigrantes (%) !! Países originarios
+|-
+| {{ARG}} || 1&nbsp;954&nbsp;100 || 4,74 % ||{{PAR}}, {{ITA}}, {{ESP}}, {{BOL}}, {{PER}}
+|-
+| {{VEN}} || 1&nbsp;505&nbsp;787 || 5,45 % ||{{COL}}, {{ESP}}, {{POR}}, {{ITA}}, {{PER}}
+|-
+| {{MEX}} || 1&nbsp;224&nbsp;169<ref>[https://datosmacro.expansion.com/demografia/migracion/inmigracion/mexico] México - Inmigración</ref>|| 0,99 % ||{{USA}}, {{ESP}}, {{GUA}}, {{ARG}}, {{FRA}}
+|-
+| {{CHI}} || 1&nbsp;119&nbsp;267<ref>[http://www.emol.com/noticias/Nacional/2018/04/09/901867/Extranjeros-en-Chile-superan-el-millon-110-mil-y-el-72-se-concentra-en-dos-regiones-Antofagasta-y-Metropolitana.html] Extranjeros en Chile superan el millón 110 mil y el 72% se concentra en dos regiones: Antofagasta y Metropolitana</ref>|| 6,1% || {{PER}}, {{COL}}, {{BOL}}, {{VEN}}, {{HAI}}
+|-
+| {{BRA}} || 938&nbsp;833 || 0,46 % ||{{POR}}, {{JAP}}, {{ITA}}, {{ESP}}, {{GER}}
+|-
+| {{DOM}} || 524&nbsp;632 || 5,06 % ||{{HAI}}, {{USA}}, {{ESP}}, {{Puerto Rico}}, {{ITA}}
+|-
+| {{CRI}} || 387&nbsp;243 || 9,05 % ||{{NIC}}, {{COL}}, {{USA}}, {{CHN}}, {{NED}} {{BEL}}
+|-
+| {{Puerto Rico}} || 350&nbsp;105 || 10,&nbsp;% || {{DOM}}, {{CUB}}, {{FRA}}, {{ESP}}, {{USA}}
+|-
+| {{PAN}} || 224&nbsp;000 || 6,7 % ||{{USA}}, {{COL}}, {{CHN}}, {{JAM}}, {{ESP}}
+|-
+| {{URU}} || 194&nbsp;000 || 2,67 % ||{{ESP}}, {{ARG}}, {{BRA}}, {{ITA}}, {{JAP}}
+|-
+| {{ECU}} || 131&nbsp;944 || 0,88 % ||{{COL}}, {{PER}}, {{VEN}}, {{BRA}}, {{ARG}}
+|-
+| {{COL}} || 120&nbsp;347 || 0,25 % ||{{VEN}}, {{USA}}, {{ECU}}, {{ESP}}, {{PER}}
+|-
+| {{GUA}} || 103&nbsp;100 || 0,65 % ||{{SLV}}, {{MEX}}, {{USA}}, {{GER}}, {{KOR}}
+|-
+| {{PAR}} || 101&nbsp;174 || 1,35 % ||{{BRA}}, {{ARG}}, {{BOL}}, {{USA}}, {{CHI}}
+|-
+| {{PER}} || 99&nbsp;610 || 0,21 % ||{{USA}}, {{CHN}}, {{BOL}}, {{ARG}}, {{ESP}}
+|-
+| {{BOL}} || 87&nbsp;338 || 1,06 % ||{{ARG}}, {{BRA}}, {{MEX}}, {{PER}}, {{CHI}}
+|-
+| {{CUB}} || 59&nbsp;410 || 0,53 % ||{{ESP}}, {{MEX}}, {{USA}}, {{VEN}}, {{RUS}}
+|-
+| {{SLV}} || 51&nbsp;010 || 0,77 % ||{{HND}}, {{GUA}}, {{MEX}}, {{NIC}}, {{ESP}}
+|-
+| {{NIC}} || 40&nbsp;911 || 0,69 % ||{{VEN}}, {{USA}}, {{SLV}}, {{CRI}}, {{ESP}}
+|-
+| {{HND}} || 32&nbsp;815 || 0,4 % ||{{SLV}}, {{NIC}}, {{USA}}, {{COL}}, {{ITA}}
+|-
+| {{BLZ}} || 15&nbsp;727 || 4,71 % ||{{GUA}}, {{USA}}, {{UK}}, {{CAN}}, {{BAH}}
+|-
+| {{HAI}} || 9866 || 4,71 % ||{{DOM}}, {{JAM}}, {{CAN}}, {{FRA}}, {{CUB}}
+|}
+
+=== Países por Índice de Desarrollo Humano (IDH) ===
+{| class="wikitable"
+! colspan="4" |Desarrollo Humano Muy Alto<ref name="undp" />
+|-
+!Puesto
+!País
+!IDH
+!Puesto mundial
+|-
+|1
+|{{CAN}}
+|{{Creciente}} 0,929
+|16
+|-
+|2
+|{{USA}}
+|{{Creciente}} 0,926
+|17
+|-
+|3
+|{{CHI}}
+|{{Creciente}} 0,851
+|43
+|-
+|4
+|{{ARG}}
+|{{Creciente}} 0,845
+|46
+|-
+|5
+|{{URY}}
+|{{Creciente}} 0,817
+|55
+|-
+|6
+|{{PAN}}
+|{{Creciente}} 0,815
+|57
+|-
+|7
+|{{BHS}}
+|{{Creciente}} 0,814
+|58
+|-
+|7
+|{{BRB}}
+|{{Creciente}} 0,814
+|58
+|-
+|9
+|{{CRI}}
+|{{Creciente}} 0,810
+|62
+|-
+! colspan="4" |'''Desarrollo Humano Alto'''
+|-
+!Puesto
+!País
+!IDH
+!Puesto mundial
+|-
+|10
+|{{TTO}}
+|{{Creciente}} 0,796
+|67
+|-
+|11
+|{{CUB}}
+|{{Creciente}} 0,783
+|70
+|-
+|12
+|{{GRD}}
+|{{Creciente}} 0,779
+|74
+|-
+|12
+|{{MEX}}
+|{{Creciente}} 0,779
+|74
+|-
+|12
+|{{KNA}}
+|{{Creciente}} 0,779
+|74
+|-
+|15
+|{{ATG}}
+|{{Creciente}} 0,778
+|78
+|-
+|16
+|{{PER}}
+|{{creciente}} 0,777
+|79
+|-
+|17
+|{{COL}}
+|{{Creciente}} 0,767
+|83
+|-
+|18
+|{{BRA}}
+|{{Creciente}} 0,765
+|84
+|-
+|20
+|{{ECU}}
+|{{Decreciente}} 0,759
+|86
+|-
+|20
+|{{LCA}}
+|{{Creciente}} 0,759
+|86
+|-
+|21
+|{{DOM}}
+|{{Creciente}} 0,756
+|88
+|-
+|22
+|{{DMA}}
+|{{Creciente}} 0,742
+|94
+|-
+|24
+|{{VCT}}
+|{{Creciente}} 0,738
+|97
+|-
+|24
+|{{SUR}}
+|{{Creciente}} 0,738
+|97
+|-
+|25
+|{{JAM}}
+|{{Estable}} 0,734
+|101
+|-
+|26
+|{{PRY}}
+|{{Creciente}} 0,728
+|103
+|-
+|27
+|{{BOL}}
+|{{Creciente}} 0,718
+|107
+|-
+|28
+|{{BLZ}}
+|{{Creciente}} 0,716
+|110
+|-
+|29
+|{{VEN}}
+|{{Decreciente}} 0,711
+|113
+|-
+! colspan="4" |Desarrollo Humano Medio
+|-
+!Puesto
+!País
+!IDH
+!Puesto mundial
+|-
+|30
+|{{GUY}}
+|{{Creciente}} 0,682
+|122
+|-
+|31
+|{{SLV}}
+|{{Creciente}} 0,673
+|124
+|-
+|32
+|{{GTM}}
+|{{Creciente}} 0,663
+|127
+|-
+|33
+|{{NIC}}
+|{{Creciente}} 0,660
+|128
+|-
+|34
+|{{HND}}
+|{{Creciente}} 0,634
+|132
+|-
+! colspan="4" |Desarrollo Humano Bajo
+|-
+|35
+|{{HAI}}
+|{{Creciente}} 0,510
+|170
+|}
+
+== Cultura ==
+Atendiendo a sus características culturales y económicas, el continente se puede dividir en [[América Latina]] y [[América Anglosajona]]. A su vez, [[América Latina]] se puede dividir entre [[Hispanoamérica]], [[Brasil]] y la América [[francófona]].
+
+=== América Anglosajona ===
+América Anglosajona, ubicada al norte, está conformada por dos grandes países: [[Estados Unidos]] y [[Canadá]]. En ellos que se habla principalmente el [[idioma inglés]] y se profesan mayoritariamente [[Protestantismo|religiones protestantes]], con la excepción de algunas regiones de habla francesa y religión católica en Canadá. Ambos tienen [[Proceso de urbanización|alto porcentaje de población urbana.]] En el aspecto económico son países con grandes valores de [[producto interno bruto|producto interno bruto total]] y [[Producto Interno Bruto per cápita|por habitante]], una economía tempranamente [[Industrialización|industrializada]] y muy altos [[Índice de desarrollo humano|índices de desarrollo humano]] (dentro de los 10 más altos del mundo). En esta zona se puede incluir Groenlandia, relacionada con Dinamarca, de [[Lenguas germánicas|lengua también germánica]] que comparte algunas de las características mencionadas.
+
+=== América Latina ===
+América Latina, ubicada al sur, con países donde se hablan principalmente [[idioma español|castellano]] y [[Idioma portugués|portugués]] y se profesa mayoritariamente la [[Catolicismo|religión católica]]. Tiene mayores porcentajes de población rural que EE.{{esd}}UU. y Canadá. En sus economías tiene un mayor peso el sector primario o extractivo (agricultura, ganadería, etc). La mayoría de los países están escasamente industrializados o solo [[País recientemente industrializado|recientemente industrializados]] salvo en los casos de [[México]], [[Brasil]] y [[Argentina]] que cuentan con una industria más pujante y en desarrollo que en el resto de los países de la zona, menores valores PIB per cápita y menores índice de desarrollo humano (algunos países, con índices muy bajos).<ref>{{Cita web|url=http://www.profesorenlinea.cl/geografiagral/U200_4MHyGeog.htm|título=Geografía física y humana de América Latina|fechaacceso=19 de noviembre de 2016|fecha=2015|editorial=Querelle y Cia Ltda.|ubicación=Santiago. Chile}}</ref><ref name=":0">{{Cita web|url=http://historiasegundonivel.blogspot.com.ar/2011/08/america-latina-y-anglosajona.html|título=América Latina y Anglosajona|fechaacceso=19 de noviembre de 2016|autor=Patricio Rover Casey|fecha=10 de agosto de 2011|editorial=Corporación Educacional Profesor Santiago Cohen}}</ref>
+
+La ubicación de los pequeños países y dependencias de lengua y tradición no latina del Caribe y la zona tropical es un asunto en discusión.<ref>{{Cita publicación|url=http://www.ungs.edu.ar/cm/uploaded_files/file/publicaciones/trama/bohoslavsky.html|título=¿Qué es América latina? El nombre, la cosa y las complicaciones para hablar de ellos.|apellidos=Bohoslavsky|nombre=Ernesto|publicación=Taller de Reflexión sobre América Latina|editorial=Universidad Nacional de General Sarmiento|fechaacceso=19 de noviembre de 2016|ubicación=Los polvorines.|isbn=978-987-630-110-7|año=2011}}</ref> Por sus características lingüísticas y culturales, países como Bahamas, Belice, Guyana, Jamaica, Trinidad y Tobago y otros países de las Pequeñas Antillas pueden incluirse en América Anglosajona.<ref name=":0" /> Sin embargo hay la posibilidad de incorporación del Caribe al concepto de América Latina por sus relaciones históricas comunes, por formas de desarrollo cultural similares. Así se incluiría al Caribe inglés y neerlandés.<ref>{{Cita publicación|url=http://revistas.ucr.ac.cr/index.php/reflexiones/article/view/10927|título=América Latina y el Caribe: sincretismo base para una nueva historia literaria.|apellidos=Pochet R.|nombre=Lina|fecha=1996|publicación=Revista Reflexiones|editorial=Facultad de Ciencias Sociales - Universidad de Costa Rica|número=Vol. 51, Núm. 1|fechaacceso=19 de noviembre de 2016|lugar-publicación=San José - Costa Rica}}</ref> Estos países y dependencias comparten la realidad económica del resto de América Latina. Desde este último criterio habría un límite evidente entre las dos Américas que sería la frontera entre EE.{{esd}}UU. y México y el [[estrecho de Florida]] que separa EE.{{esd}}UU. de Cuba.
+
+== Véase también ==
+{{lista de columnas|1|
+{{portal|América}}
+* [[Asociaciones de América]]
+* [[Antillas]]
+* [[América del Norte]]
+* [[América Central]]
+* [[América del Sur]]
+* [[América Septentrional]]
+* [[Cono Sur]]
+* [[Hispanoamérica]]
+* [[Iberoamérica]]
+* [[Anexo:Banderas de América]]
+* [[Anexo:División política de América]]
+* [[Anexo:Países de América por superficie]]}}
+
+== Notas y referencias ==
+{{listaref|3}}
+
+== Enlaces externos ==
+
+{{Commonscat|Americas|el continente americano}}
+{{Wikinoticias|Categoría:América}}
+{{wikcionario|América}}
+{{wikiatlas|América}}
+{{wikiquote|América}}
+{{Wikiviajes|América}}
+
+{{Control de autoridades}}
+{{ORDENAR:America}}
+[[Categoría:América| ]]

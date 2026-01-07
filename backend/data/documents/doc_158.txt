@@ -1,0 +1,76 @@
+{{Ficha de taxón 
+| name = Alegría
+| image = Impatiens balsamina Blanco2.424-cropped.jpg 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| ordo = [[Ericales]]
+| familia = [[Balsaminaceae]]
+| genus = [[Impatiens]]
+| species = '''I. balsamina'''
+| species_authority = [[Carlos Linneo|L.]]
+}}
+
+'''''Impatiens balsamina''''', de nombre común '''balsamina''', '''camantigue''', '''madama''' o '''alegría''', es una [[especie]] de la familia de las [[bálsamo caras]] nativa del sureste asiático. Se utiliza habitualmente como [[planta ornamental]] por su profusa floración.
+[[Archivo:Impatiens balsamina1.jpg|thumb|Hábito.]]
+[[Archivo:Impatiens balsamina0.jpg|thumb|Detalle de la flor.]]
+
+== Descripción ==
+Es una [[Hierba|herbácea]] [[planta perenne|perenne]] que puede comportarse como [[planta anual|anual]] en algunos climas. No suele sobrepasar los 60&nbsp;cm de altura, con [[tallo]]s acuosos y rectos muy ramificados. Las [[hoja]]s, de color verde claro, son simples, alternas, de forma lanceolada o elíptica, tienen [[peciolo]]s cortos y bordes muy aserrados.
+
+Las [[flor]]es surgen en las axilas de las hojas en racimos [[sésil]]es de hasta tres flores. La [[corola]] está formada por dos labios superiores, tres [[sépalo]]s, uno de ellos forma un tubo curvado lleno de [[néctar (botánica)|néctar]] y tres [[pétalo]]s desiguales en colores desde el blanco al amarillento o rojizo, aunque predominan los tonos rosas o púrpuras. Existen variedades simples, dobles o semidobles y su floración es muy abundante.
+El [[fruto]] es una cápsula ovoide que explota al tocarla esparciendo las [[semilla]]s.<br>
+Puede florecer durante todo el año.<ref>[http://www.hear.org/pier/species/impatiens_balsamina.htm Institute of Pacific Islands Forestry Pacific Island Ecosystems at Risk (PIER)]</ref>
+
+Heródoto refiere (Nueve Libros de la Historia, libro I, capítulo CXCIV) que se usaba en Babilonia para producir aceite, que preferían al aceite de oliva.
+
+== Cultivo ==
+Requiere exposición soleada evitando la insolación de mediodía. Riegos moderados que mantengan la tierra siempre húmeda, pero evitando el exceso que podría provocar pudrimiento de los tallos. <br>Si se cultiva en macetas conviene trasladar al interior, ya que no soporta el frío (mínimo de seguridad de unos {{esd|13|°C}}.), en una ubicación luminosa y reducir los riegos.<br> Es conveniente abonar durante el periodo vegetativo y trasplantar, si se cultiva en recipientes, cada primavera, ya que tiene un abundante sistema [[raíz (botánica)|radicular]].<br>Se multiplica por [[esqueje]]s y semillas. <br>
+Es propensa a infestaciones de [[fungus|hongos]], [[araña roja]], [[mosca blanca]] y  [[pulgón]].<ref>{{cita libro |apellido=Guzmán de Fasano |nombre=Dolores |enlaceautor= |título= El cuidado de las plantas de interior|url=https://books.google.es/books?id=FH3Yd_K8kKgC&lpg=PA57&dq=alegr%C3%ADa%20de%20la%20casa%2C%20planta&pg=PA57#v=onepage&q=alegr%C3%ADa%20de%20la%20casa,%20planta&f=false |fechaacceso=29 de septiembre de 2017 |idioma= español|editorial=Imaginador |isbn= NX1N-XA5-ZY7Z|páginas=57}}</ref> 
+
+== Taxonomía ==
+[[Archivo:Edwards's botanical register (9453442230).jpg|miniaturadeimagen|362x362px|Ilustración de 1841]]
+''Impatiens balsamina'' fue descrita por  [[Carlos Linneo]] y publicado en ''[[Species Plantarum]]'' 2: 938. 1753.<ref name="Trop">{{cita web |url=http://www.tropicos.org/Name/3100102 |título= ''Impatiens balsamina''|fechaacceso=6 de octubre de 2012 |formato= |obra= Tropicos.org. [[Jardín Botánico de Misuri]]}}</ref>
+;[[Etimología]]:
+'''''Impatiens''''': el nombre científico de estas plantas se deriva de ''impatiens'' (impaciente), debido a que al tocar las vainas de [[semilla]]s maduras estas explotan, esparciéndolas  a varios metros. Este mecanismo es conocido como ''[[balocoria]]'', o también como "liberación explosiva".<ref>[http://www.floradecanarias.com/impatiens.html ''Impatiens balsamina'' en Flora de Canarias]</ref>
+
+'''''balsamina''''': [[epíteto]]:
+;[[sinonimia (biología)|Sinonimia]]:
+{|
+|
+*''Balsamina angustifolia'' Blume	
+*''Balsamina balsamina'' (L.) Huth 
+*''Balsamina coccinea'' DC.	
+*''Balsamina cornuta'' DC.	
+*''Balsamina foeminea'' Gaertn.
+*''Balsamina hortensis'' Desp.	
+*''Balsamina lacca'' Medik.	
+*''Balsamina minutiflora'' Span.
+*''Balsamina mollis'' G.Don	
+|
+*''Balsamina odorata'' Buch.-Ham. ex D.Don	
+*''Balsamina racemosa'' Buch.-Ham. ex D.Don	
+*''Impatiens arcuata'' Benth.	
+*''Impatiens cornuta'' L.	
+*''Impatiens eriocarpa'' Launert	
+*''Impatiens lobbiana'' Turcz.	
+*''Impatiens longifolia'' Wight	
+*''Impatiens malayensis'' Griff.	
+*''Impatiens rosea'' Lindl.	
+*''Impatiens stapfiana'' Gilg<ref>[http://www.theplantlist.org/tpl/record/kew-2862179 ''Impatiens balsamina'' en PlantList]</ref>
+|}
+
+==Nombres comunes==
+* Bella Helena, adornos, belenes de México, capuchina de Cádiz, chinos de México, madamas de Cuba, miramelindos, nicaraguas.<ref>Colmeiro, Miguel: «Diccionario de los diversos nombres vulgares de muchas plantas usuales ó notables del antiguo y nuevo mundo», Madrid, 1871.</ref>
+
+==Referencias==
+{{listaref}}
+
+== Enlaces externos ==
+{{commonscat}}
+{{wikispecies}}
+
+
+{{Control de autoridades}}
+[[Categoría:Impatiens|balsamina]]
+[[Categoría:Plantas de flor]]

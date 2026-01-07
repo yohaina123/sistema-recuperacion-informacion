@@ -1,0 +1,21 @@
+El '''adeudo por domiciliación''' o '''domiciliación bancaria''' es un tipo de [[Transacción financiera|transacción]] u operación bancaria por la que el [[banco]] carga o adeuda un [[recibo]] en la [[cuenta bancaria]] de un cliente sin la intervención de este.<ref>{{Cita web |url=http://www.bde.es/clientebanca/es/Menu_Botonera/Glosario/O/Orden_de_domiciliacion.actualizaciones.html |título=Orden de domiciliación -  Portal del Cliente Bancario - Glosario - O |fechaacceso=1 de junio de 2016 |sitioweb=[[Banco de España]]}}</ref> El adeudo por domiciliación se define por los siguientes parámetros:
+* Corresponden habitualmente a abonos por servicios o usos de carácter periódico a cargo del consumidor final.
+* Son pagaderos a su presentación.
+* Debe constar como domicilio de pago el [[Código Cuenta Cliente]] (CCC)- o ''International Bank Account Number'' ([[IBAN]]), es decir entidad, Oficina, Domiciliaria, Dígitos de control y número de cuenta, aunque la carencia de este requisito es subsanable.<ref>{{Cita web |url=http://www.bde.es/bde/es/secciones/servicios/Particulares_y_e/Servicio_de_Recl/Criterios_de_bue/Efectos/Adeudo_de_recibos_domiciliados.html |título=Adeudo de recibos domiciliados |editorial=[[Banco de España]] |fechaacceso=19 de agosto de 2013 |urlarchivo=https://web.archive.org/web/20130404011544/http://www.bde.es/bde/es/secciones/servicios/Particulares_y_e/Servicio_de_Recl/Criterios_de_bue/Efectos/Adeudo_de_recibos_domiciliados.html |fechaarchivo=4 de abril de 2013}}</ref>
+* Existe autorización previa expresa por parte del titular de la cuenta de cargo para que todas las órdenes de adeudo de iguales características puedan ser imputadas en cuenta sin preaviso.
+* No implica financiación o anticipo de fondos para la Entidad Receptora, ni desplazamiento de valoración.
+
+Mediante este método se le da permiso a una empresa normalmente de servicios (agua, [[ayuntamiento]], [[teléfono]], gas, etc.) para que cobre automáticamente de la cuenta sin mediación de cliente. Este método también puede ser usado por un banco para ingresarse una cantidad de dinero de otro banco sin ningún coste. Una vez cobrado el adeudo, si este es menor de 3000€, se dispone de 30 [[días naturales]] + 2 [[día hábil|hábiles]] para deshacer el cobro.
+
+Aunque la regulación lo permita en algunos países, normalmente la domiciliación no conlleva gastos ni [[comisión bancaria|comisiones]] para el consumidor final, pero sí para la entidad ordenante. La entrada en vigor de la Directiva sobre la [[Zona Única de Pagos en Euros]] (Directiva 2007/64/CE de 13 de noviembre<ref>{{Cita web |url=http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32007L0064:ES:NOT
+ |título = Directiva 2007/64/CE del Parlamento Europeo y del Consejo, de 13 de noviembre de 2007 |editorial=Diario Oficial de la Unión Europea |fecha = 5 de diciembre de 2007 |fechaacceso = 19 de agosto de 2013 }}</ref>), sobre servicios de pago en el mercado interior, supone una modificación sustancial del adeudo por domiciliación, tanto en forma como en plazos.<ref>{{Cita web |url=http://europa.eu/legislation_summaries/internal_market/single_market_services/financial_services_banking/l33226_es.htm |título = Síntesis de la legislación de la UE. Nuevo marco jurídico para los pagos |editorial=europa.eu |fecha=2 de julio de 2010 |fechaacceso=19 de agosto de 2013}}</ref>
+
+== Véase también ==
+* [[Ingreso por domiciliación]]
+* [[Transferencia bancaria]]
+
+== Referencias ==
+{{Listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Banca]]

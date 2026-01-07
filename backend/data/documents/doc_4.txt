@@ -1,0 +1,1015 @@
+{{Ficha de demografía
+|país               = Andorra
+|imagen             = Population pyramid of Andorra 2016.png
+|imagen_tamaño      = 
+|imagen_pie         = Pirámide poblacional de Andorra 2016.
+<!-- principales -->
+|tamaño_de_la_población = 81.588
+|densidad           = 174,33 hab./km²
+|crecimiento        = {{creciente}} 1,72
+|natalidad          = 7
+|mortalidad         = 3,90
+|esperanza          = 90 años <small>(2012)</small>
+|esperanza_varones  = 88 años
+|esperanza_mujeres  = 92 años
+|mortalidad_infantil= 2,40
+|fertilidad         = 1,27
+<!-- pirámide poblacional -->
+|edad_0-14_años     = 13,87%
+|edad_15-64_años    = 72,54%
+|edad_65_años       = 13,58%
+<!-- nacionalidad -->
+|nación             = [[Nacionalidad andorrana|Andorrana]]
+|mayoría_étnica     = [[Blanco (persona)|Caucásicos]]
+|minoría_étnica     = 
+<!-- idioma -->
+|oficial            = 
+|hablados           = 
+}}
+[[Andorra]] cuenta con 81.588 habitantes y una [[densidad de población]] de 174 hab./km², según el censo de 2022. Debido a una política restrictiva de concesión de la nacionalidad, la población de nacionalidad andorrana solo constituye el 36,6% de los habitantes del país; el resto de la población, aun siendo mayoritaria, no dispone de derechos políticos.
+
+== Nacionalidades y evolución demográfica ==
+Según el censo de 2008, el 36,6% de la población del país (30.442 habitantes) es de nacionalidad andorrana, el 33,0% (27.476 hab.) es de nacionalidad [[España|española]], el 16,2% (13.518 hab.) es de nacionalidad [[Portugal|portuguesa]], el 6,2% (5.200 hab.) es de nacionalidad [[Francia|francesa]], y el 7,8% restante (6.502 hab.) es de otras nacionalidades.<ref name="Estadística">[https://web.archive.org/web/20081118141736/http://www.estadistica.ad/indexdee.htm Estadísticas de población de Andorra.] Ministerio de Justicia e Interior de Andorra</ref>
+{| class="wikitable" width=25% style="float:right; margin-left:8px"
+|+ Evolución demográfica de Andorra<ref name="Estadística" /><ref>[https://www.estadistica.ad/serveiestudis/web/banc_dades4.asp?tipus_grafic=&bGrafic=&formules=inici&any1=01/01/2010&any2=01/01/2021&codi_divisio=8&lang=3&codi_subtemes=233&codi_tema=2&chkseries= Departament d'Estadística] (2010-2021)</ref>
+|-
+!width=15% |Año
+!width=40% |Pob. total
+!width=30% |Pob. de nacionalidad andorrana
+!width=30% |% pob. nacionalidad andorrana
+!width=30% |Pob. de nacionalidad española
+!width=30% |% pob. nacionalidad española
+|-
+|1981 ||align=right|37.808||align=right|6.906||align=right|18,3%||align=right|22.025||align=right|58,3%
+|-
+|1986 ||align=right|46.967||align=right|7.952||align=right|16,9%||align=right|25.880||align=right|55,1%
+|-
+|1991 ||align=right|59.047||align=right|10.395||align=right|17,6%||align=right|28.028||align=right|47,5%
+|-
+|1996 ||align=right|64.479||align=right|13.019||align=right|20,2%||align=right|28.656||align=right|44,4%
+|-
+|2001 ||align=right|66.334||align=right|24.654||align=right|37,2%||align=right|26.251||align=right|39,6%
+|-
+|2006 ||align=right|81.222||align=right|29.535||align=right|36,4%||align=right|27.638||align=right|34,0%
+|-
+|2008 ||align=right|83.130||align=right|30.442||align=right|36,6%||align=right|27.476||align=right|33,0%
+|-
+|2010 ||align=right|85.015||align=right|30 441||align=right|35,8%||align=right|27 476||align=right|32,3%
+|-
+|2015 ||align=right|78.014||align=right|36 132||align=right|46,3%||align=right|17 512||align=right|22,4%
+|-
+|2018 ||align=right|80.275||align=right|37 144||align=right|46,2%||align=right|19 131||align=right|23,8%
+|-
+|}
+
+Los nacionales andorranos son minoría en su país, ya que solo forman el 36,6% de la población. Esto es debido a varios factores. 
+
+Por un lado, Andorra, situada en una zona aislada, ha tenido siempre una densidad de población baja. Por su condición de [[paraíso fiscal]], a partir de los años 60 se formó una potente industria comercial que, unido al desarrollo de [[estación de esquí|estaciones de esquí]], hizo que se necesitase un crecimiento demográfico, que fue dado por la inmigración, principalmente procedente de [[España]] y, en menor medida y más tarde, de [[Portugal]]. Debido a la bonanza económica del país, esta corriente inmigratoria sigue siendo importante. Por otro lado, Andorra ha sido durante el {{Siglo|XX||s}} muy restrictiva a la hora de otorgar la nacionalidad a los inmigrantes y a sus descendientes, por lo que el porcentaje de nacionales ha sido muy bajo desde los años 1960.
+
+Según la extremadamente restrictiva ''ley de adquisición de la nacionalidad'' vigente entre 1939 y 1995, solo podían disponer de nacionalidad andorrana aquellas personas nacidas en Andorra cuyo padre era de nacionalidad andorrana y residente en el país. Esta norma, aparte de ser considerada discriminatoria para las mujeres (pues a los hijos de andorranas y ''extranjeros'' se les negaba la nacionalidad, mientras que a los hijos de andorranos y ''extranjeras'' se les permitía adquirirla), hizo que a partir de los años 1950 el número de no nacionales superase a los de nacionalidad andorrana. 
+
+Durante los años 1980 y principios de los años 1990, la población de nacionalidad andorrana alcanzó sus proporciones más bajas, no superando el 20% de la población. Una norma de los años 1970 creó una categoría de habitantes [[apátrida]]s, eufemísticamente clasificados como ''nats a Andorra'' (hijos de un progenitor paterno no andorrano pero nacidos en Andorra), cuyo número hacia 1990 era cercano al de nacionales andorranos. Así, en 1993, el 82,3% de la población del país no disponía de la nacionalidad andorrana, por lo que no disponía de ningún derecho político y se encontraban discriminados administrativamente.
+
+En 1995 entró en vigor una nueva ley de adquisición de la nacionalidad, también muy restrictiva aunque no hasta los extremos de la norma de 1939. Con esta nueva ley, pueden adquirir la nacionalidad los nacidos en Andorra si uno de sus dos padres dispone de la nacionalidad, ha nacido en el país y tiene en el país su residencia permanente o si uno de su progenitores puede justificar su residencia principal y permanente en el país en los dieciocho años anteriores al nacimiento (reducido a diez años en una modificación de ley realizada en 2004<ref>{{enlace roto|1=[http://www.amb-andorre.ad/Llei%20qualificada%20de%20modificaci%F3%20de%20la%20Llei%20qualificada%20de%20la%20nacionalitat%20de%2027-5-04.pdf Llei 10/2004, del 27 de maig, qualificada de modificació de la Llei qualificada de la nacionalitat] |2=http://www.amb-andorre.ad/Llei%20qualificada%20de%20modificaci%F3%20de%20la%20Llei%20qualificada%20de%20la%20nacionalitat%20de%2027-5-04.pdf |bot=InternetArchiveBot }}</ref>). Pueden, además, solicitarla el resto de gente nacida en Andorra y los ''extranjeros'' que hayan vivido en el país durante más de 25 años (20 años desde el 2004) y superen un "examen de integración", donde deben de demostrar sus conocimientos en catalán y en cultura, historia, instituciones y tradiciones andorranas; además, deben de perder su nacionalidad anterior.<ref>{{Cita web |url=http://www.iea.ad/cres/publicacions/revista/ciutadans1/article5.html |título=Nacionalidad y voto. ''Centre de Recerca Sociològica del Govern d'Andorra'' |fechaacceso=25 de marzo de 2008 |urlarchivo=https://web.archive.org/web/20080520065058/http://www.iea.ad/cres/publicacions/revista/ciutadans1/article5.html |fechaarchivo=20 de mayo de 2008 }}</ref> A raíz de esto, la proporción de ciudadanos con nacionalidad aumentó a finales de los años 1990, especialmente entre 1998 y 1999. Durante el {{Siglo|XXI||s}} este porcentaje se ha estabilizado en torno al 36%.
+
+A los habitantes de Andorra que no disponen de la nacionalidad andorrana se les niega el [[derecho al voto]] y el derecho a presentarse a elecciones. También tienen restringida su participación en [[sindicato]]s, cuyos órganos ejecutivos deben de estar dominados por andorranos, aun siendo minoría en el mundo laboral. Además, los ciudadanos que no disponen de la nacionalidad andorrana no pueden ser presidentes ni poseer más del 33% del capital de una compañía. Estas limitaciones en los [[Derechos constitucionales|derechos básicos]] siguen afectando a más del 60% de la población del país, lo que ha sido criticado por su carácter discriminatorio y su anacronismo.<ref>[http://www.elpais.com/articulo/internacional/ANDORRA/Parlamento/andorrano/facilita/hijos/residentes/adquisicion/nacionalidad/elpepiint/19850801elpepiint_23/Tes/ El País 1 de agosto de 1985], [http://www.elpais.com/articulo/internacional/ANDORRA/examen/ser/andorrano/elpepiint/19851027elpepiint_18/Tes/ El País 27 de octubre de 1985], [http://www.elpais.com/articulo/internacional/RIBAS/_oSCAR/MARTi_ALANiS/_JOAN_/ARZOBISPO_DE_URGELL/ANDORRA/Constitucion/Andorra/seguira/limitando/derechos/poblacion/elpepiint/19920509elpepiint_5/Tes/ El País 9 de mayo de 1992], [http://www.elpais.com/articulo/sociedad/Andorra/solo/inmigrantes/sanos/elpporint/20060714elpepisoc_8/Tes/ El País 14 de julio de 2007]</ref>
+
+== Nacimientos y defunciones<ref>{{Cita web |url=http://www.estadistica.ad/serveiestudis/web/index.asp |título=Departament d'Estadística |fechaacceso=15 de febrero de 2011 |urlarchivo=https://web.archive.org/web/20101210081203/http://www.estadistica.ad/serveiestudis/web/index.asp |fechaarchivo=10 de diciembre de 2010 }}</ref> ==
+[[Archivo:Andorra population pyramid 2005.png|300px|thumb|Pirámide poblacional de Andorra 2005.]]
+
+{| class="wikitable"
+|-
+!
+! width="80pt"|Población (x 1000)
+! width="80pt"|Nacimientos
+! width="80pt"|Muertos
+! width="80pt"|Cambio natural
+! width="80pt"|Tasa de nacimientos (x 1000)
+! width="80pt"|Tasa de defunciones (x 1000)
+! width="80pt"|Cambio natural (x 1000)
+|-
+| 1948
+| align="right" |  6
+| align="right" |  92
+| align="right" |  58
+| align="right" |  34
+| align="right" | 16.6
+| align="right" | 10.5
+| align="right" | 6.1
+|-
+| 1949
+| align="right" |  6
+| align="right" |  85
+| align="right" |  48
+| align="right" |  37
+| align="right" | 14.6
+| align="right" | 8.2
+| align="right" | 6.4
+|-
+| 1950
+| align="right" |  6
+| align="right" |  94
+| align="right" |  61
+| align="right" |  33
+| align="right" | 15.5
+| align="right" | 10.1
+| align="right" | 5.4
+|-
+| 1951
+| align="right" |  6
+| align="right" |  104
+| align="right" |  63
+| align="right" |  41
+| align="right" | 16.7
+| align="right" | 10.1
+| align="right" | 6.6
+|-
+| 1952
+| align="right" |  6
+| align="right" |  98
+| align="right" |  49
+| align="right" |  49
+| align="right" | 16.1
+| align="right" | 8.0
+| align="right" | 8.0
+|-
+| 1953
+| align="right" |  6
+| align="right" |  101
+| align="right" |  53
+| align="right" |  48
+| align="right" | 17.6
+| align="right" | 9.3
+| align="right" | 8.4
+|-
+| 1954
+| align="right" |  6
+| align="right" |  96
+| align="right" |  51
+| align="right" |  45
+| align="right" | 17.3
+| align="right" | 9.2
+| align="right" | 8.1
+|-
+| 1955
+| align="right" |  6
+| align="right" |  108
+| align="right" |  55
+| align="right" |  53
+| align="right" | 18.5
+| align="right" | 9.4
+| align="right" | 9.1
+|-
+| 1956
+| align="right" |  6
+| align="right" |  110
+| align="right" |  61
+| align="right" |  49
+| align="right" | 17.7
+| align="right" | 9.8
+| align="right" | 7.9
+|-
+| 1957
+| align="right" |  6
+| align="right" |  111
+| align="right" |  47
+| align="right" |  64
+| align="right" | 17.6
+| align="right" | 7.4
+| align="right" | 10.1
+|-
+| 1958
+| align="right" |  7
+| align="right" |  138
+| align="right" |  55
+| align="right" |  83
+| align="right" | 20.4
+| align="right" | 8.1
+| align="right" | 12.3
+|-
+| 1959
+| align="right" |  7
+| align="right" |  157
+| align="right" |  57
+| align="right" |  100
+| align="right" | 21.9
+| align="right" | 7.9
+| align="right" | 13.9
+|-
+| 1960
+| align="right" |  8
+| align="right" |  180
+| align="right" |  73
+| align="right" |  107
+| align="right" | 23.0
+| align="right" | 9.3
+| align="right" | 13.7
+|-
+| 1961
+| align="right" |  9
+| align="right" |  185
+| align="right" |  61
+| align="right" |  124
+| align="right" | 21.3
+| align="right" | 7.0
+| align="right" | 14.3
+|-
+| 1962
+| align="right" |  10
+| align="right" |  242
+| align="right" |  72
+| align="right" |  170
+| align="right" | 25.1
+| align="right" | 7.5
+| align="right" | 17.6
+|-
+| 1963
+| align="right" |  11
+| align="right" |  262
+| align="right" |  75
+| align="right" |  187
+| align="right" | 24.2
+| align="right" | 6.9
+| align="right" | 17.3
+|-
+| 1964
+| align="right" |  12
+| align="right" |  275
+| align="right" |  77
+| align="right" |  198
+| align="right" | 23.3
+| align="right" | 6.5
+| align="right" | 16.8
+|-
+| 1965
+| align="right" |  13
+| align="right" |  308
+| align="right" |  75
+| align="right" |  233
+| align="right" | 23.9
+| align="right" | 5.8
+| align="right" | 18.1
+|-
+| 1966
+| align="right" |  14
+| align="right" |  292
+| align="right" |  88
+| align="right" |  204
+| align="right" | 20.9
+| align="right" | 6.3
+| align="right" | 14.6
+|-
+| 1967
+| align="right" |  15
+| align="right" |  330
+| align="right" |  93
+| align="right" |  237
+| align="right" | 22.1
+| align="right" | 6.2
+| align="right" | 15.8
+|-
+| 1968
+| align="right" |  16
+| align="right" |  375
+| align="right" |  96
+| align="right" |  279
+| align="right" | 22.9
+| align="right" | 5.9
+| align="right" | 17.0
+|-
+| 1969
+| align="right" |  18
+| align="right" |  390
+| align="right" |  113
+| align="right" |  277
+| align="right" | 22.0
+| align="right" | 6.4
+| align="right" | 15.6
+|-
+| 1970
+| align="right" |  19
+| align="right" |  395
+| align="right" |  102
+| align="right" |  293
+| align="right" | 20.9
+| align="right" | 5.4
+| align="right" | 15.5
+|-
+| 1971
+| align="right" |  20
+| align="right" |  414
+| align="right" |  91
+| align="right" |  323
+| align="right" | 20.7
+| align="right" | 4.5
+| align="right" | 16.1
+|-
+| 1972
+| align="right" |  21
+| align="right" |  487
+| align="right" |  110
+| align="right" |  377
+| align="right" | 23.2
+| align="right" | 5.2
+| align="right" | 18.0
+|-
+| 1973
+| align="right" |  22
+| align="right" |  475
+| align="right" |  132
+| align="right" |  343
+| align="right" | 21.3
+| align="right" | 5.9
+| align="right" | 15.4
+|-
+| 1974
+| align="right" |  24
+| align="right" |  545
+| align="right" |  116
+| align="right" |  429
+| align="right" | 22.8
+| align="right" | 4.8
+| align="right" | 17.9
+|-
+| 1975
+| align="right" |  26
+| align="right" |  515
+| align="right" |  88
+| align="right" |  427
+| align="right" | 20.1
+| align="right" | 3.4
+| align="right" | 16.6
+|-
+| 1976
+| align="right" |  27
+| align="right" |  469
+| align="right" |  143
+| align="right" |  326
+| align="right" | 17.6
+| align="right" | 5.4
+| align="right" | 12.2
+|-
+| 1977
+| align="right" |  27
+| align="right" |  469
+| align="right" |  122
+| align="right" |  330
+| align="right" | 17.1
+| align="right" | 4.4
+| align="right" | 12.0
+|-
+| 1978
+| align="right" |  29
+| align="right" |  441
+| align="right" |  140
+| align="right" |  301
+| align="right" | 15.2
+| align="right" | 4.8
+| align="right" | 10.4
+|-
+| 1979
+| align="right" |  31
+| align="right" |  420
+| align="right" |  110
+| align="right" |  310
+| align="right" | 13.7
+| align="right" | 3.6
+| align="right" | 10.1
+|-
+| 1980
+| align="right" |  33
+| align="right" |  577
+| align="right" |  153
+| align="right" |  424
+| align="right" | 17.3
+| align="right" | 4.6
+| align="right" | 12.7
+|-
+| 1981
+| align="right" |  37
+| align="right" |  560
+| align="right" |  156
+| align="right" |  404
+| align="right" | 15.3
+| align="right" | 4.3
+| align="right" | 11.0
+|-
+| 1982
+| align="right" |  39
+| align="right" |  630
+| align="right" |  127
+| align="right" |  390
+| align="right" | 16.2
+| align="right" | 3.3
+| align="right" | 10.0
+|-
+| 1983
+| align="right" |  41
+| align="right" |  563
+| align="right" |  157
+| align="right" |  406
+| align="right" | 13.8
+| align="right" | 3.8
+| align="right" | 10.0
+|-
+| 1984
+| align="right" |  42
+| align="right" |  472
+| align="right" |  164
+| align="right" |  308
+| align="right" | 11.2
+| align="right" | 3.9
+| align="right" | 7.3
+|-
+| 1985
+| align="right" |  44
+| align="right" |  557
+| align="right" |  165
+| align="right" |  392
+| align="right" | 12.8
+| align="right" | 3.8
+| align="right" | 9.0
+|-
+| 1986
+| align="right" |  46
+| align="right" |  547
+| align="right" |  179
+| align="right" |  368
+| align="right" | 11.9
+| align="right" | 3.9
+| align="right" | 8.0
+|-
+| 1987
+| align="right" |  48
+| align="right" |  527
+| align="right" |  176
+| align="right" |  351
+| align="right" | 11.0
+| align="right" | 3.7
+| align="right" | 7.4
+|-
+| 1988
+| align="right" |  49
+| align="right" |  572
+| align="right" |  206
+| align="right" |  366
+| align="right" | 11.6
+| align="right" | 4.2
+| align="right" | 7.4
+|-
+| 1989
+| align="right" |  51
+| align="right" |  634
+| align="right" |  209
+| align="right" |  425
+| align="right" | 12.5
+| align="right" | 4.1
+| align="right" | 8.4
+|-
+| 1990
+| align="right" |  53
+| align="right" |  628
+| align="right" |  191
+| align="right" |  437
+| align="right" | 11.9
+| align="right" | 3.6
+| align="right" | 8.3
+|-
+| 1991
+| align="right" |  57
+| align="right" |  678
+| align="right" |  217
+| align="right" |  461
+| align="right" | 11.9
+| align="right" | 3.8
+| align="right" | 8.1
+|-
+| 1992
+| align="right" |  60
+| align="right" |  729
+| align="right" |  219
+| align="right" |  510
+| align="right" | 12.1
+| align="right" | 3.6
+| align="right" | 8.5
+|-
+| 1993
+| align="right" |  63
+| align="right" |  723
+| align="right" |  211
+| align="right" |  512
+| align="right" | 11.4
+| align="right" | 3.3
+| align="right" | 8.1
+|-
+| 1994
+| align="right" |  65
+| align="right" |  704
+| align="right" |  184
+| align="right" |  520
+| align="right" | 10.9
+| align="right" | 2.8
+| align="right" | 8.0
+|-
+| 1995
+| align="right" |  64
+| align="right" |  702
+| align="right" |  219
+| align="right" |  483
+| align="right" | 11.0
+| align="right" | 3.4
+| align="right" | 7.5
+|-
+| 1996
+| align="right" |  64
+| align="right" |  700
+| align="right" |  197
+| align="right" |  503
+| align="right" | 10.9
+| align="right" | 3.1
+| align="right" | 7.8
+|-
+| 1997
+| align="right" |  65
+| align="right" |  730
+| align="right" |  197
+| align="right" |  533
+| align="right" | 11.2
+| align="right" | 3.0
+| align="right" | 8.2
+|-
+| 1998
+| align="right" |  66
+| align="right" |  781
+| align="right" |  235
+| align="right" |  546
+| align="right" | 11.9
+| align="right" | 3.6
+| align="right" | 8.3
+|-
+| 1999
+| align="right" |  66
+| align="right" |  823
+| align="right" |  207
+| align="right" |  616
+| align="right" | 12.5
+| align="right" | 3.1
+| align="right" | 9.3
+|-
+| 2000
+| align="right" |  66
+| align="right" |  747
+| align="right" |  259
+| align="right" |  488
+| align="right" | 11.3
+| align="right" | 3.9
+| align="right" | 7.4
+|-
+| 2001
+| align="right" |  66
+| align="right" |  777
+| align="right" |  237
+| align="right" |  540
+| align="right" | 11.8
+| align="right" | 3.6
+| align="right" | 8.2
+|-
+| 2002
+| align="right" |  67
+| align="right" |  749
+| align="right" |  218
+| align="right" |  531
+| align="right" | 11.2
+| align="right" | 3.3
+| align="right" | 8.0
+|-
+| 2003
+| align="right" |  70
+| align="right" |  721
+| align="right" |  221
+| align="right" |  500
+| align="right" | 10.3
+| align="right" | 3.2
+| align="right" | 7.2
+|-
+| 2004
+| align="right" |  75
+| align="right" |  814
+| align="right" |  281
+| align="right" |  533
+| align="right" | 10.9
+| align="right" | 3.8
+| align="right" | 7.1
+|-
+| 2005
+| align="right" |  78
+| align="right" |  828
+| align="right" |  276
+| align="right" |  552
+| align="right" | 10.7
+| align="right" | 3.6
+| align="right" | 7.1
+|-
+| 2006
+| align="right" |  80
+| align="right" |  843
+| align="right" |  260
+| align="right" |  583
+| align="right" | 10.6
+| align="right" | 3.3
+| align="right" | 7.3
+|-
+| 2007
+| align="right" |  82
+| align="right" |  826
+| align="right" |  230
+| align="right" |  596
+| align="right" | 10.1
+| align="right" | 2.8
+| align="right" | 7.3
+|-
+| 2008
+| align="right" |  84
+| align="right" |  875
+| align="right" |  237
+| align="right" |  638
+| align="right" | 10.4
+| align="right" | 2.8
+| align="right" | 7.6
+|-
+| 2009
+| align="right" |  84
+| align="right" |  838
+| align="right" |  272
+| align="right" |  566
+| align="right" | 9.9
+| align="right" | 3.2
+| align="right" | 6.7
+|-
+| 2010
+| align="right" |  
+| align="right" | 828
+| align="right" | 239
+| align="right" | 589
+| align="right" | 11,78
+| align="right" | 3,40
+| align="right" | 8,38
+|-
+| 2011
+| align="right" |  
+| align="right" | 793
+| align="right" | 275
+| align="right" | 518
+| align="right" | 11,37
+| align="right" | 3,94
+| align="right" | 7,43
+|-
+| 2012
+| align="right" |  
+| align="right" | 737
+| align="right" | 303
+| align="right" | 434
+| align="right" | 10,57
+| align="right" | 4,34
+| align="right" | 6,23
+|-
+| 2013
+| align="right" |  
+| align="right" | 637
+| align="right" | 239
+| align="right" | 398
+| align="right" | 9,10
+| align="right" | 3,42
+| align="right" | 5,68
+|-
+| 2014
+| align="right" |  
+| align="right" | 639
+| align="right" | 276
+| align="right" | 363
+| align="right" | 9,05
+| align="right" | 3,91
+| align="right" | 5,14
+|-
+| 2015
+| align="right" |  
+| align="right" | 659
+| align="right" | 282
+| align="right" | 377
+| align="right" | 9,19
+| align="right" | 3,93
+| align="right" | 5,17
+|-
+| 2016
+| align="right" |  
+| align="right" | 634
+| align="right" | 310
+| align="right" | 324
+| align="right" | 8,67
+| align="right" | 4,24
+| align="right" | 4,43
+|-
+| 2017
+| align="right" |  
+| align="right" | 588
+| align="right" | 323
+| align="right" | 265
+| align="right" | 7,86
+| align="right" | 4,32
+| align="right" | 3,54
+|-
+| 2018
+| align="right" |  
+| align="right" | 543
+| align="right" | 334
+| align="right" | 208
+| align="right" | 7,13
+| align="right" | 4,40
+| align="right" | 2,73
+|-
+| 2019
+| align="right" |  
+| align="right" | 539
+| align="right" | 301
+| align="right" | 238
+| align="right" | 6,95
+| align="right" | 3,88
+| align="right" | 3,07
+|-
+| 2020
+| align="right" |  
+| align="right" | 539
+| align="right" | 419
+| align="right" | 120
+| align="right" | 6,91
+| align="right" | 5,37
+| align="right" | 1,54
+|}
+
+== Población por parroquias ==
+{{VT|Organización territorial de Andorra}}
+El mayor núcleo de población del Principado es la capital, [[Andorra la Vieja]], con 24.574 habitantes (2008), lo que representa el 29,6% de la población andorrana. Las siguientes parroquias por población son [[Las Escaldas-Engordany]] (16.474 hab.) y [[Encamp]] (14.030hab.).
+
+<div style="float:left; width:80%;">
+{| class="wikitable"
+|-style="background: #CCC;" 
+| '''Parroquia'''
+| '''Población<br />(2008)'''<ref name="Estadística"/>
+| '''Superficie'''<br /><small>(en km²)</small>
+| '''Densidad<br />(2008)<br />'''<small>(en hab./km²)</small>
+|-
+| [[Canillo]] 
+| align="right"| 5.422  
+|align="right"|  121
+| align="right"| 45
+|-
+| [[Encamp]]  
+|align="right"|  14.030
+|align="right"|  74
+|align="right"|  190
+|-
+| [[Ordino]]  
+|align="right"|  3.686
+|align="right"|  89
+|align="right"|  41
+|-
+| [[La Massana]]  
+|align="right"|  9.355
+|align="right"|  61
+|align="right"|  153 
+|-
+| [[Andorra la Vieja]] (capital)
+|align="right"|  24.574
+|align="right"|  12
+|align="right"|  2.048 
+|-
+| [[San Julián de Loria]] 
+|align="right"|  9.595  
+|align="right"|  60
+|align="right"|  160 
+|- 
+| [[Las Escaldas-Engordany]]  
+|align="right"|  16.474
+|align="right"|  47
+|align="right"|  351
+|-style="background: #CCC;" 
+| '''Andorra'''
+| align="right"| 83.130
+|align="right"|  464
+|align="right"|  179
+|}
+</div>
+{{clear}}
+{| class="wikitable sortable"
+|+Población por núcleo, por quarto/vecindad y parroquia<br/>Fuente: Departamento de Estadística de Andorra (2019)<ref>{{cita web|título=Població per poble|url=https://web.archive.org/web/20210115202017/https://www.estadistica.ad/serveiestudis/web/banc_dades4.asp?tipus_grafic=&bGrafic=&formules=inici&any1=01/01/2019&any2=01/01/2019&codi_divisio=2782&lang=1&codi_subtemes=8&codi_tema=2&chkseries=|obra=Comuns / Censos parroquials dels Comuns|editorial=Departament d’Estadística del Govern d’Andorra|idioma=catalán|fecha=2019|fechaacceso=2 de noviembre de 2025}}</ref>
+![[Núcleo de población|Núcleo]]
+!Quarto/Vecindad
+!Parroquia
+!Población
+|-
+| colspan=2 |[[Andorra la Vella|Andorra]]
+| rowspan=2 |[[Andorra la Vella]]
+|19.383
+|-
+| colspan=2 |[[Santa Coloma de Andorra|Santa Coloma]]
+|3.057
+|-
+| colspan=3 |[[Escaldes-Engordany]]
+|14599
+|-
+| colspan=2 |Encamp
+| rowspan=4 |[[Encamp]]
+|7.575
+|-
+| colspan=2 |[[El Pas de la Casa]]
+|1.943
+|-
+| colspan=2 |[[Vila (Encamp)|Vila]]
+|1.943
+|-
+| colspan=2 |[[Les Bons]]
+|1.070
+|-
+|La Massana
+| rowspan=2 |La Massana
+| rowspan=8 |[[La Massana]]
+|5.353
+|-
+|[[Escàs]]
+|23
+|-
+| colspan=2 |[[Arinsal]]
+|1.641
+|-
+| colspan=2 |[[Anyós]]
+|866
+|-
+| colspan=2 |[[L'Aldosa de La Massana|Aldosa]]
+|770
+|-
+| colspan=2 |[[Sispony]]
+|760
+|-
+| colspan=2 |[[Erts]]
+|515
+|-
+| colspan=2 |[[Pal (La Massana)|Pal]]
+|515
+|-
+|Sant Julià de Lòria
+| rowspan=3 |Sant Julià de Lòria
+| rowspan="10" |[[Sant Julià de Lòria|Sant Julià]]
+|7636
+|-
+|[[Juberri]]
+|163
+|-
+|[[Aixovall]]
+|72
+|-
+| colspan=2 |[[Aixirivall]]
+|1.001
+|-
+| colspan=2 |[[Auvinyà]]
+|197
+|-
+| colspan=2 |[[Fontaneda (Andorra)|Fontaneda]]
+|108
+|-
+|[[Certers|Certès]]
+| rowspan=3 |[[Nagol]]
+|71
+|-
+|Nagol
+|70
+|-
+|[[Llumeneres]]
+|4
+|-
+| colspan=2 |[[Bixessarri]]
+|53
+|-
+|Ordino
+| rowspan=3 |Ordino
+| rowspan=7 |[[Ordino]]
+|3.034
+|-
+|[[El Serrat]]
+|219
+|-
+|[[Segudet]]
+|53
+|-
+|[[La Cortinada]]
+| rowspan=2 |La Cortinada
+|860
+|-
+|[[Arans]]
+|228
+|-
+| colspan=2 |[[Llorts]]
+|208
+|-
+| colspan=2 |[[Ansalonga]]
+|53
+|-
+|Canillo
+| rowspan=3 |Canillo
+| rowspan="11" |[[Canillo]]
+|2.213
+|-
+|[[Incles]]
+|292
+|-
+|[[Ransol]]
+|208
+|-
+| colspan=2 |[[El Tarter]]
+|722
+|-
+| colspan=2 |[[Soldeu]]
+|514
+|-
+| colspan=2 |[[El Forn]]
+|64
+|-
+| colspan=2 |[[Meritxell (Canillo)|Meritxell]]
+|60
+|-
+| colspan=2 |[[Prats (Canillo)|Prats]]
+|47
+|-
+|[[L'Aldosa de Canillo|Aldosa]]
+| rowspan=2 |Aldosa
+|184
+|-
+|Plans
+|13
+|-
+| colspan=2 |[[El Vilar]]
+|8
+|}
+
+== Lenguas ==
+{{AP|Lenguas de Andorra}}
+{{VT|Idioma español en Andorra}}
+
+El idioma oficial es el [[Idioma catalán|catalán]], lengua habitual del 43,8% de la población. El [[idioma español|castellano]] es la segunda lengua más hablada en el principado, con un 32,8% de la población que la tienen como lengua habitual. El [[Idioma portugués|portugués]] es la lengua habitual del 7,6% de la población y el [[idioma francés|francés]] del 7,1%. Sin embargo, el castellano es la [[lengua materna]] o primera lengua del 35,9% de la población, mientras que el catalán lo es para el 31,4%.<ref>[https://web.archive.org/web/20091007232815/http://www20.gencat.cat/docs/Llengcat/Documents/Dades%20origen%20territori%20i%20poblacio/Altres/Arxius/eulandorra2004.pdf Gobierno de Andorra.] Encuesta de usos lingüísticos de Andorra - 2004 </ref>
+
+Según un estudio de 2018 del Servicio de Política Lingüística del [[Gobierno de Andorra]], los idiomas más comunes en Andorra son:<ref name=Lenguas_2018>{{cita publicación|apellidos1=Riva González|nombre1=Silvia|título=Conocimientos y usos lingüísticos de la población de Andorra|publicación=https://www.cultura.ad/images/stories/Llengua/Documents/Coneixements_i_usos_llengua_2018.pdf|fecha=2018|página=9 y 15|fechaacceso=29 de marzo de 2022|idioma=catalán|editorial=Servicio de Política Lingüística del [[Gobierno de Andorra]]}}</ref>
+
+{| class="wikitable sortable"
+|+ Lenguas de Andorra (2018)<ref name=Lenguas_2018/>
+|-
+! Idioma !! Lengua materna !! Lengua habitual
+|-
+| [[Idioma español|Español]] || 43,2%|| 39,1%
+|-
+| [[Idioma catalán|Catalán]]  || 35,7% || 45,9%
+|-
+| [[Idioma portugués|Portugués]]  || 17,1% || 3,9%
+|-
+| [[Idioma francés|Francés]]  || 8,9% || 6,5%
+|-
+| Demás idiomas || 6,8% || 3,9%
+|}
+
+== Educación ==
+En Andorra conviven tres sistemas educativos: el francés, el español y el andorrano. Para el curso escolar 2004-2005, el sistema francés era seguido por 3.650 alumnos, el español por 3.499 y el andorrano por 3.328.<ref>[http://www.estadistica.ad/ Servicio de estudios del Ministerio de Finanzas]</ref>
+
+En 1997 se fundó la universidad del país, la [[Universidad de Andorra]]. Las carreras universitarias que ofrece son Administración y Gestión Empresarial, Enfermería, Informática, Magisterio, Comunicación, Humanidades, Derecho y Lengua catalana. Existen convenios de colaboración con diversas universidades españolas y francesas, que garantizan la correcta formación en todas las áreas del conocimiento.
+
+== Datos demográficos ==
+Datos según [[The World Factbook]]:
+
+'''Población:'''
+76.875 (2004)
+:Hombres: 40.085
+:Mujeres: 36.790
+'''Edad ternaria:'''
+<br />''0-14 años:'' 14,82% (hombres 5.922; mujeres 5.476)
+<br />''15-64 años:'' 73,21% (hombres 29.628; mujeres 26.661)
+<br />''Más de 65 años:'' 11,95% (hombres 4.535; mujeres 4.653) (2004)
+<br />'''Tasa de crecimiento de la población:''' -0,19% (2000)
+<br />'''Tasa de nacimientos:''' 10,58 nacimientos/1000 habitantes (2004)
+<br />'''Tasa de defunciones:''' 3,65 defunciones/1000 habitantes (2004)
+<br />'''Tasa de mortalidad infantil:''' 4,08 muertes/1000 nacimientos (2000)
+<br />'''Esperanza de vida:''' 
+<br />''Total:'' 83,46 años
+<br />''hombres:'' 80,56 años
+<br />''mujeres:'' 86,56 años (2000)
+<br />'''Tasa de fertilidad:''' 1,25 nacimientos/mujer (2000)
+'<br />'''Habitantes por nacionalidades:''' andorranos 35,72%, españoles 37,36%, portugueses 12,98%, franceses 6,62%, otros 7,29% (2004)
+<br />'''Religión:''' [[Iglesia católica|Católica]] (predominante)
+
+== Véase también ==
+* [[Andorra]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.estadistica.ad/ Servicio de Estudios. Ministerio de Finanzas.] Estadísticas del Principado de Andorra
+
+{{Control de autoridades}}
+[[Categoría:Demografía de Andorra| ]]

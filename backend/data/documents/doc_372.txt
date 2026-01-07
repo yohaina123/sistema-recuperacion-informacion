@@ -1,0 +1,29 @@
+{{Ficha de taxón
+| name = Ceuthostoma
+| image = 
+| image_caption = 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| ordo = [[Fagales]]
+| familia = [[Casuarinaceae]]
+| genus = Ceuthostoma
+| genus_authority = [[L.A.S.Johnson]], 1988
+| subdivision_ranks = species
+| subdivision = ver texto
+}}
+'''''Ceuthostoma''''' es un [[genus|género]] [[árbol|arbóreo]] con 2 [[especie]]s en la [[familia (biología)|familia]] ''[[Casuarinaceae]]''.
+
+== Especies aceptadas ==
+*''[[Ceuthostoma terminale]]'' L.A.S.Johnson, 1988
+*''[[Ceuthostoma palawanensis]]'' L.A.S.Johnson, 1988<ref name = TPL>[http://www.theplantlist.org/tpl1.1/search?q=Ceuthostoma ''Ceuthostoma'' en The Plant List, vers.1, 1, 2013]</ref>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{wikispecies}}
+*[https://www.google.es/search?q=Ceuthostoma&source=lnms&tbm=isch&sa=X&ei=FRReVJHUDsTbaryNgagO&ved=0CAkQ_AUoAg&biw=1016&bih=634 Iconografía en Google Imágenes]
+
+{{Control de autoridades}}
+[[Categoría:Casuarinaceae]]

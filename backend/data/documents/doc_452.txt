@@ -1,0 +1,136 @@
+{{Ficha de taxón
+| name = ''Cymbopogon''
+| image = YosriNov04Pokok Serai.JPG
+| image_width = 240px
+| image_caption = ''[[Cymbopogon citratus]]''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo = [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Panicoideae]]
+| tribus = [[Andropogoneae]]
+| genus = '''''Cymbopogon'''''
+| genus_authority = [[Spreng.]], 1815
+| subdivision_ranks = Especies
+| subdivision = <center>Ver texto</center>
+| synonyms = * ''Cymbanthelia'' [[Anderss.]]
+* ''Gymnanthelia'' [[Schweinf.]]<ref name = Poa/>
+}}
+'''''Cymbopogon''''' es un género de plantas de la familia [[Poaceae]],<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/cymbopog.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=26 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> con cerca de 55 especies originarias de las regiones cálidas y tropicales de Asia. Es un tipo de pasto perenne. 
+
+== Nombres comunes ==
+Se conoce como '''zacate limón''' o '''zacatelimón''' en [[Honduras]], [[El Salvador]], [[Costa Rica]], [[Nicaragua]] y [[México]]; es conocida como '''hierba luisa''' en [[Ecuador]], [[Chile]] y [[Perú]] (no confundir con el [[Aloysia citrodora|Cedrón]], el que se llama ''hierbaluisa''); se le denomina '''caña santa''' en la parte occidental de [[Cuba]] y '''limoncillo''' o '''yerba de calentura''' en la oriental; se le llama '''cedrón pasto''' en el [[Noroeste Argentino]] y '''pasto limón''' en el centro de [[Argentina]], suele utilizarse para tomar la infusión [[Mate (infusión)|mate]]; se le conoce como '''hierba de limón''' en [[Panamá]]; '''limonaria''' o '''limoncillo''' en [[Colombia]]; '''hoja té de limón''' en [[Guatemala]]; '''paja cedrón''' en [[Bolivia]]; '''mal ojillo''' o '''malojillo''' en [[Venezuela]]; '''limoncillo''' en [[República Dominicana]]; '''cedrón Kapi-í''' en [[Paraguay]]; en el [[español filipino]] de [[Filipinas]], país de la región donde la planta es originaria y comúnmente utilizada en la gastronomía, se conoce como '''tanglad'''; en [[Guinea Ecuatorial]] se denomina '''contrití''' que es una adaptación de 'country tea' por la influencia del [[pidgin]] nigeriano, no debe ser confundida con el [[cedrón]] o ''Aloysia citridora''. Es también conocida como '''té de limón''', '''pasto de limón''', '''lemongrass''' o '''pasto citronella'''.
+
+== Descripción ==
+Son plantas perennes [[cespitosa]]s, polígamas con tallos sólidos. Hojas generalmente aromáticas con olor a limón cuando son trituradas, una membrana ciliolada [[lígula]], láminas lineares, aplanadas. Inflorescencia como un par de racimos cortos, los racimos agregados en una panícula compuesta, falsa, densa, espatácea, terminal, raquis articulado arriba del par basal de espiguillas, aplanado, las espiguillas pareadas, el par basal con las espiguillas similares, sin aristas, estaminadas, los otros pares de espiguillas con una espiguilla sésil bisexual, aristada, y la otra espiguilla pedicelada estaminada o estéril, las 2 más o menos de igual tamaño, las 2 espiguillas y 1 entrenudo del raquis caedizos como una unidad, o la pedicelada desarticulándose; espiguillas sésiles lanceoladas, con 2 [[flósculo]]s, [[gluma]]s iguales, coriáceas, ocultadas por los flósculos, la inferior aplanada, carinada lateralmente, los márgenes superiores agudamente inflexos, la superior navicular, carinada hacia el ápice, 1–3-nervia, flósculo inferior estéril, lema inferior enervia, hialina, ciliada, pálea inferior ausente, flósculo superior bisexual, lema superior hialina, profundamente 2-lobada, cortamente aristada desde el seno, [[pálea]] superior diminuta o ausente, lodículas 2, estambres 3, estilos 2; espiguillas pediceladas similares a las espiguillas sésiles pero la gluma inferior redondeada, herbácea, pedicelos libres, flósculo inferior ausente, flósculo superior estaminado, lema superior hialina, estambres 3. Fruto una [[cariopsis]]; hilo punteado.<ref name = Trop/><ref name="FoC"> Shou-liang Chen & Sylvia M. Phillips: [http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200025088 ''Cymbopogon citratus'', S. 627 - el mismo texto en línea que el texto impresok], In: Wu Zheng-yi, Peter H. Raven & Deyuan Hong (Hrsg.): ''Flora of China'', Volume 22 - ''Poaceae'', Science Press und Missouri Botanical Garden Press, Beijing und St. Louis 2006, ISBN 1-930723-50-4.</ref>
+
+== Distribución geográfica ==
+
+Estas plantas son originarias de las zonas tropicales y subtropicales de Asia, África y Australia, y se han introducido en la América tropical. Varias especies tienen un fuerte aroma cítrico y se cultivan por sus aceites esenciales.<ref name=britannica>{{cita web |url= https://www.britannica.com/plant/oil-grass#ref119010|título= oil grass|fechaacceso= 2 de diciembre de 2024||autor= britannica.com |fecha= 8 Nov, 2024 |idioma= inglés}}</ref>
+
+== Taxonomía ==
+El género fue descrito por [[Curt Polycarp Joachim Sprengel]] y publicado en ''[[Plantarum Minus Cognitarum Pugillus]]'' 2: 14. 1815.<ref name="Trop">{{cita web |url=http://www.tropicos.org/Name/40019852 |título= ''Cymbopogon''|fechaacceso=17 de febrero de 2013 |obra=  Tropicos.org. [[Jardín Botánico de Misuri]]}}</ref> La [[especie tipo]] es: ''[[Cymbopogon schoenanthus]]'' <small>[[Spreng.]]</small>
+
+== Citología ==
+En lo referente a la [[Citología]], tiene un número de [[cromosoma]]s de: x = 5, o 10. 2n = 20, 22, 40, y 60.<ref name = Poa/>
+
+== Etimología ==
+[[Etimología|Etimológicamente]] '''''Cymbopogon''''' es un nombre genérico que deriva del [[idioma griego|griego]] ''kumbe'' = (barco) y ''pogon'' = (barba), refiriéndose a las muchas aristas y [[espata]]s parecidas a un barco.<ref name = Poa/>
+
+== Componentes singulares ==
+Cymbopogon citratus contiene [[citral]] que se obtiene por destilación al vapor de las hojas. La hierba de citronela (C. nardus) contiene [[geraniol]] (aceite de citronela).<ref name=britannica/>
+
+== Historia ==
+
+Francisco Hernández en el {{siglo|XVI||s}} relata el uso del zacate limón como antiespasmódico, antipalúdico, antitusígeno, carminativo, diaforético, ”dolor alcohólico”, estimulante y ”rubefaciente”.{{cr}} No es hasta el {{siglo|XX||s}} cuando la [[Sociedad Mexicana de Historia Natural]] vuelve a mencionarla y a recomendarla como antiespasmódico.{{cr}} Luis Cabrera poco después comenta que tiene efectos antiespasmódicos, aperitivos, eupépticos y sirve para la [[gastroenteritis]], y finalmente la Sociedad Farmacéutica de México reitera su uso como antiespasmódico y eupéptico.{{cr}}
+
+== Usos ==
+[[Archivo:Prepared lemon grass.JPG|miniaturadeimagen|240px|Pasto de limón preparado]]
+
+El pasto de limón se usa ampliamente en Asia como condimento culinario, particularmente en la [[Gastronomía del Sudeste Asiático]], en países como [[Tailandia]], [[Laos]], [[Camboya]], [[Indonesia]], [[Filipinas]] y [[Vietnam]]. También es ampliamente utilizada en [[Sri Lanka]] y en la [[cocina caribeña]]. Tiene un sabor y aroma similares al del limón y puede secarse, pulverizarse o usarse fresco. El tallo es difícil de ingerir, exceptuando la parte interna. Sin embargo, puede molerse finamente conservando el aceite aromático. El principal constituyente del aceite del pasto-limón es el [[citral]].
+
+Se usa comúnmente en infusiones de [[té]], [[sopa]]s y [[curry]]s, lo mismo que en pescados y mariscos. Se usa más frecuentemente como té en los países africanos.
+
+El pasto de limón del este de la India (''Cymbopogon flexuosus''), también conocido como pasto de cochin, pasto de Malabar, es originario de [[Camboya]], [[India]], [[Sri Lanka]], [[Birmania]] y [[Tailandia]] mientras que el pasto de limón del oeste (''Cymbopogon citratus'') se presume tiene su origen en [[Malasia]] mientras ambos son usados de manera intercambiable, la especie ''C. citratus'' tiene un perfil más orientado hacia la cocina. En la India la especie ''C. citratus'' es usada como hierba medicinal y en perfumes. La citronela (''[[Cymbopogon nardus]]'' y ''Cymbopogon winterianus'') es similar a las especies descritas arriba pero crece hasta una altura de 2 m y los tallos en la base son en color rojo.
+
+[[Archivo:Amarre de hierba luisa.jpg|miniaturadeimagen|Hierba luisa seca, presentación de venta en mercados callejeros en Bolivia.]]
+
+Estas últimas especies son usadas para la producción de [[aceite de citronela]], el cual se usa en jabones, como repelente de mosquitos, insecticidas, y velas, también en aromaterapia, la cual es famosa en [[Bintan]], [[Indonesia]]. Los principios químicos activos de la citronella, [[geraniol]] y [[citronelol]] son antisépticos, de ahí su uso en desinfectantes caseros y jabones. Al lado de la producción de aceite, el pasto citronella tiene uso culinario como “té de limón” o “de Ceylan”. En el [[Perú]] se usan solo las hojas en infusión. En [[Paraguay]] forma parte de uno de los [[yuyo]]s más populares para preparar la bebida denominada [[tereré]].
+
+[[Archivo:LEMON GRASS (8313631600).jpg|miniatura|Manojos de hierba limón listos para ser usados en la cocina filipina.]]
+
+== Aspectos de seguridad ==
+La [[Administración de Alimentos y Medicamentos|Administración de Alimentos y Medicamentos de los Estados Unidos]] ha declarado que el aceite esencial de limoncillo es generalmente reconocido como seguro en los alimentos para los usos tradicionales (estatus 'Generally Recognized As Safe', GRAS).<ref>{{Cite report |url=https://hdl.handle.net/1813/56130 |title=Lemongrass Oil Profile |last1=Baker |first1=Brian P. |last2=Grant |first2=Jennifer A. |date=2018 |publisher=New York State Integrated Pest Management, [[Cornell University]] |location=Geneva, New York|hdl=1813/56130|cita= El aceite de limoncillo se obtiene de tres especies diferentes: Cymbopogan flexuosus, C. citratus y C. pendulus. Sus usos como ingrediente activo de pesticidas son principalmente como agente antifúngico en el manejo poscosecha y como repelente de insectos. El aceite de limoncillo también tiene algunas propiedades herbicidas. El aceite esencial tiene un alto contenido de citral, que se considera el principal agente biológicamente activo. El aceite de limoncillo es un ingrediente alimentario común en muchas cocinas y no es tóxico para los humanos ni para la mayoría de las especies no objetivo. El limoncillo tiene un modo de acción no tóxico y se cree que representa un riesgo mínimo para la salud humana y el medio ambiente. (Lemongrass oil is derived from three different species: Cymbopogan flexuosus, C. citratus, and C. pendulus. Its uses as a pesticide active ingredient are primarily as an anti-fungal agent in post-harvest handling and as an insect repellent. Lemongrass oil also has some herbicidal properties. The essential oil is high in citral, which is considered the principal biologically active agent. A common food ingredient in many cuisines, lemongrass oil is non-toxic to humans and most non-target species. Lemongrass has a non-toxic mode of action and is believed to pose a minimal risk to human health and the environment).}}</ref>
+
+== Cultivo ==
+
+=== Enfermedades ===
+Una enfermedad es la pudrición de las raíces provocada por una humedad excesiva del suelo. El mejor método de evitarla es hacer un buen drenaje del suelo. 
+
+Otra enfermedad es la roya, provocada por un hongo, cuya aparición es favorecida por las primeras lluvias de otoño. Para combatirla se emplea un [[fungicida]] como el [[maneb]], en dosis de 2 kg/ha de producto comercial, durante 2 o 3 semanas.
+
+=== Rendimientos ===
+El primer año de cultivo el rendimiento es bajo. A partir del segundo año la producción de hoja fresca es de unas 9 tm/ha que se reducen a 5 tm de hoja seca. La relación entre el peso de hojas secas y el de las ramas frescas que las portan, es del 20 al 25% de éstas.
+
+== Lista parcial de especies ==
+* ''[[Cymbopogon ambiguus]]'' <small> [[A.Camus]]</small>
+* ''[[Cymbopogon arriani]]'' <small>[[Aitch.]]</small>
+* ''[[Cymbopogon bombycinus]]'' <small>([[R.Br.]]) [[Domin]]</small>
+* ''[[Cymbopogon citratus]]'' <small>([[DC.]]) [[Stapf]]</SMALL> (caña santa, limonaria, zacate limón)
+* ''[[Cymbopogon citriodorus]]'' <small>[[Heinrich Friedrich Link|Link]]</small>
+* ''[[Cymbopogon excavatus]]'' <small>Stapf ex [[Joseph Burtt Davy|Burtt Davy]]</small>
+* ''[[Cymbopogon flexuosus]]'' <small>(DC.) [[Otto Stapf|Stapf]]</small>
+* ''[[Cymbopogon martini]]'' <small>([[William Roxburgh|Roxb.]]) [[Will.Watson]]</small> (palmarosa)
+* ''[[Cymbopogon nardus]]'' <small>([[L.]]) [[Rendle]]</small> (citronela)
+* ''[[Cymbopogon obtectus]]'' <small>[[S.T.Blake]]</small>
+* ''[[Cymbopogon procerus]]'' <small>([[R.Br.]]) [[Domin]]</small>
+* ''[[Cymbopogon schoenanthus]]'' <small>[[Spreng.]]</small> - junco oloroso de Arabia, paja de camello de Arabia, paja de La Meca.<ref>Colmeiro, Miguel: «Diccionario de los diversos nombres vulgares de muchas plantas usuales ó notables del antiguo y nuevo mundo», Madrid, 1871.</ref>
+* ''[[Cymbopogon winterianus]]'' <small>[[Jowitt]] ex [[Norman Loftus Bor|Bor]]</small><ref>[http://www.theplantlist.org/tpl/search?q=Cymbopogon ''Cymbopogon'' en PlantList]</ref><ref>{{cita web|url=http://apps.kew.org/wcsp/namedetail.do?name_id=406108 |título=''Cymbopogon'' |work= World Checklist of Selected Plant Families}}</ref>
+
+== Composición química ==
+Las partes aéreas de la planta contienen un aceite esencial en el que se han identificado los monoterpenos [[alcanfor]], borneol, camfeno, cineal, [[citral]], [[citronelal]], citronelol, fenchona, geranial, [[geraniol]], 6-metil hep-5-en-ona, limoneno, linalol, mentol, mentona, mirceno, neral, acetato de nerol, [[nerol]], [[ocimeno]], [[alfa-pineno]], [[terpineol]], terpinoleno y los sesquiterpenos alfa-oxobisabolona, beta-cadineno y humuleno. En las hojas se han detectado el [[beta-sitosterol]] y los triterpenos cimbopogenol, cimbopogona y cimbopogonol. {{cr}}
+
+== Farmacología ==
+Varios estudios demuestran {{cr}} que el aceite esencial ejerce una actividad antibiótica contra las bacterias ''[[Staphylococcus aureus]]'', ''[[Bacillus subtilis]]'', ''[[Escherichia coli]]'', ''[[Pseudomona aeruginosa]]'', ''Mycobacterium smegmatis'', antimicótica contra los hongos ''[[Candida albicans]]'', ''C. pseudotropicalis'' y otros hongos; y antimutagénica.
+
+El extracto acuoso de las hojas ejerció una acción hipotérmica en ratas al ser administrado por vía intraperitoneal a la dosis de 0.05g/kg.{{cr}} Este mismo extracto presentó una actividad antiinflamatoria y diurética en ratas por vía intragástrica y también una actividad inhibitoria de la movilidad intestinal en ratones al administrarse por vía intraperitoneal, efecto que fue reproducido en íleon de conejo con una fracción insaponificable de la hoja y en íleon de rata con un extracto acuoso de las hojas.{{cr}}
+
+En el hombre, el extracto acuoso de la hoja provocó un estado de ansiedad en 16 voluntarios sanos, usando la prueba de Stroop Colour-word cuando fue administrado por vía oral a la dosis de 2-10g. El extracto en dosis de 4g persona presentó una actividad depresora del sistema nervioso central en adultos. El aceite esencial administrado en cápsulas a 22 voluntarios a la dosis de 140mg/día durante 60 días disminuyó ligeramente los niveles de colesterol, y de 8 individuos, de manera significativa.{{cr}}
+
+En 2006, un equipo de investigadores de la Universidad Ben Gurión de Israel ha investigado que la citronela de la especie Cymbopogon citratus causa apoptosis (muerte celular programada) de células cancerosas. Con estudios ''in vitro'', los investigadores han estudiado el efecto del citral, una molécula que se encuentra en la citronela, sus células normales y cancerosas. Utilizando una concentración de citrato de 44,5 µM, los investigadores notaron que la molécula induce la muerte programada en las células cancerosas.<ref>Dudai N., Weinstein Y., Krup M., Rabinski T., Ofir R. - ''Citral is a new inducer of caspase-3 in tumor cell lines'' - Planta Med., May 2005, vol.71, N.5, pag.484–8</ref>
+
+== Véase también ==
+* [[Aceite esencial]]
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+# Catasus Guerra, L. 1997. Las gramíneas (Poaceae) de Cuba, I. Fontqueria 46: [i–ii], 1–259.
+# Davidse, G. & R. W. Pohl. 1994. 161. Cymbopogon Sprengel. Fl. Mesoamer. 6: 390–391.
+# Davidse, G., M. Sousa Sánchez & A. O. Chater. (eds.) 1994. Alismataceae a Cyperaceae. Fl. Mesoamer. 6: i–xvi, 1–543.
+# Espejo Serna, A., A. R. López-Ferrari & J. Valdés-Reyna. 2000. Poaceae. Monocot. Mexic. Sinopsis Floríst. 10: 7–236 [and index].
+# Filgueiras, T. S. 2003. Cymbopogon. In Catalogue of New World Grasses (Poaceae): III. Subfamilies Panicoideae, Aristidoideae, Arundinoideae, and Danthonioideae. Contr. U.S. Natl. Herb. 46: 167–169.
+# Forzza, R. C. & et al. 2010. 2010 Lista de espécies Flora do Brasil. https://web.archive.org/web/20150906080403/http://floradobrasil.jbrj.gov.br/2010/.
+# Idárraga-Piedrahíta, A., R. D. C. Ortiz, R. Callejas Posada & M. Merello. (eds.) 2011. Fl. Antioquia: Cat. 2: 9–939. Universidad de Antioquia, Medellín.
+# Longhi-Wagner, H.M., V. Bittich, M. d. G. L. Wanderley & G. J. Shepherd. 2001. Poaceae. Fl. Fanerogâm. Estado São Paulo 1: i–xxv,.
+# McClure, F. A. 1955. Bamboos. In: J. R. Swallen, (ed.), Flora of Guatemala. Fieldiana, Bot. 24(2): 38–331.
+# Missouri Botanical Garden. MO Generic Names in Use
+# Morales, J. F. 2003. Poaceae. En: Manual de Plantas de Costa Rica. Vol. 3. B.E. Hammel, M.H. Grayum, C. Herrera & N. Zamora (eds.). Monogr. Syst. Bot. Missouri Bot. Gard. 93: 598–821.
+# Nasir, E. & S. I. Ali (eds). 1980-2005. Fl. Pakistan Univ. of Karachi, Karachi.
+# Renvoize, S. A. 1998. Gram. Bolivia i–xxx,. The Royal Botanic Gardens, Kew.
+# Sharp, D. & B. K. Simon. 2002. AusGrass: Grasses of Australia. CD-ROM, Version 1.0. CD–ROM.
+# Soreng, R. J., G. Davidse, P. M. Peterson, F. O. Zuloaga, E. J. Judziewicz, T. S. Filgueiras & O. Morrone. 2003 and onwards. On-line taxonomic novelties and updates, distributional additions and corrections, and editorial changes since the four published volumes of the Catalogue of New World Grasses (Poaceae) published in Contr. U.S. Natl. Herb. vols. 39, 41, 46, and 48. http://www.tropicos.org/Project/CNWG:. In R. J. Soreng, G. Davidse, P. M. Peterson, F. O. Zuloaga, T. S. Filgueiras, E. J. Judziewicz & O. Morrone Internet Cat. New World Grasses. Missouri Botanical Garden, St. Louis.
+# Atlas de las Plantas de la Medicina Tradicional Mexicana
+#Muñoz, F. 1993. Plantas medicinales y aromáticas. Mundi - Prensa.
+
+== Enlaces externos ==
+* [https://web.archive.org/web/20140503074207/http://www.medicinatradicionalmexicana.unam.mx/monografia.php?l=3&t=zacate%20lim%C3%B3n&id=7810 Atlas de las Plantas de la Medicina Tradicional Mexicana: Zacate limón]
+
+{{Control de autoridades}}
+[[Categoría:Cymbopogon| ]]
+[[Categoría:Plantas descritas por Sprengel]]
+[[Categoría:Plantas descritas en 1815]]
+[[Categoría:Plantas medicinales]]

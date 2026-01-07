@@ -1,0 +1,55 @@
+{{Ficha de taxón
+| name = ''Cephalostachyum''
+| image = Cephalostachyumpergracile.jpg
+| image_width = 250px
+| image_caption = ''Cephalostachyum pergracile''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Apogonia]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Bambusoideae]]
+| tribus = [[Bambuseae]]
+| subtribus = [[Melocanninae]]
+| alliance = 
+| genus = '''Cephalostachyum'''
+| genus_authority = [[Munro]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = 
+Ver texto.
+}}
+
+'''''Cephalostachyum''''' es un [[Genus|género]] de plantas [[herbácea]]s de la [[familia (biología)|familia]] de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/cephalos.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=22 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario de [[Madagascar]], [[India]], [[República Popular China|China]] e [[Indochina]].<ref name = Poa /> Su hábitat es de [[montaña]] hasta las tierras bajas de los [[bosque]]s.
+
+== Especies ==
+* ''[[Cephalostachyum burmanicum]]''
+* ''[[Cephalostachyum capitatum]]''
+* ''[[Cephalostachyum chevalierii]]''
+* ''[[Cephalostachyum langbianense]]''
+* ''[[Cephalostachyum latifolium]]''
+* ''[[Cephalostachyum mindorensis]]''
+* ''[[Cephalostachyum pergracile]]''
+* ''[[Cephalostachyum perrieri]]''
+* ''[[Cephalostachyum scandens]]''
+* ''[[Cephalostachyum viguieri]]''
+* ''[[Cephalostachyum virgatum]]''
+
+== Citología ==
+
+El [[cromosoma|número cromosómico]] básico del género es x = 12, con números cromosómicos somáticos de 2n = 72. 6  ploide.<ref name = Poa />
+
+== Taxonomía ==
+Se han excluido las siguientes especies:
+* ''Cephalostachyum griffithii'' <small>([[Munro]]) [[Kurz.]]</small>, cambia a ''[[Teinostachyum griffithii]]'' <small>[[Munro]]</small>
+* ''Cephalostachyum malayaense'' <small>[[Henry Nicholas Ridley|Ridl.]]</small>, cambia a ''[[Dendrocalamus pendulus]]'' <small>Ridl.</small>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://images.google.co.uk/images?q=Cephalostachyum&safe=active Imágenes en Google]
+* [http://www.kew.org/data/grasses-db/www/gen00114.htm Grassbase - The World Online Grass Flora]
+
+{{Control de autoridades}}
+[[Categoría:Cephalostachyum| ]]

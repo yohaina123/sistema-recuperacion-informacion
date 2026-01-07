@@ -1,0 +1,87 @@
+{{Ficha de taxón 
+| name = Anonáceas
+| image = Cananga odorata flowers.jpg
+| image_width = 256px
+| image_caption = ''Cananga odorata''
+| regnum = [[Plantae]] 
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| ordo = [[Magnoliales]]
+| familia = '''Annonaceae'''
+| familia_authority = [[Antoine Laurent de Jussieu|Juss.]], 1789
+| subdivision_ranks = Géneros
+| subdivision = 
+'''[[Anexo:Géneros de Annonaceae|Lista de géneros sensu APWeb]]'''
+| synonyms =
+* Hornschuchiaceae [[J.Agardh]]
+* Monodoraceae J.Agardh
+}} 
+
+Las '''anonáceas''' ('''Annonaceae''') son una familia de [[Magnoliophyta|angiospermas]] del [[Orden (biología)|orden]] [[Magnoliales]]. Consta de 130 [[Género (biología)|géneros]] con unas 2300 [[especie]]s que se distribuyen por los trópicos del [[Nuevo Mundo|Nuevo]] y [[Viejo Mundo]], hasta el norte de [[Australia]] y las islas del Pacífico.
+Forman parte del complejo ranaliano lo que las hace tener una historia evolutiva muy antigua.
+
+== Descripción ==
+[[Archivo:Asimina triloba1.jpg|thumb|240px|Frutos y hojas de ''[[Asimina triloba]]''.]]
+* [[Árbol]]es (a veces con [[raíz tabular|raíces tabulare]]s o con [[neumatóforo]]s), [[arbusto]]s o raramente [[subarbusto]]s o [[trepadora]]s, a veces con [[xilopodio]], aromáticos, con [[indumento]] de pelos simples, estrellados o escamosos.
+* [[Hoja]]s simples, enteras, alternas, dísticas, rara vez espirales, con [[Terminología descriptiva de las plantas#Venación de las hojas|nerviación]] craspedódroma a broquidódroma, sin [[estípula]]s. [[Estoma]]s paracíticos. [[Idioblasto]]s presentes, oleosos o mucilaginosos. [[esclereida|Astrosclereida]]s y [[esclereida|osteoesclereida]]s presentes.
+* [[Tallo]]s con leño característico que presenta bandas tangenciales concéntricas continuas de parénquima, y vasos pequeños, radios homogéneos a débilmente heterogéneos, uniseriados o más frecuentemente multiseriados. Nodos trilacunares.
+* [[Vegetal|Planta]]s dioicas, raramente monoicas (algunas especies de ''[[Uvariopsis]]'') o androdioicas (en ''[[Pseuduvaria]]'', ''[[Greenwayodendron]]'' y ''[[Diclinanona]]'').
+* [[Flor]]es solitarias, pareadas o en fascículos, terminales, axilares o supraaxilares, apareciendo sobre troncos o ramas, raramente en serpollos subterráneos, perfectas o unisexuales, actinomorfas, hipóginas, frecuentemente con una única [[bráctea]] adaxial. [[Receptáculo]] plano, hemisférico o cónico. [[Sépalo]]s (2-)3(-4), en un verticilo, valvados o imbricados, libres o soldados al menos en la base, peristentes o caducos. [[Pétalo]]s (0-)3-6(-12), usualmente en 2 verticilos de (2-)3(-4) o en un verticilo, valvados o imbricados, libres o soldados en la base, usualmente alternisépalos, carnosos o coriáceos, raramente membranosos. [[Estambre]]s numerosos y espiralados, o bien 3-15 y verticilados; [[estaminodio]]s presentes a veces; [[filamento (botánica)|filamentos]] cortos y libres, rara vez largos y monadelfos, [[antera]]s lineares, con [[dehiscencia]] extrorsa o raramente latrorsa, a veces transversalmente septadas, [[conectivo]] usualmente con una prolongación truncada, cónica o piramidal. [[Carpelo]]s numerosos a 1, apocárpicos a sincárpicos o paracárpicos, [[Estilo (Botánica)|estilos]] libres o soldados, usualmente cortos, cilíndricos, [[estigma (Botánica)|estigmas]] capitados, oblongos o en herradura; [[óvulo (Botánica)|óvulos]] numerosos a 1 por carpelo, anátropos, [[placentación]] basal o marginal en la sutura ventral en 1-2 filas.
+* [[Fruto]] simple, cada elemento carnoso o leñoso, dehiscente o indehiscente, sésil o estipitado, o bien compuesto (sincarpo) con numerosos carpelos uniseminados, o bien unilocular y pluriseminado. Existe una enorme variedad de formas y tipos.
+* [[Semilla]]s usualmente grandes y con o sin [[arilo]], con un surco periférico en los frutos en folículo dehiscente, [[endospermo]] abundante, [[Terminología descriptiva de las plantas#Textura|ruminado]], usualmente en forma de láminas irregulares (ruminaciones laminiformes), duro, oleoso, [[embrión]] pequeño, recto.
+* [[Polen]] muy delicado, navicular a triangular, globoso o disciforme, monoaperturado distalmente o inaperturado, frecuentemente en díadas, tríadas o tétradas, [[exina]] granular o columelar, a veces una capa basal lamelada, superficie reticulada a atectada.
+* [[Cromosoma|Número cromosómico]]: ''x'' = 7, 8, 9; ''2n'' = 16, 24, 32, 48, 64; existe [[poliploidía]] en varios géneros.
+
+== Ecología ==
+Las flores son preponderantemente [[protógina]]s. La [[polinización]] de muchas especies la efectúan pequeños escarabajos ([[Nitidulidae]], [[Curculionidae]]) atraídos por olores florales que imitan fruta podrida y que llegan a utilizar las flores como lugar de puesta, mientas que escarabajos más grandes destruyen partes florales al alimentarse de ellas. Para defenderse de estos últimos, algunas especies impiden el acceso a los carpelos mediante el cierre de los pétalos internos, produciéndose [[autopolinización]]. ''[[Cymbopetalum macropodum]]'', con flores grandes en largos pedúnculos colgantes, es probablemente [[quiropterofilia|quiropterófila]], mientras que ''[[Monodora myristica]]'' es dipterófila (polinización por medio de [[mosca]]s). La dispersión de frutos y semillas la efectúan fundamentalmente animales, como monos, aves, [[quiróptero]]s, pero también [[iguana]]s, [[Testudines|tortugas]] o [[Alligator|aligátores]]. Algunas de las especies con folículos dehiscentes son capaces de expulsar las semillas a considerable distancia.
+
+Las anonáceas por lo general se desarrollan en clima tropical, solo algunas especies de los géneros ''[[Asimina]]'' y ''[[Deeringothamnus]]'' aparecen en zonas templadas de Norteamérica. En general, hay un marcado contraste entre las formas del Viejo Mundo, que tienden a ser [[trepadora]]s o de formas muy extendidas en las selvas húmedas a baja altitud, hasta los 1500&nbsp;m de altura, rara vez los 2000&nbsp;m, mientras que en el Nuevo Mundo tienden a ser árboles o arbustos y a crecer en zonas de sabana y cerrado, donde algunas especies están altamente especializadas como [[pirófita]]s, p. ej., ciertas especies de ''[[Annona]]'' y ''[[Duguetia]]'', lo cual no es óbice para que alguna especie, como ''[[Raimondia quinduensis]]'' alcance los 2600&nbsp;m en las montañas colombianas.
+
+Algunas especies del Nuevo Mundo son árboles [[caducifolio]]s que habitan las selvas bajas caducifolias.
+
+== Fitoquímica ==
+Alcaloides derivados de la [[bencilisoquinolina]] ([[aporfina]]s y [[oxoaporfina]]s), [[berberina]]s con estructuras similares a la [[morfina]]s, así como alcaloides C-metilados. Flavonoides C-metilados y C-bencilados característicos, y [[nitrofeniletano]] presentes. Diterpenos ([[kaurano]]s y [[clerodano]]s), bencilbenzoatos, estirilpironas y [[policétido]]s presentes, así como triterpenoides tetra- y pentacíclicos, y [[lignano]]s furofuránicos (como la [[(+)-epimembrina]] y la [[(+)-epieudesmina]]), pero no hay [[esteroide]]s, las acetogeninas de anonaceae poseen largas cadenas alifáticas con o sin anillos [[tetrahidrofurano]]s o [[tetrahidropirano]]s además, en uno de los extremos se presenta un anillo de β-lactona. Estos compuestos se restringen a la familia y debido a su toxicidad con ellos se realizan estudios en diferentes partes del mundo para encontrar y explicar la potente actividad biológica que estas presentan.
+
+== Usos ==
+[[Archivo:Asimina triloba - pawpaw - desc-flower.jpg|thumb|Flor de ''Asimina triloba''.]]
+El principal interés económico de la familia se centra en los frutos comestibles de algunas especies: el "chirimoyo" (''[[Annona cherimolia]]'') cuyo fruto es la "chirimoya", el "guanábano" (''[[Annona muricata]]'') cuyo fruto es la "guanábana" o "graviola", el "anón" (''[[Annona squamosa]]'') cuyo fruto es el "anón" o la "anona", la "anona colorada" (''[[Annona reticulata]]''), la "chirimoya de Florida" (''[[Asimina triloba]]'') y el "anonillo", "biribá" o "anón amazónico" (''[[Rollinia mucosa]]'') y los "aratikú" (''[[Rollinia emarginata|Anonna emarginata]]'', ''[[Anonna rugulosa]]'' y ''[[Anonna neosalicifolia]]'');<ref>[https://agriculturers.com/descubre-el-araticu/ "Descubre el aratikú"]</ref> siendo todas especies americanas; igualmente. Las flores del "ylang-ylang" (''[[Cananga odorata]]'') de Asia se usan para la extracción de esencia de uso en [[perfumería]]; su equivalente africano es ''[[Artabotrys hexapetalus]]''. El "xochinacaztli", flor sagrada de los aztecas, es la "orejuela" o "flor de oreja" (''[[Cymbopetalum penduliflorum]]'') que se usa como condimento culinario y para la aromatización del chocolate en México y América central; como sustituto de la nuez moscada en África se utilizan las semillas de ''[[Monodora myristica]]'' y las de ''[[Xylopia aethiopica]]'' en vez de pimienta ("pimienta de Guinea"). Algunas maderas tienen especial interés, p. ej., la "yaya" (''[[Oxandra lanceolata]]'') en la fabricación de mangos y de tacos de billar; otras son de uso local en la construcción y para postes. Muchas especies tienen usos locales en farmacopea debido a sus componentes químicos. 
+En algunos lugares se usan como cercas vivas.
+
+== Taxonomía ==
+La familia ha sido dividida en 4 subfamilias:
+* [[Anaxagoreoideae]] [[Chatrou]], [[Pirie]], [[Erkens]], [[Couvreur]] ''& al.'', 2012
+* [[Ambavioideae]] Chatrou, Pirie, Erkens, Couvreur ''& al.'', 2012
+* [[Malmeoideae]] Chatrou, Pirie, Erkens & Couvreur ''& al.'', 2012
+* [[Annonoideae]] [[Rafinesque]], 1815<ref name = APG>[http://www.mobot.org/MOBOT/Research/APweb/welcome.html APG-website (requiere búsqueda)]</ref>
+
+== Posición sistemática ==
+Las anonáceas forman una familia muy bien definida y natural, de fácil distinción, consideradas siempre como un grupo primitivo de [[Magnoliophyta|angiospermas]], e incluidas siempre en un Orden [[Magnoliales]] o [[Annonales]] basal, según los diferentes autores. El APW (Angiosperm Phylogeny Website) considera que es, sin embargo, una familia avanzada del Orden [[Magnoliales]] y grupo hermano de las [[Eupomatiaceae]].<ref name = APG/>
+
+== Taxones incluidos ==
+
+[[Archivo:Asimina triloba.jpg|thumb|left|Semillas de ''Asimina triloba''.]]
+La división interna de la familia usualmente distinguía entre dos subfamilias, Annonoideae y Monodoroideae, teniendo la primera un gineceo apocárpico que, a lo sumo, daba en fruto un sincarpo plurilocular, mientras que la segunda presentaba un ovario unilocular con placentación parietal; la primera subfamilia se dividiría en 3 tribus: Uvarieae, Miliuseae y Unoneae. Esta clasificación, clásica, que se remonta a Hutchinson (1964, véase referencia), ha sido desechada por artificial ya hace tiempo (Kessler, 1993, véase referencia). Este autor dividió la familia en grupos informales. Los recientes avances en la metodología de la filogenia morfológica y, sobre todo, molecular, han permitido asegurarse de que en el árbol evolutivo de la familia existen 3 ramas principales: 1) una rama basal, formada por el género ''[[Anaxagorea]]'', que es el grupo hermano de las otras dos; 2) una rama formada por el llamado "grupo ''Ambavia''" (''[[Ambavia]]'', ''[[Cananga]]'', ''[[Cleistopholis]]'', ''[[Mezzettia]]'', ''[[Tetrameranthus]]'', y 3) una rama terminal que engloba al resto de los géneros, en la que se puede distinguir dos clados principales: uno con poca divergencia molecular y géneros con pocas especies (incluyendo ''[[Malmea]]'', ''[[Piptostigma]]'', ''[[Miliusa]]'' y ''[[Polyalthia]]''), y otro clado con más divergencia molecular y géneros más especiosos. 
+
+'''Ver:''' [[Anexo:Géneros de Annonaceae|Lista completa de géneros]]
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+* Chatrou, L. W., Pirie, M. D., Erkens, R. H. J., Couvreur, T. L. P., Neubig, K. M., Abbott, J. R., Mols, J. B., Maas, J. S., Saunders, R. M. K., & Chase, M. W., 2012. A new subfamilial and tribal classification of the pantropical flowering plant family Annonaceae informed by molecular phylogenetics. Bot. J. Linnean Soc. 169: 5-40.
+* Hutchinson, J. 1964. The genera of flowering plants (Angiospermae). Dicotyledones. Vol. 1. Oxford, Clarendon Press. xiii + 516 págs.
+* Kessler, P.J.A. 1993. Annonaceae. En: Kubitzki, K., Rohwer, J.G. & Bittrich, V. (Editores). The Families and Genera of Vascular Plants. II. Flowering Plants - Dicotyledons. Springer-Verlag.
+* Watson, L., and Dallwitz, M.J. 1992 onwards. The families of flowering plants: descriptions, illustrations, identification, and information retrieval. Version: 29th July 2006. http://delta-intkey.com {{Wayback|url=http://delta-intkey.com/ |date=20070103200438 }}
+
+== Enlaces externos ==
+{{commonscat|Annonaceae}}
+{{wikispecies|Annonaceae}}
+* [http://www.mobot.org/MOBOT/Research/APweb/maps/Annonaceaeanax.gif Mapa de ''Anaxagorea'']
+* [http://www.mobot.org/MOBOT/Research/APweb/maps/annonaceae.gif Mapa de Annonaceae]
+* [http://www.nybg.org/bsci/res/bahia/Img0015.jpg Flor de ''Hornschuchia polyantha'']
+* [https://web.archive.org/web/20070624233424/http://pharm1.pharmazie.uni-greifswald.de/systematik/7_bilder/yamasaki/yamas240.jpg Fruto de ''Annona squamosa'']
+* [https://web.archive.org/web/20070624233532/http://pharm1.pharmazie.uni-greifswald.de/systematik/7_bilder/pol-lo-1.jpg Planta de ''Polyalthia longifolia'']
+* [https://web.archive.org/web/20070624233445/http://pharm1.pharmazie.uni-greifswald.de/systematik/7_bilder/c920/C92-0305.jpg Flor de ''Monodora tenuifolia'']
+
+{{Control de autoridades}}
+[[Categoría:Annonaceae| ]]

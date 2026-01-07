@@ -1,0 +1,78 @@
+{{Ficha de taxón
+| name = ''Cynodon''
+| image = Starr 080209-2656 Cynodon dactylon.jpg
+| image_caption = Un ejemplo del género: ''[[Cynodon dactylon]]''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Apogonia]]
+| subclassis = [[Commelinidae]]
+| ordo = [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Chloridoideae]]
+| tribus = [[Cynodonteae]]
+| subtribus = [[Eleusininae]]
+| genus = '''Cynodon'''
+| genus_authority = [[Rich.]], 1805
+| subdivision_ranks = species
+| subdivision = <center>Ver texto.</center>
+| synonyms = *''Capriola'' [[Adans.]], ''nom. rej.''
+*''Dactilon'' [[Vill.]], ''nom. rej.''
+*''Fibichia'' [[Koel.]]<ref name = Poa/>
+}}
+'''''Cynodon''''' es un [[género (biología)|género]] de [[planta herbácea]] [[Perennifolio|perenne]] de la [[familia (biología)|familia]] de las gramíneas ([[Poaceae]]).<ref name = Poa>{{cita web|url=http://delta-intkey.com/grass/www/cynodon.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=26 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Tiene una decena de [[especie]]s aceptadas de casi un centenar descritas.<ref name = TPL/><ref name = EUL>[https://www.researchgate.net/publication/271851457_A_molecular_phylogeny_and_classification_of_the_Eleusininae_with_a_new_genus_Micrachne_Poaceae_Chloridoideae_Cynodonteae Peterson P.M., Romaschenko1 K. & Herrera Arrieta Y., A molecular phylogeny and classification of the Eleusininae with a new genus, ''Micrachne'' (Poaceae: Chloridoideae: Cynodonteae), ''Taxon'', vol. 64(3), p. 445-467, IAPT, 2015]</ref>
+
+== Descripción ==
+Son plantas perennes, [[rizoma|rizomatosas]] o [[estolón|estoloníferas]], que forman [[césped]]. Los [[tallo]]s, [[hoja|hojosos]], son robustos o delgados y con internudos cortos. Las [[hoja]]s son lineares a filiformes, llanas, con [[lígula]] membranosa o ciliada. La [[inflorescencia]] es digitada, a veces con más de un [[verticilo]] de [[espiga]]s con las espiguillas sentadas unilateralmente, imbricadas y lateralmente comprimidas. Dichas espiguillas tienen una —raramente dos— [[flor]]es con las [[gluma]]s subiguales, estrechas, herbáceas, de ápice acuminado y con un solo nervio (o tres la superior); son persistentes las dos o solo la inferior. La [[lema]] es navicular y con la quilla generalmente pubescente, con tres venas y sin arista, mientras la [[pálea]] es biaquillada. Su [[fruto]] ([[Cariopsis]]) es de forma elíptica y comprimido lateralmente con el [[embrión (botánica)|embrión]] alcanzando la mitad de su longitud.<ref name = FOC/><ref>[http://www.floravascular.com/index.php?genero=Cynodon ''Cynodon'' en Flora Vascular de Andalucía Occidental ]</ref>
+
+== Distribución y hábitat ==
+Casi todas las especies son nativas de las zonas [[trópico|tropicales]] del [[Viejo Mundo]], especialmente de [[África]], mientras una de ellas es pantropical y extendida en todas las regiones cálidas y templada del mundo.<ref name = FOC>[http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=108978 ''Cynodon'' en Flora of China, vol. 22, nº 146, p. 492, 2006]</ref>
+
+Algunas especies, más comúnmente ''[[Cynodon dactylon]]'', crece como [[césped]] en [[prado]]s, en regiones templadas, donde son valoradas por su tolerancia a las sequías, comparadas con los demás céspedes para prado. En muchos casos se la considera una [[maleza]] difícil de erradicar con [[herbicida]]s o mediante control mecánico sin dañar el resto de la vegetación debido a los rizomas y estolones que, si bien se rompen, dejan estructuras vegetales subterráneas y luego se repropaga.{{cr}}
+
+== Taxonomía ==
+El género fue descrito por [[Louis Claude Marie Richard]] y publicado en [[Christiaan Hendrik Persoon]] ''[[Synopsis Plantarum]]'', vol. 1, n.º 159, p. 85[https://biodiversitylibrary.org/page/234870], 1805.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40020050 |título= ''Cynodon''|fechaacceso=14 de febrero de 2013 |formato= |obra=  Tropicos.org, Missouri Botanical Garden, Saint Louis}}</ref> La [[especie tipo]] es: ''[[Cynodon dactylon]]'' (L.) Pers. 
+;[[Etimología]]:
+'''''Cynodon''''': nombre genérico que deriva del [[idioma griego|griego]] ''χυνο'', perro y ''όδού'', diente, tal vez en alusión a las duras yemas basales cónicas y afiladas en los rizomas.<ref name = Poa/> 
+;[[Citología]]:
+El [[cromosoma|número cromosómico]] básico del género es x = 9 y 10, con números cromosómicos somáticos de 2n = 16, 18, 27, 36, 40 y 54, ya que hay especies [[diploide]]s y una serie [[poliploide]]. Cromosomas relativamente "pequeños". [[Nucléolo]]s persistentes.<ref name = Poa/>
+
+== Especies ==
+Comprende las siguientes [[especie]]s:
+* ''[[Cynodon aethiopicus]]'' [[William Derek Clayton|Clayton]] & [[J.R.Harlan]]
+* ''[[Cynodon barberi]]'' [[Rang.]] & [[Tadul.]]
+* ''[[Cynodon coursii]]'' [[A.Camus]]
+* ''[[Cynodon dactylon]]'' ([[L.]]) [[Pers.]]
+* ''[[Cynodon incompletus]]'' [[Nees]]
+* ''[[Cynodon × magennisii]]'' [[Hurcombe]]
+* ''[[Cynodon nlemfuensis]]'' [[Vanderyst]]
+* ''[[Cynodon parviglumis]]'' [[Ohwi]]
+* ''[[Cynodon plectostachyus]]'' ([[K.Schum.]]) [[Pilg.]]
+* ''[[Cynodon radiatus]]'' [[Roth]]
+* ''[[Cynodon transvaalensis]]'' [[Burtt Davy]]<ref name = TPL>[http://www.theplantlist.org/1.1/browse/A/Poaceae/Cynodon/ ''Cynodon'' en The Plant List, vers. 1.1, 2013]</ref>
+	
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+# Espejo Serna, A., A. R. López-Ferrari & J. Valdés-Reyna. 2000. Poaceae. Monocot. Mexic. Sinopsis Floríst. 10: 7–236 [and index].
+# Forzza, R. C. & et al. 2010. 2010 Lista de espécies Flora do Brasil. https://web.archive.org/web/20150906080403/http://floradobrasil.jbrj.gov.br/2010/. 
+# Idárraga-Piedrahíta, A., R. D. C. Ortiz, R. Callejas Posada & M. Merello. (eds.) 2011. Fl. Antioquia: Cat. 2: 9–939. Universidad de Antioquia, Medellín.
+# Laegaard, S. & P. M. Peterson. 2001. 214(2). Gramineae (part 2) Subfam. Chloridoideae. 68: 1–131. In G. W. Harling & B. B. Sparre (eds.) Fl. Ecuador. University of Göteborg and Swedish Museum of Natural History, Göteborg and Stockholm.
+# Longhi-Wagner, H. M., V. Bittich, M. d. G. L. Wanderley & G. J. Shepherd. 2001. Poaceae. Fl. Fanerogâm. Estado São Paulo 1: i–xxv,.
+# McClure, F. A. 1955. Bamboos. In: J. R. Swallen, (ed.), Flora of Guatemala. Fieldiana, Bot. 24(2): 38–331.
+# Missouri Botanical Garden. MO Generic Names in Use
+# Morales, J. F. 2003. Poaceae. En: Manual de Plantas de Costa Rica. Vol. 3. B.E. Hammel, M.H. Grayum, C. Herrera & N. Zamora (eds.). Monogr. Syst. Bot. Missouri Bot. Gard. 93: 598–821.
+# Nasir, E. & S. I. Ali (eds). 1980-2005. Fl. Pakistan Univ. of Karachi, Karachi.
+# Peterson, P. M. 2001. Cynodon. In Catalogue of New World Grasses (Poaceae): II. Subfamily Chloridoideae. Contr. U.S. Natl. Herb. 41: 59–63. 
+# Pohl, R. W. 1994. 97. Cynodon Rich., nom. cons. Fl. Mesoamer. 6: 291–292.
+
+== Enlaces externos ==
+{{commonscat|Cynodon|''Cynodon''}}
+{{wikispecies|Cynodon (Poaceae)}}
+* [http://www.kew.org/data/grasses-db/www/gen00163.htm Grassbase - The World Online Grass Flora]
+* [http://images.google.co.uk/images?q=Cyclostachya&safe=active Imágenes en Google]
+
+{{Control de autoridades}}
+[[Categoría:Cynodon]]
+[[Categoría:Plantas descritas por Richard]]
+[[Categoría:Plantas descritas en 1805]]

@@ -1,0 +1,86 @@
+{{Ficha de taxón
+|name=Apiáceas (Umbelíferas)
+|image =Umbelliferae-apium-daucus-foeniculum-eryngium-petroselinum.jpg
+|image_caption = Umbelíferas: hojas de apio (''[[Apium]]'') con sus pequeñas inflorescencias, hábito de la zanahoria (''[[Daucus]]''), inflorescencias de hinojo (''[[Foeniculum]]''), inflorescencias del cardo corredor (''[[Eryngium]]''), raíz de perejil (''[[Petroselinum]]'').
+|regnum = [[Plantae]]
+|divisio = [[Magnoliophyta]]
+|classis = [[Magnoliopsida]]
+|ordo = [[Apiales]]
+|familia  = '''Apiaceae''' [[Lindl.]] ('''Umbelliferae''' [[nomen conservandum|''nom. cons.'']])
+|subdivision_ranks = Géneros
+|subdivision = Ver texto '''[[Anexo:Géneros de Apiaceae]]'''
+| synonyms =
+* Ammiaceae
+* Angelicaceae
+* Bupleuraceae
+* Coriandraceae
+* Daucaceae
+* Eryngiaceae
+* Ferulaceae
+* Imperatoriaceae
+* Lomatium
+* Pastinacaceae
+* Saniculaceae
+* Smyrniaceae
+* Umbelliferae [http://web.archive.org/web/http://biopl-a-181.plantbio.cornell.edu/]
+}}
+
+Las '''apiáceas''' ('''Apiaceae''', anteriormente clasificada como '''Umbelliferae'''<ref>{{cita libro | autor =A.V.S.S. Sambamurty | título =Taxonomy of Angiosperms | url =https://archive.org/details/taxonomyofangios0000samb | editorial =I. K. International Pvt Ltd| año =2005  | isbn =8188237167, 9788188237166 }}</ref>) es una [[familia (biología)|familia]] de [[plantas herbáceas]] y [[arbustos]] [[fanerógama]]s perteneciente al [[orden (biología)|orden]] de las [[apiales]].<ref name="APGIII">{{cita publicación
+|autor=The Angiosperm Phylogeny Group III ("APG III", en orden alfabético: Brigitta Bremer, Kåre Bremer, Mark W. Chase, Michael F. Fay, James L. Reveal, Douglas E. Soltis, Pamela S. Soltis y Peter F. Stevens, además colaboraron Arne A. Anderberg, Michael J. Moore, Richard G. Olmstead, Paula J. Rudall, Kenneth J. Sytsma, David C. Tank, Kenneth Wurdack, Jenny Q.-Y. Xiang y Sue Zmarzty)
+|año=2009
+|título=An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants: APG III.
+|revista=Botanical Journal of the Linnean Society
+|número=161
+|páginas=105-121
+|url=http://www3.interscience.wiley.com/journal/122630309/abstract
+|formato=pdf
+|publicación=
+|fechaacceso=1 de julio de 2011
+|urlarchivo=https://wayback.archive-it.org/all/20170525104318/http://onlinelibrary.wiley.com/doi/10.1111/j.1095-8339.2009.00996.x/abstract
+|fechaarchivo=25 de mayo de 2017
+}}</ref> Esta familia está constituida por unos 418 [[género (biología)|género]]s y más de 3257 [[especies (biología)|especies]] aceptadas<ref>{{cita web  |título=Apiaceae  |url= http://www.theplantlist.org/1.1/browse/A/Apiaceae/ |sitioweb= The Plant List|idioma= inglés|fechaacceso= 30 de agosto de 2020}}</ref> extendidas por todo el mundo, aunque son poco frecuentes en zonas tropicales, desérticas y  en [[Australia]].
+
+== Descripción ==
+Presentan un [[tallo]] a menudo estirado; con la [[Médula vegetal|médula]] blanda o fistulosa. [[Hoja]]s alternas, casi siempre con una vaina abrazadora grande, enteras, partidas, graminoides o más frecuentemente recortadas, o, hendidas, muy a menudo divididas.<ref name=Heywood>{{cita libro|nombre=V.H. |apellido=Heywood |nombre2=R.K. |apellido2=Brummitt |nombre3=A. |apellido3=Culham |nombre4=O. |apellido4=Seberg |título=Flowering plant families of the world |url=https://archive.org/details/floweringplantfa0000unse |fecha=2007 |editorial=Firefly books |ubicación=New York, U.S |isbn=9781554072064 }}</ref> {{rp|35}} Suelen tener [[resina]]s y [[alcaloide]]s, las de terrenos secos con mayor abundancia de [[gomorresina]]s y las de terrenos húmedos de alcaloides.
+
+Flores generalmente [[hermafrodita]]s más o menos [[actinomorfa]]s; [[cáliz]] con 5 [[sépalo]]s pequeños o nulos; corola con 5 [[pétalo]]s, frecuentemente lobulados; [[androceo]] con 5 [[estambre]]s; [[gineceo]] [[ínfero]] [[bicarpelar]] con 2 [[Estilo (Botánica)|estilos]] (carácter definitorio de familia), con la base ensanchada formando un [[estilopodio]], los cuales a su vez forman un disco; cada [[carpelo]] con dos partes, comisura y dorso, este último puede estar ornamentado.
+
+[[Inflorescencia]]s en [[umbela]] compuesta, raramente en umbela simple o en umbela [[capítulo (botánica)|capituliforme]]. En la base de los radios de la umbelas primarias suele haber un [[involucro]] de [[bráctea]]s, en ocasiones llamativas, mientras que en la base de los radios de la umbelas secundarias o [[umbela|umbeculas]] suele hallarse un [[involucelo]] de [[Bráctea|bracteolas]]. 
+
+Frutos secos, derivados del tipo aquenio, [[esquizocarpico]]s (diaquenios), que cuando están maduros se separan en dos [[mericarpo]]s monospermos (una sola semilla), quedando unidos al [[peciolo]] por el [[carpóforo]]. Cada mericarpo suele presentar costillas (costas) entre las que se pueden presentar costillas secundarias (estas y las primeras pueden diferenciarse en alas, espinas, etc.), bajo ellas puede haber canales oleíferos (vitas) y estrías (valles o valeculas). Dichas semillas maduras son prácticamente indispensables para una correcta identificación de los [[taxón|taxones]].<ref name=Heywood/> Las semillas tienen un [[endosperma]] aceitoso.<ref name=Watson>Watson, L., Dallwitz, M.J. (1992 onwards) [http://delta-intkey.com/angio/ The families of flowering plants: descriptions, illustrations, identification, and information retrieval] {{Wayback|url=http://delta-intkey.com/angio/ |date=20101213041459 }}. Version: 4 March 2011.</ref><ref>{{cite journal|authors=She, M., Pu, F., Pan, Z., Watson, M., Cannon, J.F.M., Holmes-Smith, I., Kljuykov, E.V., Phillippe, L.R., Pimenov, M.G. |year=2005|title= Apiaceae|journal=Flora of China|volume=14|pages=1–205|url= http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=10052}}</ref>
+
+== Fitoquímica ==
+[[Archivo:Daucus carota0.jpg|miniaturadeimagen|La cicuta fue la planta utilizada para envenenar a Sócrates.]]
+No producen glucósidos cianogénicos. En diversas especies se han registrado compuestos mono y [[Poliacetilenos|poliacetilénicos]] tales como el [[falcarinol]] (''[[Daucus]]''), la [[cicutoxina]] (''[[Cicuta]]''), la [[enantotoxina]] (''[[Oenanthe]]'') y la [[carotatoxina]] (''[[Daucus]]''). Se presentan algunos [[alcaloide]]s, tales como la [[coniína]] (o cicutina) y la [[conicina]] (''[[Conium]]'', ''[[Cicuta]]''). Las proantocianidinas están ausentes. Los flavonoides pueden estar presentes: los más comunes son el [[kaempferol]], la [[quercetina]], la [[luteolina]] y la [[apiina]] (su [[aglicon]]a es la apigenina). Se encuentran saponinas  en algunos casos (como ''Physospermum verticillatum'',  que contiene buddlejasaponina IV and songarosaponina).<ref>{{cita publicación |autor=Rosa Tundisa, Marco Bonesia, Brigitte Deguinb, Monica R. Loizzoa, Federica Menichinia, Filomena Confortia, François Tillequinb and Francesco Menichinia |título=Cytotoxic activity and inhibitory effect on nitric oxide production of triterpene saponins from the roots of ''Physospermum verticillatum'' (Waldst & Kit) (Apiaceae) |publicación=Bioorganic & Medicinal Chemistry |volumen=17 |número=13 |páginas= 4542-4547 |año=2009 |doi=10.1016/j.bmc.2009.05.006 }}</ref> La acumulación de aluminio no se presenta. Se encuentran azúcares no ubicuos, tales como umbeliferosa<ref>[http://sci-toys.com/scichem/jqp051/5461157.html Umbelliferose en Sci-Toys]</ref> y [[apiosa]]. La cumarina [[umbeliferina]] es típica de esta familia.
+
+La [[cicuta]] fue la planta utilizada para envenenar a [[Sócrates]].
+
+== Taxonomía ==
+;Tribu
+*[[Apioideae incertae sedis]]
+;Subfamilias:
+*[[Apioideae]]
+*[[Azorelloideae]]
+*[[Mackinlayoideae]]
+*[[Saniculoideae]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://delta-intkey.com/angio/www/umbellif.htm Umbelliferae] {{Wayback|url=http://delta-intkey.com/angio/www/umbellif.htm |date=20210126024203 }} en The Families of Flowering Plants (DELTA)
+* [http://www.mobot.org/mobot/research/APweb/orders/apialesweb.htm#Apiaceae Apiaceae] en Angiosperm Phylogeny Website
+* [http://www.habitas.org.uk/flora/splist.asp?Family=Umbelliferae%20/%20Apiaceae Apiaceae] en Flora of Northern Ireland
+* [https://web.archive.org/web/20120430091831/http://michiganflora.net/family.aspx?id=Apiaceae Apiaceae] en Michigan Flora
+* [http://www.zimbabweflora.co.zw/speciesdata/family.php?family_id=14 Apiaceae] en Flora of Zimbabwe
+* [http://floraseries.landcareresearch.co.nz/pages/Taxon.aspx?id=_9d7ab9f5-1d1a-4cfb-bba8-f1623c3532e5&fileName=Flora%201.xml Umbelliferae] en Flora of New Zealand
+* [http://www.efloras.org/florataxon.aspx?flora_id=5&taxon_id=10930 Umbelliferae] en Flora of Pakistan
+* [http://www.chileflora.com/Florachilena/FloraEnglish/PIC_FAMILIES_SIMPLE_Apiaceae.php Apiaceae] en Chileflora
+* [http://flowersinisrael.com/FamApiaceae.htm Apiaceae] en Flowers in Israel
+* [http://www.discoverlife.org/mp/20q?search=Apiaceae Apiaceae] en Discover Life
+* [https://websites.rbge.org.uk/URC/frames.html?https://websites.rbge.org.uk/URC/urchomepage.html Umbellifer Resource Centre] en Real Jardín Botánico de Edimburgo
+* [https://web.archive.org/web/20050504120603/http://umbelliferae.cs.msu.su/en_index.php?menu_item_id=4 Umbellifer Information Server] en Universidad Estatal de Moscú
+
+{{control de autoridades}}
+
+[[Categoría:Apiaceae| ]]

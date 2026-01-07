@@ -1,0 +1,92 @@
+{{Ficha de taxón
+| name = ''Aegilops''
+| image = Aegilops triuncialis HC-1950-p.png
+| image_width = 250px
+| image_caption = Bosquejo de un Aegilops triuncialis
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Pooideae]]
+| tribus = [[Triticeae]]
+| subtribus = 
+| alliance = 
+| genus = '''Aegilops'''
+| genus_authority = [[L.]]
+| subdivision_ranks = [[Especies]]
+| subdivision = <center>Ver texto.</center>
+| synonyms =
+* ''Aegicon'' Adans.
+* ''Aegilemma'' Á. Löve 
+* ''Aegilonearum'' Á. Löve
+* ''Aegilopodes'' Á. Löve 
+* ''Amblyopyrum'' Eig.<ref>Sinònimo posible</ref>
+* ''Chennapyrum'' Á. Löve 
+* ''Comopyrum'' (Jaub. & Spach) Á. Löve 
+* ''Cylindropyrum'' (Jaub. & Spach) Á. Löve 
+* ''Gastropyrum'' (Jaub. & Spach) Á. Löve 
+* ''Kiharapyrum'' Á. Löve, 
+* ''Orrhopygium'' Á. Löve 
+* ''Patropyrum'' Á. Löve 
+* ''Perlaria'' Heist. ex Fabr. 
+* ''Sitopsis'' (Jaub. & Spach) Á. Löve.<ref>[http://www.ars-grin.gov/cgi-bin/npgs/html/genus.pl?225 Germplasm Resources Information Network, consultada 21 de junio de 2008] {{Wayback|url=http://www.ars-grin.gov/cgi-bin/npgs/html/genus.pl?225 |date=20090506214729 }}</ref>
+}}
+'''''Aegilops''''' es un [[Genus|género]] de plantas de la familia de las [[Poaceae|poáceas]].<ref>{{cita web |url=http://delta-intkey.com/grass/www/aegilops.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World |fechaarchivo=10 de octubre de 2008 |urlarchivo=https://web.archive.org/web/20081010151058/http://www.delta-intkey.com/grass/www/aegilops.htm |deadurl=yes }}</ref> Es originaria de la región del [[Mar Mediterráneo|Mediterráneo]] hasta [[Asia Central]].
+
+Hay cerca de 23 [[especies]] y numerosas subespecies en el género. Varios miembros son [[maleza]]s. Crecen inclusive en invierno, asemejándose al [[trigo]] de invierno. Se [[Híbrido (biología)|hibridan]] con varios tipos de trigo y a veces se clasifican como miembros del género ''[[Triticum]]''.
+== Descripción ==
+Son plantas. Tallos generalmente ascendentes, glabros. Hojas co] delano o involuto. [[Espiga]] con 3-6 espiguillas, desprendiéndose entera en la madurez; raquis profundamente excavado, con una espiguilla en cada nudo. Espiguillas con 3-4 flores, al menos en las inferiores, y con 2 [[gluma]]s. Glumas coriáceas, truncadas, con (1-) 2-6 aristas. Lema con parte inferior membranosa y parte superior dura, aristada. [[Pálea]] anchamente elíptica, membranosa, aquillada, bidentada. [[Cariopsis]] estrechamente ovoidea, libre.
+
+''[[Aegilop tauschii]]'' (o ''[[Aegilops squarrosa]]'') es importante en [[wheat taxonomy|genética del trigo]] como pariente del trigo común ''[[Triticum aestivum]].
+
+== Taxonomía ==
+El género fue descrito por [[Carlos Linneo]] y publicado en ''[[Species Plantarum]]'' 2: 1050. 1753.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40033200 |título= ''Aegilops''|fechaacceso=14 de febrero de 2013 |formato= |obra=  Tropicos.org. [[Jardín Botánico de Misuri]]}}</ref> La [[especie tipo]] es: ''[[Aegilops triuncialis]]''
+;[[Etimología]]:
+''Aegilops'': nombre genérico de una hierba otorgado por [[Teofrasto]], deriva del [[idioma griego|griego]] ''aegilos'' = (una hierba del agrado de cabras, o una cabra).
+
+== Especies ==
+
+* ''[[Aegilops bicornis]]''
+* ''[[Aegilops biuncialis]]''
+* ''[[Aegilops caudata]]''
+* ''[[Aegilops columnaris]]''
+* ''[[Aegilops comosa]]''
+* ''[[Aegilops crassa]]'' 
+* ''[[Aegilops cylindrica]]'' 
+* ''[[Aegilops geniculata]]''
+* ''[[Aegilops juvenalis]]''
+* ''[[Aegilops kotschyi]]'' 
+* ''[[Aegilops longissima]]''
+* ''[[Aegilops lorentii]]'' 
+* ''[[Aegilops mutica]]''
+* ''[[Aegilops neglecta]]'' 
+* ''[[Aegilops peregrina]]''
+* ''[[Aegilops searsii]]'' 
+* ''[[Aegilops sharonensis]]'' 
+* ''[[Aegilops speltoides]]''
+* ''[[Aegilops tauschii]]'' 
+* ''[[Aegilops triuncialis]]'' 
+* ''[[Aegilops umbellulata]]''
+* ''[[Aegilops uniaristata]]''
+* ''[[Aegilops vavilovii]]''
+* ''[[Aegilops ventricosa]]''
+
+== Referencias ==
+{{listaref}}
+== Bibliografía ==
+# Bor, N. L. 1960. Grass. Burma, Ceylon, India & Pakistan i–xviii, 1–767. Pergamon Press, Oxford.
+# López-Ferrari, A. R., A. Espejo-Serna & D. Frame. 2000. Melanthiaceae. Fl. Veracruz 114: 1–16.
+# Missouri Botanical Garden. MO Generic Names in Use
+# Nasir, E. & S. I. Ali (eds). 1980-2005. Fl. Pakistan Univ. of Karachi, Karachi.
+# Soreng, R. J. 2003. Aegilops. In Catalogue of New World Grasses (Poaceae): IV. Subfamily Pooideae. Contr. U.S. Natl. Herb. 48: 20–23. 
+# Soreng, R. J., G. Davidse, P. M. Peterson, F. O. Zuloaga, E. J. Judziewicz, T. S. Filgueiras & O. Morrone. 2003 and onwards. On-line taxonomic novelties and updates, distributional additions and corrections, and editorial changes since the four published volumes of the Catalogue of New World Grasses (Poaceae) published in Contr. U.S. Natl. Herb. vols. 39, 41, 46, and 48. http://www.tropicos.org/Project/CNWG:. In R. J. Soreng, G. Davidse, P. M. Peterson, F. O. Zuloaga, T. S. Filgueiras, E. J. Judziewicz & O. Morrone Internet Cat. New World Grasses. Missouri Botanical Garden, St. Louis. 
+# Valdes, B. & H. Scholz. 2006. The Euro+Med treatment of Gramineae - a generic synopsis and some new names. Willdenowia 36(2): 657–669.
+== Enlaces externos ==
+* Análisis de vacíos de colecciones ''ex situ'' para el acervo genético de '''''Aegilops''''' en: [https://web.archive.org/web/20110423150038/http://gisweb.ciat.cgiar.org/GapAnalysis/?p=286 Portal de Análisis de Vacíos ('''Gap Analysis''') de los Parientes Silvestres de los Cultivos]
+* [http://ucjeps.berkeley.edu/cgi-bin/get_JM_treatment.pl?8738,8760 Jepson Manual Treatment]
+* [http://plants.usda.gov/java/profile?symbol=AEGIL USDA Plants Profile]
+* [https://web.archive.org/web/20110611123628/http://herbarium.usu.edu/webmanual/info2.asp?name=Aegilops&type=treatment Grass Manual Genus Treatment]
+
+{{Control de autoridades}}
+[[Categoría:Aegilops| ]]

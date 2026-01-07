@@ -1,0 +1,297 @@
+[[Archivo:181231 Foto 2018-2019 Wolfgang Pehlemann.jpg|miniaturadeimagen|Cartel con la muestra de cambio de año entre [[2018]] y [[2019]], ambos pertenecientes al [[calendario gregoriano]].]]
+Un '''año''', '''año terrestre''', '''año sideral, sidéreo''' '''o [[Año juliano (astronomía)|año juliano]]''' (símbolo: a)<ref>{{Cita web|url=https://www.iau.org/publications/proceedings_rules/units/|título=SI Units |editorial=International Astronomical Union (IAU)|fechaacceso=4 de abril de 2017|sitioweb=www.iau.org}}</ref> se refiere al tiempo orbital del planeta [[Tierra]], es decir, al tiempo que tarda este planeta en dar una vuelta completa alrededor del [[Sol]]. El término “año” también se usa para referirse al periodo orbital de cualquier [[planeta]] y, por extensión, se aplica a otros ciclos orbitales.<ref>{{cita web | url=http://www.sea-astronomia.es/drupal/node/121 | título=año sidéreo | fechaacceso=25 de diciembre de 2014 | apellido=Elisa de Castro | fecha=1 de marzo de 2020 | urlarchivo=https://web.archive.org/web/20141225135924/http://www.sea-astronomia.es/drupal/node/121 | fechaarchivo=25 de diciembre de 2014 }}</ref>
+
+Un [[año natural]] es una aproximación al número de días del [[período orbital]] de la Tierra, tal y como se expresa en un determinado [[calendario]]. El [[calendario gregoriano]], o calendario moderno, presenta su año natural como un [[año común]] de 365{{esd}}días o como un [[año bisiesto]] de 366{{esd}}días, al igual que los [[Calendario juliano| calendarios julianos]]; véase [[#En calendarios internacionales|abajo]]. Para el calendario gregoriano, la duración media del año civil (el año medio) a lo largo del ciclo bisiesto completo de 400{{esd}}años es de 365.2425{{esd}}días. La norma [[ISO]] [[ISO 80000-3]], Anexo C, admite el símbolo ''a'' (del latín ''[[:wikt:annus|annus]]'') para representar un año de 365 o 366{{esd}}días. En inglés se suelen utilizar las abreviaturas ''y'' y ''yr''.
+
+En astronomía el [[año juliano (astronomía)|año juliano]] es una [[unidad de tiempo]]; se define como 365.25{{esd}}[[día]]s de exactamente 86&nbsp;400&nbsp;[[segundo]]s ([[Unidades básicas del Sistema Internacional|unidad base del SI]]), que suman exactamente 31&nbsp;557&nbsp;600{{esd}}segundos en el año astronómico juliano.<ref>{{cite web |publisher=[[Unión Astronómica Internacional|IAU]] |url=http://www.iau.org/science/publications/proceedings_rules/units/ |title=Unidades de la SI |access-date=18 de febrero de 2010}} (Véase la tabla 5 y la sección 5.15.) Reimpreso de: {{cite journal |first=George A. |last=Wilkins |url=http://www.iau.org/static/publications/stylemanual1989.pdf |title=The IAU Style Manual |year=1989 |journal=IAU Transactions |volume=XXB}}</ref>
+
+La palabra ''año'' también se utiliza para periodos vagamente asociados con el calendario o el año astronómico, pero no idénticos a ellos, como el [[año estacional]], el [[año fiscal]], el [[año escolar]], etc. Del mismo modo, ''año'' puede significar el período orbital de cualquier [[planeta]]; por ejemplo, un [[Medida del tiempo en Marte| año marciano]] y un [[Venus (planeta)| año venusiano]] son ejemplos del tiempo que tarda un planeta en transitar una órbita completa. El término también puede usarse en referencia a cualquier período o ciclo largo, como el [[Gran Año]].<ref>[[OED]], s.v. "año", entrada 2.b.: "''transf.''  Aplicado a un período o ciclo muy largo (en cronología o mitología, o vagamente en uso poético)."</ref>
+
+==Etimología==
+El inglés ''year'' (vía [[sajón occidental]] ''ġēar'' ({{IPA|/jɛar/}}), [[Idioma anglosajón|anglosajones]] ''ġēr'') continúa [[Protogermánico]] ''*jǣran'' (''*j[[lengua protogermánica#ē₁ y ē₂|ē₁]]<nowiki>ran</nowiki>''). Los cognados son [[lengua alemana|alemán]] ''Jahr'', [[Alto alemán antiguo]] ''jār'', [[nórdico antiguo]] ''ár'' y [[Lengua gótica|Gótica]] ''[:wikt:𐌾𐌴𐍂|jer]]'',<!--(la ''e'' gótica es siempre una vocal larga)--> del sustantivo [[Idioma protoindoeuropeo| protoindoeuropeo]] ''*yeh₁r-om'' "año, estación". Los cognados que también descienden del mismo sustantivo protoindoeuropeo (con variación en el sufijo [[ablaut]]) son el [[Idioma avéstico| avestano]] ''yārǝ'' "año", [[griego antiguo|griego]] {{lang|grc|ὥρα}} ({{Lang|grc-Latn|hṓra}}) "año, estación, período de tiempo" (de donde "[[hora]]"), [[eslavo eclesiástico antiguo]] ''jarŭ'', y [[latín]] ''hornus'' "de este año". 
+
+Latín {{Lang|la|annus}} (un sustantivo masculino de [[Declinación del latín| 2.ª]]{{esd}}[[Declinación del latín|declinación]]; {{Lang|la|annum}} es el [[caso acusativo|acusativo singular]]; {{Lang|la|annī}} es genitivo singular y nominativo plural; {{Lang|la|annō}} el dativo y ablativo singular) procede de un sustantivo de la [[Idioma protoindoeuropeo| lengua protoindoeuropea-PIE]] ''*h₂et-no-'', que también dio lugar al gótico ''aþn'' "año" (solo se atestigua el dativo plural ''aþnam'').
+
+Aunque la mayoría de las lenguas tratan la palabra como temático ''*yeh₁r-o-'', hay pruebas de una derivación original con un sufijo ''*-r/n'', ''*yeh₁-ro-''. Ambas palabras indoeuropeas para año, ''*yeh₁-ro-'' y ''*h₂et-no-'', derivarían entonces de raíces verbales que significan "ir, moverse", ''*h₁ey-'' y ''*h₂et-'', respectivamente (compárese [[sánscrito védico]] ''éti'' "va", ''atasi'' "vas, vagas"). Varias palabras inglesas derivan del latín {{Lang|la|annus}}, como [[wikt:annual|anual]], [[:wikt:annuity|annuity]], [[:wikt:anniversary|aniversario]], etc.; ''[[wikt:per annum|per annum]]'' significa "cada año", {{Lang|la|[[anno Domini|annō Dominī]]}} significa "en el año del Señor".
+
+La palabra griega para "año", {{lang|grc|ἔτος}}, es cognada del latín ''vetus'' "viejo", de la palabra PIE ''*wetos-'' "año", también conservada en este significado en [[sánscrito]]. ''vat-sa-ras'' "año" y ''vat-sa-'' "yearling (calf)", este último también reflejado en el latín ''[:wikt:vitulus|vitulus]]'' "becerro", inglés ''wether'' "carnero" (inglés antiguo ''weðer'', gótico ''wiþrus'' "cordero").
+
+En algunas lenguas es común contar los años haciendo referencia a una estación, como en "veranos", o "inviernos", o "cosechas". Algunos ejemplos son el chino [[:wikt:年|年]] "año", originalmente [[:wikt:秂|秂]], un compuesto ideográfico de una persona que lleva un haz de trigo que denota "cosecha". El eslavo además de ''[:wikt:Reconstrucción:Protoeslavo/godъ|godŭ]'' "período de tiempo; año" utiliza ''[:wikt:Reconstruction:Proto-Slavic/lěto|lěto]'' "verano; año".
+
+== Intercalación ==
+Los años astronómicos no tienen un número entero de días o meses lunares. Cualquier calendario que siga a un año astronómico debe tener un sistema de intercalación como los años bisiestos.
+
+=== Calendario juliano ===
+En el calendario juliano la duración media de un año es de 365,25{{esd}}días. En un año no bisiesto hay 365{{esd}}días, en un año bisiesto hay 366. Un año bisiesto ocurre cada cuatro años; en él un día extra, llamado [[día bisiesto]], es [[Embolismo|intercalado]] en el mes de febrero.
+
+El [[calendario juliano revisado]], propuesto en 1923 y utilizado en algunas [[Iglesia ortodoxa| Iglesias ortodoxas orientales]] tiene 218{{esd}}años bisiestos cada 900{{esd}}años, con una duración media del año de 365,242&nbsp;222&nbsp;2{{esd}}días, cercana a la duración del año tropical medio, 365,242&nbsp;19{{esd}}días (error relativo de 9-10<sup>-8</sup>). En el año 2800 d.&nbsp;C., los calendarios gregoriano y juliano revisado comenzarán a diferir en un día de calendario.<ref>{{Cite journal |bibcode = 1924PA.....32..407S|title = El nuevo calendario de las iglesias orientales|last1 = Shields|first1 = Miriam Nancy|journal = Popular Astronomy|year = 1924|volume = 32|pages = 407}}</ref>
+
+===Calendario gregoriano===
+El calendario gregoriano intenta que el [[Equinoccio de marzo| equinoccio hacia el norte]] caiga en el 21{{esd}}de marzo o poco antes, por lo que sigue el [[año tropical|año del equinoccio hacia el norte]], o [[año tropical]].<ref>{{Cite book |last=Ziggelaar |first=A. |year=1983 | chapter-url=http://articles.adsabs.harvard.edu/cgi-bin/nph-iarticle_query?journal=grc..&year=1983&volume=book&letter=.&db_key=GEN&page_ind=230&plate_select=NO&data_type=GIF&type=SCREEN_GIF&classic=YES |chapter=La bula papal de 1582 que promulgaba una reforma del calendario |editor1=G. V. Coyne|editor2=M. A. Hoskin |editor3=O. Pedersen |title=Reforma gregoriana del calendario: Proceedings of the Vatican Conference to Commemorate its 400th Anniversary |location=Ciudad del Vaticano |publisher=Academia Pontificia de las Ciencias|page=223}}</ref> Dado que 97 de los 400{{esd}}años son bisiestos, la duración media del año del calendario gregoriano es de 365,242{{esd}}días; con un error relativo inferior a una [[Parte por millón|ppm]] (8-10<sup>-7</sup>) con respecto a la duración actual del [[año tropical]] medio 365,242{{esd}}días y aún más cerca del actual [[año del equinoccio de marzo]] de 365,242{{esd}}días que pretende igualar. Se estima que para el año 4000{{esd}}de nuestra era, el equinoccio hacia el norte se retrasará un día en el calendario gregoriano, no por esta diferencia, sino por la ralentización de la rotación de la Tierra y el consiguiente alargamiento del día.
+
+===Otros calendarios===
+{{ver|Calendario lunisolar}}
+Históricamente los calendarios lunisolares intercalaban[[Embolismo| meses bisiestos]] enteros de forma observacional. Los calendarios lunisolares han caído en desuso, excepto por razones litúrgicas ([[calendario hebreo]], varios [[calendarios hindúes]]).
+
+Una adaptación moderna del histórico [[calendario Jalali]], conocida como [[Calendario persa|calendario Solar Hijri]] (1925), es un [[calendario solar]] puramente con un patrón irregular de días bisiestos basado en la observación (o en el cálculo astronómico), cuyo objetivo es situar el año nuevo ([[Nouruz]]) en el día del [[equinoccio de marzo|equinoxiovernal]] (para el huso horario de [[Teherán]]), en lugar de utilizar un sistema algorítmico de años bisiestos.
+
+== Cómputo ==
+
+La sencillez de la definición oculta la [[complejidad]] de su cómputo.
+
+Se consideran diversos ''años'' según la referencia elegida para determinar su duración:
+
+'''El año o año sidéreo cuando:'''
+* El tiempo que trascurre entre dos pasos consecutivos de la Tierra por un mismo punto de su órbita. Generalmente usado por los [[astrónomo]]s, es la medida más precisa de un año.
+*Referencia: las estrellas.
+*Duración: 366.255&nbsp;936{{esd}}[[día sidéreo|días siderales]], o 365.256&nbsp;363&nbsp;004{{esd}}[[día solar medio|días solares medios]], 365{{esd}}días 6{{esd}}horas 9{{esd}}minutos 9.76{{esd}}segundos, es decir, menos medio (1/2) día solar.
+
+[[Archivo:Earth-sidereal-year.svg|thumb| Año sidéreo]]
+
+'''El [[Año tropical|año trópico]], año solar o año tropical cuando:'''
+
+* El tiempo transcurrido entre dos pasos sucesivos del Sol por el [[equinoccio]] medio. En otras palabras, tiempo de [[primavera]] a primavera por ejemplo. Referencia: equinoccio vernal. Las civilizaciones mesopotámica y egipcia lograron unos valores muy aproximados al real para el año trópico, sobre todo considerando la escasez de medios de la época.
+* Duración: 365.242&nbsp;190&nbsp;402{{esd}}días solares medios, 365{{esd}}d 5{{esd}}h 48{{esd}}m 45.22{{esd}}s.
+
+'''Año de calendario cuando:'''
+* El número de días completos considerados como un año a efectos civiles o religiosos. Para que se ajuste a los ciclos astronómicos, que importan fracciones de día, este cómputo de tiempo varía cada año.
+
+== Otras definiciones ==
+En [[astronomía]] y [[astrofísica]], además del año sideral, son de interés:
+* El [[año anomalístico]]: tiempo transcurrido entre dos pasos sucesivos de la Tierra por el [[perihelio]] de su órbita (365.2596{{esd}}días).
+* El [[Año galáctico|año cósmico]] o galáctico: tiempo transcurrido en una órbita del Sol en torno al centro de la [[Vía Láctea]] (unos 220{{esd}}millones de años).
+* El [[año platónico]]: tiempo en el que el eje de la Tierra describe un círculo completo en la esfera celeste debido a la [[precesión]] (unos 25&nbsp;800{{esd}}años).
+* El [[año de eclipse]]: tiempo entre dos pasos sucesivos del Sol por un [[Nodos de la órbita|nodo]] de la órbita de la [[Luna]], momento en que puede suceder un [[eclipse]].
+
+== Variaciones en la duración del año y el día ==
+La duración exacta de un año astronómico cambia a lo largo del tiempo. Las causas principales de estos cambios son:
+
+* La precesión de los [[equinoccio]]s cambia la posición de los acontecimientos astronómicos respecto a los ejes de la órbita de la Tierra. Un acontecimiento que se mueva hacia el [[perihelio]] se repite con un periodo más corto de un año a otro; un acontecimiento que se mueva hacia el perihelio se repetirá con un periodo más largo de un año a otro (a pesar de que este efecto no cambia el valor mediano de la duración del año).
+* La influencia [[gravedad|gravitatoria]] de la [[Luna]] y los planetas cambia el movimiento de la Tierra en una órbita constante alrededor del [[Sol]]. La órbita de la Tierra varía de una manera [[teoría del caos|caótica]], pero en un intervalo bastante más limitado que las órbitas de los planetas más próximos.
+* La [[acoplamiento de marea|resistencia de marea]] entre la Tierra y la Luna y el Sol incrementa la duración del día y del mes (transfiriendo momento angular de la rotación de la Tierra a la revolución de la Luna); como el día solar mediano aparente es la unidad con que se mide la longitud del día en la vida civil, hace el efecto que cambia la duración del año. A su vez, la resistencia de marea depende de factores como por ejemplo el [[rebote posglaciar]] y la [[subida del nivel del mar]].
+* Los cambios en la masa efectiva del Sol, causados por el [[viento solar]] y la radiación de energía generada por fusión nuclear y radiada por su superficie, afectarán el periodo orbital de la Tierra sobre un periodo largo (aproximadamente 1,25&nbsp;[[microsegundo|μ]]s por año<ref>La masa del Sol es de aproximadamente 2×10 <sup>30</sup> kg, y se reduce en 5×10 <sup>9</sup> kg/s, ó 8×10 <sup>−14</sup> masas solares por año. El periodo de un cuerpo en órbita es proporcional a <math>\tfrac{1}{\sqrt{M}} </math>, en donde M es la masa primaria.</ref>).
+* Otros efectos tienden a acortar el periodo orbital terrestre, como por ejemplo el [[efecto Poynting-Robertson]] (aproximadamente 30&nbsp;[[nanosegundo|n]]s por año) o la [[onda gravitatoria]] (aproximadamente 165&nbsp;[[attosegundo|a]]s por año<ref>~300&nbsp;W de radiación producen una reducción de aprox. 9.5×10 <sup>9</sup>&nbsp;J de energía orbital por año; esto varía como 1/R, y el periodo varía como R<sup>1.5</sup></ref>).
+
+[[Archivo:Analemma pattern in the sky.jpg|thumb|350px|Ejemplo de [[analema]] solar, mostrando la curva en forma de «ocho» tumbado, para un observador en el hemisferio norte, donde se refleja la posición que va tomando el sol a la misma hora cada día durante un año.]]
+
+== Evolución histórica del año solar ==
+; Año egipcio:Estimaba que un año duraba 365{{esd}}días. El calendario egipcio sufrió desfases de tiempo muy notables y se trató de reformar durante el Congreso de Canopo (véase [[Decreto de Canopo]]), donde se concluyó que el año duraba 365.25{{esd}}días.
+{{VT|Calendario egipcio}} 
+; Año solar juliano:Basado en el Decreto de Canopo, estimaba que un año duraba 365.25{{esd}}días solares, o sea 365{{esd}}días y 6{{esd}}horas. También consideraba que cada cuatro años se contaran 366{{esd}}días solares. A ese año cuarto se le llamó [[año bisiesto|bisiesto]] porque los antiguos romanos contaban la fecha [[calendario juliano#elaboración del calendario juliano|24 de febrero]] dos veces.
+{{VT|Calendario juliano}}
+; Año solar gregoriano: Es el año de calendario. Es una corrección en el conteo del año solar juliano, porque en [[1582]] unos astrónomos descubrieron un desfase paulatino de tiempo en el [[calendario juliano]]. Después de una larga investigación, concluyeron que un año duraba aproximadamente 365,2425{{esd}}días solares, es decir 365{{esd}}días, 5{{esd}}horas, 49{{esd}}minutos y 12{{esd}}segundos. También se determinó que los [[año secular|años seculares]] podían ser [[año bisiesto|bisiestos]] solo si eran divisibles entre 400.
+{{VT|Calendario gregoriano}}
+
+== Símbolo ==
+
+El símbolo establecido para el año en la norma [[ISO 80000|ISO]]{{esd}}[[ISO 80000|80000]] es ''a'' (del latín ''annus''). De él se pueden derivar, con el uso de múltiplos, [[Ma (unidad de tiempo)|Ma]] (megaaños, millones de años) y [[Milenio|ka]] (kiloaños, miles de años).
+
+== Año bisiesto ==
+Cada cuatro años se tiene que añadir un día para ajustar el año del calendario al año natural.
+
+Los romanos lo situaban entre el veintitrés y el veinticuatro de febrero, y por motivos de superstición no tenía nombre ni cifra: si el veintitrés era el día ''sextum ante calendas martii'', de este día de más decían día ''bisextum'', "el otro sexto", de donde viene la expresión ''bisiesto''.
+
+Se creía que este año traía mala suerte. Durante el día añadido (29 de febrero) los [[demonio]]s y los malos espíritus dominaban. Los nacidos este día eran seres "extraños", cuando menos porque solo cumplen años cada cuatro. Existía la creencia de que en el año bisiesto todas las hojas de [[olivo]] se giran hacia abajo y quienes nacen en año bisiesto no se contagian de la [[viruela]].<ref>{{cita web |url=http://www.diariodemallorca.es/secciones/noticia.jsp?pref=1807_9_331710 |título=Opinión. Año bisiesto: Traspaso de año, mal agüero |fechaacceso=2 diciembre 2009 |autor=FELIP MUNAR I MUNAR |fecha=17 de febrero de 2008 |editor=diariodemallorca.es |archiveurl=https://web.archive.org/web/20111125200552/http://www.diariodemallorca.es/secciones/noticia.jsp?pref=1807_9_331710 |archivedate=25 de noviembre 2011 }}</ref>
+
+==  Años astronómicos ==
+=== Año juliano ===
+El año juliano, tal y como se utiliza en astronomía y otras ciencias, es una unidad de tiempo definida exactamente como 365.25{{esd}}días. Este es el significado normal de la unidad "año" utilizada en diversos contextos científicos. El siglo juliano de 36&nbsp;525{{esd}}días y el milenio juliano de 365&nbsp;250{{esd}}días se utilizan en los cálculos astronómicos. Fundamentalmente, expresar un intervalo de tiempo en años julianos es una forma de especificar con precisión cuántos días (no cuántos años "reales"), para intervalos de tiempo largos en los que indicar el número de días sería poco manejable y poco intuitivo. Por convención, el año juliano se utiliza en el cálculo de la distancia recorrida por un [[año-luz]].
+
+En el [[Código Unificado de Unidades de Medida]], el símbolo ''a'' (sin subíndice) se refiere siempre al año juliano, ''a<sub>j</sub>'', de exactamente 31&nbsp;557&nbsp;600{{esd}}[[segundo]]s.
+
+:365.25{{esd}}d × 86&nbsp;400{{esd}}s = 1{{esd}}a = 1{{esd}}a<sub>j</sub> = 31.557{{esd}}6{{esd}}[[Milisegundo|ms]]
+
+=== Años siderales, tropicales y anómalos ===
+Las relaciones entre ellos se estudian con más detalle en [[Precesión de los equinoccios]].
+
+Cada uno de estos tres años puede llamarse, de forma general, ''año astronómico''.
+
+El [[año sideral]] es el tiempo que tarda la Tierra en completar una revolución de su [[órbita]], medida con respecto a un marco de referencia fijo (como las estrellas fijas, latín {{Lang|la|sidera}}, singular {{Lang|la|sidus}}). Su duración media es de 365,256&nbsp;363&nbsp;004{{esd}}días (365{{esd}}d 6{{esd}}h 9{{esd}}min 9,76{{esd}}s) (en la época [[J2000.0]] = 1 de enero de 2000, 12:00:00 [[Hora terrestre|TT]]).<ref>Servicio Internacional de Rotación de la Tierra y Sistema de Referencia. (2010).[http://hpiers.obspm.fr/eop-pc/models/constants.html IERS EOP PC Useful constants.]</ref>
+Hoy en día el [[año tropical]] medio se define como el periodo de tiempo para que la [[longitud eclíptica]] media del Sol aumente 360°.<ref>Richards, E.G. (2013). Calendarios. En S.E. Urban & P.K. Seidelmann (Eds.), ''Explanatory Supplement to the Astronomical Almanac'' (3ª ed.). Mill Valley, CA: University Science Books. p. 586.</ref> Dado que la longitud eclíptica del Sol se mide con respecto al equinoccio,<ref>"[http://asa.usno.navy.mil/SecM/Glossary.html#longitude-ecliptic longitud, eclíptica] {{Wayback|url=http://asa.usno.navy.mil/SecM/Glossary.html#longitude-ecliptic |date=20170819204825 }}" y "[http://asa.usno.navy.mil/SecM/Glossary.html#dynamical-equinox equinoccio dinámico] {{Wayback|url=http://asa.usno.navy.mil/SecM/Glossary.html#dynamical-equinox |date=20170819204825 }}". (2018). En "Glosario", ''El almanaque astronómico en línea''. United States Naval Observatory.</ref> el año tropical comprende un ciclo completo de las estaciones; debido a la importancia biológica y socioeconómica de las estaciones, el año tropical es la base de la mayoría de los calendarios. La definición moderna del año tropical medio difiere del tiempo real entre los pasos de, por ejemplo, el equinoccio hacia el norte por varias razones que se explican a continuación. Debido a la [[Precesión de los equinoccios|precesión axial]] de la Tierra, este año es unos 20{{esd}}minutos más corto que el año sideral. El año tropical medio es de aproximadamente 365{{esd}}días, 5{{esd}}horas, 48{{esd}}minutos, 45{{esd}}segundos, utilizando la definición moderna<ref>{{cite book
+ |url=http://asa.usno.navy.mil/SecM/Glossary.html#y
+ |title=Almanaque astronómico para el año 2011
+ |año=2009
+ |editorial=Oficina de Impresión del Gobierno de los Estados Unidos y la Oficina Hidrográfica del Reino Unido
+ |ubicación=Washington y Taunton
+ |page=M18 (Glosario)
+ |fechaacceso=26 de junio de 2021
+ |fechaarchivo=19 de agosto de 2017
+ |urlarchivo=https://web.archive.org/web/20170819204825/http://asa.usno.navy.mil/SecM/Glossary.html#y
+ |deadurl=yes
+ }}</ref> ( = 365,242&nbsp;19{{esd}}d × 86&nbsp;400{{esd}}s).
+
+El año anómalo es el tiempo que tarda la Tierra en completar una revolución con respecto a su [[Ápside|ápsides]]. La órbita de la Tierra es elíptica; los puntos extremos, llamados ápsides, son el [[perihelio]], donde la Tierra está más cerca del Sol (5 de enero, 07:48 UT en 2020), y el [[afelio]], donde la Tierra está más lejos del Sol (4 de julio, 11:35 UT en 2020). El año anómalo suele definirse como el tiempo que transcurre entre los pasos del perihelio. Su duración media es de 365,259&nbsp;636{{esd}}días (365{{esd}}d 6{{esd}}h 13{{esd}}min 52,6{{esd}}s) (en la época J2011.0).<ref>
+{{cite book
+ |title=Almanaque astronómico del año 2011
+ |año=2009
+ |editor = US Government Printing Office y la UK Hydrographic Office
+ |ubicación = Washington y Taunton
+ |páginas = A1, C2
+}}</ref>
+
+=== Año dracónico  ===
+
+El año dracónico, año draconítico, año de eclipse o año eclíptico es el tiempo que tarda el Sol (visto desde la Tierra) en completar una revolución con respecto al mismo [[nodo lunar]]. (punto en el que la órbita de la Luna se cruza con la eclíptica). El año está asociado a los [[eclipses]]: éstos ocurren solo cuando tanto el Sol como la Luna están cerca de estos nodos; por lo que los eclipses ocurren dentro de aproximadamente un mes de cada medio año de eclipse. Por lo tanto, hay dos [[temporadas de eclipses]]s cada año de eclipses. La duración media del año de eclipses es 346,620{{esd}}075{{esd}}883{{esd}}días (346{{esd}}d 14{{esd}}h 52{{esd}}min 54{{esd}}s) (en la época J2000.0).
+
+Este término se utiliza a veces erróneamente para el período dracónico o nodal de [[precesión lunar]], es decir, el período de una revolución completa del nodo ascendente de la Luna alrededor de la eclíptica: 18,612{{esd}}815{{esd}}932{{esd}}años julianos, es decir, 6798,331{{esd}}019{{esd}}días; en la época J2000.0).
+
+=== Ciclo de luna llena ===
+El [[Superluna| ciclo de luna llena]] es el tiempo que tarda el Sol (visto desde la Tierra) en completar una revolución con respecto al [[perigeo]] de la órbita de la Luna. Este periodo está asociado al tamaño aparente de la [[luna llena]], y también a la duración variable del [[mes|mes sinódico]]. La duración de un ciclo de luna llena es: 411,784{{esd}}430{{esd}}29{{esd}}días (411{{esd}}días 18{{esd}}horas 49{{esd}}minutos 35{{esd}}segundos) (en la época J2000.0).
+
+=== Año lunar ===
+El [[Calendario lunar| año lunar]] comprende doce ciclos completos de las fases de la Luna, vistos desde la Tierra. Tiene una duración de aproximadamente 354,37{{esd}}días. Los musulmanes lo utilizan para celebrar sus [[fiestas musulmanas|Eids]] y para marcar el inicio del mes de ayuno del [[Ramadán]]. El año civil musulmán se basa en el ciclo lunar. El [[calendario hebreo|calendario judío]] también es esencialmente lunar, excepto que se añade un mes lunar intercalar una vez cada dos o tres años, para mantener el calendario sincronizado también con el [[Ciclo solar (Cronología)|ciclo solar]]. Así, un año lunar en el calendario judío (hebreo) consta de doce o trece meses lunares.
+
+=== Año vago ===
+El año vago, de {{Lang|la|annus vagus}} o año errante, es una aproximación integral al año que equivale a 365{{esd}}días, que vaga en relación con años más exactos. Normalmente el año vago se divide en 12''{{esd}}[[wikt:schematic|schematic]]'' meses de 30{{esd}}días cada uno más 5{{esd}}[[Intercalación (cronometraje)|epagomenal]] días. El año vago fue utilizado en los calendarios de [[Calendario etíope|Etiopía]], [[Calendario egipcio|Antiguo Egipto]], [[Calendario iraní|Irán]], [[Calendario armenio|Armenia]] y en [[Calendarios mesoamericanos|Mesoamérica]] entre los [[Piedra del Sol|Aztecas]] y [[Haab|Mayas]].<ref>[http://www.mayacalendar.com/descripcion.html Descripción y coordinación del calendario] Centro de Estudios del Mundo Maya</ref> Todavía es utilizado por muchas comunidades zoroastrianas.
+
+=== Año helíaco ===
+Un año helíaco es el intervalo entre las [[Orto helíaco|salidas helíacas]] de una estrella. Se diferencia del [[año sideral]] para las estrellas alejadas de la [[eclíptica]] debido principalmente a la [[precesión de los equinoccios]].
+
+=== Año sótico ===
+El [[ciclo sótico|año sótico]] es el intervalo entre las salidas helíacas de la estrella [[Sirio]]. Actualmente es menor que el [[#Años siderales, tropicales y anómalos|año sideral]] y su duración es muy cercana al año juliano de 365,25{{esd}}días.
+
+=== Año gaussiano ===
+El [[año gaussiano]] es el año sideral para un planeta de masa despreciable (respecto al Sol) y no perturbado por otros planetas que se rige por la [[constante gravitatoria gaussiana]]. Dicho planeta estaría ligeramente más cerca del Sol que la distancia media de la Tierra. Su longitud es: 365,256{{esd}}898{{esd}}3{{esd}}días (365{{esd}}d 6{{esd}}h 9{{esd}}min 56{{esd}}s).
+
+=== Año besseliano ===  
+Esta sección está enlazada desde [[Tiempo Universal]]
+
+El [[Época besseliana#Años besselianos|año besseliano]] es un año tropical que comienza cuando el Sol medio (ficticio) alcanza una longitud eclíptica de 280°. En la actualidad, esto ocurre el 1 de enero o cerca de esa fecha. Recibe su nombre del astrónomo y matemático alemán del {{Siglo|XIX||s}} [[Friedrich Bessel]]. La siguiente ecuación puede utilizarse para calcular la época besseliana actual (en años):<ref>
+{{cite book
+ |title=Almanaque astronómico para el año 2010
+ |año=2008
+ |editorial=Oficina de Impresión del Gobierno de los Estados Unidos y la Oficina Hidrográfica del Reino Unido
+ |ubicación = Washington y Taunton
+ |página = B3
+|title-link=
+ }}</ref>
+: B = 1900,0 + (fecha juliana<sub>TT</sub> -2&nbsp;415&nbsp;020,313{{esd}}52 / 365,242&nbsp;198&nbsp;781
+
+El subíndice TT indica que para esta fórmula, la fecha juliana debe utilizar la escala del [[Tiempo Terrestre]], o su predecesor, el [[tiempo de efemérides]].<!-- Las mayúsculas siguen las del glosario del ''Almanaque Astronómico del Año 2010'' -->
+
+== Otros años ==
+
+=== Año fiscal ===
+Uno [[año fiscal]], o año financiero, es un periodo de 12{{esd}}meses usado para calcular informes financieros anuales en negocios y otras organizaciones. En la mayoría de jurisdicciones hay leyes que regulan la contabilidad y requieren estos informes una vez cada doce meses. Este año no corresponde necesariamente con el año civil.
+
+=== Año judicial ===
+Periodo, generalmente del 1 de septiembre de un año al 31 de julio del año siguiente, durante el cual son desarrolladas las tareas normales de los tribunales y órganos de la administración de justicia.
+
+=== Año escolar ===
+El [[año escolar]], año académico o curso académico, es el periodo del año en que los alumnos van a sus centros de enseñanza. Generalmente dura 9{{esd}}meses y se puede dividir en semestres, trimestres o cuatrimestres dependiente del país e institución.
+
+En diferentes países el año escolar o año académico empieza y acaba en diferentes fechas. En la mayoría de los países de [[Sudamérica]], por ejemplo, el año empieza en [[marzo]] y acaba en [[diciembre]]. En [[Europa]], en cambio, generalmente empieza en [[septiembre]] y acaba en [[junio]].
+
+=== Año agrícola ===
+Es el periodo de los trabajos agrícolas desde el inicio de las labores de preparación hasta las de recolección. Estos trabajos no coinciden con el año natural. A efectos legales, cada ciclo cuenta como un año agrícola. Véase también [[calendario|año agrícola]] y [[calendario agrícola]].
+
+=== Año forestal ===
+Un año forestal es un periodo de 12{{esd}}meses, generalmente del 1 de octubre de un año al 30 de septiembre del año siguiente, durante el cual se desarrollan los aprovechamientos forestales.
+
+=== Año litúrgico ===
+
+Se trata de un año ordenado de forma que se celebren sucesivamente los principales acontecimientos de la vida de Cristo y los misterios más importantes del cristianismo. Consta de dos partes: la del temporal, o ciclo de las [[Fiesta móvil|fiestas móviles]], y centrada en la celebración de la [[Tiempo pascual|Pascua]], y la parte del [[santoral]], o calendario de fiestas fijas.
+
+==== Jubileo o Año Santo ==== 
+El [[Jubileo (cristianismo)|jubileo]] o año santo es una celebración que tiene lugar en distintas Iglesias cristianas históricas, particularmente la Iglesia católica y la Iglesia ortodoxa, y que conmemora un año sabático con significados particulares.
+
+=== Año sabático ===
+
+Inicialmente según la ley judía, el año sabático es el último de cada siete años durante el cual la tierra no podía ser cultivada y cada amo tenía que liberar un esclavo hebreo, si este lo quería. Por otro lado en los países de tradición cultural anglosajona, el año sabático se refería al curso o semestre que se concede cada seis o siete años a un profesor para dedicarlo en sus estudios o en la investigación, eximiéndolo de la enseñanza.
+
+== Años particulares ==
+* ''Año olímpico'' : Año contado a partir de la olimpiada. Fue introducido en Grecia por el historiador [[Timeo de Tauromenio]], el cual calculó los años, a partir del [[776 a.{{esd}}C.]], según la lista de los vencedores de los Juegos Olímpicos. El sistema se puso en práctica desde el 260{{esd}}a.{{esd}}C. (130.ª{{esd}}olimpiada), y fue abolido en tiempo de Teodosio el Grande, en 395.
+* ''Año zodíaco'' : El año del calendario egipcio en que acababa el periodo zodíaco y, por lo tanto, coincidían aproximadamente el año civil y el año trópico.
+* ''Año de la fundación de Roma'': Año contado a partir de la fecha supuesta de la fundación de Roma, el [[753 a.{{esd}}C.]].
+* ''Año del consulado'': Año contado a partir del nombramiento de los cónsules. El origen de este cómputo, que la ley romana mandaba de emplear para la datación de los documentos públicos, se remonta al inicio de la república (509{{esd}}a.{{esd}}C.).
+* ''Año del imperio'': Año contado a partir de la proclamación del emperador. Esta fórmula fue adjuntada a la del año del consulado, en el bajo imperio romano, y finalmente la sustituyó.
+* ''Año de la confusión'' o ''Annus confusionis'': El año [[46 a.{{esd}}C.]], en que tuvo lugar la [[calendario juliano|reforma juliana]]. Duró 445{{esd}}días.<ref name="citar">{{cita libro|título=Le Calendrier romain: Recherches chronologiques|año=1983|editor=Ottawa University Press|apellido= Brind' Amour|nombre=Pierre|idioma=francés}}</ref>
+* ''Año del reino'': Año contado a partir de la elevación del rey al trono. Este sistema de datación fue empleado por los reinos cristianos de la Alta Edad Media, por analogía con el año del imperio o del pontificado, hasta que, gradualmente, fue sustituido por el de la era cristiana.
+
+== Duración de los años de los diferentes planetas ==
+Se indica la duración  en días terrestres. Redondeado a dos cifras decimales.
+
+{| class="wikitable"
+|-----
+! Planeta
+! Días
+|-----
+| [[Mercurio (planeta)|Mercurio]]
+| 87.97
+|-----
+| [[Venus (planeta)|Venus]]
+| 224.70
+|-----
+| [[Tierra]]
+| 365.26
+|-----
+| [[Marte (planeta)|Marte]]
+| 686.97
+|-----
+| [[Júpiter (planeta)|Júpiter]]
+| 4331.57<ref name="fact Júpiter">{{cita web|url = http://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html|título= Jupiter Fact Sheet|editor= NASA|apellido=Williams|nombre= Dr. David R.|fechaacceso= 8 de agosto del 2007|fecha= 16 de noviembre del 2004}}</ref>
+|-----
+| [[Saturno (planeta)|Saturno]]
+| 10&nbsp;832.33
+|-----
+| [[Urano (planeta)|Urano]]
+| 30&nbsp;799.1
+|-----
+| [[Neptuno (planeta)|Neptuno]]
+| 60&nbsp;190<ref name="fact Neptú">{{cita web|url = http://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html|título= Neptune Fact Sheet|fecha= 1 de septiembre del 2004|editor= NASA|fechaacceso= 14 de agosto del 2007|apellido=Williams |nombre= David R.}}</ref>
+|-----
+|}
+
+== Anécdotas causadas por la adopción del calendario gregoriano ==
+
+* [[Teresa de Jesús|Santa Teresa]] de Ávila murió el jueves 4 de octubre de 1582 y fue enterrada el día siguiente viernes 15 de octubre. La fiesta de santa Teresa se celebra el 15 de octubre.<ref>[http://www.corazones.org/santos/teresa_avila.htm Biografía Santa Teresa] (en castellano)</ref>
+* [[Shakespeare]] y [[Miguel de Cervantes Saavedra|Cervantes]] murieron en la misma fecha, el 23 de abril de 1616, pero no el mismo día. Cervantes murió el 23 de abril de 1616 según el calendario gregoriano vigente en España desde 1582. Shakespeare murió el 3 de mayo de 1616 según el calendario juliano vigente en Inglaterra hasta 1752.<ref>{{cita web |url=http://www.elpais.com/articulo/cultura/cervantes/shakespeare/conocieron/copiaron/murieron/mismo/dia/elpepucul/20080422elpepucul_15/tes |título=Cervantes y Shakespeare: ni se conocieron, ni se copiaron, ni murieron el mismo día|fechaacceso=3 diciembre 2009 |editor=Elpais.com |fecha=22 abril 2008 |idioma=español}}</ref>
+* [[Rusia]] no aceptó la reforma del calendario gregoriano hasta la llegada de los [[sóviet]]s. La adopción del nuevo calendario se hizo de forma que el 1 de febrero de 1918 pasó a ser el día 14 de febrero. Se da el caso curioso que la llamada “[[Revolución de Octubre]]”, en la antigua [[URSS]], se celebraba en noviembre. Esto era debido al hecho de que la revolución había tenido lugar el 25 / 26 de octubre de 1917, según el calendario juliano vigente en la Rusia zarista, fecha que, cuando el nuevo régimen adoptó el calendario gregoriano, fue a caer el 7 / 8 de noviembre. El aniversario de la revolución siempre se celebró en noviembre e, incluso, a veces se habla de la “Revolución de Noviembre”.
+
+== Véase también ==
+* [[Anexo:Décadas, siglos y milenios]]
+* [[Década]]
+* [[Año cero]]
+* [[Año luz]]
+* [[Año común]]
+* [[Bisiesto|Año bisiesto]]
+* [[Jubileo]]
+* [[Sistema horario de 24 horas]]
+* [[Samvatsara]], término en sánscrito para ''año''.
+* [[Calendario lunar]]
+* [[Calendario maya]]
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+{{wikiquote|Año|año}}
+{{wikcionario|año}}
+{{Control de autoridades}}
+
+[[Categoría:Año| ]]
+[[Categoría:Años|Año]]
+
+== Bibliografía ==
+
+* {{cita libro|título=Time, the Familiar Stranger
+|url=https://archive.org/details/timefamiliarstra0000fras
+|apellido=Fraser
+|nombre=Julius Thomas
+|edición=illustrated
+|lugar=Amherst
+|editorial=University of Massachusetts Press
+|año=1987
+| isbn=0870235761
+| oclc=15790499
+}}
+* {{cita libro|título=What is Time?
+|url=https://archive.org/details/whatistime0000whit
+|apellido=Whitrow
+|nombre=Gerald James
+|lugar=Oxford
+|editorial=Oxford University Press
+|año=2003
+| isbn=0198607814
+| oclc=265440481
+}}

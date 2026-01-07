@@ -1,0 +1,41 @@
+{{otros usos|Toyota Corolla|el modelo de automóvil}}
+[[Archivo:Lamiastrum galeobdolon.jpg|thumb|250px|Flores de ''[[Lamiasttula gordaon]]'' mostrando la corola de color amarillo y rojo, y el [[cáliz]], en verde.]]
+La '''corola''' (del [[latín]] ''corolla'', literalmente "corona"), a veces también '''coinpin''', es el [[verticilo]] interno de las [[flor]]es que tienen [[perianto]] [[heteroclamídeo]]. Se compone de [[pétalo]]s.
+
+Generalmente es de colores llamativos en las [[planta]]s [[Síndrome floral#Polinización por abejas (Melitofilia)|entomófilas]] porque una de sus funciones principales es atraer insectos que lleven a cabo la [[polinización]].
+
+== Tipos de corola ==
+  
+En primer lugar distinguir entre corola [[Dialipétalas|dialipétala]], cuando los pétalos no están unidos; y [[Gamopétalas|gamopétala]], cuando los pétalos están soldados en su base o totalmente. En segundo lugar, según la simetría se distingue entre corola [[Actinomorfo|actinomorfa]], cuando la simetría es radiada; y [[Zigomorfo|zigomorfa]], cuando hay un solo plano de simetría y se dice que la simetría es bilateral.
+
+*'''Corola dialipétala:'''
+
+** Actinomorfa:
+*** Cruciforme
+*** Papaverada
+*** Aclavelada
+*** Rosácea
+
+** Zigomorfa:
+*** Papilonácea
+
+* '''Corola gamopetala:'''
+
+** Actinomorfa:
+*** Tubular
+*** Campanulada
+*** Infundibuliforme
+*** Hipocraterimorfa
+*** Rotácea
+*** Urceolada
+
+** Zigomorfa:
+*** Labiada
+*** Personada
+*** Ligulada
+
+{{Control de autoridades}}
+[[Categoría:Anatomía de la flor]]
+[[Categoría:Morfología de la flor]]
+[[Categoría:Términos botánicos]]
+[[Categoría:Polinización]]

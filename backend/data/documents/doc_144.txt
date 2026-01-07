@@ -1,0 +1,66 @@
+Un '''acróstico''' (del griego ''ákros'': «extremo», y ''stikhos'': «línea», «verso» o «estructura») es una composición poética o prosaica cuyas letras iniciales, medias o finales de cada verso u oración, son leídas en sentido vertical y forman un vocabulario o una locución. Por extensión, se llama también acróstico a la palabra o frase formada con la composición acróstica.<ref>{{DLE|acróstico}}</ref>
+
+== La vida del acróstico ==
+Los poetas provenzales son por algunos considerados como los primeros que se dedicaron a este género de composiciones y de ellos parece ser que lo aprendieron los poetas castellanos.<ref>[http://books.google.es/books?pg=PA312&dq=el+trivio+y+el+cuadrivio&id=XtiTvL95bOIC#v=onepage&q&f=false ''El Trivio y el cuadrivio'', Joaquín Bastús, 1868]</ref>
+
+Este tipo de artificio literario se ha extendido especialmente en momentos históricos en los que las formas rebuscadas han tenido más predicamento, como el [[Literatura del Barroco|Barroco literario]].
+
+== Acrósticos célebres ==
+
+[[Archivo:Acróstico de Odoario. Catedral de Lugo.jpg|300 px|thumb|Acróstico de Odoario en la [[Catedral de Santa María de Lugo]].]]
+
+El acróstico más característico de la lengua española está constituido por los versos que conforman el Prólogo de ''[[La Celestina]]'' de [[Fernando de Rojas]], (1499), en cuyas octavas se puede leer la siguiente frase: 
+
+''''' El bachiller Fernando de Rojas acabó la Comedia de Calisto y Melibea y fue nacido en la Puebla de Montalbán.
+
+Los primeros versos son los siguientes:
+
+:::'''E'''l silencio escuda y suele encubrir
+:::'''L'''as faltas de ingenio en las torpes lenguas;
+:::'''B'''lasón que es contrario publica sus menguas
+:::'''A'''l que mucho habla sin mucho sentir.
+:::'''C'''omo la hormiga que deja de ir
+:::'''H'''olgando por tierra con la provisión,
+:::'''I'''actóse con alas de su perdición:
+:::'''LL'''eváronla en alto, no sabe dónde ir.
+:::'''E'''l aire gozando, ajeno y extraño,
+:::'''R'''apiña es ya hecha de aves que vuelan;
+
+
+En el ''[[Cancionero general|Cancionero general castellano]]'' se lee esta [[octava real|octava]] de arte mayor de [[Luis de Tovar]], en el que puede leerse el acróstico ''Francyna''. Tiene además otra particularidad y es que en el cuerpo de cada verso se incluye el nombre de otra dama: ''Eloysa'', ''Ana'', ''Guiomar'', ''Leonor'', Blanca, ''Isabel'', ''Elena'', ''Marya''.
+
+:::'''F'''eroz, sin consu'''elo y sa'''ñuda dama,
+:::'''R'''emedia el trabajo '''a na'''die creedero,
+:::'''A''' quien le si'''guió mar'''tirio tan fiero,
+:::'''N'''o seas '''leon ó r'''eina, pues t'ama.
+:::'''C'''ien males se do'''blan ca'''da hora en que pene,
+:::'''Y''' en ti de tal gu'''isa bel'''dad pues se asienta, 
+:::'''N'''o seas cru'''el en a'''sí dar afrenta
+:::'''a'''l que por te a'''mar ya''' vida no tiene.<ref>Nucio, Philippo [https://books.google.es/books?id=hWxWAAAAcAAJ&pg=PT518&lpg=PT518&dq=Cien+males+se+doblan+cada+hora&source=bl&ots=J5JejRHb7Q&sig=GStltuk0ThUGJ8DlUqJbx71N1X0&hl=en&sa=X&ved=0CC8Q6AEwA2oVChMI4aqP28mzxwIVwb0UCh2ycAbO#v=onepage&q=Cien%20males%20se%20doblan%20cada%20hora&f=false ''Cancionero general: que contiene muchas obras de diversos autores antiguos ... de nuevo corregido y impresso''. 1573.] En Google Books. Consultado el 18 de agosto.</ref> 
+Los diez libros de ''Fortuna de Amor'' que escribió el poeta sardo [[Antonio de Lofraso]] y publicó en [[Barcelona]] en 1573, concluyen con una composición titulada ''Testamento de Amor'' que consta de 168 versos en 56 [[terceto]]s cuyas iniciales dicen: 
+
+:''Antony de Lofraso sart de Lalquer mefecyt estant en Barselona en lany myl y sincosents setanta y dos per dar fi al present lybre de Fortuna de Amor compost per servysy de lylustre y my señor Conte de Quirra.''
+
+En el drama ''La Corte del Buen Retiro'' de [[Patricio de la Escosura]] se lee un [[soneto]] acróstico cuyas iniciales dicen [[Isabel de Borbón (reina de España)|Isabel de Borbón]].
+
+:::'''I'''ra del cielo, amor, fueron tus tiros:
+:::'''S'''obre el que adora un imposible objeto:
+:::'''A'''rde y su fuego, que ocultó el respeto,
+:::'''B'''ramando exhala en rápidos suspiros.
+:::'''E'''n vano ablandan bronces y porfiros
+:::'''L'''ágrimas de dolor. ¡Cruel Aleto!
+:::'''D'''ura suerte! No muda un solo afeto,
+:::'''E'''n tanto el hombre cambia en raudos giros.
+:::'''B'''árbaro amor, concede una esperanza,
+:::'''O''' que á olvidar me mueva su desprecio:
+:::'''R'''ompe, sino, los lazos de la vida: 
+:::'''B'''aste ya lo sufrido á tu venganza
+:::'''O'''h! no escuches, amor, ni ruego necio:
+:::'''N'''o: ingrata sea: nunca aborrecida. Es muy necesario aprender
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Juegos de palabras]]
+[[Categoría:Subgéneros líricos]]

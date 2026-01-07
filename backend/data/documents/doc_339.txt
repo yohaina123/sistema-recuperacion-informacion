@@ -1,0 +1,35 @@
+ {{Ficha de unidad
+|nombre      = Centímetro cuadrado
+|imagen           = Area conversion - square mm in a square cm.png
+|tamaño de imagen = 
+|pie de imagen    = Representación de un cm² en rojo y de un mm² en azul.
+|estándar    = Unidad derivada SI prefijada
+|magnitud    = volumen
+|símbolo     = cm²
+|nombradapor = 
+|denominacion=
+|unidad1     = Unidades del SI
+|enunidad1   = 0,0001 m²
+}}
+
+Un '''centímetro cuadrado''' (símbolo: '''cm²''') es la [[superficie (física)|superficie]] que ocupa un [[cuadrado]] de un [[centímetro]] de lado, representado con el símbolo ''cm²''. Equivale a una diezmilésima parte de un [[metro cuadrado]].
+
+*:1 cm² = 10<sup>–4</sup> [[Metro cuadrado|m²]]
+
+*:1 m² = 10&nbsp;000 cm²
+
+== Equivalencias de SI ==
+
+* 100 [[milímetro cuadrado|mm²]]
+* 0,01 [[decímetro cuadrado|dm²]]
+* 0,0001 [[metro cuadrado|m²]]
+* 0,000001 [[área (unidad de superficie)|áreas]] o [[decámetro cuadrado|dam²]]
+* 0,00000001 [[hectárea]]s o [[hectómetro cuadrado|hm²]]
+* 0,0000000001 [[kilómetro cuadrado|km²]]
+
+== Véase también ==
+* [[Sistema Internacional de Unidades]]
+* [[Unidades de superficie]]
+
+{{Control de autoridades}}
+[[Categoría:Unidades de superficie]]

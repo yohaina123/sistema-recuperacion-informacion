@@ -1,0 +1,287 @@
+{{referencias|t=20091107|América}}
+{{Ficha de entidad subnacional
+| nombre = Chincha Alta
+| nombre original = Santo Domingo de la Corona Real de Chincha
+| unidad = [[Ciudades del Perú|Ciudad]]
+| escudo = Escudo de Chincha alta.png
+| bandera = Bandera de Chincha alta.png
+| imagen = {{Montaje fotográfico
+| foto1a = Plaza de Armas de Chincha.jpg{{!}}
+| foto2a = Chincha Plaza de Armas e Iglesia.jpg{{!}}
+| foto2b = Señor crucificado de chincha.jpg{{!}}
+| foto3a = Boulevard en Chincha Alta.jpg{{!}}
+| tamaño = 270
+| pie_montaje = Chincha Alta
+}}
+| mapa_loc = Perú
+| mapa_loc_1 = Ica
+| tipo_superior_1 = [[Departamentos del Perú|Departamento]]
+| superior_1 = [[Archivo:Bandera Región Ica.svg|22px]] [[Departamento de Ica|Ica]]
+| tipo_superior_2 = [[Provincias del Perú|Provincia]]
+| superior_2 = [[Archivo: Bandera de Chincha alta.png|22px]] [[Provincia de Chincha|Chincha]]
+| superficie = 238.34
+| población = 177 219
+| población_año = 2015
+| densidad = 217.09
+| gentilicio = chinchaltino, -na
+| fundación = 15 de diciembre de 1571
+| nombre_fundación = Santo Domingo de la Corona Real de Chincha
+| dirigentes_títulos = [[Alcalde]]
+| dirigentes_nombres = Armando Huamán Tasayco ({{#switch:UPR
+|AP = [[Acción Popular|AP]]
+|APP = [[Alianza para el Progreso (Perú)|APP]]
+|AvP = [[Avanza País|AvP]]
+|DD = [[Democracia Directa (Perú)|DD]]
+|FA = [[Frente Amplio (Perú)|FA]]
+|FAA = [[Frente Andino Amazónico|FAA]]
+|FADEP = [[Frente Amplio para el Desarrollo del Pueblo|FADEP]]
+|FC = [[Fuerza Chalaca|FC]]
+|FIRME = [[Frente de Integración Regional Moquegua Emprendedora Firme|FIRME]]
+|FP = [[Fuerza Popular|FP]]
+|FPMdD = [[Fuerza por Madre de Dios|FPMdD]]
+|FREPAP = [[Frente Popular Agrícola del Perú|FREPAP]]
+|GOOL = [[Movimiento Regional Gestionando Obras y Oportunidades con Liderazgo|GOOL]]
+|JP = [[Juntos por el Perú|JP]]
+|MI CASITA = [[Movimiento de Integración por el Desarrollo Regional Mi Casita|MI CASITA]]
+|OPM = [[Movimiento Regional Obras Por la Modernidad|OPM]]
+|OSO = [[Movimiento Independiente Obras Siempre Obras|OSO]]
+|PA = [[Poder Andino|PA]]
+|PD = [[Pasco Dignidad|PD]]
+|PP = [[Podemos por el Progreso del Perú|PP]]
+|PPC = [[Partido Popular Cristiano|PPC]]
+|PPK = [[Peruanos Por el Kambio|PPK]]
+|PPS = [[Perú Patria Segura|PPS]]
+|PTC = [[Por Ti Callao|PTC]]
+|PV = [[Pasco Verde|PV]]
+|RN = [[Restauración Nacional (Perú)|RN]]
+|SN = [[Partido Solidaridad Nacional|SN]]
+|SP = [[Somos Perú|SP]]
+|SU = [[Siempre Unidos|SU]]
+|TPP = [[Todos por el Perú|TPP]]
+|TPT = [[Movimiento Independiente Trabajando Para Todos|TPT]]
+|UPR = Movimiento Regional Unidos por la Región|UPR
+|UPP = [[Unión por el Perú|UPP]]
+|VP  = [[Vamos Perú|VP]]
+|#default = [[UPR|indep.]]
+}})<br><small>(2019-2022)</small>
+| web = 
+| país = {{PER}}
+| idioma = [[Idioma español|Español]]
+| tipo_superior_3 = [[Distritos del Perú|Distrito]]
+| superior_3 = [[Archivo: Bandera de Chincha alta.png|22px]] [[Distrito de Chincha Alta|Chincha Alta]]
+}}
+
+'''Santo Domingo de Chincha''', denominada '''Chincha Alta,''' para distinguirla del distrito de [[Chincha Baja]], es una ciudad [[Perú|peruana]], capital de la [[provincia de Chincha]], ubicada en el [[departamento de Ica]]. Se encuentra ubicada en la cuenca del [[río San Juan (Perú)|río San Juan]], a 200&nbsp;km al sur de [[Lima]]. Tiene una superficie de 238,34&nbsp;km². Usualmente es referida simplemente como '''Chincha'''.
+
+== Población ==
+Según el último censo nacional de 2017 del [[Instituto Nacional de Estadística e Informática]], el distrito de Chincha Alta cuenta con una población estimada de 66 349 habitantes, de los cuales la población femenina fue mayor (34 414 mujeres frente 31 935 hombres).
+
+== Etimología ==
+El nombre de Chincha proviene de la palabra quechua “chinchay” que significa “jaguar”.<ref name="andina">{{cita noticia |url=https://andina.pe/agencia/noticia-aniversario-chincha-conoce-elementos-y-expresiones-resaltan-su-identidad-cultural-960273.aspx |título=Aniversario de Chincha: conoce elementos y expresiones que resaltan su identidad cultural |editorial=Andina |fechaacceso=29 de diciembre de 2023 |fechaacceso=25 de octubre de 2023 }}</ref>
+
+== Atractivos Turísticos ==
+
+* Plaza de Armas de Chincha
+* Iglesia de Santo Domingo
+* Mercado de abastos
+
+== Historia ==
+
+=== Época Pre-Chincha ===
+
+A partir del {{siglo|IX||s}} llegaron los primeros pobladores del valle San Juan a las playas del litoral chinchano, entre [[Distrito de Tambo de Mora|Tambo de Mora]] y [[Distrito de Chincha Baja|Lurinchincha]]. Estos primeros habitantes son conocidos como los pre-chinchas. El historiador chinchano Luis Cánepa Pachas, fecha la llegada de los primeros pobladores, en el {{siglo|X||s}}; eran estos una cultura rudimentaria, dedicada a la [[Pesca comercial|pesca]] marítima y la recolección de [[crustáceo]]s y [[molusco]]s y eran adoradores del mar que les proveía de alimentos. No se sabe con certeza ni la procedencia ni el origen de estos primeros pobladores.
+
+=== Época chincha ===
+
+En el {{siglo|XI||s}} descienden del interior hacia la costa del valle del río San Juan (valle de Chincha) un pueblo con cultura más avanzada y aguerrida; con conocimientos de [[agricultura]], [[arquitectura]] e [[hidráulica]]. Según Cánepa Pachas, "'', al mando de un jefe que se hacía llamar el Chincha Auca,...''", dominando a los primitivos habitantes. De ellos aprendieron sus conocimientos sobre pesca, recolección y algo muy importante, "''su desplazamiento sobre las aguas del mar en balsas rudimentarias''". Este intercambio fue en doble sentido, ya que los nuevos pobladores, les dieron a los antiguos, sus usos, costumbres, religión, conocimientos agrarios y arquitectónicos, hasta ir absorbiéndolos por completo hasta desaparecerlos.
+
+La palabra Chincha proviene de “Chinchay” o “Chinchas” o “Cinca” que significa “Jaguar” y “Chinchaycamac”, es creador del “Jaguar”. “Chinchay” fue el dios tutelar de los Chinchas. Se llama así a los habitantes de los valles de San Juan que adoraban al Chinchay. La presentación del dios “Jaguar” se encuentra en los petroglifos de Huancor, en los telares, mates, cerámicas, tallados en madera, en objeto de metal y en los frisos de sus principales edificaciones.
+
+Poderosas tribus al mando de bravos y religiosos jefes se adueñaron del valle denominándose Chinchas, que quiere decir "jaguares". Según Fray Cristóbal de Castro, los Chinchas fueron gobernados por Guabiarucana, cuya sede de gobierno fue fijada en la parte alta del valle Chinchaycámac, más adelante incorporaron a su culto el dios del mar.
+
+Este pueblo decía descender del [[Panthera onca|jaguar]], por lo que eran aguerridos y dominadores; tenían por dios a Chinchaycámac: una deidad que no representaban materialmente, ya que en sus representaciones artísticas nunca aparece. Esta nueva cultura no solo se posesionó del valle costero sino que subió a la sierra de [[Distrito de San Juan de Yánac|San Juan de Yánac]] y [[Distrito de Alto Larán|Alto Larán]].
+
+Los Chinchas primitivos fueron laboriosos agricultores y [[pesca]]dores, sus cerámicas y tejidos, hallados en estas mismas tumbas testificaban que cultivaron estas artes con singular maestría. En la parte alta del distrito de San Pedro de Huacarpana está la cumbre más elevada de Chincha llamada “AUQUICHANCA, donde posiblemente sean comerciantes chinchanos. De allí se repartían en dos direcciones, hacia el sur ([[Departamento de Ayacucho|Ayacucho]], [[Departamento de Apurímac|Apurímac]], [[Departamento de Cusco|Cusco]], [[Meseta del Collao|Collao]]) y hacia el norte ([[Provincia de Yauyos|Yauyos]], [[Huancayo]], [[Cerro de Pasco]], [[Departamento de Áncash|Áncash]]).
+
+De sus conocimientos [[Agricultura|agrícolas]], se puede decir que cultivaron y consumieron: [[frijol]]es, [[camote]], [[zapallo]], [[maíz]], [[papa (tubérculo)|papas]], [[yuca]]s y otros [[vegetal]]es y como antes, en otras culturas, acompañándolos, el llamado perro peruano o [[perro sin pelo del Perú]]. Los conocimientos agrícolas de los chinchas, no se limitaron al campo del cultivo de los vegetales mencionados, sino que aprendieron a fertilizar sus campos de cultivo, con las aves marinas muertas y con sus excrementos o [[guano]]. Conocimientos estos que posteriormente aprovecharon muy bien sus [[Conquistador|conquistadores]], los [[Imperio inca|incas]] y más tarde por los conquistadores [[España|españoles]], quienes lo introdujeron por todo el mundo.
+
+Un conocimiento importante que aprendieron los Chinchas de los antiguos pobladores pre-chinchas, fue la [[navegación]] [[Mar|marítima]], reemplazando las primitivas y rudimentarias embarcaciones con grandes balsas de totora y palos, llegando a desplazarse por el litoral peruano, desde [[distrito de Acarí|Acarí]] ([[Región Arequipa|Arequipa]]) hasta [[América Central]].
+
+El poderío del rey chincha se midió por la cantidad de balsas que tenía. No existía en la época de desarrollo Chincha, señor o rey que ganara en esto al rey de Chincha. Se dice que tenía por lo menos una flota de ellas de unas 200, con las que comercializaba por todo el litoral del [[mar de Grau]], llegando incluso a [[Ecuador]] y [[Colombia]] por el norte, y [[Chile]] (puerto [[Valdivia (Chile)|Valdivia]]) por el sur. Los productos [[Chincha|chinchanos]] llegaron hasta el [[Mar Caribe|Caribe]], lo cual debe ser cierto, por cuanto los chinchanos comercializaban sus productos en la desembocadura del río San Juan; de ahí comerciantes [[Muiscas|Chibchas]] lo llevaban por el curso del río San Juan hasta el mar Caribe. Los chinchas comercializaron: [[chuño]], charqui de llama, [[Lana|lanas]] diversas, [[cobre]], [[Pescado|pescado salado]], [[calabaza]], [[maíz]] y huacos. Traían a Chincha: mullu o concha colorada ([[spondylus]]), [[Esmeralda|esmeraldas]] y otras piedras preciosas.
+
+=== Época inca ===
+
+Entre 1458 y 1460, los chincha fueron conquistados por el [[Imperio Inca|Imperio inca]] durante el gobierno de [[Pachacútec]] por su hijo [[Túpac Yupanqui]], llegando a establecerse luego de la primera resistencia ante la conquista, "''muy buenas relaciones amistosas y comerciales''", al incluso ayudaron a expandir el imperio.
+
+La primera expedición de los incas al reino de Chincha fue dirigida por el general [[Cápac Yupanqui|Capac Yupanqui]], hermano de [[Pachacútec]], bajo el gobierno del emperador [[Pachacútec]] (1438-71). Según algunas fuentes fue un intento de establecer una relación de amistad más que una conquista, al llegar a Chincha, [[Cápac Yupanqui|Capac Yupanqui]] dijo no querer nada más que la aceptación de la superioridad cuzqueña y entregó obsequios a los curacas chincha para mostrar la magnificencia inca. Los chincha no tuvieron problemas para reconocer al [[Inca]] y continuar viviendo pacíficamente en su dominio. El siguiente emperador, [[Túpac Yupanqui|Túpac Inca Yupanqui]] (1471-93) llevó al Reino de Chincha a una verdadera anexión territorial al imperio, pero los gobernantes de Chincha conservaron gran parte de su autonomía política y económica y su liderazgo tradicional. El rey de Chincha debía pasar varios meses al año asistiendo a la corte del emperador inca, aunque se le otorgaron los honores de los más altos nobles incas.
+
+Sus curacas Tambianvea y los Hatunca gozaron de la amistad personal de los [[inca]]s Pachacútec, Túpac Inca Yupanqui, [[Huayna Cápac]] y [[Atahualpa]], por haber participado en la expansión del Imperio inca al norte, centro y sur.
+
+Los [[Civilización incaica|inca]]s valoraron a los chinchas por su tenacidad y valentía así como por adelanto agrícola-cultural-comercial-militar que los diferenciaban de las demás culturas conquistadas.
+
+Estos pobladores luego vivieron un proceso de [[mestizaje]] tras la llegada de los [[España|españoles]] con [[Diego de Almagro]] en 1537 y con ellos los [[África|africanos]].
+
+Los chinchas eran politeístas, sus dioses principales fueron Chinchaycámac (dios principal) y Urpywachay (dios de los peces), pero veneraban más a Chinchaycámac.
+
+Se cuenta que cuando Atahualpa Inca llegó a [[Cajamarca]], en litera de [[oro]], había otro señor que también llegó de la misma manera. Luego de la captura del inca, al interrogarle [[Francisco Pizarro|Pizarro]] preguntó por el señor de la otra litera de oro y el Inca, respondió: “''…es el Señor de Chincha, importante porque tiene más de 200 embarcaciones para el comercio y es el más rico de todos mis súbditos''”.
+
+=== Época virreinal ===
+[[Archivo:Gobernaciones españolas en América del Sur (1529).svg|miniaturadeimagen|izquierda|200px|[[Capitulación de Toledo]] en 1529, la [[gobernación de Nueva Castilla]] se extendía entre la [[boca del río Santiago]] y el pueblo de Chincha.]]
+Por la [[capitulación de Toledo]] de 1529, Pizarro recibió la autorización para la conquista y población de la provincia del Perú o [[Gobernación de Nueva Castilla|Nueva Castilla]], desde el pueblo de Tenumpuela o Santiago en la [[boca del río Santiago|del río homónimo]]<ref name=HistoriaDeLasFronteras>{{cita libro|autor1=Lagos Carmona, Guillermo|título=Los Títulos Históricos - Historia de las fronteras de Chile|fecha=1985|editorial=Andrés Bello|página=138}}</ref> hasta el pueblo de Chincha (costa del actual [[Perú]]); entre ambos puntos mediaba una distancia que se estimaba de 200 [[legua]]s (pero era cercana a las 270). Gran parte de esta área, que se extendía por la costa del entonces llamado [[mar del Sur]], había sido ya descubierta y explorada por Pizarro y su socio, el capitán [[Diego de Almagro]], en los cinco años anteriores a la firma de la capitulación.
+
+=== Edad Contemporánea ===
+[[Archivo:Chincha muelle.JPG|thumb|Muelle de Chincha. 21 de febrero de 1863.]]La era republicana se inicia el distrito de Chincha Alta formando parte de la provincia de Cañete, hasta 1866, año en que llega a formar parte del recién creado Departamento de La Independencia (Ica). El 30 de octubre de 1868 se crea la provincia de Chincha mediante ley por el entonces presidente José Balta. El 26 de octubre de 1874 se crea la ley que traslada la capital a la ciudad de Chincha Alta, por otra norma es oficializada el traslado 13 de octubre de 1900.<ref name="andina"></ref>
+
+==== Terremoto de 2007 ====
+El [[terremoto]] ocurrido el 15 de agosto de 2007 dañó muchas casas en Chincha. Muchas personas afectadas por el terremoto viven en carpas o en barracas de madera. Pero en la actualidad la cultura de las personas de esta provincia es de lucha constante; el cual ha permitido el progreso de las familias chinchanas creándose microempresas como sostenimiento para satisfacer sus necesidades básicas.
+
+== Geografía ==
+
+=== Clima ===
+La temperatura promedio de Chincha Alta es de {{esd|19.3|°C}}.
+{{Clima
+|metric_first = yes
+|single_line = yes
+|lugar = Chincha Alta
+|ene_max = 27.4	
+|ene_min = 16.9	
+|feb_max = 28.3	
+|feb_min = 18.1	
+|mar_max = 28.7	
+|mar_min = 17.7	
+|abr_max = 27	
+|abr_min = 15.9	
+|may_max = 23.9	
+|may_min = 13.5	
+|jun_max = 21.7	
+|jun_min = 12.2	
+|jul_max = 20.6	
+|jul_min = 11.7	
+|ago_max = 21	
+|ago_min = 11.2	
+|sep_max = 21.6	
+|sep_min = 11.8	
+|oct_max = 22.7	
+|oct_min = 12.5	
+|nov_max = 23.7	
+|nov_min = 13.5	
+|dic_max = 25.7
+|dic_min = 15.5
+|anual_max =
+|anual_min =
+|Jan mean C = 22.1		
+|Feb mean C = 23.2		
+|Mar mean C = 23.2		
+|Apr mean C = 21.4		
+|May mean C = 18.7		
+|Jun mean C = 16.9		
+|Jul mean C = 16.1		
+|Aug mean C = 16.1		
+|Sep mean C = 16.7		
+|Oct mean C = 17.6		
+|Nov mean C = 18.6		
+|Dec mean C = 20.6
+|year mean C = 
+
+<!--Días con lluvias-->
+|Jan rain days = 
+|Feb rain days = 
+|Mar rain days = 
+|Apr rain days = 
+|May rain days = 
+|Jun rain days = 
+|Jul rain days =  
+|Aug rain days = 
+|Sep rain days = 
+|Oct rain days = 
+|Nov rain days =  
+|Dec rain days = 
+|year rain days = 
+
+<!--Precipitación total (mm)-->
+|ene_precip = 		
+|feb_precip = 			
+|mar_precip = 		
+|abr_precip = 				
+|may_precip = 					
+|jun_precip = 	
+|jul_precip = 			
+|ago_precip = 				
+|sep_precip = 				
+|oct_precip = 			
+|nov_precip = 					
+|dic_precip = 		
+|anual_precip = <!--Opcional, si no se especifica, hace el cálculo automáticamente con los datos de los 12 meses -->
+
+|fuente = climate-data.org<ref>{{Cita web|url=https://es.climate-data.org/location/37179/|título=Clima: Chincha Alta|editor=climate-data.org|fechaacceso=9 de junio de 2017}}</ref>
+}}
+
+=== Índices poblacionales ===
+[[Archivo:Paracas 1981 05.jpg|miniaturadeimagen|Niños en Chincha Alta (1981)]]
+De conformidad con el Censo Nacional de Población y de Vivienda realizado en 2005 por el [[Instituto Nacional de Estadística e Informática]] (INEI), la población de Chincha Alta (distrito) asciende a 56&nbsp;085 habitantes, de los cuales 27&nbsp;364 habitantes (48,79 %) son hombres y 28&nbsp;721 habitantes (51,21 %) son mujeres. La tasa de crecimiento anual es de 1,1 % y la densidad poblacional es de 217,09 habitantes/km².
+
+La edad quinquenal más alta corresponde al rango de 10-14 años, con un 10,25 % y la más baja al rango comprendido entre 95-99 años con un 0,08%. La población alfabeta, asciende a 49&nbsp;348 habitantes, lo que representa el 93,07% contra los analfabetos que ascienden a 3672 habitantes o el 6,93 %. El nivel educativo más alto alcanzado corresponde al de secundaria completa con un 22,93 % y el más bajo a educación inicial con un 2,72%.
+
+Las viviendas tienen energía dentro del lote y el combustible más usado para cocinar es el [[gas]] con un 79,40 % y el menos usado es el [[carbón]] con un 0,04 %.
+
+Con respecto a la tenencia de la propiedad, el mayor porcentaje corresponde a "vivienda propia, totalmente pagada" con un 74,97 % y el menor porcentaje corresponde a "cedida por el centro de trabajo" con un 0,42 %. El mayor porcentaje de energía usada para el alumbrado, es la [[electricidad]] con un 88,59 % y el menor usado es el [[generador eléctrico]] con un 0,12 %.
+
+En lo referente al abastecimiento de agua, el mayor porcentaje de viviendas está conectada a la red pública de abastecimiento, con un 85,40 % y el menor porcentaje corresponde a abastecimiento por pozo con un 0,16 %. En lo referente al alcantarillado y eliminación de aguas negras y excretas el mayor porcentaje de viviendas está conectado a la red pública, con un 75,47 % y el menor porcentaje corresponde a "río, acequia o canal" con un 0,37 %.
+
+El total de viviendas censadas en Chincha Alta es de 12&nbsp;257.
+
+== Folclore ==
+=== Arte y música afroperuana ===
+
+Su arte es sencillo, tienen una vestimenta típica que es básicamente la [[Danzas negras del Perú|afroperuana]]. La población [[Negro (etnia)|negra]] en el [[Distrito de El Carmen (Chincha)|distrito de El Carmen]] practica danzas y bailes de sus antepasados negros, como el hatajo de negritos, el zapateo, el panalivio o en el [[contrapunto]]. 
+
+Son típicos de su música, la música negra, el uso de instrumentos de percusión como el [[Cajón peruano|cajón]], maracas, tejoles, güiro y la quijada de burro. Esta música es típica de la costa en general.
+
+Su baile costumbrista es muy movido. Se presentan todos los años en la [[Navidad]], es decir, desde el 23 de diciembre hasta el 27 de diciembre; a estas agrupaciones se les conoce con el nombre de "hatajo de negritos". También se presentan durante la fiesta con motivo de celebrar la "Bajada de Reyes" y de venerar a la "Beata Melchorita", el 6 de enero de todos los años.
+
+Identificada por su folclore afroperuano; su Festival [[Verano Negro]] en Chincha Alta y el Festival Carnaval Negro en El Carmen, en donde se resaltan las manifestaciones culturales negras, es tradicional. Chincha es un lugar acogedor, con atractivos naturales, su [[Pisco del Perú|pisco]], el [[vino]] y sus rítmicos bailes al son del cajón peruano y el zapateo.
+
+== Autoridades ==
+=== Municipales ===
+{{AP|Anexo:Alcaldes de Chincha|l1=Alcaldes de Chincha}}
+* 2019-2024
+** Alcalde: [[César Carranza Falla]]
+
+{{AP|Anexo:Alcaldes de Chincha|l1=Alcaldes de Chincha}}
+* 2015-2018
+** Alcalde: [[Armando Huaman Tasayco]]
+
+=== Religiosas ===
+* Párroco: [[Santiago Calles Santos]] hasta 2014
+
+=== Policiales ===
+
+== Símbolos ==
+=== Escudo ===
+[[Archivo:Bandera de Chincha alta.png|thumb|Bandera y escudo de Chincha Alta]]
+Fue creado por Gerardo Sotelo Tasayco y aprobado por Resolución Municipal N.º&nbsp;1384-89-MPCH el 20 de octubre de 1989. Simboliza tanto la riqueza como la historia de la provincia de Chincha. Está compuesto de tres campos encerrados por una estrecha orla de esmalte de plata que simboliza nobleza. El campo superior derecho es de color blanco plata, el cual representa bondad y contiene una palma heráldica símbolo de devoción y respeto. El campo superior izquierdo es de color azul, señal de majestad y hermosura y contiene la figura de un antiguo pez estilizado chincha, símbolo de riqueza y prosperidad chinchana; y finalmente el campo inferior, de color amarillo oro simbolizando pureza y constancia, contiene 11 arbolitos de olivo representando la riqueza agrícola de todos los 11 distritos de la provincia. Los campos que están enmarcados en color rojo que simboliza valor e intrepidez, donde aparece el título de la provincia. Finalmente, en la parte superior del escudo aparece una corona de laurel atada por una cinta con los colores patrios, la cual representa el heroísmo de los chinchanos y su sacrificio en defensa de la patria.
+
+=== Bandera ===
+Es un lienzo de color crema en cuyo centro está inscrito el escudo de Chincha. Fue creado por motivo del primer centenario de la creación política de la provincia de Chincha en 1968, pero recién fue oficializado como símbolo provincial por Resolución Municipal N.º&nbsp;1885-89 del 20 de octubre de 1989.
+
+=== Himno ===
+
+Fue compuesto en 1984 por la señora Ana María del Solar y por Manolo Ávalos Andrade, creadores de la letra y música respectivamente y aprobado por Resolución Municipal N.º 1440 del 30 de febrero del mismo año. Está compuesto de un coro y tres estrofas en las cuales se alaba y enaltece tanto la belleza de la región chinchana como el valor y heroísmo de su pueblo.
+
+== Véase también ==
+
+* [[Ciudades del Perú]]
+* [[Anexo:Ciudades del Perú por población]]
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{commonscat|Chincha}}
+* [https://web.archive.org/web/20070807132608/http://www.munichincha.gob.pe/ Sitio oficial de la Municipalidad Provincial de Chincha]
+* [http://www.chincha.info/ Sitio oficial de Noticias en Chincha]
+{{Control de autoridades}}
+[[Categoría:Capitales de provincia del departamento de Ica]]
+[[Categoría:Chincha|!]]
+[[Categoría:Localidades portuarias del Pacífico de Perú]]
+[[Categoría:Ciudades de Perú]]

@@ -1,0 +1,42 @@
+{{Ficha de taxón
+| name = ''Centrochloa''
+| image = 
+| image_width = 250px
+| image_caption = 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Apogonia]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Panicoideae]]
+| tribus = [[Paniceae]]
+| subtribus = 
+| alliance = 
+| genus = '''Centrochloa'''
+| genus_authority = [[Swallen]]
+| species = '''''Centrochloa sungularis'''''
+| species_authority = [[Swallen]]
+
+Ver texto.
+}}
+
+'''''Centrochloa''''' es un [[Genus|género]] [[monotípico]] de plantas de la familia de las [[Poaceae|Poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/centroch.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=22 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Su única [[especie]], '''''Centrochloa sungularis''''' [[Swallen]], es originaria de [[Brasil]]. 
+== Descripción ==
+Es una [[planta anual]]; [[cespitosa]]. Con culmos de unos 20-75 cm de altura; herbácea; no ramificada arriba. Los nodos de los culmos glabros. Hojas en su mayoría basales; no auriculadas. Las láminas se estrechan; persistente. La [[lígula]] es una membrana con flecos. Plantas bisexuales, con espiguillas bisexuales; con flores [[hermafrodita]]s. Inflorescencia de las ramas principales espigadas (el raquis filiforme); digitadas a subdigitadas. Raquis ahuecados. La [[inflorescencia]] espateada; no comprende inflorescencias parciales y de los órganos foliares. Espiguilla fértil ejes con raquis muy delgados; persistentes. 
+== Taxonomía ==
+''Centrochloa sungularis'' fue descrita por [[Jason Richard Swallen]] y publicado en ''[[Journal of the Washington Academy of Sciences]]'' 25(4): 192, f. A. 1935.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/25520598 |título= ''Centrochloa sungularis''|fechaacceso=28 de marzo de 2014 |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref>
+
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+
+* [https://web.archive.org/web/20110604132034/http://www.kew.org/data/grasses-db/www/gen00112.htm Grassbase - The World Online Grass Flora]
+
+{{Control de autoridades}}
+[[Categoría:Paniceae]]
+[[Categoría:Flora de Brasil]]
+[[Categoría:Plantas herbáceas]]
+[[Categoría:Plantas descritas en 1935]]
+[[Categoría:Plantas descritas por Swallen]]
+[[Categoría:Plantas de césped]]

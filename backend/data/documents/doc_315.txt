@@ -1,0 +1,440 @@
+{{Artículo destacado}}
+[[Archivo:InnerSolarSystem-es.png|miniatura|Imagen esquemática del cinturón de asteroides. Se muestra el cinturón principal, entre las órbitas de [[Marte (planeta)|Marte]] y [[Júpiter (planeta)|Júpiter]], y el grupo de los [[asteroides troyanos|troyanos]], en la órbita de Júpiter.]]
+
+El '''cinturón de asteroides''' es un [[disco circunestelar]] del [[sistema solar]] que se encuentra entre las [[órbita]]s de [[Marte (planeta)|Marte]] y [[Júpiter (planeta)|Júpiter]]. Alberga multitud de objetos astronómicos, denominados [[asteroide]]s, y el [[planeta enano]] [[Ceres (planeta enano)|Ceres]]. Esta región también se denomina '''cinturón principal''' con la finalidad de distinguirla de otras agrupaciones de [[cuerpo menor del sistema solar|cuerpos menores]] del sistema solar, como el [[cinturón de Kuiper]] o la [[nube de Oort]].<ref name = Williams>{{cite news |url=http://www.universetoday.com/32856/asteroid-belt/ |title=What is the Asteroid Belt? |author=Matt Williams |work=Universe Today |date=2015-08-23 |access-date=2016-01-30}}</ref>
+
+Más de la mitad de la [[masa]] total del cinturón está contenida en los cinco objetos de mayor masa: Ceres, [[(2) Palas|Palas]], [[(4) Vesta|Vesta]], [[(10) Higía|Higia]] y [[(3) Juno|Juno]]. El más masivo de todos es Ceres, tiene un diámetro de {{esd|950 km}} y una masa del doble que Palas y Vesta juntos. La mayoría de cuerpos que componen el cinturón son mucho más pequeños. El material del cinturón, que apenas es un {{esd|4 %}} de la masa de la [[Luna]], se encuentra disperso por todo el volumen de la órbita, por lo que sería muy difícil chocar con uno de estos objetos en caso de atravesarlo. No obstante, dos asteroides de gran tamaño pueden chocar entre sí, formando las que se conocen como [[Familia de asteroides|familias de asteroides]], que tienen composiciones y características similares. Las colisiones también producen un polvo que forma el componente mayoritario de la [[luz zodiacal]]. Los asteroides pueden clasificarse, según su [[espectro electromagnético|espectro]] y composición, en tres tipos principales: [[carbono|carbonáceos]] ([[asteroide de tipo C|tipo-C]]), de [[silicato]] ([[asteroide de tipo S|tipo-S]]) y [[metal|metálicos]] ([[asteroide de tipo M|tipo-M]]).
+
+El cinturón de asteroides se formó en la [[nebulosa protosolar]] junto con el resto del sistema solar. Los fragmentos de material contenidos en la región del cinturón habrían podido formar un planeta, pero las perturbaciones gravitacionales de [[Júpiter (planeta)|Júpiter]], el planeta más masivo, produjeron que estos fragmentos colisionaran entre sí a grandes velocidades y no pudieran agruparse, resultando en el residuo rocoso que se observa en la actualidad. Una consecuencia de estas perturbaciones son los [[huecos de Kirkwood]], zonas donde no se encuentran asteroides debido a [[resonancia orbital|resonancias orbitales]] con Júpiter, y sus órbitas se tornan inestables. Si algún asteroide pasa a ocupar esta zona es expulsado en la mayoría de los casos fuera del sistema solar, aunque en ocasiones puede ser enviado hacia algún planeta interior, como la [[Tierra]], y colisionar con ella. Desde su formación se ha expulsado la mayor parte del material.
+
+El cinturón de asteroides está dividido en varias regiones según los límites que marcan las [[Resonancia orbital|resonancias jovianas]]. Sin embargo, no todos los autores se ponen de acuerdo. Para la mayoría se divide en interior, exterior y medio o principal propiamente dicho, cuyos límites son las resonancias 4:1 y 2:1. A su vez, el cinturón principal se divide en tres zonas designadas con números romanos y limitadas por las resonancias 3:1 y 5:2. Una última resonancia, 7:3, marca una interrupción en la zona III. Algunos asteroides tienen órbitas tan excéntricas que llegan a cruzar la órbita de Marte (en inglés, ''Mars-crossing asteroids'').
+
+== Descripción ==
+
+Ocupa un área en forma de [[corona circular|anillo]] formado por un gran número de [[objeto astronómico|objetos astronómicos]]. Términos como cinturón, anillo o disco pueden inducir a error: no se trata de un espacio denso en el cual los cuerpos, [[asteroides]], colisionan a menudo entre sí; en promedio, cada asteroide importante está separado de su vecino por una distancia de 5 millones de kilómetros. Las colisiones se producen con intervalos de cientos o incluso de cientos de miles de años (en los asteroides más grandes). El más grande de estos cuerpos, [[Ceres (planeta enano)|Ceres]], es una [[esfera]] desigual de 952.4&nbsp;km de diámetro, y los más pequeños son restos de contornos irregulares, del tamaño de guijarros.
+
+Corresponde a una zona del sistema solar situada entre 2 y 4{{esd}}[[unidad astronómica|UA]], en la que no ha podido formarse ningún planeta a causa de las [[Perturbación (astronomía)|perturbaciones]] causadas por Júpiter. Por ese motivo, los astrónomos piensan que buena parte de esos cuerpos datan de los primeros tiempos del [[sistema solar]], es decir, de una época en la cual los planetas no existían. Hace más de 4500 millones de años solo giraban en torno al [[Sol]] pequeños bloques. A más de 3 unidades astronómicas, esos cuerpos estaban hechos de roca, pero sobre todo de hielo, cuya existencia era posible gracias a temperaturas suficientemente bajas. A menos de 3 unidades astronómicas, los hielos no podrían sobrevivir y únicamente los silicatos se reagruparon para crear pequeños [[planetoide]]s. Así nacieron los asteroides. La mayoría fueron atraídos por cuerpos con mayor masa: los planetas en formación. Estos desempeñaron el papel de gigantescos aspiradores que limpiaron el espacio de asteroides, excepto Marte y Júpiter. Por esta razón, una parte de esas rocas espaciales constituyen vestigios capaces de dar testimonio de las condiciones reinantes en las inmediaciones del Sol hace 4500 millones de años.
+
+Sin embargo, no todos los asteroides son cuerpos tan primitivos. Los astrónomos han detectado diferencias en su composición. Alrededor de 6 de cada 10 del tipo C, datan probablemente de la génesis del sistema solar. Los otros son rocosos (tipo S) o metálicos (tipo M), y son el resultado de la fragmentación de objetos más grandes, cuyo diámetro sobrepasaría los 200&nbsp;km. Este es el tamaño mínimo a partir del cual el calor interior generado por la propia gravedad del objeto basta para que se produzca una diferenciación: en el [[magma]], los elementos pesados como los metales se deslizan hacia el centro para constituir el [[núcleo (geología)|núcleo]], mientras que los elementos ligeros, como las piedras, flotan para formar el manto. Cuando, como consecuencia de una colisión el astro se fragmenta, los trozos del núcleo producen asteroides de tipo M y los del [[Manto terrestre|manto]] dan lugar a asteroides de tipo S. Algunos de estos pequeños planetas siguen su propio camino, alejándose de los otros, fuera del cinturón de asteroides.
+
+Desviados por los principales planetas, algunos cruzan en ocasiones la Tierra, como [[(433) Eros]], el más grande, un «[[pelota|balón]] de [[rugby]]» de 14&nbsp;×&nbsp;14&nbsp;×&nbsp;40&nbsp;km, o [[(2101) Adonis]]. [[Fobos (satélite)|Fobos]] y [[Deimos (satélite)|Deimos]], los dos [[satélites de Marte]], son asteroides capturados durante su escapada del cinturón principal. Lo mismo debió de sucederle a [[Amaltea (satélite)|Amaltea]], uno de los pequeños [[satélites de Júpiter|satélites jovianos]].
+
+== Historia de su observación ==
+
+=== Ley de Titius-Bode ===
+
+{{AP|Ley de Titius-Bode}}
+En 1766, [[Johann Daniel Titius]] descubrió un supuesto patrón en la distancia de los [[planeta]]s al [[Sol]]. Observó que si a la secuencia numérica: 0, 3, 6, 12, 24, 48... (empezando por 0, siguiendo por 3 y doblando cada vez la cantidad anterior) se le suma cuatro a cada cifra y se divide entre 10, resulta que concuerda bastante bien con las distancias de los planetas del sistema solar en [[Unidad astronómica|unidades astronómicas]] (UA):
+: 0.4
+: 0.7
+: 1.0
+: 1.6
+: 2.8
+: 5.2
+Pero la ley de Titius-Bode predice un planeta donde no se conoce ninguno: a 2.8 [[Unidad Astronómica|unidades astronómicas]].{{Harvnp|Marvin|2006|p=45}}
+
+En 1768, el astrónomo [[Johann Elert Bode]] hizo referencia a esta relación en uno de sus escritos, pero no acreditó a Titius hasta 1784, por lo que muchos autores se refirieron a ella como la ley de Bode. Por esta razón en la actualidad se la conoce como [[ley de Titius-Bode]]. Este patrón empírico predecía el [[semieje mayor]] de los seis planetas conocidos en aquel momento ([[Mercurio (planeta)|Mercurio]], [[Venus (planeta)|Venus]], [[Tierra]], [[Marte (planeta)|Marte]], [[Júpiter (planeta)|Júpiter]] y [[Saturno (planeta)|Saturno]]), con la salvedad de que la serie predecía un planeta a una distancia de {{esd|2.8 UA}} del Sol, correspondiente a una zona entre las órbitas de Marte y de Júpiter, sin embargo, allí no se observaba ninguno. Titius declaró: «¿Pero habría dejado el Creador ese espacio vacío? No, en absoluto».<ref>{{cita web|url= http://www-ssc.igpp.ucla.edu/dawn/background.html|título= Dawn: A Journey to the Beginning of the Solar System|fechaacceso= 6 de diciembre de 2009|año= 2008|editor= Space Physics Center: UCLA.|idioma= inglés|urlarchivo= https://web.archive.org/web/20091002215147/http://www-ssc.igpp.ucla.edu/dawn/background.html|fechaarchivo= 2 de octubre de 2009}}</ref>
+
+Cuando [[William Herschel]] descubrió [[Urano (planeta)|Urano]] en 1781, la posición del planeta coincidió casi perfectamente con la predicha por esta ley (se encontraba a {{esd|19.2 UA}}, frente a las {{esd|19.6 UA}} predicha por la ley); esto llevó a los astrónomos a concluir que podía existir un planeta entre las órbitas de Marte y de Júpiter.{{Harvnp|Marvin|2006|p=45}} La siguiente tabla muestra la distancia real de los planetas al Sol en [[Unidad astronómica|UA]] en comparación con la predicha por la ley de Titius-Bode, para los planetas que se conocían hasta entonces:{{Harvnp|Kovács|2004|p=73}}
+
+<center>
+{| class="wikitable"
+!  planeta
+!  ley de<br>Titius-Bode
+!  realidad
+|-
+|  [[Mercurio (planeta)|Mercurio]]
+|  0.4
+|  0.39
+|-
+|  [[Venus (planeta)|Venus]]
+|  0.7
+|  0.72
+|-
+|  [[Tierra]]
+|  1
+|  1
+|-
+|  [[Marte (planeta)|Marte]]
+|  1.6
+|  1.52
+|-
+|  [[Ceres (planeta enano)|''Ceres'']]
+|  2.8
+|  2.77
+|-
+|  [[Júpiter (planeta)|Júpiter]]
+|  5.2
+|  5.20
+|-
+|  [[Saturno (planeta)|Saturno]]
+|  10.0
+|  9.54
+|-
+|  [[Urano (planeta)|Urano]]
+|  19.6
+|  19.2
+|}</center>
+
+[[Giuseppe Piazzi]] emprendió la búsqueda de dicho planeta, y el año nuevo de 1801 lo encontró. O creyó haberlo hecho. [[Ceres (planeta enano)|Ceres]], con tan solo {{esd|950 km}} de [[diámetro]], era más bien de los pequeños.
+
+Pero el descubrimiento de Ceres fue rápidamente seguido por [[(2) Palas|Palas]] en 1802; [[(3) Juno|Juno]] en 1804; y [[(4) Vesta|Vesta]] en 1807.
+
+=== Ceres y la policía celeste ===
+
+[[Archivo:Giuseppe Piazzi.jpg|miniatura|[[Giuseppe Piazzi]], descubridor de [[Ceres (planeta enano)|Ceres]], el objeto más grande y masivo del cinturón de asteroides.]]
+
+El astrónomo [[Franz Xaver von Zach]] comenzó en 1787 a buscar el planeta predicho por la ley de Titius-Bode. Sin embargo, se dio cuenta de que para lograrlo necesitaría la ayuda de otros astrónomos, y en septiembre de 1800 von Zach reunió a un grupo de 24 observadores, los cuales se repartieron la banda del [[zodiaco]] en 24 partes, lo que correspondía a 15° cada uno.{{Harvnp|Marvin|2006|p=46}} Este grupo se hacía llamar la policía celeste (''Himmels polizei''), y entre sus miembros se encontraban astrónomos tan reputados como [[William Herschel]], [[Charles Messier]], [[Johann Elert Bode]], [[Barnaba Oriani]] y [[Heinrich Olbers]].{{Harvnp|Kovács|2004|p=74}}
+
+La policía celeste mandó una invitación para que se uniera a su causa el italiano [[Giuseppe Piazzi]], pero antes de que le llegara la invitación, Piazzi descubrió el «planeta» buscado el 1 de enero de 1801, al que llamó [[Ceres (planeta enano)|Ceres]] en honor a la [[Ceres (mitología)|diosa romana]] de la agricultura y patrona de [[Sicilia]]. Piazzi, que no estaba al corriente de los planes del grupo de astrónomos, trataba de realizar observaciones para completar su catálogo de estrellas, cuando localizó en la [[constelación de Tauro]] un pequeño punto luminoso que no constaba en el catálogo. El italiano lo observó a la noche siguiente y se encontró con que se había desplazado sobre el fondo de estrellas. Los días subsiguientes continuó observando aquel minúsculo punto de luz, y pronto se convenció de que aquello se trataba de un nuevo objeto del [[sistema solar]]. En un primer momento, Piazzi creyó que se trataba de un [[cometa]], pero la ausencia de [[Coma (astronomía)|nebulosidad a su alrededor]] y su movimiento lento y uniforme le convencieron de que podría tratarse de un nuevo planeta. Ceres se encontraba a {{esd|2.77 UA}}, casi exactamente en la posición predicha por la ley de Titius-Bode de {{esd|2.8 UA}}.{{Harvnp|Kovács|2004|p=75}}{{Harvnp|Marvin|2006|p=46}}<ref>{{cita publicación |autor= Foderà Serio, G.; Manara, A.; Sicoli, P.|año= 2002|título= Giuseppe Piazzi and the Discovery of Ceres|publicación= Asteroids III|páginas= 17-24|url= http://www.lpi.usra.edu/books/AsteroidsIII/pdf/3027.pdf|fechaacceso= 7 de diciembre de 2009}}</ref>
+
+=== Palas y el concepto de asteroide ===
+
+Quince meses después, el 28 de marzo de 1802, [[Heinrich Olbers]] descubrió un segundo objeto en la misma región, al que llamó [[(2) Palas|Palas]]. Su semieje mayor también coincidía con la ley de Titius-Bode, actualmente estimado en {{esd|2.78 UA}}, pero su [[Excentricidad (ciencias exactas)|excentricidad]] e [[inclinación orbital|inclinación]] eran muy distintas a las de Ceres. Los astrónomos quedaron desconcertados; Ceres se ajustaba perfectamente a las predicciones de la ley de Titius-Bode, pero Palas también, y esta ley no permitía dos objetos en la misma región.{{Harvnp|Kovács|2004|p=80}}
+
+Con tal de no violar la ley de Titius-Bode, los astrónomos comenzaron a creer que los dos cuerpos que se habían descubierto eran en realidad fragmentos de un planeta más grande que había explotado o que se había despedazado debido a impactos sucesivos de cometas.{{Harvnp|Marvin|2006|p=46}} El 6 de mayo de 1802, y tras estudiar la naturaleza y el tamaño de estos dos nuevos objetos, [[William Herschel]] propuso denominar «[[asteroide]]s» a Ceres y Palas, por su parecido con las estrellas al observarlos. En palabras del astrónomo:
+
+{{cita|Como ni la denominación de planetas, ni la de cometas, puede aplicarse a estas dos estrellas, debemos distinguirlas por un nuevo nombre... Parecen pequeñas estrellas y difícilmente se distinguen de ellas. Por su apariencia asteroidal, si se me permite esta expresión, sugiero tomar este nombre y llamarlas «asteroides». [...] Los asteroides son cuerpos celestes, los cuales se mueven en órbitas ya sean de excentricidad escasa o considerable alrededor del Sol, y cuya inclinación sobre la eclíptica puede ser de cualquier ángulo. Su movimiento puede ser directo o retrógrado; y pueden tener o no atmósferas, pequeñas comas, discos o núcleos.|William Herschel, ''Observations on the Two Lately Discovered Celestial Bodies'', 1802.<ref name="Herschel1802">{{cita publicación |autor= Herschel, William|año= 1802|título= Observations on the Two Lately Discovered Celestial Bodies|publicación= Philosophical Transactions of the Royal Society of London|volumen= 92|número= |páginas= 213-232|url= http://adsabs.harvard.edu/abs/1802RSPT...92..213H |fechaacceso= 7 de diciembre de 2009}}</ref><ref name="Gropp">{{cita web |url= http://astro.cas.cz/nuncius/gropp.pdf|título= New planets in the solar system - Uranus, Ceres, and so on|fechaacceso= 7 de diciembre de 2009|autor= Gropp, Harald |página = 9|idioma= inglés |formato = pdf}}</ref>}}
+
+Así, Herschel pretendía englobarlos dentro de una nueva clase de objetos del sistema solar, con tal de que no violaran la ley de Titius-Bode para los planetas. La definición es ambigua intencionadamente, para que, en palabras de Herschel, sea «suficientemente amplia para abarcar descubrimientos futuros».<ref name="Herschel1802" /><ref name="Gropp" />
+
+Sin embargo, y a pesar de los esfuerzos de Herschel, durante varias décadas los astrónomos continuaron enmarcando a estos objetos dentro de los planetas. Ceres fue considerado planeta hasta la década de 1860, cuando pasó a considerarse asteroide, pero esta clasificación perduró [[redefinición de planeta de 2006|hasta 2006]], ya que en la actualidad forma parte de los denominados [[planeta enano|planetas enanos]] junto a [[Plutón (planeta enano)|Plutón]] y algunos otros más.<ref name="IAU">{{cita web|url= http://www.iau.org/public_press/news/release/iau0603/questions_answers/|título= Questions and Answers on Planets|fechaacceso= 7 de diciembre de 2009|autor= IAU|idioma= inglés|cita= Q: What is Ceres? Ceres now qualifies as a dwarf planet because it is now known to be large enough (massive enough) to have self-gravity pulling itself into a nearly round shape.|urlarchivo= https://web.archive.org/web/20091218101838/http://www.iau.org/public_press/news/release/iau0603/questions_answers/|fechaarchivo= 18 de diciembre de 2009}}</ref>
+
+=== Cinturón de asteroides ===
+
+En pocos años, los astrónomos descubrieron dos nuevos objetos más, que casaban con el concepto de Herschel. El 1 de septiembre, [[Karl Harding]] halló [[(3) Juno|Juno]], y el 29 de marzo de 1807 [[Heinrich Olbers]] descubrió [[(4) Vesta|Vesta]].{{Harvnp|Kovács|2004|pp=80-81}} Sin embargo, no se descubrió un nuevo objeto de esta naturaleza hasta 1845, con el hallazgo de [[(5) Astrea|Astrea]] por [[Karl Hencke]] el 8 de diciembre de dicho año.{{Harvnp|Kovács|2004|p=81}} A partir de entonces, comenzaron a descubrirse multitud de estos objetos a medida que los telescopios se iban haciendo más potentes, hasta tal punto que a comienzos de la década de 1850 ya se habían descubierto más de una decena de ellos, por lo que el concepto de «asteroides» fue gradualmente sustituyendo al de planetas para clasificar a estos objetos.<ref name="Hilton2001">{{cita web|url= http://aa.usno.navy.mil/faq/docs/minorplanets.php|título= When did the asteroids become minor planets?|fechaacceso= 7 de diciembre de 2009|autor= Hilton, James L.|año= 2001|editorial= Astronomical Applications Department of the U.S. Naval Observatory|idioma= inglés|fechaarchivo= 25 de agosto de 2009|urlarchivo= https://web.archive.org/web/20090825024347/http://aa.usno.navy.mil/faq/docs/minorplanets.php|deadurl= yes}}</ref>
+
+Con el descubrimiento del planeta [[Neptuno (planeta)|Neptuno]] en 1846, la ley de Titus-Bode comenzó a perder fuerza entre la comunidad de astrónomos, ya que este planeta no la cumplía. De hecho, actualmente dicha ley se toma por una mera casualidad sin ninguna justificación teórica, aunque algunos trabajos muestran que las [[leyes de Kepler]] podrían tener cierta correlación con la ley de Titus-Bode.<ref>{{cita publicación |autor= Pankovic, V. y Radakovic, A. M.|año= 2009|título= A Close Correlation between Third Kepler Law and Titius-Bode Rule|publicación= arXiv|url= http://arxiv.org/abs/0903.1732v1|fechaacceso= 7 de diciembre de 2009}}</ref>
+
+La cuestión de la nomenclatura comenzó a ser un problema para los astrónomos. Cada vez que se descubría uno de estos objetos, se le daba generalmente el nombre de alguna diosa o heroína de la [[mitología]] y se le designaba con un símbolo para abreviarlo, como ocurre con los planetas. Sin embargo, la multitud de asteroides descubiertos provocó que estos símbolos fueran cada vez más complejos, hasta tal punto que había que tener cierta habilidad artística para dibujarlos. Por este motivo, finalmente en 1867 se acordó una nueva nomenclatura para estos objetos, la cual consistía en el nombre del asteroide precedido por un número entre paréntesis, y en orden de descubrimiento: (1) Ceres, (2) Palas, (3) Juno, (4) Vesta, etcétera. Actualmente se suelen representar del mismo modo, incluyendo o sustrayendo los paréntesis.<ref name="Hilton2001" />
+
+El término «cinturón de asteroides» comenzó a utilizarse a comienzos de la década de 1850, aunque se ignora quién fue el primero en hacer referencia al mismo. En el año 1868 ya se conocía un centenar de asteroides y en 1891 el uso de la [[astrofotografía]], iniciado por [[Max Wolf]], aceleró el ritmo de descubrimientos todavía más.<ref name="Hughes2004">{{cita web|url= http://www.open.edu/openlearn/history-the-arts/history/history-science-technology-and-medicine/history-science/brief-history-asteroid-spotting|fechaacceso= 30 de mayo de 2015|autor= Hughes, David W.|título= A Brief History of Asteroid Spotting|año= 2004|editor= BBC|idioma= inglés|urlarchivo= https://web.archive.org/web/20121009173451/http://www.open.edu/openlearn/history-the-arts/history/history-science-technology-and-medicine/history-science/brief-history-asteroid-spotting|fechaarchivo= 9 de octubre de 2012}}</ref>{{Harvnp|Britt|2007|p=350}} En 1923 el número de asteroides sobrepasaba los 1000, en 1981 los {{esd|10 000}},<ref>[http://www.youtube.com/watch?v=S_d-gs0WoUw Asteroid Discovery From 1980 - 2010]</ref> en 2000 los {{esd|100 000}}<ref name=Statistics>[http://www.minorplanetcenter.org/iau/lists/ArchiveStatistics.html MPC Archive Statistics]</ref> y en 2012 el número de asteroides rondaba los {{esd|600 000}}.<ref name=Statistics/>
+
+== Origen ==
+
+=== Formación ===
+
+[[Archivo:Protoplanetary-disk.jpg|miniatura|Representación artística de un [[disco protoplanetario]] alrededor de una estrella, similar al que formó los planetas del [[sistema solar]].]]
+
+En 1802, poco después del descubrimiento de [[(2) Palas]], [[Heinrich Olbers]] sugirió a [[William Herschel]] que [[Ceres (planeta enano)|Ceres]] y (2) Palas podrían tratarse de fragmentos de un [[Faetón (planeta)|planeta mucho más grande]] que en el pasado podría haber orbitado en aquella región entre [[Marte (planeta)|Marte]] y [[Júpiter (planeta)|Júpiter]]. Según esta hipótesis, el planeta se descompuso hace millones de años debido a una explosión interna o a impactos de [[cometa]].<ref name="Hughes2004" /> Sin embargo, la gran cantidad de [[energía]] que hubiera sido necesaria para que tal evento ocurriera, en combinación con la escasa masa total del cinturón de asteroides (solo un {{esd|4 %}} la masa de la [[Luna]]), ponen de manifiesto que esta hipótesis no puede ser válida. Además, las diferencias en [[elemento químico|composición química]] entre los asteroides del cinturón son muy difíciles de explicar en el caso de que fueran originados en el mismo planeta.<ref>{{cita libro|autor=Chaisson, E.; McMillan, S.|título=Astronomy Today|url=https://archive.org/details/astronomytoday0000chai_q4m6|edición=2ª|año=1997|editorial=Prentice Hall|idioma=inglés|isbn=978-0137123827|página=[https://archive.org/details/astronomytoday0000chai_q4m6/page/n317 298]}}</ref> Por tanto, en la actualidad la mayoría de científicos acepta que los asteroides nunca formaron parte de un planeta.
+
+En general, se cree que el [[sistema solar]] se formó a partir de una [[nebulosa protosolar|nebulosa primitiva]], compuesta por gas y [[polvo interestelar|polvo]], que colapsó bajo influencia gravitatoria formando un disco de material en rotación. Mientras que en el centro, donde se formaría el [[Sol]], la densidad aumentaba con rapidez, en las regiones externas del disco se formaron granos sólidos de pequeño tamaño que, con el tiempo, fueron agrupándose mediante procesos de [[Acrecimiento|acreción]] y colisión para formar los planetas.{{Harvnp|Martínez|Miralles|Marco|Galadí-Enríquez|2005|p=102}}
+
+Los [[planetesimal]]es que se encontraban en la región donde actualmente se encuentra el cinturón fueron perturbados gravitacionalmente por [[Júpiter (planeta)|Júpiter]]. Ese planeta provocó que una determinada parte de los planetesimales adquiriera [[Excentricidad (ciencias exactas)|excentricidades]] e [[inclinación orbital|inclinaciones]] muy elevadas, acelerándose a altas velocidades, lo que causó que colisionaran entre ellos, y por tanto en vez de agruparse para formar un planeta se disgregaron en multitud de residuos rocosos: los asteroides.{{Harvnp|Lang|2003|p=388}} Una gran parte de ellos fue eyectada fuera del sistema solar, sobreviviendo solamente menos del {{esd|1 %}} de los asteroides iniciales.<ref name="Petit2001">{{cita publicación |autor= Petit, Jean-Marc; Morbidelli, A.; Chambers, J.|año= 2001|título= The Primordial Excitation and Clearing of the Asteroid Belt|publicación= Icarus|volumen= 153|número= 2|páginas= 338-347|doi= 10.1006/icar.2001.6702|fechaacceso= 9 de diciembre de 2009}}</ref>
+
+=== Evolución ===
+
+Desde su formación en la nebulosa primitiva que dio origen al sistema solar, los asteroides han sufrido diversos cambios. Entre estos se encuentran el calor interno durante los primeros millones de años, el derretimiento de su superficie debido a impactos,<ref>{{cita publicación |autor= Keil, K.|año= 2000|título= Thermal alteration of asteroids: evidence from meteorites|url= https://archive.org/details/sim_planetary-and-space-science_2000-08_48_10/page/887|publicación= Planetary and Space Science|volumen= 48|número= 10|páginas= 887-903 |doi= 10.1016/S0032-0633(00)00054-4|fechaacceso= 11 de diciembre de 2009}}</ref> la erosión espacial<ref>{{cita libro|autor=Clark, B. E.; Hapke, B.; Pieters, C.; Britt, D.|título=Asteroids III|fechaacceso=11 de diciembre de 2009|año=2002|editorial=University of Arizona Press|idioma=inglés|isbn=978-0816522811|páginas=585-599|capítulo=Asteroid Space Weathering and Regolith Evolution|urlcapítulo=http://adsabs.harvard.edu/abs/2002aste.conf..585C}}</ref> a causa de la radiación y el [[viento solar]], y el bombardeo de [[micrometeorito]]s.<ref>{{cita publicación |autor= Baragiola, R. A.; Duke, C. A.; Loeffler, M.; McFadden, L. A.; Sheffield, J.|año= 2003|título= Impact of ions and micrometeorites on mineral surfaces: Reflectance changes and production of atmospheric species in airless solar system bodies|publicación= EGS - AGU - EUG Joint Assembly, Abstracts from the meeting held in Nice, France, 6-11 de abril de 2003 |url= http://adsabs.harvard.edu/abs/2003EAEJA.....7709B|fechaacceso= 11 de diciembre de 2009}}</ref> Algunos científicos se refieren a los asteroides como los planetesimales residuales, mientras que otros los consideran distintos debido a estos procesos.<ref>{{cita publicación |autor= Kracher, A.|año= 2005|título= Asteroid 433 Eros and partially differentiated planetesimals: bulk depletion versus surface depletion of sulfur|publicación= Geophysical Research Abstract|volumen= 7|url= http://www.cosis.net/abstracts/EGU05/03788/EGU05-J-03788.pdf|fechaacceso= 11 de diciembre de 2009}}</ref>
+
+Se cree que el cinturón de asteroides actual contiene solamente una fracción de la masa del cinturón primitivo. Las simulaciones por computadora sugieren que el cinturón de asteroides original podría haber contenido una masa equiparable a la de la [[Tierra]]. Debido principalmente a perturbaciones gravitatorias, la mayoría del material fue expelido del cinturón durante los primeros millones de años de formación, dejando solamente un {{esd|0.1 %}} de la masa original.<ref name="Petit2001" /> Se cree que parte del material expulsado podría encontrarse en la [[nube de Oort]], en los confines del sistema solar.{{Harvnp|Britt|2007|p=353—354}} Desde su formación, el tamaño típico de los asteroides ha permanecido relativamente estable; no ha habido aumentos o disminuciones significativas.<ref>{{cita web |url= http://uanews.org/node/11641|título= Asteroids Caused the Early Inner Solar System Cataclysm |fechaacceso= 11 de diciembre de 2009|autor= Stiles, Lori|año= 2005|editor= University of Arizona|idioma= inglés}}</ref>
+
+La [[resonancia orbital]] 4:1 con Júpiter, situada en torno a 2.06 [[Unidad astronómica|UA]] del Sol, puede considerarse el límite interior del cinturón principal. Las perturbaciones causadas por Júpiter enviaron los asteroides que allí se encontraban hacia órbitas inestables, creando una zona desierta a dicha distancia. La mayoría de los cuerpos que se encontraban a menor distancia fueron lanzados hacia [[Marte (planeta)|Marte]] (cuyo [[afelio]] es de {{esd|1.67 UA)}} o eyectados por perturbaciones gravitacionales en los primeros episodios de la formación del sistema solar.<ref>{{cita web |url= http://history.nasa.gov/SP-345/ch4.htm|título= The Small Bodies|fechaacceso= 11 de diciembre de 2009|editor= NASA|año= 1976|autor= Alfvén, H.; Arrhenius, G.|idioma= inglés}}</ref> Los asteroides que conforman la [[434 Hungaria|familia Hungaria]] se encuentran más próximos al Sol que la zona mencionada anteriormente, pero poseen órbitas estables debido a su elevada [[inclinación orbital]].<ref name="Spratt1990">{{cita publicación |autor= Spratt, Christopher E.|año= 1990|título= The Hungaria group of minor planets|publicación= Royal Astronomical Society of Canada|volumen= 84|páginas = 123-131|url= http://adsabs.harvard.edu/abs/1990JRASC..84..123S|fechaacceso= 11 de diciembre de 2009}}</ref>
+
+Cuando el cinturón de asteroides todavía estaba en formación, a una distancia de {{esd|2.7 UA}} del Sol se encontraba la línea de separación de temperaturas del punto de condensación del agua. A los planetesimales que se encontraban a una distancia mayor les fue posible acumular [[hielo]].<ref>{{cita publicación|autor= Lecar, M.; Podolak, M.; Sasselov, D.; Chiang, E.|año= 2006|título= On the Location of the Snow Line in a Protoplanetary Disk|publicación= The Astrophysical Journal|volumen= 640|páginas= 1115-1118|url= http://www.iop.org/EJ/article/0004-637X/640/2/1115/63093.web.pdf|doi= 10.1086/500287|fechaacceso= 11 de diciembre de 2009}}</ref> En 2006 se postuló que una población de [[cometa]]s situados más allá del límite de dicha separación pudo haber contribuido a la formación de los [[océano]]s de la [[Tierra]].<ref>{{cita web|url= http://www.planetary.org/blog/article/00000551/|título= Discovery of a whole new kind of comet|fechaacceso= 11 de diciembre de 2009|año= 2006|autor= Lakdawalla, Emily|idioma= inglés|urlarchivo= https://web.archive.org/web/20060518001006/http://www.planetary.org/blog/article/00000551/|fechaarchivo= 18 de mayo de 2006}}</ref>
+
+== Características ==
+
+Contrariamente a lo que se suele pensar, el cinturón de asteroides está en su mayor parte vacío. Los asteroides están diseminados en un volumen tan grande que sería muy difícil atravesar el cinturón y encontrarse con uno de ellos sin pretenderlo. No obstante, y aunque actualmente se conocen cientos de miles de estos cuerpos celestes, se calcula que el cinturón alberga varios millones de asteroides.
+
+=== Tamaños ===
+
+[[Archivo:Moon and Asteroids 1 to 10.svg|miniatura|Tamaño de los diez primeros asteroides, en orden de descubrimiento, en comparación con la [[Luna]].]]
+La masa total del cinturón de asteroides se estima entre 3.0&nbsp;×&nbsp;10<sup>21</sup> y {{esd|3.6 × 10<sup>21</sup> kg}}, lo cual supone solamente un {{esd|4 %}} de la masa de la [[Luna]], o lo que es lo mismo, un {{esd|0.06 %}} de la masa terrestre. Los objetos celestes más grandes del cinturón son, por tanto, mucho menores y menos masivos que la [[Luna]]. Los cuatro cuerpos principales suman la mitad de la masa total del cinturón, y [[Ceres (planeta enano)|Ceres]], el más grande de ellos, representa un tercio de la masa total. Ceres posee un [[Radio (geometría)|radio]] de unos {{esd|475 km,}} que equivale a un tercio del radio lunar, y una masa de {{esd|10<sup>21</sup> kg,}} que representa solamente un {{esd|1.3 %}} de la masa de la Luna. El segundo objeto más grande del cinturón, [[(4) Vesta]], tiene la mitad del tamaño de Ceres. Se conocen en torno a 1000 asteroides cuyo radio es mayor que {{esd|15 km,}} y se estima que el cinturón podría albergar cerca de medio millón de asteroides con radios mayores que {{esd|1.6 km}}.{{Harvnp|Lang|2003|p=390}}
+
+Los tamaños de los asteroides pueden determinarse de diversas maneras, sabiendo su distancia. Uno de los métodos es observando su [[Tránsito (astronomía)|tránsito]] aparente delante de una estrella, que sucede debido a la [[Movimientos de la Tierra#Movimiento de rotación|rotación terrestre]]. Cuando esto ocurre, la estrella es ocultada detrás del asteroide, y midiendo el tiempo que se prolonga dicha ocultación es posible hallar el diámetro del asteroide. Con este método se ha determinado con buena precisión los tamaños de los asteroides más grandes del cinturón, como Ceres o [[(2) Palas]].{{Harvnp|Lang|2003|p=390}}
+
+Otro método para estimar sus tamaños es medir su [[Magnitud aparente|brillo aparente]]. Cuanto más grande sea un asteroide, más luz solar reflejará debido a su mayor superficie. Sin embargo, el brillo aparente también depende del [[albedo]] característico del asteroide, y este viene determinado por la composición del mismo. A modo de ejemplo, (4) Vesta aparece algo más brillante en el cielo que Ceres, pues el albedo del primero es cuatro veces superior. No obstante, el albedo de los asteroides puede determinarse, ya que cuanto menor albedo posee un cuerpo, más radiación absorbe y por tanto más se calienta; este calor emite radiación en el [[infrarrojo]], y comparando la radiación infrarroja y la visible que llega a superficie terrestre puede determinarse el albedo, y por tanto calcular su tamaño. Con este método se puede incluso averiguar las irregularidades que presenta un determinado asteroide en el caso de que se encuentre en rotación. En ese caso, las irregularidades hacen que la superficie que se observa cambie, modificando también su brillo aparente de forma periódica.{{Harvnp|Lang|2003|pp=390-391}}
+
+=== Composición ===
+
+{{VT|Tipo espectral (asteroides)}}
+[[Archivo:(253) mathilde.jpg|miniatura|[[253 Matilde]], un [[asteroide de tipo-C]] o carbonáceo]]
+
+La mayoría de los asteroides del cinturón se encuentran clasificados, según su composición, en tres categorías: [[Asteroide de tipo C|asteroides carbonáceos o tipo-C]], asteroides de [[silicato]]s o tipo-S, y asteroides [[metal|metálicos]] o tipo-M.{{Harvnp|Lang|2003|pp=391-392}} Existen otros tipos de asteroides, pero su población es muy escasa.
+
+Existe una correlación importante entre la composición de los asteroides y su distancia al Sol. Los asteroides más cercanos suelen ser rocosos, compuestos por silicatos y exentos de agua, mientras que los más alejados son en su mayoría carbonáceos, compuestos por minerales [[arcilla|arcillosos]] y con presencia de agua. Por tanto, los asteroides más alejados son también los más oscuros, y los más cercanos reflejan mayor cantidad de radiación. Se cree que este hecho es consecuencia de las características de la [[nebulosa protosolar|nebulosa primitiva]] que dio origen al [[sistema solar]]. En las regiones más alejadas la [[temperatura]] era mucho menor, y por tanto el agua se podía condensar en los asteroides; todo lo contrario que en las regiones interiores, donde al tener mayor temperatura el agua probablemente se [[vapor (estado)|vaporizaría]].{{Harvnp|Lang|2003|pp=391-392}}
+
+Los asteroides tipo-C o [[carbono|carbonáceos]] son los más abundantes en el cinturón, ya que componen el {{esd|75 %}} del total. Reflejan muy poca luz ([[albedo]] entre 0.03 y 0.09{{Harvnp|Blair|2002|p=2}}) y por tanto son muy oscuros, y suelen presentar un tono ligeramente azulado. Estos asteroides absorben bastante radiación infrarroja debido a la presencia de agua retenida en su estructura. Por lo general se encuentran en las regiones exteriores del cinturón. El asteroide de mayor tamaño que pertenece inequívocamente al tipo-C es [[(10) Higia]].{{Harvnp|Lang|2003|pp=391-392}}
+
+[[Archivo:433eros.jpg|miniatura|izquierda|[[(433) Eros]], asteroide de tipo-S, compuesto por [[silicato]]s.]]
+
+Los asteroides tipo-S, compuestos por [[silicato]]s, representan en torno al {{esd|15 %}} del total. Están situados en la parte del cinturón más cercana al Sol. Exhiben un color ligeramente rojizo y tienen un [[albedo]] relativamente elevado (entre 0.10 y 0.22{{Harvnp|Blair|2002|p=2}}). [[(3) Juno]] constituye un buen ejemplo de este tipo.{{Harvnp|Lang|2003|pp=391-392}}
+
+Los asteroides tipo-M, o [[metal|metálicos]], poseen cantidades importantes de [[hierro]] y [[níquel]]. Conforman aproximadamente el {{esd|10 %}} del total de asteroides, y poseen un albedo similar a los de tipo-S (0.10-0.18{{Harvnp|Blair|2002|p=2}}). Estos objetos pueden ser los núcleos metálicos de objetos anteriores de mayor tamaño, los cuales acabaron fragmentándose debido a colisiones. Se encuentran situados a mitad del cinturón de asteroides, en torno a {{esd|2.7 [[Unidad astronómica|UA]]}} del Sol.{{Harvnp|Lang|2003|pp=391-392}} Aunque no es común, se han registrado asteroides, como es el caso de [[(22) Kalliope]], que presentan [[densidad]]es muy bajas para ser de tipo-M, lo cual implica que no están compuestos principalmente por metales y presentan altas [[porosidad]]es.<ref>{{cita publicación |autor= Margot, J. L.; Brown, M. E.|año= 2003|título= A Low-Density M-type Asteroid in the Main Belt|publicación= Science|volumen= 300|número= 5627|páginas= 1939-1942|url= http://adsabs.harvard.edu/abs/2003Sci...300.1939M|doi= 10.1126/science.1085844|fechaacceso= 10 de diciembre de 2009}}</ref> Dentro de este tipo se engloban asteroides que no se ajustan a los tipos C y S, pues no todos los asteroides tipo-M están compuestos por materiales similares ni tienen el mismo albedo.<ref>{{cita publicación |autor= Mueller, M.; Harris, A. W.; Delbo, M.; MIRSI Team|año= 2005|título= 21 Lutetia and other M-types: Their sizes, albedos, and thermal properties from new IRTF measurements|publicación= American Astronomical Society|volumen= 37|páginas= 627|url= http://adsabs.harvard.edu/abs/2005DPS....37.0702M|fechaacceso= 10 de diciembre de 2009}}</ref>
+
+Una de las incógnitas del cinturón de asteroides es la relativa escasez de asteroides [[basalto|basálticos]], o de tipo-V.<ref name="Duffard2008">{{cita publicación |autor= Duffard, R. D.; Roig, F.|año= 2008|título= Two New Basaltic Asteroids in the Main Belt?|publicación= Asteroids, Comets, Meteors|url= http://adsabs.harvard.edu/abs/2008LPICo1405.8154D|fechaacceso= 10 de diciembre de 2009}}</ref> Las teorías de formación de asteroides predicen que los objetos del tamaño de [[(4) Vesta]] o mayores deberían formar [[corteza]] y [[Manto terrestre|manto]], los cuales estarían compuestos principalmente por roca basáltica. Las evidencias muestran, sin embargo, que el {{esd|99 %}} del material basáltico predicho no se observa. Hasta el año 2001 se creía que la mayor parte de los objetos basálticos descubiertos en el cinturón se habían originado a partir de [[(4) Vesta]]. Sin embargo, el descubrimiento de [[(1459) Magnya]] reveló una composición química diferente a los asteroides basálticos conocidos anteriormente, lo cual sugiere que se originó de forma distinta.<ref name="Than2007">{{cita web |url= http://www.space.com/scienceastronomy/070821_basalt_asteroid.html|título= Strange Asteroids Baffle Scientists |fechaacceso= 10 de diciembre de 2009|autor= Than, Ker|año= 2007|editor= Space.com|idioma= inglés}}</ref> Esta hipótesis se reforzó con el descubrimiento en 2007 de dos asteroides en la región exterior del cinturón. Se trata de [[(7472) Kumakiri]] y [[(10537) 1991 RY16]], los cuales presentan composiciones basálticas diferentes. Estos dos asteroides son los únicos de tipo-V descubiertos hasta la fecha en la región exterior del cinturón.<ref name="Duffard2008" />
+
+<center>
+{| class="wikitable"
+|+'''Clasificación de los asteroides por composición'''
+|- bgcolor="#EDEDED"
+!Tipo!!Composición!!Población!!Subclases !!
+|-----------------
+|C || Condrita carbonácea || {{esd|75 %}} || E || Acondrita enstática
+|-----------------
+|rowspan=2| ||rowspan=2| ||rowspan=2| || U || Acondrita basáltica
+|-----------------
+|R || Condrita ordinaria
+|-----------------
+|S || Silicatos || {{esd|15 %}} || ||
+|-----------------
+|M || Metálicos (Níquel-Hierro) || {{esd|10 %}} || ||
+|}
+</center>
+
+== Órbitas ==
+
+[[Archivo:Main belt e vs a.png|miniatura|Representación de la [[Excentricidad (ciencias exactas)|excentricidad]] de los asteroides respecto de su distancia al Sol. Los puntos rojos y azules forman el cinturón principal. Puede observarse que la excentricidad media se sitúa en torno a 0.15.]]
+Los asteroides orbitan en el mismo sentido que los planetas, con períodos orbitales desde 3.5 hasta seis años, generalmente. La excentricidad media de los asteroides se sitúa sobre 0.15, aunque algunos como [[(1862) Apolo]] y [[(944) Hidalgo]] poseen excentricidades muy elevadas (en torno a 0.6). Unos pocos asteroides poseen inclinaciones orbitales superiores a 25°, entre ellos el asteroide [[(945) Barcelona]], descubierto por [[José Comas y Solá]] en 1921, cuya inclinación es de 32.8°. El asteroide con la órbita más inclinada es [[(1580) Betulia]], con 52°.{{Harvnp|Martínez|Miralles|Marco|Galadí-Enríquez|2005|p=138}}
+
+=== Huecos de Kirkwood ===
+
+{{AP|Huecos de Kirkwood}}
+[[Archivo:Huecos de Kirkwood.svg|miniatura|Distribución de las distancias de las órbitas de los asteroides, donde se pueden observar los diferentes [[huecos de Kirkwood]] para las diferentes resonancias.]]
+Al representar en una gráfica la distancia de los asteroides al Sol, pueden observarse regiones vacías donde no hay ninguno. Estos huecos coinciden con las órbitas donde existe [[resonancia orbital]] con Júpiter, es decir, donde el [[período orbital|período]] de la órbita está relacionado mediante una fracción simple con el período de Júpiter. Por ejemplo, cualquier asteroide situado a una distancia de {{esd|3.28 UA}}, tendría una resonancia 2:1 con Júpiter; cuando el asteroide completa dos vueltas alrededor del Sol, Júpiter completa una. Otras resonancias importantes son las correspondientes a 3:1, 5:2 y 7:3, a unas distancias de {{esd|2.5 UA}}, {{esd|2.82 UA}} y {{esd|2.96 UA}}, respectivamente.{{Harvnp|Britt|2007|p=353—354}} También existen otras resonancias secundarias, que no se encuentran vacías sino que el número de asteroides es menor, como la resonancia 8:3 (semieje mayor de {{esd|2.71 UA)}}. El cinturón principal se puede dividir entonces en tres zonas diferenciadas separadas por estos huecos: Zona I {{esd|(2.06-2.5 UA)}}, Zona II {{esd|(2.5-2.82 UA)}} y Zona III {{esd|(2.82-3.28 UA)}}.<ref>{{cita publicación |autor= Klacka, Jozef|año= 1992|título= Mass distribution in the asteroid belt|publicación= Earth, Moon, and Planets|volumen= 56|número= 1|páginas= 47-52|url = http://adsabs.harvard.edu/abs/1992EM%26P...56...47K|doi= 10.1007/BF00054599|fechaacceso= 13 de diciembre de 2009}}</ref>
+
+Estos huecos vacíos reciben el nombre de su descubridor, [[Daniel Kirkwood]], quien los descubrió en el año 1886. Cualquier asteroide situado en estas posiciones sería acelerado por Júpiter y su órbita se alargaría (aumenta la [[Excentricidad (ciencias exactas)|excentricidad]]), por lo que el [[perihelio]] de su órbita podría acercarse a la órbita de algún planeta y colisionar con él o con el Sol, o ser eyectado fuera del sistema solar. Al contrario que sucede con los huecos en los [[anillos de Saturno]], los huecos de Kirkwood no pueden ser observados directamente, ya que los asteroides poseen excentricidades muy variadas y por tanto están continuamente cruzando a través de ellos.{{Harvnp|Britt|2007|p=353-354}}
+
+Desde la formación del sistema solar, los planetas han sufrido variaciones en su órbita, y en concreto han ido modificando lentamente su distancia al Sol. La modificación de la órbita de Júpiter, y por tanto la alteración con el tiempo de la posición de los huecos de Kirkwood, podría explicar el escaso número de asteroides que albergan determinadas regiones del cinturón.<ref>{{cita publicación |autor= Liou, Jer-Chyi; Malhotra, Renu|año= 1997|título= Depletion of the Outer Asteroid Belt|url= https://archive.org/details/sim_science_1997-01-17_275_5298/page/374|publicación= Science|volumen= 275|número= 5298|páginas= 375-377|doi= 10.1126/science.275.5298.375|fechaacceso= 13 de diciembre de 2009}}</ref>
+
+=== Cambios en las órbitas ===
+
+{{AP|Efecto Yarkovsky}}
+Aunque las resonancias orbitales de los planetas son el modo más efectivo de modificar las órbitas de los asteroides, existen otros medios por los cuales esto sucede. Algunas evidencias, como el número de NEA o [[meteorito]]s cerca de la Tierra, sugieren que las resonancias no son capaces por sí solas de producirlas.{{Harvnp|Britt|2007|p=356}}
+
+En un primer momento se postuló que las colisiones aleatorias entre asteroides podrían provocar que cayeran dentro de los huecos de Kirkwood, y por tanto ser eyectados por las perturbaciones de los planetas. Sin embargo, los modelos computacionales han mostrado que los efectos que esto produce se encuentran varios órdenes de magnitud por debajo de lo observado. Por tanto, deben ser más importantes otros efectos.{{Harvnp|Britt|2007|p=356}}
+
+[[Archivo:YarkovskyEffect.svg|miniatura|225px|Esquema del [[efecto Yarkovsky]], mostrando la asimetría de la emisión de radiación infrarroja en un asteroide.]]
+[[Ivan Osipovich Yarkovsky|I. O. Yarkovsky]] propuso a finales del {{siglo|XIX||s}} que la luz solar podría provocar alteraciones en las órbitas de los asteroides. Este efecto se conoce como [[efecto Yarkovsky]], y es posible debido a que la luz transporta [[momento lineal]]. La luz solar directa que llega al asteroide no modifica su órbita, ya que la luz le llega en la misma dirección que la fuerza de atracción gravitatoria del Sol, y a efectos prácticos es como si estuviera siendo atraído por un objeto ligeramente menos masivo que el Sol. La idea clave de Yarkovsky es que un asteroide posee temperaturas diferentes en su superficie según su orientación al Sol. Los cuerpos emiten [[radiación infrarroja]], tanto mayor cuanto a más temperatura se encuentren, y estos [[fotón|fotones]] emitidos le imprimen al asteroide una [[cantidad de movimiento]] en sentido contrario de hacia donde fueron radiados. De este modo, habrá una emisión asimétrica de fotones y el asteroide se moverá. Este efecto es mayor si existen diferencias de temperatura entre el [[afelio]] y el [[perihelio]] del asteroide.{{Harvnp|Britt|2007|p=356}} Mediante el efecto Yarkovsky se pueden determinar sus [[densidad]]es,<ref>{{cita publicación|autor= Chesley, Steven R.|año= 2003|título= Direct Detection of the Yarkovsky Effect by Radar Ranging to Asteroid 6489 Golevka|publicación= Science|volumen= 302|número= 5651|páginas= 1739-1742|url= http://trs-new.jpl.nasa.gov/dspace/bitstream/2014/7900/1/03-2506.pdf|doi= 10.1126/science.1091452|fechaacceso= 12 de diciembre de 2009|urlarchivo= https://web.archive.org/web/20100526053544/http://trs-new.jpl.nasa.gov/dspace/bitstream/2014/7900/1/03-2506.pdf|fechaarchivo= 26 de mayo de 2010}}</ref> y se pueden explicar determinadas características orbitales y morfológicas que poseen algunas familias de asteroides.<ref name="Bottke2001">{{cita publicación |autor= Bottke, William T. ''et al.''|año= 2001|título= Dynamical Spreading of Asteroid Families by the Yarkovsky Effect|publicación= Science|volumen= 294|número= 5547|páginas= 21693-1696|doi= 10.1126/science.1066760|fechaacceso= 14 de diciembre de 2009}}</ref>
+
+Algunos científicos desarrollaron una variación de los trabajos de Yarkovsky, denominada [[efecto YORP]]. Este efecto predice cambios en las rotaciones y velocidades de los asteroides debido al efecto Yarkovsky, y hasta ahora las observaciones realizadas concuerdan plenamente con las predicciones.{{Harvnp|Britt|2007|p=356}}
+
+== Objetos principales ==
+
+=== Ceres ===
+
+[[Archivo:Ceres Cutaway-es.svg|miniatura|225px|Composición interna de [[Ceres (planeta enano)|Ceres]], de tipo-C (carbonáceo). Puede observarse la capa de [[hielo]] en su interior.]]
+{{AP|Ceres (planeta enano)}}
+[[Ceres (planeta enano)|Ceres]] es el cuerpo celeste más grande del cinturón y el único clasificado como [[planeta enano]], desde la [[redefinición de planeta de 2006]].<ref name="IAU" /> Esta clasificación se debe a que su gravedad lo ha moldeado con una forma casi esférica (con un diámetro de {{esd|940 km}} aprox.) y, por tanto, se dice que posee [[equilibrio hidrostático]]. Con anterioridad a 2006 era considerado el asteroide más grande, pero en la actualidad es el planeta enano más pequeño, ya que los otros objetos que comparten esa misma clasificación, como [[Plutón (planeta enano)|Plutón]] o [[Eris (planeta enano)|Eris]], son mayores.
+
+Su [[magnitud absoluta]] es de 3.32, mayor que la de cualquier otro cuerpo del cinturón.<ref>{{cita publicación |autor= Parker, J. W. ''et al.''|año= 2002|título= Analysis of the First Disk-resolved Images of Ceres from Ultraviolet Observations with the Hubble Space Telescope|publicación= The Astronomical Journal|volumen= 123|número= 1|páginas= 549-557|doi= 10.1086/338093|fechaacceso= 15 de diciembre de 2009}}</ref> Sin embargo, no deja de ser un cuerpo muy oscuro, ya que su [[albedo]] es de tan solo un {{esd|5 %}}. Su estructura interna está formada por un núcleo compuesto de [[silicato]]s y una capa de agua en forma de hielo rodeada por una fina corteza. Una parte muy pequeña del hielo se convierte en [[vapor de agua]] debido a la radiación solar, lo que le confiere una tenue atmósfera. Su masa es casi un tercio de la del total de cinturón.<ref name="Norton2008">{{cita libro|autor=Norton, O. Richard; Chitwood, Lawrence A.|título=Field Guide to Meteors and Meteorites|url=http://books.google.es/books?id=OMgDhc8d7v4C&printsec=frontcover&source=gbs_navlinks_s|fechaacceso=15 de diciembre de 2009|año=2008|editorial=Springer-Verlag|idioma=inglés|isbn=978-1-84800-156-5|páginas=23-43|capítulo=Meteorites: Fragments of Asteroids}}</ref> Orbita a una distancia de entre 2.5 y {{esd|3 UA,}} y su excentricidad es de solo 0.08, por lo que su órbita es bastante circular.
+
+=== Vesta ===
+
+{{AP|(4) Vesta}}
+[[(4) Vesta]], descubierto por [[Heinrich Olbers|Olbers]] en 1807, es el segundo asteroide de mayor masa, el tercero en tamaño, y el más brillante de todos. Esto se debe a que posee un albedo del {{esd|42 %,}} mayor incluso que el albedo de la Tierra {{esd|(37 %)}}. Constituye el {{esd|9 %}} de la masa total del cinturón, y su diámetro medio es de {{esd|530 km}}. Orbita a una distancia del Sol muy similar a la de Ceres. Vesta posee un núcleo metálico bastante denso (de hierro y níquel), un manto compuesto de [[olivino]], y una corteza muy fina de apenas unos kilómetros de grosor.
+
+[[Archivo:Vesta-Elevation.jpg|miniatura|200px|Imagen de la elevación en la superficie de [[(4) Vesta]], donde puede observarse el enorme cráter de la colisión que formó los fragmentos de la [[familia Vesta]].]]
+Vesta recibió el impacto de otro asteroide, dejando un enorme cráter sobre su superficie y enviando al cinturón multitud de fragmentos correspondientes al {{esd|1 %}} de la masa del asteroide. De este modo se formó la [[familia Vesta]], de tipo-V (basálticos), pero actualmente solo una pequeña parte de estos fragmentos continúa orbitando el cinturón, pues se cree que el resto fue disipado al alcanzar la resonancia 3:1 con Júpiter, en uno de los huecos de Kirkwood. Algunos meteoritos caídos sobre la Tierra tienen su origen en esta colisión.
+
+=== Palas ===
+
+{{AP|(2) Palas}}
+[[(2) Palas]] es el segundo objeto de mayor tamaño del cinturón, aunque (4) Vesta es más masivo. Representa un {{esd|7 %}} de la masa del cinturón y su albedo es del {{esd|12 %,}} ya que es de tipo-C. Posee la órbita más excéntrica de los cuatro, con un valor de 0.23, lo cual hace que su distancia más cercana al Sol {{esd|(2.1 UA)}} diste mucho de la más alejada {{esd|(3.4 UA)}}. También su [[inclinación orbital]] es superior, con 34° (las de los otros tres son menores que 10°). Se cree que un impacto sobre su superficie formó la [[familia Palas]], aunque el número de miembros es escaso.
+
+En 1803, un año después de su descubrimiento y debido a su repercusión, [[William Hyde Wollaston]] bautizó a un nuevo elemento con el nombre de [[paladio]].
+
+=== Higia ===
+
+{{AP|(10) Higia}}
+[[(10) Higia]] es el cuarto mayor objeto del cinturón de asteroides, con un diámetro medio de {{esd|431 km,}} aunque presenta una forma bastante alargada, y constituye un {{esd|3 %}} de la masa total del cinturón. Fue descubierto por [[Annibale de Gasparis]] en 1849. En cuanto a su composición, es un asteroide carbonáceo (tipo-C) con un albedo del {{esd|7 %}}. Es el miembro principal de la [[familia Higia|familia homónima]] a la que da nombre. Se trata, de los cuatro, del asteroide más externo, cuyo [[afelio]] alcanza las {{esd|3.5 UA}}, y tarda 5.5 años en completar su órbita.
+
+=== Juno ===
+
+{{AP|(3) Juno}}
+[[(3) Juno]] fue el tercer asteroide en ser descubierto y es uno de los más grandes del cinturón principal de asteroides, siendo el segundo más pesado dentro de los de tipo S. Fue descubierto el 1 de septiembre de 1804 por el astrónomo alemán Karl Ludwig Harding y bautizado con este nombre en honor a la diosa Juno. Al principio fue considerado un planeta, como Ceres, Palas, y Vesta. Fue clasificado de nuevo como asteroide, junto con los otros tres, cuando muchos asteroides más fueron descubiertos. El pequeño tamaño de Juno y su forma irregular lo excluyeron de haber sido considerado [[planeta enano]] conforme a la clasificación de la [[Unión Astronómica Internacional]].
+
+== Localización ==
+
+Aunque la mayor parte de los asteroides se encuentran en el cinturón principal, también existen otros grupos de asteroides. Se pueden diferenciar tres regiones de asteroides, según su distancia al Sol:{{Harvnp|Blair|2002|p=3}}
+* Cinturón principal: se encuentra situado entre 2.06 y 3.65{{Harvnp|Lewis|2004|p=386}} [[Unidad astronómica|UA]], en una región entre [[Marte (planeta)|Marte]] y [[Júpiter (planeta)|Júpiter]]. A su vez pueden clasificarse familias de asteroides, como [[Grupo de Hungaria (astronomía)|Hungaria]], [[Grupo de Hilda|Hilda]],<ref>{{cita publicación|apellido=Di Sisto|nombre=Romina Paula|título=Evolución dinámica post escape de los asteroides Hildas|año=2004|url=http://hdl.handle.net/10915/2008}}</ref> [[Familia de Eos (astronomía)|Eos]], [[Familia de Temis (astronomía)|Themis]], [[Familia de Cibeles (astronomía)|Cibeles]], [[Familia de Coronis (astronomía)|Koronis]], entre otras.
+* [[Objeto próximo a la Tierra|Asteroides próximos a la Tierra]] (o NEA, del [[idioma inglés|inglés]] ''Near-Earth Asteroid''): son asteroides muy próximos a la órbita terrestre, situados a menos de {{esd|1.3 UA}} del Sol. Se pueden subdividir en tres grupos:
+** [[Asteroides Atón]]: poseen [[semieje mayor|semiejes mayores]] menores que {{esd|1 UA,}} y [[afelio]]s mayores que {{esd|0.983 UA}}.
+** [[Asteroides Apolo]]: poseen semiejes mayores más distantes que {{esd|1 UA,}} y [[perihelio]]s menores que {{esd|1.017 UA}}.
+** [[Asteroides Amor]]: poseen perihelios entre {{esd|1.017 UA}} y {{esd|1.3 UA}}. El asteroide [[(1036) Ganymed]] es el NEA descubierto de mayor tamaño.
+* [[Asteroides troyanos|Troyanos]]: se encuentran situados cerca de los [[puntos de Lagrange]] de Júpiter (situados a 60° de la línea que une el Sol y Júpiter). Se conocen alrededor de 4000.<ref name="IAU_troyanos">{{cita web |url= http://www.cfa.harvard.edu/iau/lists/Trojans.html|título= IAU Minor Planet Center|fechaacceso= 18 de diciembre de 2009|autor= International Astronomical Union (IAU)}}</ref> En ocasiones también se clasifican dentro de este grupo algunos asteroides situados en los puntos de Lagrange de [[Neptuno (planeta)|Neptuno]] o [[Marte (planeta)|Marte]], como es el caso de [[(5261) Eureka]]. Reciben este nombre debido al primer asteroide de este grupo descubierto, [[(588) Aquiles]], [[Aquiles|héroe]] de la [[guerra de Troya]].{{Harvnp|Britt|2007|p=355}}
+
+=== Familias de asteroides ===
+
+{{AP|Familia de asteroides}}
+[[Archivo:Asteroid proper elements i vs e.png|miniatura|250px|Gráfico que representa la [[inclinación orbital]] respecto de la [[Excentricidad (ciencias exactas)|excentricidad]]. Pueden observarse regiones donde existe una mayor acumulación de asteroides; se trata de las llamadas familias.]]
+Cuando el número de asteroides descubiertos comenzó a ser elevado, los astrónomos observaron que algunos de ellos compartían ciertas características, como la excentricidad o la inclinación orbital. Así fue como el japonés [[Kiyotsugu Hirayama]] propuso en 1918 la existencia de cinco familias de asteroides, lista que con el paso del tiempo se ha ido dilatando.{{Harvnp|Britt|2007|p=356}}
+
+Aproximadamente un tercio de los asteroides del cinturón forma parte de una familia. Las familias poseen elementos orbitales y espectros similares, lo cual indica que tienen su origen en la fragmentación de un objeto más grande. Existen 20-30 asociaciones que con certeza pueden considerarse familias de asteroides, aunque hay muchas otras cuya denominación de familia no está tan clara. Las asociaciones con menos miembros que las familias se denominan cúmulos de asteroides.<ref>{{cita publicación |autor= Lemaitre, Anne|año= 2004|título= Asteroid family classification from very large catalogues|publicación= Proceedings of the International Astronomical Union|páginas= 135-144|url= http://adsabs.harvard.edu/abs/2005dpps.conf..135L|doi= 10.1017/S1743921304008592|fechaacceso= 13 de diciembre de 2009}}</ref>
+
+Algunas de las familias más importantes son (en orden de distancia): [[Familia de Flora (astronomía)|Flora]], [[Familia de Eunomia (astronomía)|Eunomia]], [[Familia de Coronis (astronomía)|Coronis]], [[Familia de Eos (astronomía)|Eos]] y [[Familia de Temis (astronomía)|Temis]].<ref>{{cita web|url= http://ase.tufts.edu/cosmos/print_images.asp?id=15|título= Asteroids and meteorites|fechaacceso= 13 de diciembre de 2009|autor= Lang, Kenneth R.|año= 2003|editor= NASA's Cosmos|idioma= inglés|fechaarchivo= 24 de marzo de 2012|urlarchivo= https://web.archive.org/web/20120324083246/http://ase.tufts.edu/cosmos/print_images.asp?id=15|deadurl= yes}}</ref> La familia Flora, una de las más numerosas, podría tener su origen en una colisión acontecida hace menos de mil millones de años.<ref>{{cita web |url= http://www.psrd.hawaii.edu/Mar04/fossilMeteorites.html|título= Tiny Traces of a Big Asteroid Breakup|fechaacceso= 13 de diciembre de 2009|autor= Martel, Linda M. V.|año= 2004|editor= Planetary Science Research Discoveries|idioma= inglés}}</ref> El asteroide más grande que forma parte de una familia es [[(4) Vesta]]. Se cree que la [[familia Vesta]] se originó debido a una colisión sufrida sobre su superficie. Como resultado de la misma colisión también se formaron los llamados [[Acondrita#HED|meteoritos HED]].<ref>{{cita publicación |autor= Drake, Michael J.|año= 2001|título= The eucrite/Vesta story|publicación= Meteoritics & Planetary Science|volumen = 36|número = 4|páginas= 501-513|url= http://adsabs.harvard.edu/abs/2001M%26PS...36..501D|fechaacceso= 13 de diciembre de 2009}}</ref>
+
+Se han encontrado tres bandas de polvo dentro del cinturón principal. Es posible que estén asociadas a las familias Eos, Koronis y Themis, debido a que sus órbitas son similares a las de estas bandas.<ref>{{cita publicación |autor= Love, Stanley G.; Brownlee, Donald E.|año= 1992|título= The IRAS dust band contribution to the interplanetary dust complex - Evidence seen at 60 and 100 microns|publicación= Astronomical Journal|volumen = 104|número = 6|páginas= 2236-2242|url= http://adsabs.harvard.edu/abs/1992AJ....104.2236L|doi = 10.1086/116399|fechaacceso= 13 de diciembre de 2009}}</ref>
+
+==== Periferia ====
+
+Bordeando el límite interior del cinturón de asteroides se encuentra el grupo [[Grupo de Hungaria (astronomía)|Hungaria]], entre 1.78 y {{esd|2.0 UA}}, y con semiejes mayores en torno a {{esd|1.9 UA}}. El asteroide que da nombre a esta familia compuesta por 52 asteroides conocidos es [[(434) Hungaria]]. Esta agrupación de asteroides se encuentra separada del cinturón principal por el hueco de Kirkwood correspondiente a la resonancia 4:1, y sus miembros poseen [[inclinación orbital|inclinaciones]] muy elevadas. Algunos cruzan la órbita de [[Marte (planeta)|Marte]], cuyas perturbaciones gravitacionales son probablemente la causa más notable en la reducción de la población de este grupo.<ref name="Spratt1990" />
+
+Otro grupo de asteroides con órbitas inclinadas en la parte interior del cinturón es la familia de [[Familia de Focea (astronomía)|Focea]]. La gran mayoría de sus miembros son de tipo-S, a diferencia de la familia Hungaria posee algunos de tipo-E (con superficies de [[enstatita]]). La familia Focea orbita entre {{esd|2.25 UA}} y {{esd|2.5 UA}} del Sol.<ref>{{cita publicación |autor= Carvano, J. M. ''et al.''|año= 2001|título= Spectroscopic Survey of the Hungaria and Phocaea Dynamical Groups|publicación= Icarus|volumen= 149|número= 1|páginas= 172-189|url = http://adsabs.harvard.edu/abs/2001Icar..149..173C|doi= 10.1006/icar.2000.6512|fechaacceso= 13 de diciembre de 2009}}</ref>
+
+En el límite exterior del cinturón se encuentra la familia de [[Familia de Cibeles (astronomía)|Cibeles]], orbitando entre 3.3 y {{esd|3.5 UA}}, en la resonancia 7:4 con Júpiter. El grupo de [[Grupo de Hilda|Hilda]] orbita entre 3.5 y {{esd|4.2 UA}}, con órbitas bastante circulares y estables en la resonancia 3:2 de Júpiter. Más allá de {{esd|4.2 UA}} se encuentran muy pocos asteroides, hasta la órbita de Júpiter {{esd|(5.2 UA)}}, donde se encuentran los [[asteroides troyanos]]. Los troyanos pueden dividirse en dos grupos, según el punto de Lagrange de Júpiter que ocupen: los que se encuentran en el punto L<sub>4</sub> y los que se sitúan en el lado contrario L<sub>5</sub>.<ref>{{cita web |url= http://www.dtm.ciw.edu/users/sheppard/satellites/trojan.html|título= The Trojan Page|fechaacceso= 13 de diciembre de 2009|autor= Sheppard, Scott|editor= Carniege Institution (Department of Terrestrial Magnetism)|idioma= inglés}}</ref> Se desconoce la razón de que el punto L<sub>4</sub> se encuentre mucho más poblado.{{Harvnp|Britt|2007|p=355}}
+
+==== Nuevas familias ====
+
+Algunas familias se han formado recientemente, en tiempos astronómicos. El [[cúmulo Karin]] se formó hace 5.8 millones de años como consecuencia de una colisión sufrida por un asteroide de {{esd|16 km}} de radio.<ref>{{cita publicación |autor= Nesvorny, David ''et al.''|año= 2006|título= Karin cluster formation by asteroid impact |publicación= Icarus|volumen= 183|número= 2|páginas= 296-311|doi= 10.1016/j.icarus.2006.03.008|fechaacceso= 13 de diciembre de 2009}}</ref> La familia de [[Familia de Veritas (astronomía)|Veritas]] se formó hace 8.7 millones de años;<ref>{{cita publicación |autor= Tsiganis, K.; Knežević, Z.; Varvoglis, H.|año= 2007|título= Reconstructing the orbital history of the Veritas family|publicación= Icarus|volumen= 186|número= 2|páginas= 484-497|doi= 10.1016/j.icarus.2006.09.017|fechaacceso= 13 de diciembre de 2009}}</ref> entre las evidencias se incluye polvo interplanetario recogido de los sedimentos oceánicos.<ref>{{cita publicación |autor= Farley, K. A.|año= 2009|título= Late Eocene and late Miocene cosmic dust events: Comet showers, asteroid collisions, or lunar impacts?|publicación= Geological Society of America Special Papers|volumen= 452|páginas= 27-35|url = http://books.google.com/books?id=dKVyllEMmGcC&lpg=PA27&ots=7A8UTCC7N4&dq=veritas%20ocean%20sediments&lr=&pg=PA27#v=onepage&q=&f=false|doi= 10.1130/2009.2452(03)|fechaacceso= 13 de diciembre de 2009}}</ref>
+
+Mucho más reciente es el [[1270 Datura|cúmulo Datura]] que se formó hace {{esd|450 000}} años a partir de un asteroide del cinturón principal. La estimación de su antigüedad está basada en la probabilidad estadística de que sus miembros tengan las órbitas actuales, y no en evidencias físicas sólidas. Se cree que el cúmulo Datura podría haber sido una fuente de polvo y material zodiacal.<ref>{{cita publicación |autor= Nesvorný, D.; Vokrouhlický, D.; Bottke, W. F.|año= 2006|título= The Breakup of a Main-Belt Asteroid 450 Thousand Years Ago|publicación= Science|volumen= 312|número= 5779|páginas= 1490|url= http://www.boulder.swri.edu/~bottke/Reprints/Nesvorny_Vok_Bottke_Science_2006_Datura_breakup.pdf |doi= 10.1126/science.1126175|fechaacceso= 13 de diciembre de 2009}}</ref> Otras formaciones recientes, como el [[4652 Iannini|cúmulo Iannini]] (hace ''circa'' 5 millones de años) o el [[1521 Seinäjoki|cúmulo Seinäjoki]], también podrían haber contribuido a la formación de este polvo.<ref>{{cita publicación |autor= Nesvorný, D.; Bottke, W. F.; Levison, H. F.; Dones, L.|año= 2003|título= Recent Origin of the Solar System Dust Bands|url= https://archive.org/details/sim_astrophysical-journal_2003-07-01_591_1/page/486|publicación= The Astrophysical Journal|volumen= 591|páginas= 486-497|doi= 10.1086/374807|fechaacceso= 13 de diciembre de 2009}}</ref>
+
+== Colisiones ==
+
+[[Archivo:Zodiakallicht.jpg|miniatura|izquierda|150px|[[Luz zodiacal]], creada en parte por polvo originado en colisiones entre asteroides.]]
+Debido a la elevada población del cinturón principal las colisiones entre asteroides suceden de manera frecuente, en escalas de tiempo astronómicas. Se estima que cada 10 millones de años se produce una colisión entre asteroides cuyos radios exceden de los {{esd|10 km}}.<ref>{{cita web|url= http://astrobiology.arc.nasa.gov/workshops/zodiac/backman/IIIb.html|título= Fluctuations in the General Zodiacal Cloud Density (Backman report)|fechaacceso= 14 de diciembre de 2009|autor= Backman, D. E.|año= 1998|editor= NASA|idioma= inglés|urlarchivo= https://web.archive.org/web/20090424014404/http://astrobiology.arc.nasa.gov/workshops/zodiac/backman/IIIb.html|fechaarchivo= 24 de abril de 2009}}</ref> Las colisiones en ocasiones provocan la fragmentación del asteroide en objetos más pequeños, formando una nueva familia de asteroides. También puede ocurrir que dos asteroides colisionen a velocidades muy bajas, en cuyo caso quedan unidos. Debido a estos procesos de colisión, los objetos que formaron el cinturón de asteroides primitivo apenas guardan relación con los actuales.
+
+[[Archivo:Tycho crater on the Moon.jpg|miniatura|150px|[[Tycho (cráter)|Tycho]], un cráter lunar originado por un meteorito del cinturón de asteroides.]]
+Además de asteroides, el cinturón también contiene bandas de polvo formados de partículas con radios de unos pocos cientos de [[Micrómetro (unidad de longitud)|micrómetros]]. Este material se produce, al menos en parte, por colisiones entre asteroides, y por el impacto de micrometeoritos en los asteroides. Además, el [[efecto Poynting-Robertson]] provoca que debido a la [[radiación solar]] este polvo gire lentamente en espiral hacia del Sol.<ref name="Reach1992">{{cita publicación |autor= Reach, William T.|año= 1992|título= Zodiacal emission. III - Dust near the asteroid belt|url= https://archive.org/details/sim_astrophysical-journal_1992-06-10_392_1/page/288|publicación= Astrophysical Journal|volumen= 392|número= 1|páginas= 289-299|doi= 10.1086/171428|fechaacceso= 14 de diciembre de 2009}}</ref>
+
+La combinación de este polvo con el material eyectado de los [[cometa]]s produce la [[luz zodiacal]]. El brillo que produce, aunque débil, puede observarse por la noche en dirección hacia el Sol a lo largo de la [[eclíptica]]. Las partículas que producen la luz zodiacal visible presentan, en promedio, radios de 40 micrómetros. El tiempo de vida característico de estas partículas es del orden de 700&nbsp;000 años. Por lo tanto, para mantener las bandas de polvo deben crearse nuevas partículas a un ritmo constante en el cinturón de asteroides.<ref name="Reach1992" />
+
+=== Meteoritos ===
+
+Los escombros que se originan en las colisiones pueden formar [[meteoroide]]s que finalmente alcancen la [[atmósfera terrestre]]. Un porcentaje mayor que el {{esd|99.8 %}} de los {{esd|30 000}} [[meteorito]]s hallados hasta la fecha en la Tierra se cree que se ha originado en el cinturón de asteroides. En septiembre de 2007 se publicó un estudio que sugería que el asteroide [[(298) Baptistina]] sufrió una colisión que provocó el envío de una cantidad considerable de fragmentos al interior del sistema solar. Se cree que los impactos de estos fragmentos crearon los cráteres [[Tycho (cráter)|Tycho]] y [[Cráter de Chicxulub|Chicxulub]], situados en la [[Luna]] y en [[México]] respectivamente, y este último pudo provocar la [[extinción masiva del Cretácico-Paleógeno|extinción de los dinosaurios]] hace 65 millones de años.<ref>{{cita web |url= http://www.physorg.com/news108218928.html|título= Breakup event in the main asteroid belt likely caused dinosaur extinction 65 million years ago|fechaacceso= 14 de diciembre de 2009|autor = Southwest Research Institute|año= 2007|editor= Physorg.com|idioma= inglés}}</ref>
+
+== Exploración ==
+
+[[Archivo:Dawn Flight Configuration 2.jpg|miniatura|275px|Representación artística de la nave espacial de la [[Dawn (sonda espacial)|misión Dawn]], con [[4 Vesta|Vesta]] a la izquierda y [[Ceres (planeta enano)|Ceres]] a la derecha.]]
+La primera [[nave espacial]] que atravesó el cinturón de asteroides fue la [[Pioneer 10]], el 16 de julio de 1972. Por aquel entonces existía cierta preocupación sobre si los escombros que allí había supondrían un peligro para la nave, pero hasta ahora han atravesado el cinturón sin incidentes una decena de naves distintas. Las sondas [[Pioneer 11]], [[Programa Voyager|Voyager 1 y 2]] y [[Ulysses (sonda espacial)|Ulysses]], pasaron por el cinturón sin tomar imágenes. La [[Galileo (sonda espacial)|misión Galileo]] tomó imágenes de [[(951) Gaspra]] en 1991 y de [[(243) Ida]] (y su satélite [[Dactyl]]) en 1993, [[NEAR Shoemaker]] de [[(253) Matilde]] en 1997 y [[(433) Eros]] en 2000, [[Cassini-Huygens]] de [[(2685) Masursky]] en 2000, [[Stardust (sonda espacial)|Stardust]] de [[(5535) Annefrank]] en 2002 y [[New Horizons]] de [[(132524) APL]] en 2006.<ref name="Spacecraft">{{cita web|url= http://solarsystem.nasa.gov/missions/profile.cfm?Sort=Target&Target=Asteroids&Era=Past|título= Missions to Asteroids|fechaacceso= 13 de diciembre de 2009|autor= NASA|año= 2009|idioma= inglés|urlarchivo= https://web.archive.org/web/20090802143841/http://solarsystem.nasa.gov/missions/profile.cfm?Sort=Target&Target=Asteroids&Era=Past|fechaarchivo= 2 de agosto de 2009}}</ref>
+
+La misión [[Hayabusa (sonda espacial)|Hayabusa]], que retornó a la Tierra en junio de 2010,<ref>{{cita web |autor = JAXA |título = Asteroid Explorer Hayabusa Information |url = http://www.isas.jaxa.jp/e/enterp/missions/hayabusa/today.shtml |fechaacceso = 20 de abril de 2010 |idioma = inglés |urlarchivo = https://web.archive.org/web/20140413142848/http://www.jaxa.jp/pr/jaxas/pdf/jaxatoday002_p.pdf |fechaarchivo = 13 de abril de 2014 }}</ref> fotografió y aterrizó sobre la superficie de [[(25143) Itokawa]] en 2005, durante dos meses. La [[Dawn (sonda espacial)|misión Dawn]] fue lanzada en 2007, el día 18 de julio de 2011 se confirmó que la sonda entró en la órbita de Vesta, y el 6 de marzo de 2015 entró en órbita alrededor de Ceres. La misión [[Wide-field Infrared Survey Explorer|WISE]] fue lanzada el 14 de diciembre de 2009 y buscará mediante detección de radiación infrarroja todos los asteroides cuyo diámetro sea mayor a {{esd|3 km}}. La misión [[OSIRIS-REx]], lanzanda en septiembre de 2016, traerá a la Tierra muestras de material de la superficie de un asteroide.<ref name="Spacecraft" />
+
+La mayoría de las fotografías tomadas de los asteroides fueron realizadas durante el breve paso por el cinturón de las sondas espaciales que se dirigían hacia otros objetivos, a excepción del NEAR y de la sonda Hayabusa, que exploraron determinados asteroides cercanos (NEA). Solamente la misión Dawn tiene como objetivo primario el estudio de objetos del cinturón principal de asteroides, y si estos se cumplen con éxito es posible que se desarrolle una extensión de la misión que permita exploraciones adicionales.<ref>{{cita web |url= http://dawn.jpl.nasa.gov/|título= Dawn Mission Home Page|fechaacceso= 13 de diciembre de 2009|autor= JPL-NASA|año= 2009|idioma= inglés}}</ref>
+
+=== Fuente futura de recursos ===
+
+Los asteroides son los cuerpos más accesibles del sistema solar. Se ha sugerido que en un futuro el material de los asteroides cercanos a la Tierra (NEA) podría ser aprovechable. Los materiales más importantes económicamente son el [[agua]] (la poseen los asteroides tipo-C, generalmente en forma de hielo) y diversos [[metal]]es, como [[hierro]], [[níquel]], [[cobalto]] o [[platino]] (asteroides tipos S y M). Ya se ha especulado con los métodos posibles para hacerlo y los costes económicos implicados, y se cree que por cada tonelada de material terrestre utilizado para la construcción de [[nave espacial|naves]] podrán obtenerse hasta mil toneladas de material en los asteroides. Esto abarataría el coste de los materiales en cuestión, y podrían utilizarse para la construcción de estructuras necesarias en futuras exploraciones espaciales.{{Harvnp|Lewis|2004|pp=416, 418}}{{Harvnp|Lang|2003|p=392}}
+
+== Véase también ==
+
+* [[Anexo:Asteroides|Lista de asteroides]]
+* [[Cinturón de Kuiper]]
+* [[Disco disperso]]
+* [[Nube de Oort]]
+
+== Referencias ==
+
+=== Notas ===
+{{listaref|2}}
+
+=== Bibliografía utilizada ===
+
+* {{cita libro
+	| apellidos =Blair
+	| nombre = Edward C.
+	| título=Asteroids: overview, abstracts, and bibliography
+	| url=http://books.google.es/books?id=oa289IxCvAAC&printsec=frontcover&source=gbs_navlinks_s
+	| año=2002
+	| editorial=Nova Publishers
+	| idioma=inglés
+	| isbn=978-1590334829}}
+* {{cita libro
+	| apellidos =Britt
+	| nombre = Daniel T.
+	| apellidos2 = Colsolmagno
+	| nombre2 = Guy
+	| apellidos3 = Lebofsky
+	| nombre3 = Larry
+	| apellidos-editor = McFadden
+	| nombre-editor = L. A.
+	| apellidos-editor2 = Weissman
+	| nombre-editor2 = P. R.
+	| apellidos-editor3 = Johnson
+	| nombre-editor3 = T. V.
+	| título=Encyclopedia of the solar system
+	| url=http://books.google.es/books?id=G7UtYkLQoYoC&lpg=PA351&dq=asteroids%20number&lr=&as_brr=3&pg=PA349#v=onepage&q=asteroids%20number&f=false
+	| fechaacceso=7 de diciembre de 2009
+	| edición=2ª
+	| año=2007
+	| editorial=Academic Press
+	| idioma=inglés
+	| isbn=978-0120885893
+	| capítulo=Main-Belt Asteroids}}
+* {{Enlace roto|1={{cita libro
+	| apellidos=Kovács
+	| nombre=József
+	| editor=Balázs, L. G. ''et al.''
+	| título=The European scientist: symposium on the era and work of Franz Xaver von Zach (1754-1832)
+	| url=http://books.google.com/books?id=zy9Q82g8BYgC&printsec=frontcover&hl=es&source=gbs_navlinks_s
+	| volumen=24, Acta Historica Astronomiae
+	| año=2004
+	| editorial=Harri Deutsch Verlag
+	| idioma=inglés
+	| isbn=978-3817117482
+	| capítulo=The discovery of the first minor planets
+	| urlcapítulo=http://books.google.com/books?id=zy9Q82g8BYgC&pg=PA70&hl=es&source=gbs_toc_r&cad=4
+	}} |2=http://books.google.com/books?id=zy9Q82g8BYgC&printsec=frontcover&hl=es&source=gbs_navlinks_s }}
+* {{cita libro
+	| apellidos=Lang
+	| nombre=Kenneth R.
+	| título=The Cambridge Guide to the Solar System
+	| año=2003
+	| editorial=[[Cambridge University Press]]
+	| isbn=978-0521813068
+	| idioma=inglés
+	| capítulo=13. Asteroids and meteorites
+	| urlcapítulo=http://books.google.es/books?id=RdCUsMy3l7EC&pg=PA384&dq=asteroid+belt+formation&lr=&as_drrb_is=q&as_minm_is=0&as_miny_is=&as_maxm_is=0&as_maxy_is=&as_brr=3&source=gbs_toc_r&cad=9
+	| url=https://archive.org/details/cambridgeguideto0000lang
+	}}
+* {{cita libro
+	| apellidos =Lewis
+	| nombre = John S.
+	| título=Physics and chemistry of the solar system
+	| url=http://books.google.es/books?id=uY79k7Nx-egC&printsec=frontcover&source=gbs_navlinks_s
+	| edición=2ª
+	| año=2004
+	| editorial=Academic Press
+	| idioma=inglés
+	| isbn=978-0124467446
+	| capítulo=Meteorites and Asteroids
+	| urlcapítulo=http://books.google.es/books?id=uY79k7Nx-egC&pg=PA350&dq=asteroid+belt&lr=&as_drrb_is=b&as_minm_is=0&as_miny_is=2000&as_maxm_is=0&as_maxy_is=&as_brr=3&source=gbs_toc_r&cad=9}}
+* {{cita libro
+	| apellidos =Martínez
+	| nombre = V. J.
+	| apellidos2 = Miralles
+	| nombre2 = J. A.
+	| apellidos3 = Marco
+	| nombre3 = E.
+	| apellidos4 = Galadí-Enríquez
+	| nombre4 = D.
+	| título=Astronomía fundamental
+	| año=2005
+	| url=http://books.google.com/books?id=n6VvcTAODNQC&printsec=frontcover&client=firefox-a&source=gbs_navlinks_s
+	| editorial=Universitat de Valencia
+	| isbn=978-84-370-6104-7
+	| edición=1ª}}
+* {{cita libro
+	| apellidos =Marvin
+	| nombre = Ursula B.
+	| apellidos-editor = McCall
+	| nombre-editor = G. J. H.
+	| apellidos-editor2 = Bowden
+	| nombre-editor2 = A. J.
+	| apellidos-editor3 = Howarth
+	| nombre-editor3 = Richard John
+	| título=The history of meteoritics and key meteorite collections: fireballs, falls and finds
+	| url=http://books.google.es/books?id=7SvtVoa1W-cC&printsec=frontcover&client=firefox-a&source=gbs_navlinks_s
+	| año=2006
+	| editorial=Geological Society
+	| idioma=inglés
+	| isbn=978-1862391949
+	| capítulo=Meteorites in history: an overview from the Renaissance to the 20th century
+	| urlcapítulo=http://books.google.es/books?id=7SvtVoa1W-cC&pg=PA15&client=firefox-a&source=gbs_toc_r&cad=5}}
+
+== Bibliografía adicional ==
+
+* {{cita libro|autor=Gibilisco, Stan|título=Cometas, meteoros y asteroides: cómo afectan a la Tierra|año=1991|editorial=McGraw-Hill / Interamericana de España, {{esd|S. A}}.|isbn=978-84-7615-727-5|edición=1ª}}
+
+== Enlaces externos ==
+
+{{commonscat|Main Belt asteroids|cinturón principal de asteroides|preposición=sobre el}}
+
+* {{cita web|url= http://personales.ya.com/casanchi/ast/asteroides01.pdf|título= El complejo cinturón de asteroides|año= 2008|autor= López de Lacalle, Silbia|editorial= Revista ''Información y Actualidad Astronómica'', N.º 24|formato= pdf|urlarchivo= https://web.archive.org/web/20110111142201/http://personales.ya.com/casanchi/ast/asteroides01.pdf|fechaarchivo= 11 de enero de 2011}}
+* {{cita web |url= http://www.elmundo.es/elmundo/2009/05/25/ciencia/1243266873.html|título= 1801. El descubrimiento de los 'planetas' diminutos|autor= Bachiller, Rafael|año= 2009|editor= elmundo.es}}
+* {{cita web |url= http://www.tayabeixo.org/sist_solar/asteroides/asteroides.htm|título= Asteroides|año= 2009|editor= ALDA}}
+
+{{Control de autoridades}}
+[[Categoría:Asteroides]]
+[[Categoría:Ciencia de los años 1850]]

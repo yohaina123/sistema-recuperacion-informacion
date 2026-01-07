@@ -1,0 +1,192 @@
+{{referencias adicionales|t=20251205}}
+{{Otros usos|C (desambiguación)}}{{Ficha de elemento químico
+|nombre = Carbono
+|anterior = [[Boro]]
+|posterior = [[Nitrógeno]]
+|símbolo = C
+|número =6. 
+|grupo = [[Elementos del grupo 14|14]]
+|periodo = [[Elementos del periodo 2|2]]
+|bloque = [[Elementos del bloque p|p]]
+|densidad = 2267 kg/m³
+|dureza = 1-2 (grafito)<br>10 (diamante)
+
+|pie_de_imagen = A la derecha, fragmento de carbono vitrificado de 570 g. A la izquierda, pequeño cubo de grafito (1 cm<sup>3</sup> de volumen).
+|apariencia = Negro (grafito)<br>Incoloro (diamante)
+|CAS = 7444-04-0
+|EINECS = 231-153-3
+|masa_atómica = 12,0107
+|radio_medio = 70
+|radio_atómico = 67
+|radio_covalente = 77
+|radio_van_der_waals = 170
+|configuración_electrónica = {{configuración electrónica|símbolo=C}}
+|electrones_por_nivel = 2, 4 
+|estados_oxidación = '''±4''', 2
+|óxido = [[Ácido débil]]
+|estructura_cristalina = hexagonal
+|estado = [[Sólido]] ([[magnetismo|no magnético]])
+|P_fusión = [[Grafito]]: 3500&nbsp;°C<br>[[Diamante]]: 3800&nbsp;°C
+|P_ebullición = Grafito: 3500&nbsp;°C (sublima, no tiene fase líquida)<br>Diamante: 4830&nbsp;°C
+|E_fusión = Grafito; [[sublimación|sublima]]: 105
+|E_vaporización = Grafito; sublima: 711
+|volumen_molar = 
+|presión_vapor = 
+|velocidad = Diamante: 18.350
+|electronegatividad = 2,55
+|calor_específico = 710
+|cond_eléctrica = 61×10<sup>3</sup>
+|cond_térmica = 129
+|E_ionización1 = 1086,5
+|E_ionización2 = 2352,6
+|E_ionización3 = 4620,5
+|E_ionización4 = 6222,7
+|E_ionización5 = 37 831,1
+|E_ionización6 = 47 277,1
+|isótopo1_nm = 12
+|isótopo1_abundancia = '''98,9 %'''
+|isótopo1_neutrones = 6
+|isótopo2_nm = 13
+|isótopo2_abundancia = 1,1 %
+|isótopo2_neutrones = 7
+|isótopo3_nm = 14
+|isótopo3_abundancia = [[Radioisótopo traza|Trazas]]|isótopo3_p_semidesintegración = 5730 años
+|isótopo3_modo_desintegración = [[Emisión beta|β<sup>–</sup>]]
+|isótopo3_energía = 0,156
+|isótopo3_producto = [[Nitrógeno|<sup>14</sup>N]]
+|imagen=Glassy carbon and a 1cm3 graphite cube HP68-79.jpg}}{{Otros usos|C|para=la letra latina con el mismo símbolo|este=un elemento químico}}
+El '''carbono''' (del [[idioma latín|latín]], ''carbo'', 'carbón') es un [[elemento químico]] con [[símbolo químico|símbolo]]  '''C''', [[número atómico]] '''6''' y [[masa atómica]] '''12,01'''. Es un [[no metal]] y [[tetravalente]], disponiendo de 6{{esd}}electrones y 6{{esd}}protones para formar enlaces químicos [[enlace covalente|covalentes]]. Tres [[isótopos del carbono]] se producen de forma natural, los estables [[carbono-12|<sup>12</sup>C]] y [[carbono-13|<sup>13</sup>C]] y el [[Radioisótopo|isótopo radiactivo]] [[carbono-14|{{exp|14}}C]], que decae con una [[Periodo de semidesintegración|vida media]] de unos 5730{{esd}}años.<ref name="isotopes">{{cita web|url=http://www.webelements.com/webelements/elements/text/C/isot.html|título=Carbon&nbsp;– Naturally occurring isotopes|editorial=WebElements Periodic Table|fechaacceso=9 de octubre de 2008}}</ref> El carbono es uno de los [[Descubrimiento de los elementos químicos|pocos elementos conocidos desde la antigüedad]],<ref name="D2">{{cita web|url=http://www.caer.uky.edu/carbon/history/carbonhistory.shtml|título=History of Carbon|fechaacceso=10 de enero de 2013|urlarchivo=https://web.archive.org/web/20121101085829/http://www.caer.uky.edu/carbon/history/carbonhistory.shtml|fechaarchivo=1 de noviembre de 2012}}</ref> y es el pilar básico de la [[química orgánica]]. Está presente en la Tierra en estado de cuerpo simple ([[carbón]] y [[diamante]]s), de [[compuesto inorgánico|compuestos inorgánicos]] ({{CO2}} y CaCO<sub>3</sub>) y de [[compuesto orgánico|compuestos orgánicos]] ([[Biomasa (ecología)|biomasa]], [[petróleo]] y [[gas natural]]). También se han sintetizado muchas nuevas estructuras basadas en el carbono: [[carbón activado]], [[negro de humo]], [[fibra de carbono|fibras]], [[nanotubo de carbono|nanotubos]], [[fullerenos]] y [[grafeno]].
+
+El carbono es el 15.º{{esd}}elemento más abundante en la corteza terrestre,<ref>Véase el artículo de la Wikipedia en inglés «Abundance of elements in Earth's crust», que recoge las estimaciones de varios autores.</ref> y el cuarto elemento más [[Abundancia de los elementos químicos|abundante en el universo en masa]] después del [[hidrógeno]], el [[helio]] y el [[oxígeno]]. La abundancia del carbono, su diversidad única de [[compuesto orgánico|compuestos orgánicos]] y su inusual capacidad para formar [[polímero]]s a las temperaturas comúnmente encontradas en la [[Tierra]], permite que este elemento sirva como componente común de [[vida|toda la vida conocida]]. Es el segundo elemento más abundante en el [[cuerpo humano]] en masa (aproximadamente el 18,5{{esd}}%) después del oxígeno.<ref>{{cita web|url=http://www.daviddarling.info/encyclopedia/E/elbio.html|título=Biological Abundance of Elements|editorial=The Internet Encyclopedia of Science|fechaacceso=9 de octubre de 2008}}</ref>
+
+Los átomos de carbono pueden unirse de diferentes maneras, denominadas [[alótropos del carbono]], reflejo de las condiciones de formación. Los más conocidos que ocurren naturalmente son el [[grafito]], el [[diamante]] y el [[carbono amorfo]].<ref name="therm prop">{{cita web|url=http://invsee.asu.edu/nmodules/Carbonmod/point.html|título=World of Carbon&nbsp;– Interactive Nano-visulisation in Science & Engineering Education (IN-VSEE)|fechaacceso=9 de octubre de 2008|urlarchivo=https://web.archive.org/web/20081005162616/http://invsee.asu.edu/nmodules/Carbonmod/point.html|fechaarchivo=5 de octubre de 2008}}</ref> Las [[propiedades físicas]] del carbono varían ampliamente con la forma alotrópica. Por ejemplo, el grafito es [[opacidad|opaco]] y negro, mientras que el diamante es altamente [[transparencia|transparente]]. El grafito es lo suficientemente blando como para formar una raya en el papel (de ahí su nombre, del verbo griego "γράφειν" que significa 'escribir'), mientras que el diamante es el material natural más duro conocido. El grafito es un buen [[conductor eléctrico]] mientras que el diamante tiene una baja [[conductividad eléctrica]]. En condiciones normales, el diamante, los [[nanotubo de carbono|nanotubos de carbono]] y el [[grafeno]] tienen las [[conductividad térmica|conductividades térmicas]] más altas de todos los materiales conocidos. Todos los alótropos del carbono son [[sólido]]s en condiciones normales, siendo el grafito la forma [[equilibrio termodinámico|termodinámicamente estable]]. Son químicamente resistentes y requieren altas temperaturas para reaccionar incluso con oxígeno.
+
+El [[estado de oxidación]] más común del carbono en los [[compuestos inorgánicos]] es +4, mientras que +2 se encuentra en el [[monóxido de carbono]] y en complejos [[Carbonilo de metal|carbonilos]] de [[metales de transición]]. Las mayores fuentes de carbono inorgánico son las [[caliza]]s, [[dolomita]]s y [[dióxido de carbono]], pero cantidades significativas se producen en depósitos orgánicos de [[carbón]], [[turba]], [[petróleo]] y [[clatrato de metano|clatratos de metano]]. El carbono forma un gran número de compuestos, más que cualquier otro elemento, con casi diez millones de compuestos descritos hasta la fecha<ref name=lanl>{{cita web|autor=Chemistry Operations|fecha=15 de diciembre de 2003|url=http://periodic.lanl.gov/elements/6.html|título=Carbon|editorial=Los Alamos National Laboratory|fechaacceso=9 de octubre de 2008|urlarchivo=https://web.archive.org/web/20080913063402/http://periodic.lanl.gov/elements/6.html |fechaarchivo=13 de septiembre de 2008}}</ref> (con 500{{esd}}000{{esd}}compuestos nuevos por año), siendo sin embargo ese número solo una fracción del número de compuestos teóricamente posibles bajo condiciones estándar. Por esta razón, a menudo el carbono se ha descrito como el «rey de los elementos».<ref>{{cita publicación |apellido=Deming |nombre=Anna |fecha=2010 |título=King of the elements? |url=http://iopscience.iop.org/article/10.1088/0957-4484/21/30/300201/pdf |publicación=Nanotechnology |volumen=21 |doi=10.1088/0957-4484/21/30/300201 |access-date=15 de noviembre de 2016| issn=0957-4484}}</ref>
+
+La combustión del carbono en todas sus formas ha sido la base del desarrollo tecnológico desde tiempos prehistóricos. Los materiales basados en el carbono tienen aplicaciones en numerosas áreas de vanguardia tecnológica: [[Material compuesto|materiales compuestos]], [[Batería de ion de litio|baterías de iones de litio]], [[carbón activo|descontaminación del aire y del agua]], [[electrodo]]s para [[Horno de arco eléctrico|hornos de arco]], en la [[aluminio#Producción|síntesis de aluminio]], etc.
+
+== Características ==
+
+El carbono es un elemento notable por varias razones. Sus formas [[alotrópicas]] incluyen, una de las sustancias más blandas (el grafito) y una de las más duras (el diamante) y, desde el punto de vista económico, es de los materiales más baratos (carbón) y uno de los más caros (diamante). Más aún, presenta una gran afinidad para enlazarse químicamente con otros átomos pequeños, incluyendo otros átomos de carbono con los que puede formar largas cadenas, y su pequeño [[radio atómico]] le permite formar enlaces múltiples. Así, con el [[oxígeno]] forma el [[dióxido de carbono]], vital para el crecimiento de las [[Vegetal|planta]]s (ver [[ciclo del carbono]]); con el [[hidrógeno]] forma numerosos compuestos denominados genéricamente [[hidrocarburo]]s, esenciales para la industria y el transporte en la forma de [[combustible fósil|combustibles fósiles]]; y combinado con [[oxígeno]] e hidrógeno forma gran variedad de compuestos como, por ejemplo, los [[ácido graso|ácidos grasos]], esenciales para la vida, y los [[éster]]es que dan sabor a las frutas; además es vector, a través del [[Ciclo CNO|ciclo carbono-nitrógeno]], de parte de la [[energía]] producida por el [[Sol]].<ref>[http://www.acienciasgalilei.com/qui/elementos/c.htm Carbono. Galilei<!-- Título generado por un bot -->]</ref>
+
+== Estados alotrópicos ==
+{{AP|Alótropos del carbono}}
+[[Archivo:Graphite-and-diamond-with-scale.jpg|izquierda|miniaturadeimagen|Grafito (izquierda) y diamante (derecha), dos alótropos del carbono.]]
+[[Archivo:Capas grafito.svg|izquierda|miniaturadeimagen|Estructura del grafito]]
+Se conocen cinco formas alotrópicas del carbono, además del amorfo: [[grafito]], [[diamante]], [[fullereno]], [[grafeno]] y [[carbino]].<ref>{{cita web |url=http://books.google.com.co/books?id=QPEOrVaIv98C&pg=PA259&dq=mcmurry+quimica+organica+carbinos&ei=vo_wSobYKaGyNJHctGU#v=onepage&q=&f=false|título=Enlace externo a carbinos }}</ref>
+
+Una de las formas en las cuales se encuentra el carbono es el grafito, caracterizado por tener sus átomos "en los vértices de hexágonos que tapizan un plano",<ref name="Gasque_1">{{Cita publicación|url=|título=El elemento con múltiples personalidades|apellidos=Gasque|nombre=Laura|fecha=|publicación=|fechaacceso=|doi=|pmid=}}</ref> es de color negro, opaco y blando, y es el material del cual está hecha la parte interior de los lápices de madera. El grafito tiene exactamente los mismos átomos del diamante, pero por estar dispuestos en diferente forma tienen distintas propiedades físicas y químicas. Los diamantes naturales se forman en lugares donde el carbono ha sido sometido a grandes presiones y altas temperaturas. Su estructura es tetraédrica, que da como resultado una red tridimensional y a diferencia del grafito tiene un grado de dureza alto: 10{{esd}}Mohs. Los diamantes se pueden crear artificialmente, sometiendo el grafito a temperaturas y presiones muy altas. El precio del grafito es menor al de los diamantes naturales, pero si se han elaborado adecuadamente tienen la misma dureza, color y transparencia.
+
+La forma amorfa es esencialmente grafito, pero no llega a adoptar una estructura cristalina macroscópica. Esta es la forma presente en la mayoría de los [[carbón|carbones]] y en el hollín.
+
+[[Archivo:Sp2-Orbital.svg|124x124px|miniatura|Disposición geométrica de los orbitales híbridos sp<sup>2</sup>.]]
+
+A presión normal, el carbono adopta la forma del [[grafito]], en la que cada átomo está unido a otros tres en un plano compuesto de celdas hexagonales; este estado se puede describir como tres [[electrón|electrones]] de valencia en [[orbital atómico|orbitales]] híbridos planos sp² y el cuarto en el orbital ''p''.
+
+Las dos formas de grafito conocidas alfa (hexagonal) y beta (romboédrica) tienen propiedades físicas idénticas. Los grafitos naturales contienen más del 30 % de la forma beta, mientras que el grafito sintético contiene únicamente la forma alfa. La forma alfa puede transformarse en beta mediante procedimientos mecánicos, y esta recristalizar en forma alfa al calentarse por encima de 1000{{esd}}[[grado Celsius|°C]].
+[[Archivo:Diamonds gitter.svg|miniaturadeimagen|Estructura del diamante|150px]]
+Debido a la deslocalización de los [[electrón|electrones]] del [[orbital atómico|orbital pi]], el grafito es [[conductor eléctrico|conductor]] de la electricidad, propiedad que permite su uso en procesos de [[electroerosión]]. El material es blando y las diferentes capas, a menudo separadas por átomos intercalados, se encuentran unidas por [[Fuerzas de van der Waals|enlaces de Van de Waals]], siendo relativamente fácil que unas deslicen respecto de otras, lo que le da utilidad como [[lubricante]].
+
+[[Archivo:Sp3-Orbital.svg|150px|miniatura|Disposición geométrica de los orbitales híbridos sp<sup>3</sup>.]]
+
+A muy altas presiones, el carbono adopta la forma del [[diamante]], en el cual cada átomo está unido a otros cuatro átomos de carbono, encontrándose los 4{{esd}}electrones en orbitales sp³, como en los hidrocarburos. El diamante presenta la misma [[redes de Bravais|estructura]] cúbica que el [[silicio]] y el [[germanio]] y, gracias a la resistencia del [[enlace químico]] carbono-carbono, es, junto con el [[nitruro de boro]], la sustancia más [[dureza|dura]] conocida. La transición a grafito a temperatura ambiente es tan lenta que es indetectable. Bajo ciertas condiciones, el carbono cristaliza como [[lonsdaleíta]], una forma similar al diamante pero hexagonal.
+
+El orbital híbrido sp<sup>1</sup> que forma [[enlace covalente|enlaces covalentes]] solo es de interés en [[química]], manifestándose en algunos compuestos, como por ejemplo el [[acetileno]].
+
+[[Archivo:Fullerene-C60.png|miniatura|150px|Fullereno C<sub>60</sub>.]]
+
+Los [[fullereno]]s fueron descubiertos hace 15{{esd}}años<ref name="Gasque_1"/> tienen una estructura similar al grafito, pero el empaquetamiento hexagonal se combina con pentágonos (y en ciertos casos, heptágonos), lo que curva los planos y permite la aparición de estructuras de forma [[esfera|esférica]], [[elipsoide|elipsoidal]] o [[cilindro (geometría)|cilíndrica]]. El constituido por 60{{esd}}átomos de carbono, que presenta una estructura tridimensional y geometría similar a un balón de fútbol, es especialmente estable. Los fullerenos en general, y los derivados del C<sub>60</sub> en particular, son objeto de intensa investigación en química desde su descubrimiento a mediados de los 80.
+
+A esta familia pertenecen también los [[nanotubos de carbono]], que pueden describirse como capas de grafito enrolladas en forma cilíndrica y rematadas en sus extremos por hemiesferas (fulerenos), y que constituyen uno de los primeros productos industriales de la [[nanotecnología]].
+
+== Aplicaciones ==
+El principal uso industrial del carbono es como un componente de hidrocarburos, especialmente los combustibles fósiles ([[petróleo]] y [[gas natural]]). Del primero se obtienen, por [[destilación]] en las [[refinería]]s, [[gasolina]]s, [[queroseno]] y [[aceite]]s, siendo además la materia prima empleada en la obtención de [[plástico]]s. El segundo se está imponiendo como [[fuente de energía]] por su combustión más limpia. Otros usos son:
+* El isótopo radiactivo [[carbono-14]], descubierto el 27 de febrero de 1940, se usa en la [[datación radiométrica]].
+* El [[grafito]] se combina con [[arcilla]] para fabricar las minas de los [[lápiz|lápices]]. Además se utiliza como aditivo en lubricantes. Las pinturas antirradar utilizadas en el camuflaje de vehículos y aviones militares están basadas igualmente en el grafito, intercalando otros compuestos químicos entre sus capas. Es negro y blando. Sus átomos están distribuidos en capas paralelas muy separadas entre sí. Se forma a menos presión que el diamante. Aunque parezca difícil de creer, un diamante y la mina de un lapicero tienen la misma composición química: carbono.
+* El [[diamante]] es transparente y muy duro. En su formación, cada átomo de carbono está unido de forma compacta a otros cuatro átomos. Se originan con temperaturas y presiones altas en el interior de la tierra. Se emplea para la construcción de [[joya]]s y como material de corte aprovechando su dureza.
+* Como elemento de aleación principal de los [[acero]]s.
+* En varillas de protección de [[reactor nuclear|reactores nucleares]].
+* Las pastillas de [[carbón]] se emplean en [[medicina]] para absorber las toxinas del sistema digestivo y como remedio de la [[flatulencia]].
+* El carbón activado se emplea en sistemas de filtrado y purificación de agua.
+* El carbón amorfo ("[[hollín]]") se añade a la [[Goma (sustancia)|goma]] para mejorar sus propiedades mecánicas. Además se emplea en la formación de electrodos (p. ej. de las [[batería eléctrica|baterías]]). Obtenido por sublimación del grafito, es fuente de los fullerenos que pueden ser extraídos con disolventes orgánicos.
+* Los fullerenos se emplean en medicina, se ha probado que un derivado soluble en agua del C<sub>60</sub> inhibe a los virus de inmunodeficiencia humana VIH-1 y VIH-2.<ref name="Gasque_1"/>
+* La [[fibra de carbono]] (obtenido generalmente por termólisis de fibras de poliacrilato) debido a que son de alta resistencia se añade a resinas de poliéster, obteniéndose los materiales denominados [[fibra de carbono|fibras de carbono]], son empleadas para fabricar raquetas de tenis.
+* La fibra de carbono también se utiliza para la elaboración de bicicletas de gama alta, logrando un menor peso, mayor resistencia y mejor geometría.
+* Las propiedades químicas y estructurales de los [[fullereno]]s, en la forma de [[nanotubo de carbono|nanotubos]], prometen usos futuros en el incipiente campo de la nanotecnología.
+
+== Historia ==
+El carbono fue descubierto en la prehistoria y ya era conocido en la antigüedad, a pesar de que en esta la manufacturaban mediante la [[combustión incompleta]] de materiales orgánicos. Los últimos alótropos conocidos, los fullerenos (C<sub>60</sub>), fueron descubiertos como subproducto en experimentos realizados con gases moleculares en la década de los{{esd}}80. Se asemejan a un balón de fútbol, por lo que coloquialmente se les llama futbolenos.
+
+[[Isaac Newton|Newton]], en 1704, intuyó que el diamante podía ser combustible, pero no se consiguió quemar un diamante hasta 1772 en que [[Antoine Lavoisier|Lavoisier]] demostró que en la reacción de combustión se producía CO<sub>2</sub>.
+
+[[Smithson Tennant|Tennant]] demostró que el diamante era carbono puro en 1797. El isótopo más común del carbono es el <sup>12</sup>C; en 1961 este isótopo se eligió para reemplazar al isótopo oxígeno-16 como base de los pesos atómicos, y se le asignó un peso atómico de 12.
+
+Los primeros compuestos de carbono se identificaron en la materia viva a principios del {{Siglo|XIX||s}}, y por ello el estudio de los compuestos de carbono se llamó química orgánica.
+
+== Abundancia y obtención ==
+El carbono no se creó durante el ''[[Big Bang]]'' porque hubiera necesitado la [[proceso triple alfa|triple colisión]] de [[partícula alfa|partículas alfa]] ([[núcleo atómico|núcleos atómicos]] de [[helio]]) y el Universo se expandió y enfrió demasiado rápido para que la probabilidad de que ello aconteciera fuera significativa. Donde sí ocurre este proceso es en el interior de las [[estrella]]s (en la fase [[Diagrama HR|RH (Rama horizontal)]]) donde este elemento es abundante, encontrándose además en otros cuerpos celestes como los cometas y en las atmósferas de los planetas. Algunos [[meteorito]]s contienen diamantes microscópicos que se formaron cuando el [[sistema solar]] era aún un [[disco protoplanetario]].
+
+En combinaciones con otros elementos, el carbono se encuentra en la atmósfera terrestre y disuelto en el agua, y acompañado de menores cantidades de [[calcio]], [[magnesio]] y [[hierro]] forma enormes masas [[roca|rocosas]] ([[caliza]], [[dolomita]], [[mármol]], etc).
+
+El grafito se encuentra en grandes cantidades en [[Rusia]], [[Estados Unidos]], [[México]], [[Groenlandia]] y la [[India]].
+
+Los diamantes naturales se encuentran asociados a [[roca volcánica|rocas volcánicas]] ([[kimberlita]] y [[lamproita]]). Los mayores depósitos de diamantes se encuentran en el [[África]] ([[Sudáfrica]], [[Namibia]], [[Botsuana]], [[República del Congo]] y [[Sierra Leona]]).<ref>{{Cita web|url=https://elpais.com/elpais/2016/03/23/fotorrelato/1458741049_754150.html#foto_gal_1|título=Carbono}}</ref> Existen además depósitos importantes en [[Canadá]], [[Rusia]], [[Brasil]] y [[Australia]].{{demostrar}}
+
+== Compuestos inorgánicos ==
+El más importante [[óxido]] de carbono es el [[dióxido de carbono]] (CO<sub>2</sub>), un componente minoritario de la atmósfera terrestre (del orden del 0,04 % en peso) producido y usado por los seres vivos (ver [[ciclo del carbono]]). En el agua forma trazas de [[ácido carbónico]] (H<sub>2</sub>CO<sub>3</sub>) —las burbujas de muchos refrescos— pero, al igual que otros compuestos similares, es inestable, aunque a través de él pueden producirse [[ion]]es carbonato estables por [[Resonancia (química)|resonancia]]. Algunos [[mineral]]es importantes, como la [[calcita]], son carbonatos.
+
+Los otros óxidos son el [[monóxido de carbono]] (CO) y el más raro [[subóxido de carbono]] (C<sub>3</sub>O<sub>2</sub>). El monóxido se forma durante la combustión incompleta de materias orgánicas y es incoloro e inodoro. Dado que la molécula de CO contiene un enlace triple, es muy polar, por lo que manifiesta una acusada tendencia a unirse a la [[hemoglobina]], formando un nuevo compuesto muy peligroso denominado Carboxihemoglobina, impidiéndoselo al oxígeno, por lo que se dice que es un [[asfixiante]] de sustitución. El ion [[cianuro]] (CN<sup>−</sup>), tiene una estructura similar y se comporta como los iones [[haluro]].
+
+Con [[metal]]es, el carbono forma tanto [[carburo]]s como [[acetiluro]]s, ambos muy [[ácido]]s. A pesar de tener una [[electronegatividad]] alta, el carbono puede formar carburos covalentes como es el caso de [[carburo de silicio]] (SiC) cuyas propiedades se asemejan a las del [[diamante]].
+{{VT|Química orgánica}}
+
+== Isótopos ==
+{{AP|Isótopos del carbono}}
+
+En 1961 la [[IUPAC]] adoptó el [[isótopo]] [[carbono-12|<sup>12</sup>C]] como la base para la [[masa atómica]] de los elementos químicos.
+
+El [[carbono-14]] es un [[radioisótopo]] con un [[periodo de semidesintegración]] de 5730{{esd}}años que se emplea de forma extensiva en la datación de especímenes orgánicos.
+
+Los isótopos naturales y estables del carbono son el <sup>12</sup>C (98,89 %) y el [[carbono-13|<sup>13</sup>C]] (1,11 %). Las proporciones de estos isótopos en un ser vivo <!-- o medio concreto --> se expresan en variación (±‰) respecto de la referencia VPDB (''Vienna Pee Dee Belemnite'', fósiles [[cretácico]]s de [[belemnites]], en [[Carolina del Sur]]). El δC-13 del CO<sub>2</sub> de la [[atmósfera terrestre]] es −7{{esd}}‰. El carbono fijado por [[fotosíntesis]] en los tejidos de las [[Vegetal|planta]]s es significativamente más pobre en <sup>13</sup>C que el CO<sub>2</sub> de la atmósfera.
+
+La mayoría de las plantas presentan valores de δC-13 entre −24 y −34{{esd}}‰. Otras plantas acuáticas, de desierto, de marismas saladas y hierbas tropicales, presentan valores de δC-13 entre −6 y −19{{esd}}‰ debido a diferencias en la reacción de fotosíntesis. Un tercer grupo intermedio constituido por las [[alga]]s y [[liquen|líquenes]] presentan valores entre −12 y −23{{esd}}‰. El estudio comparativo de los valores de δC-13 en plantas y organismos puede proporcionar información valiosa relativa a la cadena alimenticia de los seres vivos.
+
+== Precauciones ==
+[[Archivo:Worker at carbon black plant2.jpg|miniatura|derecha| Obrero en la planta de [[negro de carbón]] en [[Sunray, Texas]] (foto por [[John Vachon]], 1942)]]
+Los compuestos de carbono tienen un amplio rango de [[Tóxico|toxicidad]]. El [[monóxido de carbono]], presente en los gases de escape de los motores de combustión y el [[cianuro]] (CN) son '''extremadamente tóxicos''' para los mamíferos, entre ellos las personas. Los [[gas]]es orgánicos [[eteno]], [[etino]] y [[metano]] son '''explosivos e inflamables''' en presencia de aire. Por el contrario, muchos otros compuestos no son tóxicos sino esenciales para la vida.
+
+El carbono puro tiene una [[toxicidad]] extremadamente baja para los humanos y puede ser manejado e incluso ingerido en forma segura en la forma de [[grafito]] o [[carboncillo (dibujo)|carboncillo]]. Es resistente a la disolución y ataque químico, incluso en los contenidos acidificados del [[tracto digestivo]]. Esto resulta en que una vez que entra a los tejidos corporales lo más probable es que permanezcan allí en forma indefinida. El [[negro de carbón]] fue probablemente el primer [[pigmento]] en ser usado para hacer [[tatuaje]]s y se encontró que [[Ötzi|Ötzi el hombre del hielo]] tenía tatuajes hechos con carbón que sobrevivieron durante su vida y 5200&nbsp;años después de su muerte.<ref>{{cita publicación|nombre=Leopold|apellido=Dorfer|año=1998|título=5200-year old acupuncture in Central Europe?|url=https://archive.org/details/sim_science_1998-10-09_282_5387/page/242|publicación=Science|volumen=282|páginas=242–243|doi=10.1126/science.282.5387.239f|pmid=9841386|last2=Moser|first2=M|last3=Spindler|first3=K|last4=Bahr|first4=F|last5=Egarter-Vigl|first5=E|last6=Dohr|first6=G|número=5387|bibcode=1998Sci...282..239D }}</ref> Sin embargo, la inhalación en grandes cantidades del polvo de carbón u hollín (negro de carbón) puede ser peligroso, al irritar los tejidos del [[Pulmones|pulmón]] y causar una enfermedad conocida como [[neumoconiosis de los mineros del carbón]]. De forma similar el polvo de diamante usado como un abrasivo puede ser dañino si se ingiere o inhala. También las micropartículas de carbón producidas por los gases de escape de los [[motor diésel|motores diésel]] se pueden acumular en los pulmones al ser inhaladas.<ref>{{cita publicación|apellido=Donaldson|nombre=K|año=2001|título=Ultrafine particles|publicación=Occupational and Environmental Medicine|volumen=58|páginas=211–216|url=http://oem.bmj.com/cgi/content/extract/58/3/211|doi=10.1136/oem.58.3.211|pmid=11171936|last2=Stone|first2=V|last3=Clouter|first3=A|last4=Renwick|first4=L|last5=MacNee|first5=W|número=3|pmc=1740105}}</ref> En estos ejemplos, los efectos dañinos pueden resultar de la contaminación de las partículas de carbón con elementos químicos orgánicos o de [[metal pesado|metales pesados]] más que del carbón en sí mismo.
+
+Generalmente el carbono tiene baja toxicidad para casi toda la [[Ser vivo|vida en la Tierra]], sin embargo, para algunas criaturas es tóxico - por ejemplo, las [[nanopartícula]]s de carbón son [[toxina]]s mortales para la ''[[Drosophila]]''.<ref>[http://www.sciencedaily.com/releases/2009/08/090807103921.htm Carbon Nanoparticles Toxic To Adult Fruit Flies But Benign To Young] ScienceDaily (Aug. 17, 2009)</ref>
+
+También el carbono se puede quemar vigorosa y brillantemente en la presencia de aire a alta temperatura, como en el caso del [[Incendio de Windscale]], el que fue causado por la repentina liberación de [[Efecto Wigner|energía Wigner]] acumulada en el núcleo de grafito. Grandes acumulaciones de carbón, que han permanecido inertes por centenares de millones de años en la ausencia de [[oxígeno]], pueden [[Combustión|incendiarse espontáneamente]] cuando son expuestas al aire, como por ejemplo en los desechos de las [[Minería|minas de carbón]].
+
+Entre la gran variedad de compuestos de carbono se pueden incluir [[veneno]]s letales tales como la [[tetradotoxina]], la [[ricina]] [[lectina]] obtenida de las semillas de [[ricino]] (''Ricinus communis''), el [[cianuro]] (CN<sup>−</sup>) y el [[Intoxicación por monóxido de carbono|envenenamiento por monóxido de carbono]].
+
+== Véase también ==
+* [[Carbono 14]]
+* [[Compuesto orgánico]]
+* [[Cambio climático]]
+* [[Huella de carbono]]
+*[[Economía baja en carbono]]
+*[[Objetivos de Desarrollo Sostenible]]
+*[[Central termoeléctrica]]
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+{{commons|Carbon}}
+{{wikiquote}}
+{{wikcionario|carbono}}
+* [http://www.webelements.com/webelements/elements/text/C/index.html WebElements.com - Carbono]
+* [http://environmentalchemistry.com/yogi/periodic/C.html EnvironmentalChemistry.com - Carbono]
+* [http://education.jlab.org/itselemental/ele006.html It's Elemental - Carbono]
+* [https://web.archive.org/web/20140912205203/http://www.insht.es/InshtWeb/Contenidos/Documentacion/FichasTecnicas/FISQ/Ficheros/701a800/nspn0702.pdf Instituto Nacional de Seguridad e Higiene en el Trabajo de España] Ficha internacional de seguridad química del carbono.
+* [https://web.archive.org/web/20120630061652/http://www.chemistry-reference.com/pdictable/q_elements.asp?language=es&Symbol=C La Química de Referencia - Carbono]
+
+{{Control de autoridades}}
+[[Categoría:Carbono| ]]
+[[Categoría:No metales]]
+[[Categoría:Bioelementos]]
+[[Categoría:Elementos químicos]]

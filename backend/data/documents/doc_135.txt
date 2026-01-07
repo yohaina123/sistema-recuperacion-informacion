@@ -1,0 +1,145 @@
+{{Distinguir|Anaxímenes de Lámpsaco|otro=Anaxímenes (cráter)|para=el cráter lunar homónimo}}
+{{Ficha de persona
+| nombre = Anaxímenes
+| nombre completo = 
+| nombre de nacimiento = 
+| nombre nativo = Ἀναξιμένης
+| otros nombres = 
+| apodo = 
+| imagen = Anaximenes.jpg
+| tamaño de imagen = 
+| pie de imagen = 
+| fecha de nacimiento = ''[[Circa|c]]''.entre 615 a.&nbsp;C. Y 590 a.&nbsp;C.
+| lugar de nacimiento = [[Mileto]], [[Jonia]]
+| fecha de fallecimiento = entre 550 a.&nbsp;C. , 528 y 525 a.&nbsp;C.
+| lugar de fallecimiento = [[Mileto]], [[Jonia]]
+| causa muerte = 
+| nacionalidad = 
+| etnia = 
+| ciudadanía = 
+| educación = 
+| alma máter = 
+| posgrado = 
+| ocupación = [[filósofo]], [[matemático]] y [[astrónomo]]
+| años activo = 
+| alumno de = [[Anaximandro]]
+| empleador = 
+| medio de comunicación = 
+| programas = 
+| empresa = 
+| estudiantes = 
+| movimientos = [[filosofía presocrática]] y [[escuela de Mileto]]
+| salario = 
+| patrimonio = 
+| altura = 
+| peso = 
+| conocido = 
+| título = 
+| término = 
+| predecesor = 
+| sucesor = 
+| partido político = 
+| religión = [[Hilemorfismo]]
+| padres = 
+| cónyuge = 
+| pareja = 
+| hijos = 
+| familiares = 
+| residencia = 
+| obras destacadas = 
+| premios = 
+| firma = 
+| página web = 
+| facebook = 
+| twitter = 
+| notas = 
+| id = 
+| wikidata = 
+}}
+{{Wikipedia Grabada|Es-Anaxímenes-article.ogg|31 de octubre de 2018}}
+'''Anaxímenes de Mileto''' (en [[Griego antiguo|griego]]: Ἀναξιμένης; [[Mileto]], ''[[Circa|ca.]]''. 590 a.&nbsp;C. – entre 528 y 525 a.&nbsp;C.)<ref name=nacim1>{{Cita libro|apellidos=Amado |nombre=E. |título=Introducción a la filosofía presocrática: los orígenes de la metafísica, de la dialéctica y del nihilismo absoluto en Grecia |año=2002 |editorial=Universidad de Caldas |isbn=9789588041728 |páginas=128-129|apellidos2=Osorio |nombre2=V. |url=http://books.google.es/books?id=m8BWWH2hdHAC&pg=PA129 |fechaacceso=23 de abril de 2012 |cita=Según se puede inferir de estos datos, Anaxímenes nació hacia el año 590 a. C. y tuvo teóricamente su esplendor teórico a mediados del siglo VI a. C.}}</ref><ref>{{Cita libro |apellido=Ríos Pedraza |apellido2=Haya Segovia |nombre=Francisco |nombre2=Fernando |año=2009 |título=Historia de la Filosofía |url=https://books.google.es/books/about/Historia_de_la_filosof%C3%ADa_2_Bachillerato.html?id=n6SzygAACAAJ&redir_esc=y |fechaacceso=10 de mayo de 2017 |página=5|capítulo=La filosofía antigua |ubicación=San Fernando de Henares |editorial=Oxford Univesity Press España, Sociedad Anónima |apellido-editor=Amodeo Escribano |apellido-editor2=Scott Blacud |apellido-editor3=López Vera |apellido-editor4=García Olaya |nombre-editor=Marisa |nombre-editor2=Elizabeth |nombre-editor3=Eduardo |nombre-editor4=Silvia|isbn=9788467351477 |número-autores=2}}</ref> fue un [[Filosofía griega|filósofo griego]], discípulo de [[Tales de Mileto|Tales]] y compañero de [[Anaximandro]].
+
+Coincidió con Anaximandro en que el [[Arché|principio de todas las cosas]] (y también el substrato que permanece invariable ante todos los cambios y el fin, o ''[[telos]]'' al que todo vuelve) es infinito; aunque, a diferencia del ''[[ápeiron]]'' de su mentor, habla de un elemento concreto: el [[Aire (elemento)|aire]]. Esta sustancia, afirmaba, se transforma en las demás cosas a través de la [[rarefacción]] y la [[Condensación (cambio de estado)|condensación]]. La rarefacción genera el fuego, mientras que la condensación, el viento, las nubes, el agua, la tierra y las piedras; a partir de estas sustancias, se crean el resto de las cosas.
+
+Podría explicarse el cambio de estado del aire mediante el flujo entre dos polos, lo frío y lo caliente; pero Plutarco dice que Anaxímenes pensaba de forma inversa, y creía que lo caliente y lo frío eran ''consecuencia'' y no ''causa'' de la rarefacción y la condensación respectivamente.<ref name="Fernández Cepedal">{{Cita web|nombre=José Manuel|apellidos=Fernández Cepedal|website=Filosofía en español|título=Los filósofos presocráticos|capítulo=Fragmentos y testimonios de Anaxímenes|fecha=2000|url=http://www.filosofia.org/cur/pre/aximefyt.htm}}</ref>
+
+== Datos biográficos ==
+
+Anaxímenes nació en [[Mileto]], aproximadamente en el 590&nbsp;a.&nbsp;C. Su padre fue Eurístrato.<ref name="Fernández Cepedal"/>
+
+[[Teofrasto]] nos describe a Anaxímenes como discípulo y compañero de Anaximandro siendo, al parecer, unos 22 años más joven que él.
+
+Según menciona [[Plinio el Viejo]] en su ''[[Naturalis historia|Historia natural]]'' (libro II, capítulo LXXVI), Anaxímenes fue el primero en analizar el cómputo geométrico de las [[sombra]]s para medir las partes y divisiones del [[día]], y diseñó para ello un [[reloj de sol]].
+
+[[Diógenes Laercio]] afirma que, según [[Apolodoro de Atenas|Apolodoro]], Anaxímenes muere en la [[olimpiada]] 63 (528-525 a.&nbsp;C.).<ref name="Fernández Cepedal" />
+
+== Obras ==
+
+Se le atribuye la composición de un libro, ''Periphyseos'' (''Sobre la Naturaleza''), obra que hoy en día se ha perdido pero de la que se tiene constancia gracias a [[Diógenes Laercio]], quien dijo de Anaxímenes que «escribió en dialecto [[Jónico (dialecto)|jónico]], en un estilo sencillo y conciso».
+
+== Pensamiento ==
+
+=== Física ===
+
+Se opone a [[Anaximandro]] y a [[Tales de Mileto]] en cuanto a la determinación del primer principio o ''[[arché]]'', que Anaxímenes considera es el aire. Probablemente haya tomado esta elección a partir de la experiencia, e influiría la observación de los seres vivos y la importancia del fenómeno de la respiración. Sin embargo, el aire no se entiende en su sentido más literal, pues el alma también sería de este elemento.<ref>[[Hans Joachim Störig|Störig, H.J.]], (2012) ''Historia universal de la Filosofía'', Madrid, Tecnos, (pág. 156).</ref> El aire domina y mantiene unido al [[cosmos]], de la misma manera que el alma lo hace con el cuerpo. Ofrece además un mecanismo de explicación de la generación de las cosas a partir de otro elemento distinto de ellas: la condensación y la rarefacción. Por condensación del aire, dice Anaxímenes, se forman las nubes; si las nubes se condensan, se forma el agua; la condensación del agua da lugar a la constitución de la tierra, y la condensación de la tierra da lugar a la constitución de las piedras y los minerales. Y por último, el proceso inverso lo representa la rarefacción del aire que produciría el fuego. Por eso el Aire es para Anaximenes el principio del todo o arche.
+
+=== Cosmología ===
+
+Anaxímenes creía que la [[Tierra]] era plana «como una hoja»,<ref>{{Cita publicación|url=https://www.jstor.org/stable/48563639|título=THE COSMOLOGY OF ANAXIMENES|apellidos=Kočandrle|nombre=Radim|fecha=2019|publicación=History of Philosophy Quarterly|volumen=36|número=2|páginas=101–120|fechaacceso=2021-03-17|issn=0740-0675|doi=10.2307/48563639}}</ref> y que se formó por la condensación del aire; los cuerpos celestes, también planos, nacieron a partir de la Tierra, debido a una rarefacción de su ''[[pneuma]]'' o exhalación. Estos astros son de fuego («aire rarificado») y cabalgan sobre el aire, girando alrededor de la Tierra «como gira un gorro de fieltro en nuestra cabeza». Además, existen otros cuerpos, sólidos e invisibles, que servirían para explicar los [[meteorito]]s y los [[eclipse]]s.
+
+Anaxímenes vuelve a concebir el arché o arjé como un elemento determinado: el aire (''pneuma''). Del aire cabe decir, como se ha dicho líneas arriba del agua en el caso de Tales, que es un elemento indispensable para la vida. La diversidad de los seres se debe a dos procesos del aire: rarefacción y condensación. El aire mismo es lo más dilatado, una piedra es aire muy condensado.
+
+Observó que el cielo parecía girar alrededor de la [[estrella polar]].
+
+=== Meteorología ===
+
+En asuntos meteorológicos, consideró que los [[terremoto]]s ocurren en períodos de sequía o de muchas lluvias, puesto que cuando la tierra está seca se resquebraja y, con el exceso de humedad, se deshace. El rayo, el trueno y el relámpago se forman por el viento que corta las nubes; la lluvia, cuando las nubes se condensan; el granizo, cuando la lluvia se solidifica, y la nieve, cuando se le agrega una porción de viento.
+
+Un fragmento muy discutido de Anaxímenes dice que «así como nuestra alma, que es aire, nos mantiene unidos, de la misma manera el ''pneuma'' o aire envuelve al cosmos». Podría indicar una cierta correlación entre el ser humano y el mundo, ya que ambos tienen una exhalación (''pneuma'') y están cubiertos por el aire protector. Esta idea sería la base de la popular homología posterior entre el hombre y el mundo, muy usada por la primera medicina.
+
+== Eponimia ==
+
+* El [[Anaximenes (cráter)|cráter lunar Anaximenes]] lleva este nombre en su memoria.<ref>{{gpn|255|Anaximenes}}</ref>
+* El [[asteroide]] [[(6051) Anaximenes]] también conmemora su nombre.<ref name=jpl>{{cita web|título = (6051) Anaximenes|autor = Web de jpl|url = http://ssd.jpl.nasa.gov/sbdb.cgi?sstr=6051}}</ref>
+
+== Véase también ==
+
+* [[Filosofía presocrática]]
+* [[Escuela de Mileto]]
+
+== Bibliografía ==
+* [[Hans Joachim Störig|Störig, H.J.]], (2012): ''Historia universal de la Filosofía'', Madrid, Tecnos.
+* [[Geoffrey Stephen Kirk|Kirk, G.S.]], [[John Earle Raven|Raven, J.E.]] y Schofield, M.: ''Los filósofos presocráticos'',<ref>Véase "[[Filosofía presocrática]]".</ref> Madrid, [[Editorial Gredos|Gredos]].
+
+== Notas y referencias ==
+
+{{listaref}}
+
+== Enlaces externos ==
+{{commonscat|Anaximenes}}
+
+* [[Diógenes Laercio]]: ''[[Vidas, opiniones y sentencias de los filósofos más ilustres]]'', II, 3 - 5 (''Anaxímenes'').
+** [http://bib.cervantesvirtual.com/servlet/SirveObras/12140528718935940987213/ima0094.htm Texto español] en la [[Biblioteca Virtual Miguel de Cervantes]]
+** [[:m:s:es:Los_diez_libros_de_Di%C3%B3genes_Laercio:_Anax%C3%ADmenes|Texto español]] en [[Wikisource]].
+*** [[:m:s:el:%CE%92%CE%AF%CE%BF%CE%B9_%CF%86%CE%B9%CE%BB%CE%BF%CF%83%CF%8C%CF%86%CF%89%CE%BD/%CE%92#.CE.91.CE.BD.CE.B1.CE.BE.CE.B9.CE.BC.CE.AD.CE.BD.CE.B7.CF.82|Texto]] [[Griego antiguo|griego]] en Wikisource.
+* [https://fr.wikisource.org/wiki/Auteur:Anaxim%C3%A8ne Textos sobre Anaxímenes], en [[idioma francés|francés]], en Wikisource.
+* [[Hermann Alexander Diels]]: ''Fragmentos de los [[filosofía presocrática|presocráticos]]'' (''Die Fragmente der Vorsokratiker''). La primera edición se hizo en 1903 en Berlín, y fue dirigida por el propio Diels. A partir de la 5ª, sustituiría a Diels [[Walther Kranz]].
+** 3: ''Anaximenes''
+*** [http://www.archive.org/stream/diefragmenteder00krangoog#page/n35/mode/2up Texto griego], con comentarios en [[Idioma alemán|alemán]]: 1.ª ed., de 1903, en [[facsímil]] electrónico en [[Internet Archive]].
+*** [http://remacle.org/bloodwolf/philosophes/anaximene/diels.htm Textos] en griego y algunos en [[latín]] de la 2.ª ed., de 1906, en el [http://remacle.org/ sitio] de Philippe Remacle (1944 - 2011).
+* [http://www.perseus.tufts.edu/ Perseus Digital Library, [[Perseus Project|la mayor base de textos griegos y latinos]]]
+* [https://web.archive.org/web/20080809035748/http://www.annee-philologique.com/aph/ L´Année Philologique, la enciclopedia bibliográfica del mundo clásico que recoge todo lo publicado cada año (disponible en red e impreso)]
+* ''[[Suda]]'': [http://www.stoa.org/sol la enciclopedia bizantina del siglo XI] {{Wayback|url=http://www.stoa.org/sol |date=20150924120803 }}
+* [[Isaac Asimov|Asimov, I.]] (2014). ''Breve historia de la química: Introducción a las ideas y conceptos de la química''. Madrid: [[Alianza Editorial]]/El Libro de Bolsillo. p. 57. ISBN 978-84-206-6421-7
+* [[Geoffrey Stephen Kirk|Kirk, G. S.]], [[John Earle Raven|Raven, J. E.]] y [[M. Schofield|Schofield, M.]] (1983): ''Los filósofos presocráticos: historia crítica con selección de textos''. Versión española de [[Jesús García Fernández]]. 2a. ed. Madrid: Gredos/Libera Los Libros.
+
+{{NF|el siglo VI a. C.|el siglo VI a. C.|Anaximenes}}
+
+[[Categoría:Filósofos de la Antigua Grecia del siglo VI a. C.]]
+[[Categoría:Filósofos presocráticos]]
+[[Categoría:Escritores de la Antigua Grecia del siglo VI a. C.]]
+[[Categoría:Escritores en griego antiguo]]
+[[Categoría:Matemáticos de la Antigua Grecia del siglo VI a. C.]]
+[[Categoría:Matemáticos de la Antigua Grecia]]
+[[Categoría:Antiguos milesios]]
+[[Categoría:Personas que dan nombre a un asteroide]]

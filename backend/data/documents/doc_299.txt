@@ -1,0 +1,30 @@
+[[Archivo:Żegluga Gdańska in Hel.jpg|miniaturadeimagen|Fotografía tomada en Hel después de la conferencia Wikimania 2010. Ferry Agat.]]
+El '''cabotaje''' es el [[transporte]] de personas, mercancías o equipajes entre diversos lugares del territorio de un Estado (puertos, aeropuertos, etc.) sin abandonarlo.<ref>{{DRAE|cabotaje}}</ref> Originalmente se refería a la [[navegación]], pero actualmente se aplica también al [[transporte aéreo]] y al [[transporte terrestre]].
+
+== Etimología ==
+Etimológicamente significa navegar de [[Cabo (geografía)|cabo]] en cabo y probablemente proviene del vocablo [[idioma francés|francés]] ''«caboter»'', que se refiere a la navegación realizada entre cabos (o de cabo a cabo), ya que esta es la enfilación que toma el patrón como siguiente punto a sortear en la [[línea de costa]] durante la navegación hacia un destino remoto.
+
+== Descripción ==
+En términos [[Navegación marítima|navales]], el cabotaje es el transporte de carga y [[pasajero]]s entre [[puerto]]s de un mismo país, navegando relativamente cerca de la [[costa]].
+
+En aeronáutica se realiza la distinción entre un «vuelo internacional» y un «vuelo de cabotaje» por la diferencia fundamental de que el segundo no requiere de trámites adicionales de [[aduana]] y migraciones.<ref>[http://www.turismocasual.com/articulos/41-vuelo-cabotaje ¿Qué es un vuelo de cabotaje?] ''www.turismocasual.com''.</ref> En inglés, la lengua internacional de la aeronáutica, se denomina ''domestic flight'', concepto que también puede traducirse como «vuelo nacional».<ref>[http://www.wordreference.com/es/translation.asp?tranword=flight Domestic flight] en Word Reference.</ref>
+
+== Historia ==
+Existe la teoría de que el nombre de esta navegación de costa se acuña gracias a [[Sebastián Caboto]], explorador marino que recorrió la costa oriental de [[América del Norte]] durante el {{siglo|XVI||s}}, aplicando este sistema de navegación.
+
+En España, los viajes realizados por empresas o particulares transportistas de la Unión Europea, tienen la jerarquía legal de transporte de cabotaje.<ref>{{Cita web|url=http://www.fomento.gob.es/NR/rdonlyres/18D1CAAC-09A3-45FF-9DBA-25FDAC2DAAFC/36783/20080722OM2181Cabotaje.pdf|título=ORDEN/FOM/2181/2008 por la que se dictan reglas sobre la realización de transportes de cabotaje en España|fechaacceso=26 de junio de 2012|enlaceautor=Boletín Oficial del Estado|fecha=25 de julio de 2008|obra=BOE}}</ref>
+
+== Véase también ==
+* [[Autopistas del mar]]
+
+== Referencias ==
+{{Listaref}}
+
+== Enlaces externos ==
+{{wikcionario|cabotaje}}
+
+{{Control de autoridades}}
+[[Categoría:Terminología naval]]
+[[Categoría:Transporte marítimo]]
+[[Categoría:Transporte terrestre]]
+[[Categoría:Transporte aéreo]]

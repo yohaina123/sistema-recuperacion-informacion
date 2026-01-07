@@ -1,0 +1,3913 @@
+{{Distinguir|la [[astronomía]], el estudio científico de los cuerpos celestes}}
+
+[[Archivo:Anatomical Man.jpg|miniatura|derecha|250px|''[[Homo signorum|El hombre zodiacal]]'', ilustración tomada del libro ''[[Las muy ricas horas del duque de Berry]]'' (1410), [[miniatura|iluminado]] por los [[hermanos Limbourg]] ([[floruit|fl.]] 1385-1416); patrocinado por el duque [[Juan&nbsp;I de Berry]]. <br>
+Palacio museo de Chantilly, en la ciudad de Chantilly (Francia). Ms.&nbsp;65, fol.&nbsp;14v.]]
+
+{{Caracteres especiales|imagen=書.svg|clase=skin-invert-image}}
+
+La '''astrología''', en su [[acepción]] más amplia, es un conjunto de tradiciones y [[creencias]] que sostienen que es posible reconocer o construir un [[significado]] de los eventos celestes y de las [[constelación|constelaciones]], basándose en la [[interpretación]] de su correlación con los sucesos terrenales. Este paralelismo se utiliza como método de [[adivinación]] y de inferencia del carácter de las personas.<ref name="definición"/>
+Además de la [[astrología occidental]], la [[astrología china]] y la [[yiotisha|hinduista]]<ref name="Hindú: ¿indio o hinduista?">El adjetivo «hindú» es polisémico, pues puede referirse tanto a los indios (los habitantes de la India) como a las personas que profesan la [[religión hinduista]],<!-- Desde el I milenio a. C. la religión védica carece de practicantes o creyentes. --><br> [http://dle.rae.es/?id=KPyJedC «Hindú»,] artículo publicado en el ''[[Diccionario de la lengua española]]''. Madrid: [[Real Academia Española]], 22.ª edición; 2001. Consultado en 2014.</ref> también se han vuelto populares en América y Europa.<ref name="popularidad"/>
+
+En general, las predicciones de la astrología carecen de validez científica o capacidad explicativa de acuerdo a los estándares de la ciencia moderna y son consideradas como [[pseudociencia|pseudocientíficas]].<ref name="pseudociencia"/>
+
+La astrología occidental tiene sus orígenes durante los tiempos precristianos en [[Babilonia]] y en el [[antiguo Egipto]].<ref name="antigüedad"/>
+
+En la astrología moderna occidental son reconocibles las bases y principios de interpretación así como también los cálculos, que son heredados de la [[astrología helenística]] que a su vez los heredó de la ciudad de [[Alejandría]] (Egipto). Es a partir de ese entonces que surge la [[astronomía]] como un sistema de observación y detección matemática del cielo libre de interpretaciones, manteniéndose durante mucho tiempo como una ciencia auxiliar de la astrología.<ref name="evidenciaocci"/>
+
+La astrología tiene en Europa una historia accidentada. Después de que el [[cristianismo]] fue elevado a [[estado confesional|religión de estado]] del Imperio romano, la astrología fue atacada y marginada. Pero en las postrimerías de la [[Edad Media]] recuperó su reputación, y desde el [[Renacimiento]] hasta el {{SIGLO|XVII|d|s|0}} fue aceptada como una ciencia. Sin embargo ―y a raíz de la [[Ilustración]]―, perdió credibilidad entre los académicos. Desde 1900 surgió un nuevo interés en la astrología y desde 1960, gracias al movimiento de la [[nueva era]] que apareció en el hemisferio occidental, recuperó su popularidad.<ref name=historiaaccide/>
+
+La ciencia moderna estudia a la astrología actual desde la perspectiva de las [[ciencias de la religión]] y de la [[historia cultural]].<ref name="vistateorcient"/><ref name="experimentos"/>
+
+{{contenido|límite=3}}
+
+== Etimología ==
+
+La palabra «astrología» proviene del latín ''{{lang|la|astrologĭa}}'' /astrologuía/ y esta del griego {{lang|el|ἀστρολογία}} /astrologuía/.<ref name="etimologia01"/>
+
+Está compuesta por las palabras {{lang|el|άστρον}} /{{AFI|ástron}}/ ‘estrellas’, que a su vez viene de {{lang|el|ἀστῆρ}} /{{AFI|astḗr}}/ ‘estrella’, ‘constelación’, y {{lang|el|λόγος}} /lógos/ ‘compendio’, ‘tratado’, ‘discurso’; en este caso su significado se relaciona más con «discurso», pues {{lang|el|λογία}} /loguía/ es un sufijo que denota, en general, disciplina o material de enseñanza.<ref name="etimologia01"/>
+
+El [[lexema]] {{lang|el|ἀστῆρ}} /{{AFI|astḗr}}/ está vinculado con las raíces [[Idioma protoindoeuropeo|protoindoeuropeas]] *ster~/*~stel (sust.) ‘estrella’ presente en la palabra española «estrella» que llega desde la latina ''stella''. También puede vérsele en:
+astro,
+astronomía,
+asteroide,
+asterisco,
+desastre,
+desastroso
+y muchas otras.<ref name="etimologia02"/>
+
+El lexema ~{{lang|el|λογία}} /{{AFI|logíā}}/ viene de {{lang|el|λόγος}} /lógos/ ‘palabra’, ‘expresión’ y está vinculado a la raíz [[Lenguas indoeuropeas|indoeuropea]] *leg~ ‘coger’, ‘escoger’, más el lexema ~{{lang|el|ία}} /~{{AFI|íā}}/ ‘acción’, ‘cualidad’. Este vocablo pasó a significar «discurso» y después «tratado» y «ciencia». Puede vérsela en: biología, cardiología, dermatología, enología, meteorología, metodología y muchas más.<ref name="etimologia03"/>
+
+[[Etimología|Etimológicamente]] hablando la astrología es «el discurso sobre las estrellas», que se centra en mayor medida en el sol, la luna y los planetas del sistema solar y, en menor medida, en las estrellas; como por ejemplo: [[Espiga (estrella)|Espiga]], [[Antares]] y [[Regulus]], y en [[galaxia]]s como [[Galaxia de Andrómeda|Andrómeda]].
+
+== Historia ==
+
+{{ap|Historia de la astrología}}
+
+[[Archivo:Caracol Chichén Itzá.jpg|miniatura|derecha|El observatorio Caracol en la antigua ciudad de [[Chichén Itzá]] en [[México]]. Una escalera de caracol situada en el interior, y que semeja una especie de caparazón, conduce a distintas ventanas que se encuentran orientadas hacia la posición que ocupan los distintos planetas del firmamento en diferentes épocas del año.]]
+
+Muchas culturas, como la [[astrología hinduista|hinduista]],<ref name="Hindú: ¿indio o hinduista?"/><ref name="Real Academia_1">[http://dle.rae.es/?id=KPyJedC «hindú»] [[Diccionario de la lengua española]] (22.ª edición), [[Real Academia Española]], 2001, consultado el 9 de noviembre de 2014</ref>
+la [[astrología china|china]],
+la [[cultura maya|maya]]
+y otras más,
+le han atribuido importancia a los eventos astronómicos, por lo que desarrollaron elaborados sistemas para predecir los eventos terrestres basándose en las observaciones de la bóveda celeste.
+
+En Occidente, la astrología muy a menudo consiste en un sistema de [[horóscopo]]s —diagrama que representa al cielo al momento de algún evento—, y en la interpretación o lectura de la [[carta astral]] —gráfico que representa al firmamento al momento del nacimiento de una persona—, lo que les permite a la mayoría de astrólogos de oficio comprender el pasado, conocer el presente y predecir el futuro,{{Harvnp|Bennett|Donohue|Schneider|Voit|2007|p=83}} buscando así explicar las características de la [[personalidad]] de un individuo basándose en las posiciones del sol, la luna y otros cuerpos celestes.
+
+Se estima que la astrología existe desde por lo menos el segundo milenio antes de nuestra era y sus raíces parecen ser los calendarios agrícolas que se utilizaban para predecir los cambios estacionales y para interpretar los ciclos celestes como señales de comunicación divina.{{Harvnp|Koch-Westenholz|1995}}
+Una forma de astrología se practicaba durante la primera dinastía [[Mesopotamia|mesopotámica]] (1950-1651&nbsp;a.&nbsp;C). La [[astrología china]] se desarrolló durante la [[dinastía Zhou]] (1046-256{{esd}}a.&nbsp;C). Después del 332{{esd}}a.&nbsp;C., la [[astrología helenística]] se mezcló con la [[Decano (astrología)|astrología decánica]], de origen egipcio, concretamente de [[Alejandría]], creando lo que se conoce como el horóscopo astrológico. La conquista de [[Anatolia|Asia Menor]] por [[Alejandro Magno#Asia Menor|Alejandro Magno]] permitió la propagación de la astrología a las antiguas [[Antigua Grecia|Grecia]] y [[Antigua Roma|Roma]]. En esta última, la astrología fue asociada con la «sabiduría [[caldea]]». Después de la conquista de Alejandría por parte de los [[Musulmán|musulmanes]], en el {{SIGLO|VII|d|s|0}}, la astrología fue estudiada por los eruditos [[Islam|islámicos]], quienes tradujeron los textos helenísticos al [[Idioma árabe#Árabe preclásico antes del Islam|árabe preclásico]] y al [[Idioma pahlavi|persa medio]]. Durante el {{SIGLO|XII|d|s|0}} los textos árabes fueron importados a [[Europa]] y [[Traducciones latinas del siglo XII|traducidos al latín]], lo que ayudó a iniciar el [[Renacimiento del siglo XII|Renacimiento europeo de ese siglo]], cuando los principales astrónomos, como [[Galileo Galilei]] (1564-1642), [[Tycho Brahe]] (1546-1601) y [[Johannes Kepler]] (1571-1630), fungían como astrólogos de las respectivas cortes reales de sus países. En la literatura renacentista aparecen referencias astrológicas en las obras de poetas como [[Dante Alighieri]] (1265-1321) y [[Geoffrey Chaucer]] (1343-1400) y de dramaturgos como [[Lope de Vega]] (1562-1635), [[Christopher Marlowe]] (1564-1593), [[William Shakespeare]] (1564-1616) y [[Pedro Calderón de la Barca]] (1600-1681).
+
+A lo largo de su historia, la astrología fue aceptada en los contextos políticos y académicos como una tradición [[Erudición|erudita]] y era parte integral de otros estudios como la [[astronomía]], la [[Astrología y alquimia|alquimia]], la [[meteorología]] y la [[medicina]].{{Harvnp|Kassell|2010}}
+Hacia el final del {{SIGLO|XVII|d|s|0}}, nuevos conceptos como el [[teoría heliocéntrica|heliocentrismo]] de la astronomía y la [[mecánica newtoniana]] de la [[física]], pusieron en duda los fundamentos de la astrología, logrando con ello que la misma perdiese su posición académica y teórica, y por esto la creencia común en ella se ha ido reduciendo en gran medida.<ref name="Pingree01"/>
+
+=== Antigüedad ===
+
+{{vt|Historia antigua|Astrología babilónica|l2=astrología babilónica}}
+
+[[Archivo:Venus Tablet of Ammisaduqa.jpg|miniatura|derecha|Parte superior de una tablilla de arcilla, faltan el principio del anverso y el final del reverso. Contiene pronósticos astrológicos. Es copia de la llamada [[Tablilla de Venus de Ammisaduqa]], del periodo [[Imperio Neoasirio|neoasirio]]. [[British Museum|Museo Británico]].]]
+
+La astrología, en su acepción más amplia, es la búsqueda de la lógica o el sentido del cielo.{{Harvnp|Campion|2009|pp=2, 3}} Las primeras evidencias de esta búsqueda datan desde hace 25&nbsp;000 años y consisten en marcas en huesos y en paredes de cuevas, que demuestran que los ciclos lunares habían sido estudiados por los seres humanos en un intento consciente para medir, registrar y predecir los cambios estacionales.{{Harvnp|Marshack|1991|p=81|ps=y subsiguientes}} Este fue el primer paso para registrar la influencia de la [[luna]] sobre las [[mareas]] y los ríos; y un primer paso para la creación de un calendario común a estos dos tipos de influencias.{{Harvnp|Marshack|1991}} Los problemas agrícolas se resolvieron con el aumento de los conocimientos de los momentos en los que las [[constelaciones]] aparecen durante las diferentes estaciones del año, lo que permitió relacionar la presentación en el cielo de ciertos grupos de estrellas con las inundaciones anuales o los momentos estacionales propicios para ciertas actividades.<ref name="HesiodoHomero"/>
+Ya para el tercer milenio antes de Cristo, varias civilizaciones tenían un sofisticado conocimiento de los ciclos celestes que usaron para orientar los templos de tal manera que quedasen alineados con el [[orto helíaco]] de las estrellas.<ref name="Aveni"/>
+
+Hay evidencias dispersas que sugieren que las inmemoriales y conocidas referencias astrológicas son copias de textos aún más ancestrales escritos durante la antigüedad. Existen reportes realizados durante el reinado del rey [[Sargón I de Acad]] (2334-2279&nbsp;a.&nbsp;C.) que dicen que la [[Tablilla de Venus de Ammisaduqa]] fue recopilada en [[Babilonia]] aproximadamente en el año 1700&nbsp;a.&nbsp;C.<ref name="Weidner"/>
+
+Una serie de rollos, los [[textos de los tiempos del Antiguo Testamento]] ([[Idioma alemán|alemán]]: Texte aus der umwelt des Alten Testaments), documenta el uso temprano de la [[astrología electiva]], dubitativamente atribuido al gobierno de [[Gudea]] de [[Lagash]] (c. 2144-2124&nbsp;a.&nbsp;C.), en el que se describe cómo los dioses le revelaron en sueños cuáles constelaciones le serían más favorables para construir su planeado templo.<ref>En la serie serie A del gobernante Gudea de Lagash, Vol. I No. 17 - Vol. I No. 3, compilados por O. Kaiser y en el Vol. II Nos. 1-3 traducidos al alemán por Gütersloh (1986-1991). También es citado por A. Falkenstein en «Wahrsagung in der sumerischen Überlieferung», La divination en Mésopotamie ancienne et dans les régions voisines. París, 1966.</ref>
+
+Sin embargo, existe controversia sobre si realmente estos rollos registran fielmente los hechos o si simplemente fueron atribuidos a esos gobernantes en épocas posteriores. La evidencia más remota e indiscutible del uso de la astrología como un sistema integrado de conocimiento es, por lo tanto, la que se le atribuye a los registros de la primera dinastía [[Mesopotamia|mesopotámica]] (1950-1651&nbsp;a.&nbsp;C). Esta astrología tenía cierto paralelismo con la [[Período helenístico|helenística]] —conocida hoy como [[astrología occidental]]—, incluyendo al zodiaco, un [[punto vernal]] cerca de los 9° de Aries, el aspecto trígono, las exaltaciones planetarias y las doce divisiones de 30° cada una (dodecatemoria).{{Harvnp|Rochberg-Halton|1988}} No obstante, los babilonios consideraron a los eventos celestes como posibles señales más que como causas de eventos físicos.{{Harvnp|Rochberg-Halton|1988}}
+
+El sistema [[Astrología china|astrológico chino]] fue confeccionado durante la [[dinastía Zhou]] (1046-256&nbsp;a.&nbsp;C.) y prosperó durante la [[dinastía Han]] (siglos {{Versalitas|ii}}&nbsp;a.&nbsp;C. al {{Versalitas|ii}}&nbsp;d.&nbsp;C). En este sistema todos los elementos conocidos en la tradición china: la doctrina del [[Yin y yang|yin y el yang]], la teoría de los [[Wu Xing|cinco elementos]], el Cielo y la Tierra, la [[Confucianismo|moral confuciana]]; fueron unidos para formalizar los principios filosóficos de la [[Medicina china tradicional|medicina tradicional china]], el [[feng shui]], que en la antigua china era una especie de [[geomancia]], la [[Astrología china|astrología]] y la [[Alquimia china|alquimia]] chinas.{{Harvnp|Xiaochum|Kistemaker|1997|p=4}}
+
+==== Egipto helenístico ====
+
+{{ap|Astrología helenística}}
+
+[[Archivo:P1070092_Louvre_zodiaque_de_Dendera_D38_eclipse_soleil_7_mars_-51_rwk.JPG|miniatura|El [[zodiaco de Dendera]], eclipse solar del 7 de marzo del 51&nbsp;a.&nbsp;C. <br/> [[Museo del Louvre]], en la ciudad de París (Francia).]]
+
+En el 525 a.&nbsp;C., Egipto fue conquistado por los [[Persia|persas]].{{Harvnp|Barton|1995|p=24}}
+
+En el 332 a.&nbsp;C., [[Alejandro Magno]] invadió Egipto, y la cultura de ese país pasó a ser [[período helenístico|helenística]]. Tras la conquista, Alejandro fundó la ciudad de [[Alejandría]], que se convirtió en el lugar en donde la [[astrología babilónica]] se mezcló con la [[astrología decánica]] egipcia y generó la [[astrología horoscópica]].
+Esta última abarcaba al zodiaco babilónico con su sistema de [[exaltación (astrología)|exaltaciones]] planetarias, a las triplicidades de los signos y a la importancia de los [[eclipse]]s. Se utilizó el concepto egipcio de dividir el zodiaco en 36&nbsp;decanatos de 10&nbsp;grados cada uno, con énfasis en el decanato ascendente y el sistema griego de los dioses planetarios, signo solar y los [[elementos de la antigüedad|cuatro elementos]].{{Harvnp|Holden|2006|pp=11-13}}
+Los textos del {{SIGLO|II|a|s|0}} predecían las posiciones de los planetas en los signos del zodiaco en el momento de la salida de algunos decanatos, particularmente [[Sotis]], la diosa de la estrella [[Sirio]].{{Harvnp|Barton|1995|p=20}}
+
+El ''[[Tetrabiblos]]'' ―obra del astrólogo, astrónomo, químico, geógrafo y matemático [[Claudio Ptolomeo]] (100-170) quien vivió en Alejandría (Egipto)― se configuró como la base de la astrología occidental y fue considerada obra de referencia entre los escritores astrológicos durante más de mil años.{{Harvnp|Robbins|1940|p=xii}}
+Durante el {{SIGLO|I|a|s|0}} el [[zodiaco de Dendera]] compartió con la [[astrología babilónica]] dos signos: [[Libra (astrología)|Libra]] y [[Escorpio (astrología)|Escorpio]].
+
+==== Grecia y Roma ====
+
+[[Archivo:Augustus aureus Pergamon 77000722.jpg|miniatura|derecha|[[Augusto]] emperador de la [[antigua Roma]]. El césar Augusto era [[Capricornio (astrología)|capricorniano]]. Tanto confiaba en la astrología que publicó su horóscopo e hizo acuñar monedas de plata y oro con la representación de su signo zodiacal.]]
+
+La conquista de [[Anatolia|Asia Menor]] por [[Alejandro Magno#Asia Menor|Alejandro Magno]], expuso a los griegos a las ideas provenientes de [[Siria]], [[Babilonia]], [[Persia]] y [[Asia Central]].{{Harvnp|Campion|2008|p=173}}
+Alrededor del 280&nbsp;a.&nbsp;C., [[Beroso el Caldeo]], sacerdote del dios [[Bel]] en Babilonia, se trasladó a la [[isla de Cos|isla griega de Cos]] para enseñar la astrología de la cultura babilónica.{{Harvnp|Campion|2008|p=84}}
+
+Para el {{SIGLO|I|a|s|0}}, existían dos variedades de astrología; la que usaba [[horóscopo]]s para describir el pasado, presente y futuro; y la astrología [[teúrgia|teúrgica]] que hacía hincapié en la ascensión del [[alma]] hacia las estrellas.{{Harvnp|Campion|2008|pp=173-174}}
+La influencia griega cumplió una función crucial en la transmisión de la teoría astrológica a [[Antigua Roma|Roma]].{{Harvnp|Barton|1995|p=32}}
+
+La primera referencia clara sobre la astrología en Roma, viene del orador [[Catón el Viejo]] (234-149&nbsp;a.&nbsp;C.), quien en el 160&nbsp;a.&nbsp;C. advirtió a los capataces agrícolas de no consultar a los [[Caldea|caldeos]],{{Harvnp|Barton|1995|pp=32-33}} a quienes describió como los «observadores de estrellas».{{Harvnp|Campion|2008|pp=227-228}} Babilonia —conocida también como [[Caldea]]— fue tan identificada con la astrología que entre los griegos y los romanos la expresión «sabiduría caldea» se convirtió en sinónimo de adivinación mediante la observación de los planetas y las estrellas.{{Harvnp|Parker|1983|p=16}}
+
+El poeta y satírico romano [[Décimo Junio Juvenal|Juvenal]] del {{SIGLO|II|d|s|0}}, se quejó de la permanente influencia de los caldeos, diciendo «Pero en los caldeos será mayor la confianza: todo cuanto diga un astrólogo creerán que ha sido traído de la fuente de Ammón».<ref name="Juvenal"/>
+
+Uno de los primeros astrólogos que llevó la astrología [[hermetismo|hermética]] a Roma fue el gramático de la [[Griego antiguo|lengua griega]], de la [[Lenguas egipcias|lengua egipcia]] y comentarista literario egipcio [[Trasilo de Mendes]] (segunda mitad del {{SIGLO|I|a|s|0}}&nbsp;-&nbsp;primera mitad del {{SIGLO|I|d|s|0}}), astrólogo del emperador [[Tiberio]]{{Harvnp|Barton|1995|p=32}} (42&nbsp;a.&nbsp;C.-37&nbsp;d.&nbsp;C.), quien fue el primero en tener un astrólogo en su corte,{{Harvnp|Barton|1995|p=43}} aunque su predecesor el césar [[Augusto]] (63&nbsp;a.&nbsp;C.-14&nbsp;d.&nbsp;C.) se apoyó en la astrología para legitimar sus derechos imperiales.{{Harvnp|Barton|1995|p=63}}
+
+==== Objeciones en la antigüedad ====
+
+[[Archivo:Ptolemy tetrabiblos 1.jpg|miniatura|derecha|Primera edición en griego del ''[[Tetrabiblos]]'' de [[Claudio Ptolomeo|Ptolomeo]], publicada en 1535 en la villa de [[Núremberg]] (Alemania). En la foto la primera página del primer capítulo.]]
+
+El jurista, político, filósofo, escritor y orador [[Cicerón]] (106-43&nbsp;a.&nbsp;C.) postuló la objeción de los gemelos, los cuales nacen con poca diferencia de tiempo pero sus personalidades pueden ser muy diferentes. Este postulado fue desarrollado más tarde por [[San Agustín]].{{Harvnp|Long|2005|p=173}} Cicerón sostuvo que, la influencia de los planetas que están más allá de la Luna podrían tener solo una pequeñísima influencia en la Tierra en comparación con su satélite.{{Harvnp|Long|2005|pp=173-174}} También argumentó que si la astrología explica todo sobre el destino de una persona, entonces se omite, erróneamente, el visible efecto de las capacidades heredadas y la crianza de los hijos sobre el destino de los individuos; los cambios en la salud gracias a las medicinas o los efectos del clima en las personas.{{Harvnp|Long|2005|p=177}}
+
+El [[Filosofía griega|filósofo griego]] [[sofista]] [[Favorino]] (80-160) argumentó que era absurdo imaginar que las estrellas y los planetas afectan a los cuerpos humanos de la misma forma en que afectan a las mareas,{{Harvnp|Long|2005|p=184}} y es igualmente absurdo que pequeños movimientos en los cielos ocasionen grandes cambios en el destino de las personas. El [[médico]] y filósofo griego del [[escepticismo]] [[Pirrón|pirroniano]] [[Sexto Empírico]] (c.160-c.210) arguyó que era absurdo vincular atributos humanos con los mitos sobre los signos del zodiaco.{{Harvnp|Long|2005|p=186}} El filósofo y orador griego [[Carnéades]] (c.{{esd}}214-c.{{esd}}129&nbsp;a.&nbsp;C.) alegó que la creencia en el destino niega el libre albedrío y la moral; que las personas nacidas en diferentes momentos pueden morir todas en el mismo accidente o batalla; y que, contrariamente a las uniformes influencias de las estrellas, tribus y culturas son todas diferentes.{{Harvnp|Hughes|2004|p=87}}
+
+El filósofo griego [[Neoplatonismo|neoplátonico]] [[Plotino]] (205-270) planteó que, ya que las estrellas fijas son mucho más distantes que los planetas, es risible imaginar que el efecto de los planetas sobre la humanidad deba depender de su posición con respecto al zodiaco. También sostuvo que es falsa la interpretación que afirma que las conjunciones de la Luna con los planetas, sean tan benéficas como llena esté la Luna, y maléficas como menguante esté; según Plotino esto es evidentemente falso, pues desde el punto de vista de la Luna, la mitad de su superficie siempre estará iluminada por la luz solar. Debido a la perspectiva desde la Tierra, menguante debería ser mejor, pues la Tierra recibe algo de luz de Luna, pero cuando desde nuestra perspectiva ella está llena, la faz que mira a la Tierra está oscura, por lo tanto debería ser malo.{{Harvnp|Long|2005|p=174}}
+
+=== Medioevo ===
+
+==== India ====
+
+{{VT|Yiotisha}}
+
+Los principales textos sobre los que se basa la astrología clásica de la India son las primeras recopilaciones medievales, especialmente el ''[[Bṛhatparāśarahorāśāstra|Brijat-paráshara-jora-sastra]]'' (750&nbsp;d.&nbsp;C.) y el ''[[Sārāvalī|Saravali]]'' (899), esta última fue escrita por [[Kalyāṇavarman|Kaliana-varman]].
+
+La ''Jora-sastra'' es una obra compuesta de 71 capítulos, de los cuales la primera parte, capítulos 1 a 51, data entre el {{SIGLO|VI|d|s|0}} hasta principios del {{SIGLO|VII|d|0}}; y la segunda parte, capítulos 52 a 71, data del {{SIGLO|VIII|d|s|0}} en adelante. Igualmente la ''Saravali'' puede fecharse alrededor del año 800&nbsp;d.&nbsp;C.{{Harvnp|Pingree|1981|p=81}}
+Las traducciones al inglés de estos textos fueron publicadas por N.&nbsp;N.&nbsp;Rau y V.&nbsp;B.&nbsp;Choudhari en 1963 y 1961, respectivamente.
+
+==== Mundo musulmán ====
+
+[[Archivo:Abu Ma'shar(Ibn Balkhi)-850AD.png|miniatura|derecha|Este manuscrito de estilo compuesto, fue copiado en un modelo [[Dinastía Yalayerí|yalayerí]] por un pintor de origen persa, Qanbar 'Ali Naqqash Shirazi, probablemente bajo los [[sultanato mameluco de Egipto|mamelucos]]. Las treinta y seis secciones que contiene corresponden a los decanatos de los signos del zodíaco.]]
+
+Tras la conquista de Alejandría por los árabes en el {{SIGLO|VII|d|s|0}} y la fundación del [[califato abasí]] en {{SIGLO|VIII|d|s|0}}, la astrología fue estudiada por los eruditos árabes. El segundo [[califa]] abasí [[Al-Mansur]] (712-775), fundó la ciudad de [[Bagdad]] para que fuese un centro de aprendizaje, incluyendo en su diseño una biblioteca de traducciones que fue conocida como la «[[Casa de la sabiduría]]» ({{lang-ar|بيت الحكمة}} /Bayt al-Hikmah/), que fue la encargada de seguir desarrollando la herencia cultural y promovió ampliamente la traducción de los textos astrológicos helenísticos al [[Idioma árabe#Árabe preclásico antes del Islam|árabe preclásico]] y al [[Idioma pahlavi|persa medio]]. Los primeros traductores incluyen a [[Mashallah ibn Athari]], que ayudó a elegir el momento propicio para la fundación de [[Bagdad#Historia|Bagdad]],<ref name="Biruni"/> y a [[Sahl ibn Bishr]], también conocido como «Zael», cuyos textos tuvieron directa influencia sobre los astrólogos europeos posteriores como [[Guido Bonatti]] del {{SIGLO|XIII|d|s|0}} y [[William Lilly]] del {{SIGLO|XVII|d|s|0}}.<ref name="Houlding"/>
+Los conocimientos habidos en los textos árabes, llegaron a Europa gracias a las [[Traducciones en el occidente latino durante el siglo XII|traducciones al latín en el {{SIGLO|XII|d|s|0}}]]. Estos saberes fueron uno de los impulsores del [[Renacimiento]] europeo.
+
+Entre los [[Sefardí|judíos del mundo musulmán]], hubo seguidores de la astrología, a la que consideraban una ciencia válida, como [[Abraham ben Meir ibn Ezra|Abraham Ibn Ezra]]<ref>{{Cita web|url=https://www.bear-star.com/article%20-%20ibn%20ezra%20-%20life%20and%20work.htm|título=Meira - article - Rabbi Avraham Ibn Ezra - Life & Astrological&nbsp; Books|fechaacceso=2024-06-07|sitioweb=www.bear-star.com}}</ref> o [[Ibn Gabirol|Salomón Ibn Gabirol]],<ref>{{Cita libro|edición=Winter 2016|título=Solomon Ibn Gabirol [Avicebron]|url=https://plato.stanford.edu/archives/win2016/entries/ibn-gabirol/|editorial=Metaphysics Research Lab, Stanford University|fecha=2016|fechaacceso=2024-06-07|nombre=Sarah|apellidos=Pessin|nombre-editor=Edward N.|apellido-editor=Zalta}}</ref> y otros que la rechazaban firmemente como pseudociencia y contraria a la razón y la religión, por contradecir el libre albedrío, como [[Maimónides]].<ref>{{Cita libro|título=Maimonides’ Repudiation of Astrology|url=http://dx.doi.org/10.1007/978-94-017-2128-8_8|editorial=Springer Netherlands|fecha=2000|fechaacceso=2024-06-10|isbn=978-90-481-5348-0|páginas=131–157|nombre=Y. Tzvi|apellidos=Langermann}}</ref>
+
+==== Europa ====
+
+El primer libro astrológico publicado en Europa fue el ''Liber mundi planetis et climatibus'' (‘libro de los planetas y las regiones del mundo’), que apareció entre el 1010 y el 1027, y que pudo haber sido escrito por el papa [[Silvestre&nbsp;II]] (Gerberto de Aurillac, 945-1003).{{Harvnp|Campion|1982|p=44}}
+
+El ''[[Tetrabiblos]]'' de [[Claudio Ptolomeo]] fue traducido al [[Idioma latín|latín]] por [[Platón de Tívoli]] en 1138.{{Harvnp|Campion|1982|p=44}} El teólogo [[Orden de Predicadores|dominico]] [[Tomás de Aquino]] (1225-1274) siguió la propuesta [[Aristóteles|aristotélica]] de que las estrellas gobiernan el imperfecto cuerpo «sublunar», en un intento por conciliar la astrología con el [[cristianismo]] que afirmaba que Dios gobierna el alma.{{Harvnp|Campion|1982|p=45}}
+
+Se dice que el matemático, astrónomo, astrólogo y médico italiano del {{SIGLO|XIII|d|s|0}}, [[Campano de Novara]] (1220-1296) fue quien ideó el sistema de las casas astrológicas, que divide la [[prima vertical]] en «casas», todas ellas en arcos iguales de 30°,{{Harvnp|Campion|1982|p=46}} aunque este sistema ya estaba siendo utilizado en el Oriente.<ref name="North"/>
+
+El astrónomo del {{SIGLO|XIII|d|s|0}} [[Guido Bonatti]] escribió el ''Líber astronómicus'' (‘libro astronómico’), del cual [[Enrique&nbsp;VII de Inglaterra]] (1457-1509) era propietario de una copia hacia finales del {{SIGLO|XV|d|s|0}}.{{Harvnp|Campion|1982|p=46}}
+
+En la [[cántica]] del [[Paraíso (Divina comedia)|Paraíso]], que es la parte final del [[Literatura medieval|poema medieval]] la ''[[Divina comedia]]'', el poeta italiano [[Dante Alighieri]] hace referencia a los planetas astrológicos con lujo de detalles,<ref name="Durling"/>
+aunque adaptando la astrología tradicional a su punto de vista del cristianismo. Por ejemplo: usa el pensamiento astrológico en sus profecías sobre la reforma a la cristiandad.<ref name="Woody"/>
+
+==== Objeciones medievales ====
+
+[[Archivo:Fotothek df tg 0004866 Astrologie ^ Horoskop.jpg|miniatura|derecha|Rodolphi Goclenii Iun D. Aula Isenburgic de medicina ordinaria (1603). Horóscopo; [[xilografía]] sobre papel; fototeca alemana, [[Dresde]] (Alemania).]]
+
+En el {{SIGLO|VII|d|s|0}}, [[Isidoro de Sevilla]] ([[Circa|c]].556-636) en su ''[[Etimologías]]'' (''Etymologiae'' u ''Originum sive etymologiarum libri viginti'') sostuvo que la astronomía describe los movimientos de los cielos, mientras que la astrología tenía dos partes: una científica, que describe los movimientos del Sol, la Luna y las estrellas; y otra que hace predicciones y sería teológicamente errónea.{{Harvnp|Wood|1970|p=5}}<ref name="Isidoro"/>
+En contraste, en el {{SIGLO|XIV|d|s|0}} [[John Gower]] (1330-1408) definió a la astrología como esencialmente limitada a la elaboración de predicciones.{{Harvnp|Wood|1970|p=5}}<ref name="Gower"/>
+
+La influencia de los astros estaba dividida a su vez en astrología natural, por ejemplo: los efectos en las mareas y el crecimiento de las plantas, y la [[astrología judiciaria]], con sus predicciones de los supuestos efectos en las personas.{{Harvnp|Wood|1970|p=6}}{{Harvnp|Allen|1966|p=148}} No obstante, el escéptico del {{SIGLO|XIV|d|s|0}} [[Nicolás Oresme]] (c. 1323-1382), incluyó la astronomía como parte de la astrología en su ''Livre de divinacions'' (‘libro de adivinaciones’).{{Harvnp|Wood|1970|pp=8-11}}
+
+Oresme sostuvo que los enfoques de su época sobre la predicción de plagas, guerras y sobre el clima, eran inadecuados, pero que tales predicciones eran un campo válido de investigación. Sin embargo, atacó el uso de la astrología para elegir el momento de las acciones —la llamada astrología judiciaria— como totalmente falsa, y rechazó que la acción humana esté sujeta a la determinación de las estrellas debido a la existencia de la libre voluntad.{{Harvnp|Wood|1970|pp=8-11}}{{Harvnp|Coopland|1952}} El [[fraile]] Laurens Pignon (c.&nbsp;1368-1449){{Harvnp|Vanderjagt|1985}} rechazó asimismo todas las formas de adivinación y [[determinismo]], incluyendo el astral, en su obra ''Contre les devineurs'' (‘en contra de los adivinadores’; 1411).{{Harvnp|Veenestra|Pignon|1997|pp=5, 32 pássim}}
+Esto estaba en oposición a la tradición llevada por el astrónomo árabe [[Albumasar]] (787-886) cuyas obras ''Introductorium in astronomian'' (‘introducción a la astronomía’) y ''De magnis coniunctionibus'' (‘sobre la gran conjunción’), sostenían el enfoque de que tanto las acciones individuales como la historia a gran escala son determinadas por las estrellas.{{Harvnp|Veenestra|Pignon|1997|p=184}}
+
+=== Renacimiento ===
+
+{{vt|Renacimiento}}
+
+Varios eruditos del [[Renacimiento]] practicaron la astrología para reyes y nobles, a los que principalmente daban consejos médicos y políticos.<ref>{{Cite journal| issn = 03085694| volume = 71| issue = 2| pages = 125–150| last = Tolias| first = George| title = The World under the Stars: Astrological Geography and the Bologna 1477 Edition of Ptolemy's Cosmographia.| journal = Imago Mundi| date = 2019-06}}</ref>
+[[Gerolamo Cardano]] (1501-1576) levantó el horóscopo del rey [[Eduardo VI de Inglaterra]] (1537-1553); a su vez [[John Dee]] (1527-1608 o 1609) fue el astrólogo personal de [[Isabel I de Inglaterra]] (1533-1603). En 1566, [[Catalina de Médici]] (1519-1589) le pagó a [[Nostradamus]] (1503-1566) para que verificase la predicción hecha por su consultor astrológico el obispo [[Luca Gaurico]] (1475-1558), sobre la muerte de su esposo el rey [[Enrique II de Francia]] (1519-1559). Los principales astrónomos que fungían como astrólogos para las cortes reales incluyen a [[Tycho Brahe]] (1546-1601) para la [[Monarquía de Dinamarca|corte real de Dinamarca]], [[Johannes Kepler]] (1571-1630) para los [[Habsburgo]] y [[Galileo Galilei]] (1564-1642) para los [[Médici]]. El astrónomo y astrólogo espiritual [[Giordano Bruno]] (1548-1600) fue quemado en la hoguera en Roma en 1600 acusado de herejía;{{Harvnp|Campion|1982|p=47}} el [[Proceso de Giordano Bruno|fundamento procesal]] se basó en varios puntos, entre los que se encuentran: «Decir que existen múltiples mundos; tener opiniones favorables sobre la [[metempsicosis]] y sobre la transmigración del espíritu en otros seres humanos después de la muerte; y por ocuparse en asuntos de magia y adivinación».{{Harvnp|Firpo|Quaglioni|1993}}
+
+La distinción entre astrología y astronomía no era completamente clara en este tiempo. Con frecuencia, los avances en astronomía se debían al deseo de mejorar la exactitud de la astrología.<ref name="Rabin"/>
+
+Durante la [[época isabelina]] en Inglaterra, fueron muy populares las [[efemérides]], que contienen complejos cálculos astrológicos y astronómicos; y los [[almanaques]], que interpretaban los acontecimientos celestes para su uso en [[medicina]] y para la elección de los momentos propicios para el sembradío.<ref name="Harkness105"/>
+
+En 1597, el matemático y médico inglés [[Thomas Hood]] (1799-1845), fabricó un conjunto de instrumentos de papel que utilizó para superponer las órbitas de los cuerpos celestes, dichos instrumentos permitían a los estudiantes conocer las relaciones de las estrellas fijas o constelaciones con el medio cielo y las doce casas astrológicas.<ref name="Harkness133"/>
+Las herramientas de Hood también ilustran, con fines [[Pedagogía|pedagógicos]], las relaciones entre los signos del zodiaco, los planetas y las partes del cuerpo humano que se creían gobernadas por planetas y signos.<ref name="Harkness133"/><ref name="Hood"/>
+Si bien, la presentación de Hood fue innovadora, su información astrológica era en gran medida la ya conocida, la cual fue o bien tomada del disco astrológico de [[Gerardus Mercator]] (1512-1594) que este último elaboró en 1551, o bien de una fuente utilizada por Mercator.<ref name="Johnston"/><ref name="VandenBroecke"/>
+
+En Inglaterra la astrología alcanzó su cenit en el {{SIGLO|XVII|d|s|0}}<ref name="Cummins03"/>
+Los astrólogos eran los teóricos, los investigadores y los ingenieros de la sociedad, también daban asesoramiento personal a cada monarca. Entre otras cosas, estos aconsejaban sobre el mejor momento para hacer un viaje o recoger la cosecha, diagnosticaban enfermedades físicas o mentales y hacían prescripciones médicas; y predecían desastres naturales. Todo esto se sustentaba en un sistema en el que el Todo —la gente, el mundo, el universo— está interconectado. La astrología coexistió tranquilamente con la religión, la magia y la ciencia.<ref name="Cummins4345"/>
+
+=== Ilustración y Edad Moderna ===
+
+{{vt|Ilustración|Edad Moderna}}
+
+La astrología fue considerada por los pensadores de la [[Ilustración]] como el ejemplo arquetípico de la superstición, la creencia en fuerzas ocultas y superiores.<ref name="PierreBayle"/> Para ellos, la lucha contra la astrología parecía ser una batalla general, así como un compromiso [[Plítica|político]] con el [[secularismo]] y el [[racionalismo]] en contra del [[oscurantismo]]. Paradójicamente, los argumentos críticos contra la astrología parecen más [[Retórica|retóricos]] que [[Lógica|lógicos]], utilizando principalmente argumentos [[Polémica|polémicos]]<ref name=Voltaire/> o de autoridad,<ref name="Diderot"/> en lugar de un enfoque [[Razón|razonado]].
+
+Hacia finales del {{SIGLO|XVIII|d|s|0}}, época del triunfo racionalista, es cuando se da el divorcio definitivo entre la astronomía y la astrología. El {{SIGLO|XIX|d|s|0}} es [[Cientificismo|científico]]. En [[Francia]], la astrología quedó limitada a círculos esotéricos clandestinos como [[Espiritismo|espiritistas]], [[Cábala|cabalistas]], [[Teosofía|teósofos]] y otros.<ref name="Nicola"/>
+
+En el [[Imperio británico]], su estado evolucionó con el teósofo [[Alan Leo]] (1860-1917), quien realizó un análisis más categórico para las predicciones, basándose en que el carácter forja el destino.<ref name="CorneliusHyde"/>
+Por el contrario, un compilador inglés de almanaques, Richard Saunders, siguió el espíritu de la época e imprimió un irónico ''Discourse on the invalidity of astrology'' (‘Discurso sobre la invalidez de la astrología’); mientras que en Francia el ''Diccionario de [[Pierre Bayle]]'' de 1967 sostenía que el tema era pueril.{{Harvnp|Roy|2001|pp=151-152}}
+
+En el {{SIGLO|XX|d|s|0}}, la astrología pasó por un renacimiento popular como parte del [[Espiritismo|espiritualismo]] y más tarde, como parte de la filosofía de la [[nueva era]], y a través de almanaques, revistas y programas de radio y televisión.{{Harvnp|Campion|2008|pp=239-249}} Las nuevas versiones incorporan afirmaciones sobre los valores simbólicos de los planetas que orbitan más allá de [[Saturno (planeta)|Saturno]] y de los [[asteroides]], así como nuevas teorías, como la [[astrología estadística]]{{Harvnp|Campion|2008|pp=259-263}} A principios de este siglo, la astrología reaparece en el campo científico a través de la [[Psicología analítica|psicología profunda]] desarrollada por [[Carl Gustav Jung]] (1875-1961).{{Harvnp|Gieser|2005|p=21}}<ref name="Campion"/> Durante su exploración de los símbolos antiguos, dijo descubrir, a pesar de todo, una fuerte relación entre la astrología y la psicología:<ref>{{cita libro
+| autor = [[Carl Gustav Jung|C. G. Jung]]
+| título = Escritos sobre astrología
+| url = https://books.google.es/books?id=YItmEQAAQBAJ&newbks=1&newbks_redir=0&lpg=PA1&hl=es&pg=PA1#v=onepage&q&f=false
+| año = 2025
+| edición = 
+| editorial = Edición [[Keiron Le Grice]] y Safron Rossi. Traducción Luciano Elizaincín. Madrid: [[Editorial Trotta]]
+| id = ISBN 978-84-1364-309-0
+}}</ref>
+
+{{cita|Lo que es sorprendente es que realmente había una curiosa coincidencia entre los hechos astrológicos y los hechos psicológicos, por lo que podemos aislar un momento en el tiempo a partir de las características de un individuo y, también, podemos deducir sus características en un momento dado en el tiempo|col2=The puzzling thing is that there is really a curious coincidence between astrological and psychological facts, so that one can isolate time from the characteristics of an individual, and also, one can deduce characteristics from a certain time.|Carl Jung (1929)}}
+
+== Principios y práctica ==
+
+Los partidarios de la astrología la han definido como un lenguaje simbólico, una forma de [[arte]], una [[ciencia]] y un método de [[adivinación]].<ref name="Enciclopedia"/><ref name="Dietrich"/>
+Aunque la mayoría de los sistemas culturales con raíces comunes, comparten las filosofías antiguas astrológicas que influyeron en unos y en otros; muchos tienen metodologías únicas que difieren de las desarrolladas en Occidente. Tales sistemas incluyen la [[astrología china]] y la [[astrología hinduista]] (relacionada con la religión hinduista, creada a mediados del I&nbsp;milenio&nbsp;a.&nbsp;C.) ―que en tiempos modernos se prefiere mencionar erróneamente como «astrología védica» (para darle una antigüedad que no corresponde, ya que la religión védica desapareció ante la aparición de la religión hinduista)―.
+
+=== Occidental ===
+
+{{ap|Astrología occidental}}
+{{VT|Tetrabiblos}}
+
+La [[astrología occidental]] clásica es el estudio de los efectos de los cuerpos celestes como el [[Planeta (astrología)#El Sol|Sol]], la [[Planeta (astrología)#Luna|Luna]], [[Planeta (astrología)#Mercurio|Mercurio]], [[Planeta (astrología)#Venus|Venus]], [[Planeta (astrología)#Marte|Marte]], [[Planeta (astrología)#Júpiter|Júpiter]], [[Planeta (astrología)#Saturno|Saturno]], [[Planeta (astrología)#Urano|Urano]] y [[Planeta (astrología)#Neptuno|Neptuno]]; las estrellas fijas y algunas veces los nodos lunares en relación con el mundo «sublunar». Presupone un universo geocéntrico y finito. La influencia de los cuerpos celestes es diversamente considerada como el absoluto determinante de todos los movimientos de los [[Cuatro elementos#Elementos en Europa|cuatro elementos]] «sublunares», que la [[física aristotélica]] acepta como base para la descripción de esta influencia —sobre los [[Teoría de los cuatro humores|cuatro humores]]—, algo modificada por los conceptos [[Neoplatonismo|neoplatónicos]]. Tal influencia puede ser direccional, es decir, que las tendencias pueden ser cambiadas por las futuras influencias astrales o por la intervención de un ente sobrenatural, por lo general el hecho de preguntar o consultar a un astrólogo o a un sacerdote. También puede ser meramente indicativa de la voluntad divina. Así definida, la astrología occidental no pudo haber existido antes de la época helenística y, desde luego, no es la misma que la babilónica, la egipcia o la hindú.<ref name="Wiener"/>
+
+[[Archivo:Milenio.png|miniatura|derecha|Horóscopo que muestra las posiciones planetarias y sus aspectos para el inicio del tercer milenio en [[São Paulo]], [[estado de São Paulo]], [[Brasil]].]]
+
+Los movimientos de los cuerpos celestes son analizados por su desplazamiento a través de los [[Signo zodiacal|signos del zodiaco]], el cual consiste en doce divisiones espaciales de la [[eclíptica]]; y por sus [[Aspectos planetarios (astrología)|aspectos]], que son las relaciones angulares entre estos cuerpos celestes. También se estudia su ubicación en alguna [[Casa (astrología)|casa astrológica]], que son las doce divisiones espaciales del cielo.<ref name="Hone"/>
+La imagen que se tiene de la astrología en tiempos modernos, se deriva de la que hacen los medios masivos de comunicación, que por lo general reducen la astrología al signo solar, es decir, solo consideran al signo zodiacal en el cual el Sol se encontraba a la fecha de nacimiento de un individuo. Esto solo representa el 8&nbsp;% del horóscopo total.<ref name="Riske"/>
+
+Visualmente, el [[horóscopo]] es un mapa circular del cielo, llamado técnicamente radix, con la tierra en el centro que expresa el conjunto de relaciones para la hora y lugar en que tuvo lugar el evento elegido. Estas relaciones contemplan los «siete planetas», los doce signos del zodiaco y las doce casas, que indican tendencias hacia la guerra, el amor, entre otras. En el momento elegido y observados desde el lugar indicado, cada planeta estará en un signo y en una casa en particular, creándose así dos tipos de relación.<ref name="Kremer"/>
+
+Un tercer tipo de relación se establece por el [[Aspectos planetarios (astrología)|aspecto]] entre planetas en donde, por ejemplo, dos planetas que se encuentran en una distancia angular de 120° están en [[Aspectos planetarios (astrología)#Aspectos múltiplos de 30|trígono]] que es una relación «armoniosa»; cuando la distancia angular es de 90° se encuentran en [[Aspectos planetarios (astrología)#Aspectos múltiplos de 30|cuadratura]], el cual es un aspecto «inarmónico».<ref name="Pelletier"/><ref name="Fenton"/>
+
+El conjunto de estas relaciones y sus interpretaciones supuestamente forman «el lenguaje en el que los cielos hablan a los hombres entendidos».<ref name="Kremer"/>
+
+=== Hindú ===
+
+{{ap|Yiotisha|l1=Astrología hindú}}
+
+El texto [[Vedas|védico]] más temprano de astronomía es el ''[[Vedanga Jyotisha|Vedanga-yiotisha]]'', que es una colección de los pensamientos hinduistas, la cual más tarde también incluyó a la astrología hinduista.{{Harvnp|Bappu|Biswas|Mallik|Vishveshwara|1989|pp=25-40|ps=«En los Vedas, la literatura Jyotis[h]a, connota “astronomía” y más tarde comenzó a abarcar la astrología, fue uno de los temas más importantes de estudio [...] El texto astronómico védico más reciente lleva por título: Vedanga Jyotish[h]a [...]<br/>'''Inglés''': “In the Vedic literature Jyotis[h]a, which connotes ‘astronomy’ and which later began to encompass astrology, was one of the most important subjects of study [...] The earliest Vedic astronomical text has the title, Vedanga Jyotis[h]a [...]”»}}
+
+La astrología natal hindú, se originó gracias a la helenística a mediados del {{siglo|III|a|s}},<ref name="Pingree02"/><ref name="Pingree03"/>
+aunque incorporando las casas lunares hindúes.<ref name="Werner"/>
+
+Los nombres de los signos —por ejemplo: para Aries, en griego «Krios», en hindi «Kriya»—, los planetas —por ejemplo: para el Sol, en griego «Helios»», en hindi «Heli»—, y términos astrológicos —como por ejemplo, en griego «apoklima» para la declinación y «sunaphe» para la conjunción planetarias, en hindi «apoklima» y «sunapha»—; y que pueden ser encontrados en los textos del astrónomo, matemático y astrólogo hindú [[Varaja Mijira]] (505-587), fueron considerados en 1893 por James Burgess, como evidencia concluyente del origen griego de la astrología hindú.<ref name="Burgess"/>
+
+Las técnicas indias también pueden haber sido aumentadas con las de Babilonia.<ref name="Pingree04"/>
+
+=== China y Este asiático ===
+
+{{ap|Astrología china}}
+
+[[Archivo:Chinese Astrology Symbols.jpg|miniatura|derecha|Signos zodiacales de la [[astrología china]]. Medallón suspendido del techo de un templo en [[Kurashiki]], [[Prefectura de Okayama|Okayama]], [[Japón]].]]
+
+La [[astrología china]] tiene una estrecha relación con la [[filosofía china]] —teoría de las tres armonías: cielo, tierra y humano—, también hace uso de conceptos como el [[Yin y yang|yin y el yang]], las [[Wu Xing|cinco fases]], los diez [[troncos celestiales]], las doce [[ramas terrestres]] y la unidad de medida [[Unidades de medida chinas|shichen]] ({{lang|zh|時辰}}) —una forma de cronometraje utilizada con propósitos religiosos—. El uso temprano de la astrología en China, se limitó principalmente a la astrología política, a la observación de fenómenos inusuales, a la identificación de los portentos y a la selección de los días propicios para eventos y decisiones.{{Harvnp|Xiaochum|Kistemaker|1997|pp=22, 85 y 176}}
+
+No son utilizadas las constelaciones del [[zodiaco occidental]] ni las del [[zodiaco chino]]; en cambio el cielo es dividido en [[Constelaciones chinas|tres recintos]] ({{lang|zh|三垣}} [[pinyin]]: sān yuán) y veintiocho mansiones ({{lang|zh|二十八宿}} pinyin: èrshíbā xiù) que a su vez están divididas en doce secundarias ({{lang|zh|十二次}} pinyin: Shí'èr cì).<ref name="Stephenson"/>
+
+El zodiaco chino de doce signos representa doce diferentes tipos de personalidad. Se basa en los ciclos de los años y meses lunares, y los períodos de dos horas del día: el «shichen». El zodiaco tradicionalmente comienza con el [[signo de la rata]] y el ciclo continúa a través de los otros once animales: el [[Signo del buey|buey]], el [[Signo del tigre|tigre]], el [[Signo del conejo|conejo]], el [[Signo del dragón|dragón]], la [[Signo de la serpiente|serpiente]], el [[Signo del caballo|caballo]], la [[Signo de la cabra|cabra]], el [[Signo del mono|mono]], el [[Signo del gallo|gallo]], el [[Signo del perro|perro]] y el [[Signo del cerdo|cerdo]].<ref name="Lau"/>
+
+Los complejos sistemas para pronosticar el destino y las predicciones hechas a partir de la fecha y hora de nacimiento, como el «Ziping» y el «[[Zi Wei Dou Shu]]» (chino simplificado: {{lang|zh|紫微斗数}}, chino tradicional: {{lang|zh|紫微斗數}}; pinyin: zǐwēidǒushù), todavía son utilizados con regularidad en la astrología china actual; pero no se sustentan en observaciones directas de las estrellas.<ref name="Selin"/>
+
+El zodiaco coreano es igual al chino; el zodiaco vietnamita es idéntico a éstos excepto que el segundo animal es el buey de agua en vez del buey y el cuarto animal es el gato en lugar del conejo. Desde 1873, los japoneses celebran el año nuevo el 1 de enero según el calendario gregoriano. El zodiaco tailandés no inicia con el [[año nuevo chino]], sino que inicia el primer día del quinto mes del [[calendario lunar tailandés]] o durante el festival de [[Songkran]], cuya celebración inicia el 13 o el 15 de abril, acorde a la finalidad del uso.<ref name="tailandia"/>
+
+== Puntos de vista teológicos ==
+
+{{VT|Cristianismo y astrología|Islam y astrología|Judaísmo y astrología}}
+
+=== Antigüedad ===
+
+[[San Agustín]] (354-430) creía que el [[determinismo]] de la astrología entra en conflicto con las doctrinas cristianas sobre el [[libre albedrío]] de los seres humanos y su responsabilidad sobre sus actos y que Dios no es la causa del mal.{{Harvnp|Veenestra|Pignon|1997|pp=184-185}} Así mismo, situó su posición filosófica al citar el fracaso de la astrología para explicar por qué los gemelos se comportan de manera diferente aunque son concebidos en el mismo instante y nacen aproximadamente al mismo tiempo.{{Harvnp|Hess|2007|p=11}}
+
+=== Medioevo ===
+
+{{vt|Edad Media}}
+
+Algunas de las prácticas de la astrología fueron refutadas en el ámbito teológico por los astrónomos medievales islámicos, como [[Al-Farabi]] (c.{{esd}}872-c.{{esd}}950), [[Alhacén]] (965-1040) y [[Avicena]] (c.&nbsp;980-1037). Ellos dijeron que los métodos de los astrólogos entran en conflicto con los ortodoxos puntos de vista de los eruditos religiosos del islam, porque tales métodos sugieren que la voluntad de Dios puede ser conocida y predicha con antelación.{{Harvnp|Saliba|1994|pp=60; 67-69}} Por ejemplo: la obra ''Refutación contra la astrología'' (''Risala fi ibtal ahkam al-nojum'') de Avicena, argumenta en contra de la práctica astrológica y a la vez apoya el principio de que los planetas pueden actuar como agentes de la [[Causalidad (filosofía)|causalidad]] divina. Avicena consideraba que el movimiento de los planetas influencia la vida en la tierra de una manera determinista, pero argumentó en contra de la posibilidad de diagnosticar la influencia exacta de las estrellas.{{Harvnp|Carriço Marques de Moura Belo|2007|p=228}} Básicamente, Avicena no negaba el dogma central de la astrología, pero negó nuestra capacidad para comprender la precisión de las predicciones fatalistas.{{Harvnp|Saliba|2011}} [[Ibn Qayyim al-Ŷawziyya]] (1292-1350) en su obra ''Miftah dar al-SaCadah'', también utilizó argumentos de la física astronómica para cuestionar la práctica de la astrología judiciaria.<ref name="Livingston"/>
+Reconoció que las estrellas son mucho más grandes que los planetas, argumentando:
+
+{{Caja de cita|Y ya que ustedes, astrólogos, responden que es precisamente debido a esta distancia y pequeñez que tales influencias son insignificantes, entonces ¿por qué es que ustedes reclaman una fuerte influencia para [[Mercurio (planeta)|Mercurio]], el cuerpo celeste más pequeño? ¿Por qué es que ustedes han dotado de influencias al [[ascendente]] (Al-Ra's) y al descendente (Al-dhanab), que son dos puntos imaginarios?|Ibn Qayyim Al-Ŷawziyya<ref name="Livingston"/>|alineación=centrado|ancho=70%}}
+
+=== Renacimiento ===
+
+{{vt|Renacimiento}}
+
+El papa [[Sixto V]] (1521-1590) emitió la [[bula]] ''[[Coeli et terrae creator]]'' (‘creador del cielo y de la tierra’) el 5 de enero de 1586,<ref name="JuanPabloII"/>
+por la cual prohibió la práctica de la astrología judiciaria, permitiendo solo aquella que puede ser útil en la navegación, la agricultura y la medicina, así como también la astrología natal y la mundana.<ref name="Contreras"/>
+
+El papa [[Urbano VIII]] (1568-1644) promulgó la bula ''Inscrutábilis iudiciorum'' (‘inescrutabilidad del juicio’) el 10 de abril de 1631,<ref name="UrbanoVIII"/>
+por la cual condenó las predicciones astrológicas sobre la muerte de príncipes y de papas.<ref name="UrbanoVIII-3-8"/>
+
+=== Modernos ===
+
+En el ''[[Catecismo de la Iglesia católica]]'' se afirma que tanto la [[adivinación]] como la astrología predictiva son incompatibles con las creencias católicas modernas,{{Harvnp|Stravinskas|1998}} como el libre albedrío:{{Harvnp|Hess|2007|p=11}}
+
+{{cita|Todas las formas de ''adivinación'' deben rechazarse: el recurso a Satán o a los demonios, la evocación de los muertos, y otras prácticas que equivocadamente se supone «desvelan» el porvenir (cf ''Deuteronomio'' 18:10; ''Libro de Jeremías'' 29:8). La consulta de horóscopos, la astrología, la quiromancia, la interpretación de presagios y de suertes, los fenómenos de visión, el recurso a «médiums» encierran una voluntad de poder sobre el tiempo, la historia y, finalmente, los hombres, a la vez que un deseo de granjearse la protección de poderes ocultos. Están en contradicción con el honor y el respeto, mezclados de temor amoroso, que debemos solamente a Dios.|''Catecismo de la Iglesia católica'', punto&nbsp;2116 <br> (cursivas en el original).<ref name="Catecismo"/>|alineación=centrado|ancho=70%}}
+
+== Clasificación teórica de la astrología occidental ==
+
+[[Archivo:Ptolomy and Astronomy, 1503 Wellcome L0012387.jpg|miniatura|derecha|Ptolomeo y Astronomía (1503); [[grabado en madera]] de [[Gregor Reisch]]. Tomado de su libro ''Margarita philosophica''. [[Friburgo de Brisgovia]], [[Baden-Wurtemberg]], [[Alemania]].]]
+
+Desde la perspectiva [[Epistemología|epistemológica]] la astrología, en sus inicios históricos, es un tipo de [[protociencia]]. Se basa en la idea, aceptada generalmente en su época, de que los cuerpos celestes «ejercen una influencia directa sobre los acontecimientos terrenales», entendiéndose como una [[Ley de la física|ley natural]] universal. Basados en este supuesto, los primeros astrólogos usaron modelos matemáticos para demostrar las regularidades en los fenómenos naturales observables. Desde ese momento la astrología ocupó un lugar crucial para predecir la ocurrencia de ciertos eventos gracias a la elaboración de detalladas tablas. Para determinar la posición y la órbita de un [[planeta]] eran necesarias complejas fórmulas de [[geometría]] y [[trigonometría]]. Por lo tanto, fue en estas prácticas, que no en la superstición, que se da una temprana forma de ciencia.{{Harvnp|Graubad|1953|ps=pássim}} La búsqueda de regularidades en los fenómenos naturales y su descripción completa en forma racional es un procedimiento científico típico.{{Harvnp|Thorndike|1955|ps=pássim}} Es por esto que el [[Filosofía de la ciencia|filósofo de la ciencia]] de origen prusiano [[Ernst Cassirer]] (1874-1945) vio en la astrología un principio de forma de pensamiento científico, valiéndose de declaraciones como: «aquellas pueden parecer en detalle como inciertas y sin fundamento, pero el tipo general de pensamiento causal pertenece al [[razonamiento]] causal».{{Harvnp|Cassirer|1965|p=24}} La astrología es, pues, un igual a la ciencia moderna en su descripción del mundo; pero se basa en un tipo completamente diferente de «concepción del mundo»; por lo tanto una refutación de la astrología no puede verse únicamente desde el punto de vista epistemológico.{{Harvnp|Cassirer|1994|ps=pássim, especialmente página 109 y subsiguientes.}}
+
+Bajo el criterio de [[falsabilidad]], propuesto por el austríaco filósofo de la ciencia [[Karl Popper]] (1902-1994), la astrología es una [[pseudociencia]].<ref name="Thornton"/>
+Popper consideró a la astrología como «pseudoempírica» en la que «se hace un llamamiento a la observación y a la experimentación»; que «sin embargo, no está a la altura científica».{{Harvnp|Schick|2000|pp=33-39}}{{Harvnp|Popper|2004|p=44}} A diferencia de las disciplinas científicas, la astrología no ha respondido a la falsificación mediante la experimentación.{{Harvnp|Cogan|1998|p=206}} Al contrario que Popper, el estadounidense filósofo de la ciencia [[Thomas Kuhn]] (1922-1996) argumentó que no era la falta de falsabilidad lo que hace que la astrología no sea científica, sino que, más bien, son sus procesos y conceptos los que no son empíricos.{{Harvnp|Wright|1975|p=401}}
+
+Para Kuhn, aunque históricamente los astrólogos habían hecho predicciones que «fallaron categóricamente», esto en sí mismo no hace de la astrología poco científica, como tampoco a los intentos de los astrólogos de explicar el fracaso afirmando que fue debido a la difícil elaboración de un horóscopo. Por el contrario, a los ojos de Kuhn, la astrología no es una ciencia, ya que se asemeja más a la [[medicina medieval]]; pues en esa época, los astrólogos seguían una secuencia de reglas y directrices de un campo que tenía, aparente y necesariamente, deficiencias conocidas, pero que no hicieron alguna investigación porque estos campos no eran susceptibles de ser investigados,{{Harvnp|Khun|1970|p=8}} ya que «no tenían enigmas para resolver, por lo tanto no había ciencia que aplicar».{{Harvnp|Wright|1975|p=401}}{{Harvnp|Khun|1970|p=8}} Mientras que un astrónomo puede corregir un error, un astrólogo no puede. Un astrólogo solo puede explicar el fallo, pero no puede revisar el [[postulado]] astrológico de una manera significativa. Por lo tanto, para Kuhn, aun si las estrellas influyesen durante el trasegar de los seres humanos, la astrología seguiría sin ser científica.{{Harvnp|Khun|1970|p=8}}
+
+El canadiense filósofo de la ciencia [[Paul R. Thagard]] (1950) cree que la astrología no puede ser considerada como falseada en tal sentido hasta que haya sido reemplazada por un sucesor. En el caso de la predicción del comportamiento, la psicología es la alternativa.{{Harvnp|Thagard|1978|p=228}} Para Thagard, otro criterio de clasificación teórica de ciencia a pseudociencia se debe a que el estado actual de la técnica astrológica debe progresar y que la comunidad de investigadores deberían estar tratando de comparar la teoría actual con alternativas y no ser «selectivos en atención a las confirmaciones y contraconfirmaciones».{{Harvnp|Thagard|1978|pp=227-228}} El progreso es definido aquí como explicación de los nuevos fenómenos y la solución de los problemas existentes, sin embargo, la astrología no ha logrado progresar y solo ha cambiado muy poco en casi dos mil años{{Harvnp|Thagard|1978|p=228}}{{Harvnp|Hurley|2005|p=549}} Para Thagard, los astrólogos actúan como si dedicasen a una [[ciencia normal]], creyendo que los fundamentos de la astrología están bien establecidos pese a los «muchos problemas sin resolver», y se ve confrontada por mejores teorías alternativas como la psicología. Por estas razones Thagard ve a la astrología como una pseudociencia.{{Harvnp|Thagard|1978|p=228}}{{Harvnp|Hurley|2005|p=228}}
+
+Para el filósofo Edward W. James, la astrología es irracional no a causa de los numerosos problemas con los mecanismos y falsabilidad debidos a los experimentos, sino porque un análisis a la literatura astrológica muestra que se infunde con una lógica falaz y un razonamiento pobre.{{Harvnp|Grim|1982|p=34}}
+
+{{Caja de cita|¿Qué pasaría si en todos los escritos astrológicos en los que encontremos: poca apreciación por la coherencia, insensibilidad flagrante hacia las pruebas, falta de sentido de la jerarquía de las razones, leve dominio sobre la fuerza contextual de los criterios, obstinada falta de voluntad para perseguir la raíz de un argumento, marcada ingenuidad sobre la eficacia de explicación; y así sucesivamente? En ese caso, creo, nuestro rechazo a la astrología por irracional está perfectamente justificado. [...] La astrología simplemente no cumple con las múltiples demandas del verdadero razonamiento.|Edward W. James{{Harvnp|Grim|1982|p=34}}|alineación=centrado|ancho=70%}}
+
+== Críticas científicas a la astrología occidental ==
+
+{{ap|Críticas a la astrología|l1=Ciencia y astrología}}
+[[Archivo:Signos astrológicos durante el mes civil de Junio.jpg|miniatura|300px|Una de las críticas más comunes a la astrología es que los [[signos zodiacales]] no coinciden con la posición [[astronomía|astronómica]] de las [[constelaciones]], de manera que más del 95% de la población no ha nacido realmente bajo la influencia de los astros que definen su [[signo zodiacal|signo]].<ref name="tecnoxplora">{{cita noticia|nombre=Antonio|apellido=Pérez Verde|url=https://www.lasexta.com/tecnologia-tecnoxplora/ciencia/astronomia/astronomia-horoscopo-signo-zodiaco-que-crees_2013110557fc9cee0cf2a2e945ba0d3f.html|título=Astronomía contra el horóscopo: tu signo del zodíaco no es el que crees|periódico=Tecnoxplora|fecha=6 de noviembre de 2013}}</ref>]]
+
+Parte de la comunidad científica ha catalogado a la astrología como una [[pseudociencia]] argumentando que su descripción del universo carece de validez o [[capacidad explicativa]].<ref name="Hansson"/><ref name="Fraknoi"/><ref name="Hartman"/>
+Además, ésta no propone un mecanismo de acción que explique satisfactoriamente cómo la posición y movimientos de las estrellas y de los planetas afecta a las personas y acontecimientos en la tierra, de acuerdo a los principios básicos de la [[biología]] y la [[física]].{{Harvnp|Bappu|Biswas|Mallik|Vishveshwara|1989|p=249}}<ref name="Buck"/>
+
+En 1975 un grupo de 186 científicos de diferentes disciplinas «preocupados por el incremento de la aceptación de la astrología en muchas partes del mundo» firmaron un manifiesto, originalmente publicado en la revista estadounidense ''The&nbsp;Humanist'', expresando sus objeciones a la astrología y alertando de la falta «de fundamento científico de sus principios».<ref name="Humanist"/>{{Harvnp|Grim|1982|p=14-18}} En un estudio, los astrólogos que trataron de igualar las cartas natales con unos perfiles generados a partir de un inventario psicológico, no produjeron resultados significativamente diferentes a los que pudieron haber sido obtenidos por azar.{{Harvnp|Zarka|2009|ps=pássim}}
+
+También se ha demostrado que el [[sesgo de confirmación]] es un factor [[Psicología|psicológico]] que contribuye a la creencia en la astrología.<ref name="Allum"/><ref name="Nickerson"/>{{Harvnp|Eysenck|Nias|1984|pp=42-48}} El sesgo de confirmación es una forma de [[sesgo cognitivo]].{{Harvnp|Caverini|Fabré|González|1990|p=553}}
+
+Según la literatura disponible sobre astrología, sus seguidores tienden a recordar selectivamente aquellas predicciones que han resultado ciertas y a olvidar aquellas que resultaron ser falsas. Otra forma diferente de sesgo de confirmación también desempeña una función en la cual los convencidos no logran distinguir, a menudo, entre los mensajes que demuestran habilidad especial para la astrología de los que no la tienen.<ref name="Nickerson"/>
+Así, hay dos formas distintas de sesgo de confirmación que se encuentran bajo estudio con respecto a las convicciones astrológicas.<ref name="Nickerson"/>
+
+=== Eficacia ===
+
+[[Archivo:Hindi Manuscript 341, folio 4a Wellcome L0024633.jpg|miniatura|derecha|Una carta astrológica en el manuscrito indio&nbsp;341, folio&nbsp;4a, de autor desconocido. La letra devanagari utilizada en el texto fue creada hacia el siglo&nbsp;XI&nbsp;d.&nbsp;C.]]
+
+La astrología no demostró su eficacia en los estudios controlados por lo que no tiene validez desde un punto de vista científico.{{Harvnp|Bennett|Donohue|Schneider|Voit|2007|p=85}}{{Harvnp|Zarka|2009|ps=pássim}} En estos estudios se hicieron predicciones [[Falsabilidad|falsas]] en [[Experimento controlado|condiciones controladas]].{{Harvnp|Zarka|2009|p=424}} Un experimento muy conocido incluyó a 28 astrólogos a quienes se les pidió que hiciesen coincidir más de cien [[Carta astral|cartas natales]] con unos perfiles psicológicos habidos en el cuestionario, estos perfiles fueron generados a partir del «[[Inventario psicológico de California|California psychological inventory]]» (Inventario psicológico de California).{{Harvnp|Carlson|1985|pp=419-420}}{{Harvnp|Smith|2010|ps=pássim}} El protocolo experimental [[doble ciego]] utilizado en este estudio fue acordado por un grupo de físicos y un grupo de astrólogos,{{Harvnp|Zarka|2009|ps=pássim}} estos últimos fueron nombrados por el [[Consejo Nacional de Investigación Geocósmica]] (organización de astrólogos) de Estados Unidos, la cual asesoró los experimentos, ayudó a asegurar que la prueba fuese justa{{Harvnp|Smith|2010|p=117}}{{Harvnp|Carlson|1985|p=420}} y ayudó a redactar la propuesta central para ser probada en la astrología natal.{{Harvnp|Carlson|1985|p=419}} También eligieron 26 de los 28 astrólogos seleccionados para las pruebas; después, a este grupo se unieron otros dos voluntarios.{{Harvnp|Carlson|1985|p=420}} El estudio fue publicado en 1985 por la revista científica [[Nature]], se constató que las predicciones basadas en la astrología natal no fueron mejores que el azar, y que la prueba «refuta claramente la hipótesis astrológica».{{Harvnp|Carlson|1985|pp=423-425}}
+
+El psicólogo [[Michel Gauquelin]] (1928-1991) declaró en 1955 que a pesar de que no había encontrado pruebas para apoyar indicadores tales como los [[signos zodiacales]] y los [[Aspectos planetarios (astrología)|aspectos planetarios]] de la astrología, sí había encontrado correlaciones positivas entre las [[Movimiento diurno|posiciones diurnas]] de algunos de los [[Planeta (astrología)|planetas]] y acierto en algunas profesiones que la astrología asocia tradicionalmente a aquellos planetas.{{Harvnp|Pont|2004|ps=pássim}}{{Harvnp|Gauquelin|1955|ps=pássim}} El más conocido de los hallazgos de Gauquelin está fundamentado en la posición de Marte en las [[Carta astral|cartas natales]] de los deportistas exitosos, a este hallazgo se le conoce como el [[efecto Marte]]{{Harvnp|Carroll|2003|p=213}} Sin embargo, en un estudio realizado por siete científicos franceses se intentó replicar sus afirmaciones, pero no se encontró evidencia estadística para hacerlo.{{Harvnp|Carroll|2003|pp=213-214}} Estos científicos atribuyeron la falta de evidencia estadística al sesgo selectivo de parte de Gauquelin, y le acusaron de intentar persuadirlos para añadir o suprimir los nombres de algunos deportistas para sus estudios.{{Harvnp|Benski|Nienhuys|1996|ps=pássim}}
+
+El ex astrólogo y doctor en [[química analítica]] Geoffrey Dean sugirió que tal sesgo selectivo pudo deberse más a las fechas de nacimiento dadas por los padres en lugar de cualquier problema en el estudio de Gauquelin. Su sugerencia fue que es posible que un pequeño subgrupo de padres tuviesen registros de nacimiento modificados para que concordasen con un momento astrológico relacionado con alguna profesión escogida por ellos. La muestra fue tomada en un tiempo en el cual la creencia en la astrología era común. Gauquelin no pudo encontrar el «efecto Marte» en poblaciones más recientes, las cuales tienen registros de nacimientos hechos por una enfermera o por un médico. El número de nacimientos en condiciones astrológicas indeseables también fue menor, lo que indica que hay más evidencia de que los padres eligieron la fecha y la hora de registro de nacimiento de acuerdo con sus convicciones.{{Harvnp|Smith|2010|p=116}}
+
+Dean y el psicólogo Ivan Kelly, realizaron una prueba científica a gran escala que incluyó más de cien variables [[Cognición|cognitivas]], [[Comportamiento|conductuales]], [[Fisiología|fisiológicas]], entre otras, pero no encontraron sustento para la astrología.{{Harvnp|Dean|Kelly|2003|ps=pássim}}<ref name="TheTelegraph"/>
+
+Además, fue realizado un [[metaanálisis]] de cuarenta estudios que contaron con la participación de 700 astrólogos y más de mil cartas natales. En diez de las pruebas, que tuvieron un total de 300 participantes, se les indicó a los astrólogos que escogiesen la correcta interpretación de la carta astrológica de una serie de interpretaciones en las que había unas incorrectas —entre 3 a 5—. Cuando la fecha y otros datos obvios fueron eliminados, no se hallaron resultados significativos que sugiriesen que hubo preferencia, por parte de los astrólogos, en las cartas que escogieron.{{Harvnp|Dean|Kelly|2003|p=190}}
+
+=== Ausencia de mecanismos y consistencia ===
+
+Probar la validez de la astrología puede ser difícil pues no hay consenso entre los astrólogos en cuanto a lo que ella es y en cuanto a lo que puede predecir.{{Harvnp|Bennett|Donohue|Schneider|Voit|2007|p=83}} A la mayoría de los astrólogos de oficio se les paga para predecir el futuro o para describir la personalidad y la vida de un individuo, pero la mayoría de los horóscopos solo hacen declaraciones no comprobables y vagas las cuales puede ser aplicadas a casi cualquier persona.{{Harvnp|Bennett|Donohue|Schneider|Voit|2007|p=83}}{{Harvnp|Eysenck|Nias|1984|p=83}}
+
+Muchos astrólogos afirman que la astrología es científica,<ref name="TheGuardian1"/> mientras que algunos han propuesto mecanismos de acción convencionales como [[Causalidad (filosofía)|agentes causales]], tales como: el [[electromagnetismo]] y la [[gravedad]].<ref name="TheGuardian1"/><ref name="JREF"/>
+Los científicos rechazan estos mecanismos pues los consideran inverosímiles,<ref name="TheGuardian1"/> ya que, por ejemplo, cuando el campo magnético de un planeta enorme, pero distante como Júpiter, es medido desde la Tierra, resulta ser mucho menor que el producido por aparatos electrodomésticos.<ref name="JREF"/>{{Harvnp|Dean|Kelly|Mather|Smith|2002|p=241}}
+
+== Impacto cultural ==
+
+=== Política y sociedad occidentales ===
+
+[[Archivo:The Balance of the Zodiac by Luis Ricardo Falero.jpg|miniatura|derecha|''La balanza del zodíaco'', de [[Luis Ricardo Falero]] (1851-1896). Óleo sobre tabla. Colección privada.]]
+
+En Occidente, a veces los líderes políticos consultan astrólogos. El escritor y astrólogo [[Louis de Wohl]] (1903-1961), brindó sus conocimientos astrológicos a la agencia de inteligencia británica [[MI5]], luego de que se supo que [[Adolf Hitler]] basaba sus acciones de acuerdo a la astrología. La [[Oficina de Guerra]] se mostró muy «interesada en conocer lo que los astrólogos de Hitler le estarían diciendo semana tras semana».<ref name="TSMH"/>
+Posteriormente se demostró que Hitler consideraba a la astrología como un «completo disparate».<ref name="TheGuardian2"/>
+
+En 1953, el filósofo, sociólogo, teórico de música y compositor alemán [[Theodor Adorno]] (1903-1969), dirigió un análisis de la columna astrológica de un periódico de Los Ángeles como parte de un proyecto de la cultura de masas en la sociedad capitalista.{{Harvnp|Nederman|Goulding|1981|p=326}} Adorno creía que la astrología popular, como mecanismo, invariablemente condujo a declaraciones que fomentaban la conformidad y que aquellos astrólogos columnistas que iban en contra de tal conformidad —desalentando el rendimiento en el trabajo, etcétera—, se arriesgaban a perder su empleo.{{Harvnp|Nederman|Goulding|1981|p=327}} Adorno llegó a la conclusión de que la astrología era una manifestación a gran escala del [[irracionalismo]] sistemático, donde los individuos son conducidos, sutilmente, a través de la adulación y vagas generalizaciones para hacerles creer que el autor de la columna se dirige directamente a ellos.<ref name="Adorno"/>
+Estableció un paralelismo con la frase «[[opio del pueblo]]» de [[Karl Marx]], comentando: «El ocultismo es la metafísica de los idiotas».{{Harvnp|Nederman|Goulding|1981|p=329}}
+
+A finales de 1960 hubo un auge en el interés por la astrología. El sociólogo [[Marcelo Truzzi]] describió tres niveles de participación de los «creyentes de la astrología» para dar cuenta de su revivida popularidad pese al descrédito científico. Encontró que la mayoría de los «creyentes de la astrología» no afirmaron que existiese alguna explicación científica para el poder predictivo. En cambio, aquellos que estaban superficialmente involucrados en la astrología, sabiendo «casi nada» acerca de la «mecánica astrológica», leían las columnas astrológicas de los periódicos, lo que podría ser benéfico para el «manejo de la tensión producida por las ansiedades» y para «un sistema de creencias cognitivas que trasciende la ciencia».<ref name="Truzzi"/>
+
+Los que se encontraban en un segundo nivel, por lo general eran de los que solicitan se les confeccione su horóscopo en una búsqueda de consejos y predicciones. Estos eran mucho más jóvenes que los que están en el primer nivel, los cuales podrían beneficiarse del conocimiento del lenguaje astrológico, con el resultado de la capacidad de pertenecer a un grupo coherente y exclusivo. Los que estaban en el tercer nivel se encontraban altamente involucrados y, por lo general, confeccionaban por sí mismos sus horóscopos. La astrología proveyó a esta pequeña minoría de «creyentes» de una «visión ''significativa'' de su universo y [les dio] una ''comprensión'' de su lugar en él» (cursivas en el original). Este tercer grupo tomó en serio a la astrología, posiblemente como un [[dosel]] sagrado, mientras que los otros dos grupos la tomaron en broma y con irreverencia.<ref name="Truzzi"/>
+
+Después de que un tal [[Intento de asesinato de Ronald Reagan|John Hinckley intentó asesinar]] al entonces presidente estadounidense Ronald Reagan (1911-2004) el 30 de marzo de 1981, su esposa ―la primera dama Nancy Reagan (1921-2016)―, contrató a la astróloga Joan Quigley (1927-2014) para que fuese la astróloga secreta de la Casa Blanca. Sin embargo, el trabajo de Quigley terminó en 1988 cuando salió a la luz pública su función en la Casa Blanca gracias a las memorias de Donald Regan (1918-2003), exjefe de personal.<ref name="Donald"/>
+
+Junto a la lectura del [[tarot (adivinación)|tarot]], la astrología es uno de los estudios fundamentales del [[esoterismo occidental]], y como tal ha influido en los sistemas de creencias mágicas como la [[wicca]] no solo entre esta sino que también en el [[hermetismo]] occidental; los dos inmediatamente anteriores han tomado elementos o han sido influenciados por la tradición esotérica occidental.
+
+La psicóloga y antropóloga estadounidense Tanya Luhrmann (1959-) dijo que «todos los magos saben algo de astrología» haciendo referencia a una tabla de correspondencias en el libro ''The spiral dance'' de la escritora [[Starhawk]] (Miriam Simos, 1959-), esta tabla, organizada por planetas, puede ser un ejemplo del saber astrológico estudiado por los magos.<ref name="Luhrmann"/>
+
+El estudio ''Jóvenes españoles 99'', realizado en España en 1999 por la Fundación Santa María y coordinado por el sociólogo [[Francisco Javier Elzo]] (1942-) reveló que el 41&nbsp;% de los encuestados creía en la astrología.<ref name="JE99"/>
+
+Unas encuestas realizadas en 2005 y en 2009 por [[Gallup]] solicitadas por el [[Pew Research Center|Centro de Investigación Pew]]; informaron que el 25&nbsp;% de los adultos estadounidenses creían en la astrología.<ref name="Gallup"/><ref name="Pew"/>
+
+Según los datos publicados por la [[Fundación Nacional para la Ciencia]] en su publicación ''Science and engineering indicators 2014'', puede leerse que «en 2012, una menor cantidad de estadounidenses rechazaron la astrología, que en años recientes».<ref name="SEI"/>
+En este estudio se nota que en 2012 «un poco más de la mitad de los estadounidenses dijeron que la astrología era “nada científica”, mientras que casi dos tercios dieron esta respuesta en 2010. El porcentaje comparado no había sido tan bajo desde 1983».<ref name="SEI"/>
+
+=== India y Japón ===
+
+En [[India]] hay una establecida y generalizada creencia en la astrología. Se le utiliza comúnmente para la vida diaria, sobre todo en materia de matrimonio y carrera, haciéndose amplio uso de las astrologías [[Astrología electiva|electiva]], [[Astrología horaria|horaria]] y [[Astrlogía kármica|kármica]].<ref name="Kaufman"/><ref name="Das"/>
+
+Los políticos de este país también han sido influenciados por la astrología.<ref name="Rahul"/>
+Todavía se le considera una rama de los [[Vedanga]].<ref name="Pingree01"/><ref name="Rao"/>
+
+En 2001, los científicos y políticos indios debatieron y criticaron una propuesta para usar dinero del Estado para financiar una investigación astrológica,<ref name="BBC"/> lo que tuvo como consecuencia que las universidades indias adquiriesen el permiso para ofrecer el curso de [[astrología védica]].<ref name="MHRD"/>
+
+En febrero de 2011, el Tribunal Superior de Bombay reafirmó la posición de la astrología en la India al desestimar un caso que desafió su estatus científico.<ref name="Vyas"/>
+
+En [[Japón]] la fuerte creencia en la astrología ha dado lugar a dramáticos cambios en la tasa de fecundidad y en el número de abortos en los años del caballo de fuego (Hinoeuma). Los partidarios creen que las mujeres nacidas en años hinoeuma son incasables y traen la mala suerte al padre y al marido. En 1966, el número de nacimientos se redujo en más del 25 % pues los padres trataron de evitar el [[Estigma (sociología)|estigma]] de tener una hija nacida en el año hinoeuma.<ref name="Shwalb"/><ref name="Kumon"/>
+
+=== Literatura y música ===
+
+{{Multimedia
+|encabezado = <small>[[The Planets]]. [[Suite]] de siete [[Movimiento (música)|movimientos]] por [[Gustav Holst]]. Arreglo para [[banda sinfónica]], interpretado por la [[Banda musical de la Fuerza Aérea de los Estados Unidos]]</small>
+|archivo = Holst- mars.ogg
+|título = ''Mars, the bringer of war''
+|descripción = Marte, el portador de la guerra
+|archivo2 = Holst- venus.ogg
+|título2 = ''Venus, the bringer of peace''
+|descripción2 = Venus, la portadora de la paz
+|archivo3 = Holst The Planets Mercury.ogg
+|título3 = ''Mercury, the winged messenger''
+|descripción3 = Mercurio, el mensajero alado
+|archivo4 = Holst The Planets Jupiter.ogg
+|título4 = ''Jupiter, the bringer of jollity''
+|descripción4 = Júpiter, el portador de la jovialidad
+|archivo5 = Holst- uranus.ogg
+|título5 = ''Uranus, the magician''
+|descripción5 = Urano, el mago
+}}
+Los poetas ingleses [[John Gower]] (1330-1408) y [[Geoffrey Chaucer]] (1343-1400) del siglo {{SIGLO|XIV|d|s}}, hicieron referencias a la astrología en sus obras; de las que pueden mencionarse: ''[[Confessio Amantis]]'' de Gower y ''[[Los cuentos de Canterbury]]'' de Chaucer.{{Harvnp|Wedel|2003|pp=131-156}} Chaucer hizo comentarios explícitos sobre astrología en su ''Tratado sobre el astrolabio'', demostrando conocimiento profundo en un área: la [[astrología judicial]], pues da cuenta de cómo calcular el signo ascendente.{{Harvnp|Wood|1970|pp=12-21}}
+
+En el {{SIGLO|XV|d|s}}, en la literatura inglesa las referencias a la astrología pasaron a ser [[símil]]es de «cuestión de proceso temporal».{{Harvnp|Wedel|2003|pp=131-156}}
+
+En el siglo {{SIGLO|XVI|d|s}}, la obra de [[John Lyly]] (1554-1606) ''La mujer en la Luna'' (1597), está motivada en su totalidad en la astrología,<ref name="DeLacy"/>
+mientras que [[Christopher Marlowe]] (1564-1593) hace referencias astrológicas en sus obras ''[[La trágica historia del doctor Fausto]]'' y ''[[Tamburlaine]]'' (ambos c. 1590),<ref name="DeLacy"/> y [[Philip Sidney]] (1554-1586) hace referencia a la astrología, al menos cuatro veces, en su romance ''La condesa de la arcadia del Pembroke'' (c. 1580).<ref name="DeLacy"/>
+
+[[Edmund Spenser]] (1552 o 1553-1599) utiliza la astrología tanto decorativa como casualmente en su poesía, revelando «[...] sin lugar a dudas un interés permanente en la técnica, un interés compartido por un gran número de sus contemporáneos».<ref name="DeLacy"/>
+
+La obra de [[George Chapman]] (1559-1634), ''La conspiración y tragedia de Carlos, duque de Byron'' (1608), utiliza, igualmente, a la astrología como un mecanismo casual en el drama.<ref name="Camden"/>
+
+La actitud de [[William Shakespeare]] (c.{{esd}}1564-1616) hacia la astrología no es clara, pues cuenta con referencias contradictorias en obras de teatro, entre las que se encuentran: ''[[El rey Lear]]'', ''[[Antonio y Cleopatra]]'' y ''[[Ricardo II (Shakespeare)|Ricardo II]]''.<ref name="Camden"/>
+Shakespeare estaba familiarizado con la astrología e hizo uso de su conocimiento astrológico en casi todas las obras que escribió,<ref name="Camden"/>
+mostrando conocimientos básicos del tema para su audiencia comercial.<ref name="Camden"/>
+
+Fuera del teatro, el médico y místico [[Robert Fludd]] (1574-1637) practicó la astrología, al igual que el curandero Simon Forman.<ref name="Camden"/>
+En la Inglaterra isabelina, «la opinión habitual sobre la astrología... [fue] que es la más útil de las ciencias».<ref name="Camden"/>
+
+En el {{SIGLO|XVII|d|s}}, el poeta y dramaturgo español [[Lope de Vega]] (1562-1635), quien poseía un conocimiento profundo de astronomía, escribió obras de teatro en las que ridiculiza a la astrología llevándola al absurdo en su [[novela pastoril]] ''[[Lope de Vega#La Arcadia|La Arcadia]]'' (1598), y en su novela corta ''[[Lope de Vega#Novela corta|Guzmán el Bravo]]'' (1624) concluye que las estrellas fueron creadas para el hombre y no este para aquellas.<ref name="Halstead"/>
+[[Pedro Calderón de la Barca]] (1600-1681), escribió la comedia ''Astrólogo fingido'' (1641), cuya trama fue tomada prestada por el dramaturgo francés [[Thomas Corneille]] (1625-1709) para su novela homónima titulada en francés ''Feint astrologue'' (1651).<ref name="Steiner"/>
+
+La pieza musical más famosa influenciada por la astrología es la [[suite]] orquestal ''[[The Planets]]'' (Los Planetas), escrita por el compositor británico [[Gustav Holst]] (1874-1934), que fue estrenada en 1918. El tema central de esta pieza musical se basa en la simbología astrológica de los planetas.{{Harvnp|Campion|2009|pp=244-245}} Cada uno de los siete movimientos de la suite se enfoca en un planeta diferente, aunque los movimientos no están en el orden planetario partiendo desde el sol. El compositor británico [[Colin Matthews]] (1946-) escribió un octavo movimiento titulado ''Pluto, the renewer'' (Plutón, el renovador), estrenado en 2000.<ref name="NPR"/>
+En 1937, el también compositor británico [[Constant Lambert]] (1905-1951) escribió un ballet sobre el tema astrológico llamado ''[[Horóscopo (ballet)|Horoscope]]''.<ref name="Ashton"/>
+
+En 1974 el compositor neozelandés [[Edwin Carr]] (1926-2003) escribió su obra ''The twelve signs: an astrological entertainment'' (‘los doce signos: un entretenimiento astrológico’), para orquesta sin cuerdas.<ref name="sounz"/>
+
+== Véase también ==
+
+{{lista de columnas|3|
+* [[Astrología hindú]]
+* [[Efecto Forer]]
+* [[Esoterismo]]
+* [[Era de Acuario]]
+* [[Leer la fortuna]]
+* [[Ocultismo]]
+}}
+
+== Referencias ==
+
+{{Listaref|refs=
+<ref name="definición">1). {{Cita DLE
+|Astrología
+|definición=estudio de la posición y del movimiento de los astros, a través de cuya interpretación y observación se pretende conocer y predecir el destino de los hombres y pronosticar los sucesos terrestres.|fechaacceso=9 de noviembre de 2014
+}}
+----
+2). {{cita libro
+|apellido = {{Versalitas|de Echegaray}}
+|nombre = Don Eduardo
+|año = 1887
+|título = Diccionario general etimológico de la lengua española
+|url = https://archive.org/stream/diccionariogener01echeuoft#page/518/mode/2up
+|volumen = Tomo I
+|página = 518
+|lugar = Madrid
+|editorial = Faquineto
+|apellido-editor = Faquineto
+|nombre-editor = José María
+|formato = Recurso en línea
+|fechaacceso = 11 de noviembre de 2014
+|cita = Astrología. Femenino. Ciencia de los astros, que en otro tiempo se creyó que servía también para pronosticar los sucesos, por la situación y aspecto de los planetas. Dábase á esta vana ciencia el nombre de {{Versalitas|astrología judiciaria}}.
+}}
+----
+3). {{cita libro
+|apellido = {{Versalitas|Bennett}}
+|apellido2 = {{Versalitas|Donohue}}
+|apellido3 = {{Versalitas|Schneider}}
+|apellido4 = {{Versalitas|Voit}}
+|nombre = Jeffrey
+|nombre2 = Megan
+|nombre3 = Nicholas
+|nombre4 = Mark
+|año = 2007
+|título = The cosmic perspective
+|título-trad = La perspeciva cósmica
+|página = 83
+|edición = 4.ª
+|lugar = San Fracisco, California, Estados Unidos de América
+|editorial = Pearson/Addison-Wesley
+|idioma = inglés
+|isbn = 0805392831
+}}
+----
+4). {{cita libro
+|apellido = {{Versalitas|Campion}}
+|nombre = Nicholas
+|año = 2008
+|título = The dawn of astrology: a cultural history of Western astrology
+|título-trad = El ocaso de la astrología: historia cultural de la astrología occidental
+|páginas = 2-3
+|lugar-publicación = Londres
+|editorial = Bloomsbury Academic Continuum
+|idioma = inglés
+|isbn = 9781847252241
+|oclc = 865585017
+}}</ref>
+
+<ref name="popularidad">{{cita libro
+|apellido = {{Versalitas|Campion}}
+|nombre = Nicholas
+|año = 2008
+|título = The dawn of astrology: a cultural history of Western astrology
+|título-trad = El ocaso de la astrología: historia cultural de la astrología occidental
+|páginas = 239-263
+|lugar-publicación = Londres
+|editorial = Bloomsbury Academic Continuum
+|idioma = inglés
+|isbn = 9781847252241
+|oclc = 865585017
+}}</ref>
+
+<ref name="pseudociencia">1). {{cita enciclopedia
+|apellidos = {{Versalitas|Hansson}}
+|nombre = Sven Ove
+|enciclopedia = Stanford encyclopedia of philosophy
+|título = Science and pseudo-science
+|idioma = inglés
+|url = http://plato.stanford.edu/entries/pseudo-science/
+|fechaacceso = 1 de diciembre de 2014
+|fecha = 10 de febrero de 2014
+}}
+----
+2). {{cita publicación
+|apellidos = {{Versalitas|Thagard}}
+|nombre = Paul R.
+|año = 1978
+|título = Why astrology is a pseudoscience
+|títulotrad = El por qué la astología es una pseudociencia
+|url = http://cogsci.uwaterloo.ca/Articles/astrology.pdf
+|publicación = Proceedings of the Biennial Meeting of the Philosophy of Science Association
+|volumen = Vol. 1978
+|número = No. Uno
+|editorial = Philosophy of Science Association
+|idioma = inglés
+|formato = pdf
+|id = {{JSTOR|192639}}
+|fechaacceso = 9 de diciembre de 2014
+}}
+----
+3). {{cita publicación
+|máscaraautor =
+|apellidos = {{Versalitas|Hartman}}
+|apellidos2 = {{Versalitas|Reuter}}
+|apellidos3 = {{Versalitas|Nyborg}}
+|nombre = Peter
+|nombre2 = Martin
+|nombre3 = Helmuth
+|fecha = mayo de 2006
+|título = The relationship between date of birth and individual differences in personality and general intelligence: A large-scale study
+|títulotrad = La relación entre la fecha de nacimiento y las diferencias individuaeles en la personalidad y la inteligencia en general: un estudio a gran escala
+|serie = Personality and individual differences
+|volumen = Vol. 40
+|número = No. 7
+|página = 1350
+|editorial = ScienceDirect
+|doi = 10.1016/j.paid.2005.11.017
+|cita = Para mejorar las posibilidades de encontrar incluso remotas relaciones entre la fecha de nacimiento y las diferencias individuales en la personalidad y la inteligencia, aplicamos además dos estrategias diferentes. La primera se basó en el concepto cronológico común del tiempo; por ejemplo: el mes y la estación de nacimiento. La segunda estrategia se fundamentó en el concepto pseudocientífico de la astrlogía; por ejemplo: los signos solares, los elementos y la polaridad astrológica; tal y como se discute en el libro ''Astrología: ¿ciencia o superstición?'' de Eysenck y Nias (1982).
+:'''Inglés''': “To optimise the chances of finding even remote relationships between date of birth and individual differences in personality and intelligence we further applied two different strategies. The first one was based on the common chronological concept of time (e.g. month of birth and season of birth). The second strategy was based on the (pseudo-scientific) concept of astrology (e.g. Sun Signs, The Elements, and astrological gender), as discussed in the book Astrology: Science or superstition? by Eysenck and Nias (1982)”.
+|issn=0191-8869}}
+----
+4). {{cita web
+|url = http://www.americanhumanist.org/about/astrology.html
+|título = Objections to astrology: a statement by 186 leading scientists
+|fechaacceso = 2 de diciembre de 2014
+|año = 1975
+|mes = Septiembre-octubre
+|editorial = The Humanist
+|urlarchivo = https://web.archive.org/web/20090318140638/http://www.americanhumanist.org/about/astrology.html
+|fechaarchivo = 18 de marzo de 2009
+}}
+----
+5). {{cita libro
+|apellido = {{Versalitas|Grim}}
+|nombre = Patrick
+|año = 1982
+|título = Philosophy of science and the occult
+|título-trad = Filosfía de la ciencia y el ocultismo
+|capítulo = Objections to astrology: a statement by 186 leading scientists
+|capítulo-trad = Objeciones a la astrología: una declaración de 186 científicos destacados
+|lugar = Albany, Estados Unidos de América
+|editorial = State University of New York Press
+|isbn = 0873955722
+|oclc = 7741577
+}}</ref>
+
+<ref name="antigüedad">{{cita libro
+|apellido = {{Versalitas|Weidner}}
+|nombre = E. F.
+|año = 1928-1929
+|título = Historisches material in der babylonischen Omnia-Literatur
+|título-trad = Material histórico en la Omnia-Literatur babilónica
+|volumen = Vol. 231 y 236
+|lugar = Leipzig, Alemania
+|editorial = Bruno Meissner
+|idioma = alemán
+|cita = En estos dos volúmenes el autor hace referencia a los “augurios de Sargón”
+}}</ref>
+
+<ref name="evidenciaocci">1). {{cita publicación
+|apellidos = {{Versalitas|Rochberg-Halton}}
+|nombre = F.
+|año = 1988
+|mes = Enero-marzo
+|título = Elements of the babylonian contribution to hellenistic astrology
+|títulotrad = Elementos de la contribución babilónica a la astrología helenística
+|volumen = Vol. 108
+|número = No. 1
+|páginas = 51-62
+|editorial = Journal of the American Oriental Society
+|idioma = inglés
+|id = {{JSTOR|603245}}
+|fechaacceso = 14 de noviembre de 2014
+}}
+----
+2). {{cita libro
+|apellido = {{Versalitas|Wiener}}
+|nombre = Phillip P.
+|año = 1973-1974
+|título = Dictionary of the history of ideas
+|título-trad = Diccionario de la historia de las ideas
+|url = http://xtf.lib.virginia.edu/xtf/view?docId=DicHist/uvaBook/tei/DicHist1.xml;chunk.id=dv1-20;toc.depth=1;toc.id=dv1-20;brand=default
+|lugar = Nueva York, Estados Unidos de América
+|editorial = Charles Scribner's Sons
+|idioma = inglés
+|formato = Recurso en Internet
+|isbn = 0684132931
+|oclc = 719773830
+}}</ref>
+
+<ref name="historiaaccide">1). {{cita libro
+|apellido = {{Versalitas|Campion}}
+|nombre = Nicholas
+|año = 1982
+|título = An introduction to the history of astrology
+|título-trad = Introducción a la historia de la astrología
+|páginas = 44-46
+|lugar-publicación = Londres, Reino Unido
+|editorial = Institute for the study of cycles in world affairs
+|idioma = inglés
+|isbn = 9780950841205
+|oclc = 60073486
+}}
+----
+2). {{cita publicación
+|apellidos = {{Versalitas|Durling}}
+|nombre = Robert M.
+|año = 1997
+|mes = Enero
+|título = Dante's Christian Astrology. by Richard Kay
+|títulotrad = La astrología cristiana de Dante; según Ricard Kay
+|publicación = Speculum
+|volumen = Vol. 72
+|número = No. 1
+|páginas = 185-187
+|editorial = Medieval Academy of America
+|idioma = inglés
+|doi = 10.2307/2865916
+|id = {{JSTOR|2865916}}
+|fechaacceso = 15 de noviembre de 2014
+}}
+----
+3). {{cita publicación
+|apellidos = {{Versalitas|Woody}}
+|nombre = Kennerly M.
+|año = 1977
+|título = Dante and the doctrine of the great conjunctions
+|títulotrad = Dante y la doctrina de las grandes conjunciones
+|publicación = Dante Studies, with the Annual Report of the Dante Society
+|número = No. 97
+|páginas = 119-134
+|editorial = Dante Society of America
+|idioma = inglés
+|id = {{JSTOR|40166243}}
+|fechaacceso = 15 de noviembre de 2014
+}}
+----
+4). {{cita libro
+|apellido = {{Versalitas|Wood}}
+|nombre = Chauncey
+|año = 1970
+|título = Chaucer and the country of the stars: poetic uses of astrological imagery
+|url = https://archive.org/details/chausercountryof0000unse
+|título-trad = Chaucer y el país de las estrellas: usos poéticos de la imaginería astrológica
+|páginas = [https://archive.org/details/chausercountryof0000unse/page/5 5]-11
+|lugar = Princenton, Estados Unidos de América
+|editorial = [[Princeton University Press]]
+|idioma = inglés
+|isbn = 0691061726
+|oclc = 58383
+}}
+----
+5). [[Isidoro de Sevilla|de Sevilla, Isidoro]] (c. 600) ''Etymologiae'' (en latín). pp. L, 82, col. 170.
+----
+6). [[John Gower|Gower, John]] (1390) ''[http://www.gutenberg.org/files/266/266-h/266-h.htm#link2H_4_0008 Confesio amantis]'' (en latín). Liber VII, Versículos 670-684
+----
+7). {{cita libro
+|máscaraautor =
+|apellido = {{Versalitas|Allen}}
+|nombre = Don Cameron
+|año = 1966
+|año-original = 1941
+|título = The star-crossed renaissance; the quarrel about astrology and its influence in England
+|título-trad = El renacimiento de la buena estrella; la disputa en Inglaterra acerca de la astrología y su influencia
+|página = 148
+|lugar-publicación = Nueva York, Estados Unidos de América
+|editorial = Octagon Books
+|idioma = inglés
+|oclc = 712005
+}}
+----
+8). {{cita libro
+|apellido = {{Versalitas|Vanderjagt}}
+|nombre = Arie Johan
+|año = 1985
+|título = Laurens Pignon, OP, confessor of Philip the Good — Ideas on jurisdiction and the estates — Including the texts of his treatises and Durand of St. Pourçain's De origine iurisdictionum
+|título-trad = Laurens Pignon, OP, confesor de [[Felipe el Bueno]] — Ideas sobre la jurisdicción y los estamentos — Incluye los textos de sus tratados y de Durand de Saint Pourçain «De origine iurisdictionum»
+|lugar = Venlo; Países Bajos
+|editorial = J. Miélot
+|idioma = inglés
+|isbn = 9070474026
+|oclc = 18989518
+}}
+----
+9). {{cita libro
+|apellido = {{Versalitas|Veenestra}}
+|apellido2 = {{Versalitas|Pignon}}
+|nombre = Jan R.
+|nombre2 = Laurens
+|año = 1997
+|título = Magic and divination at the courts of Burgundy and France — Text and context of Laurens Pignon's Contre les devineurs (1411)
+|título-trad = La magia y la adivinación en las cortes de Borgoña y Francia — Texto y contexto de la obra “Contre les devineurs” (Contra los adivinadores) de Laurens Pignon (1411)
+|serie = Brill's studies in intellectual history
+|volumen = Vol. 83
+|páginas = 5, 32, 184; pássim
+|lugar-publicación = Leiden, Países Bajos; Nueva York, Estados Unidos de América
+|editorial = Brill
+|idioma = inglés
+|isbn = 9789004109254
+|oclc = 367395678
+}}
+----
+10). {{cita publicación
+|apellidos = {{Versalitas|Rabin}}
+|nombre = Sheila J.
+|fecha = 22 de diciembre de 2010
+|título = Pico and the historiography of Renaissance astrology
+|títulotrad = Pico y la historiograía de la astrología renacentista
+|url = https://www.thefreelibrary.com/Pico+and+the+historiography+of+Renaissance+astrology.-a0251858267
+|serie = Explorations in Renaissance culture
+|editorial = The free library
+|idioma = inglés
+|fechaacceso = 3 de febrero de 2017
+}}
+----
+11). {{cita libro
+|apellido = {{Versalitas|Harkness}}
+|nombre = Deborah E.
+|año = 2007
+|título = The Jewel house: Elizabethan London and the scientific revolution
+|url = https://archive.org/details/jewelhouseelizab0000hark
+|título-trad = La casa de la joya: el Londres isabelino y la revolución científica
+|páginas = [https://archive.org/details/jewelhouseelizab0000hark/page/105 105], 133
+|lugar = New Haven, Inglaterra
+|editorial = Yale university press
+|idioma = inglés
+|isbn = 9780300111965
+|oclc = 804324849
+}}
+----
+12). {{cita libro
+|apellido = {{Versalitas|Cummins}}
+|nombre = Alexander
+|año = 2012
+|título = The starry rubric: seventeenth-century english astrology and magic
+|título-trad = La firma estelar: astrología y magia inglesas del siglo XVII
+|página = 3
+|lugar = Francia
+|editorial = Hadean press
+|idioma = inglés
+|isbn = 9781907881275
+}}
+----
+13). {{cita libro
+|apellido = {{Versalitas|Bayle}}
+|nombre = Pierre
+|año = 1704
+|título = Pensées diverses écrites à un docteur de Sorbonne à l'occasion de la Comète qui parut au mois de décembre 1680
+|título-trad = Varios pensamientos escritos a un doctor de la Soborna con la ocasión de la aparición de un cometa en el mes de diciembre de 1680
+|volumen = Tomo II
+|lugar = Róterdam, Países Bajos
+|editorial = Reinier Leers
+|idioma = francés
+}}
+----
+14). {{cita libro
+|apellido = {{Versalitas|Nicola}}
+|nombre = Jean-Pierre
+|año = 1977
+|título = Pour une astrologie moderne
+|título-trad = Por una astrología moderna
+|página = 36
+|lugar = París, Francia
+|editorial = Editions du Seuil
+|idioma = francés
+|isbn = 9782020046633
+|oclc = 373521748
+}}
+----
+15). {{cita libro
+|apellido = {{Versalitas|Cornelius}}
+|apellido2 = {{Versalitas|Hyde}}
+|apellido3 = {{Versalitas|Wbster}}
+|apellido4 = {{Versalitas|Appignanesi}}
+|nombre = Geoffrey
+|nombre2 = Maggie
+|nombre3 = Chris
+|nombre4 = Richard
+|año = 1995
+|título = Astrology for beginners
+|url = https://archive.org/details/introducingastro0000corn
+|título-trad = Astrología para principiantes
+|página = [https://archive.org/details/introducingastro0000corn/page/49 49]
+|lugar = Cambridge, Masachuset, Estados Unidos de América
+|editorial = Icon
+|idioma = inglés
+|isbn = 9781874166269
+|oclc = 34026009
+}}
+----
+16). {{cita libro
+|apellido = {{Versalitas|Campion}}
+|nombre = Nicholas
+|año = 2008
+|título = The dawn of astrology: a cultural history of Western astrology
+|título-trad = El ocaso de la astrología: historia cultural de la astrología occidental
+|páginas = 239-263
+|lugar-publicación = Londres
+|editorial = Bloomsbury Academic Continuum
+|idioma = inglés
+|isbn = 9781847252241
+|oclc = 865585017
+}}
+----
+17). {{cita libro
+|apellido = {{Versalitas|Gieser}}
+|nombre = Suzanne
+|año = 2005
+|título = The innermost kernel depth psychology and quantum physics; Wolfgang Pauli's dialogue with C.G. Jung
+|url = https://archive.org/details/the-innermost-kernel-depth-psychology-and-quantum-physics-wolfgang-paulis-dialog
+|título-trad = El profundo núcleo de la psicología profunda y de la física cuántica; diálogo de Wolfgang Pauli con C. G. Jung
+|página = [https://archive.org/details/the-innermost-kernel-depth-psychology-and-quantum-physics-wolfgang-paulis-dialog/page/21 21]
+|lugar-publicación = Springer, Berlín
+|editorial = Heidelberg New York
+|idioma = inglés
+|isbn = 3540208569
+|oclc = 723086811
+}}
+----
+18). {{cita noticia
+|título = The strange story of Britain's “State Seer”
+|url = http://news.google.com/newspapers?id=JrdVAAAAIBAJ&sjid=5bADAAAAIBAJ&pg=6779,6948658&dq=hitler-astrologer&hl=en
+|formato =
+|agencia =
+|periódico = The Sydney Morning Herald
+|página = 22
+|fecha = 31 de agosto de 1952
+|fechaacceso = 12 de diciembre de 2014
+|idioma = inglés
+|ubicación = Sídney, Australia
+}}
+----
+19). {{cita libro
+|apellido = {{Versalitas|Regan}}
+|nombre = Donald T.
+|año = 1988
+|título = For the record: from Wall Street to Washington
+|título-trad = Para el expediente: desde Wall Street a Washington
+|edición = 1. ª
+|lugar = San Diego, California, Estados Unidos de América
+|editorial = Harcourt Brace Jovanovich
+|idioma = inglés
+|isbn = 0151639663
+|oclc = 17931361
+|fechaacceso = 12 de mayo de 2015
+|url = https://archive.org/details/forrecordfromwal00rega
+}}
+----
+20). {{cita libro
+|apellido = {{Versalitas|Quigley}}
+|nombre = Joan
+|año = 1990
+|mes = 1988
+|título = What does Joan say? — my seven years as White House astrologer to Nancy and Ronald Reagan
+|título-trad = ¿Qué dice Joan? — Mis siete años como astróloga de la Casa Blanca para Nancy y Ronald Reagan
+|lugar = San Diego
+|editorial = Harcourt Brace Jovanovich
+|idioma = inglés
+|isbn = 9780151639663
+|oclc = 17931361
+|url = https://archive.org/details/forrecordfromwal00rega
+}}
+----
+21). {{cita noticia
+|nombre = Cynthia
+|apellidos = {{Versalitas|Gorney}}
+|título = The Reagan Chart Watch; Astrologer Joan Quigley, Eye on the Cosmos
+|url = http://pqasb.pqarchiver.com/washingtonpost/doc/307019190.html?FMT=ABS&FMTS=ABS:FT&type=current&date=May%2011,%201988&author=Cynthia%20Gorney&pub=The%20Washington%20Post%20(pre-1997%20Fulltext)&edition=&startpage=c.01&desc=The%20Reagan%20Chart%20Watch;%20Astrologer%20Joan%20Quigley,%20Eye%20on%20the%20Cosmos
+|periódico = [[The Washington Post]]
+|fecha = 11 de mayo de 1988
+|fechaacceso = 13 de julio de 2015
+|idioma = inglés
+|fechaarchivo = 7 de marzo de 2016
+|urlarchivo = https://web.archive.org/web/20160307074722/http://pqasb.pqarchiver.com/washingtonpost/doc/307019190.html?FMT=ABS&FMTS=ABS:FT&type=current&date=May%2011,%201988&author=Cynthia%20Gorney&pub=The%20Washington%20Post%20(pre-1997%20Fulltext)&edition=&startpage=c.01&desc=The%20Reagan%20Chart%20Watch;%20Astrologer%20Joan%20Quigley,%20Eye%20on%20the%20Cosmos
+|deadurl = yes
+}}</ref>
+
+<ref name="vistateorcient">1). {{cita publicación
+|apellidos = {{Versalitas|Graubad}}
+|nombre = Mark
+|año = 1953
+|título = Astrology and alchemy: two fossile sciences
+|títulotrad = Astrología y alquimia: dos ciencias fósiles
+|url = http://onlinelibrary.wiley.com/doi/10.1525/aa.1954.56.6.02a00700/pdf
+|publicación = American Anthropologist
+|volumen = Vol. 56
+|número = No. 6
+|idioma = inglés
+|formato = pdf
+|doi = 10.1525/aa.1954.56.6.02a00700
+|fechaacceso = 14 de julio de 2015
+}}
+----
+2). {{cita publicación
+|apellidos = {{Versalitas|Thorndike}}
+|nombre = Lynn
+|año = 1955
+|mes = septiembre
+|título = The true place of astrology in the history of science
+|títulotrad = El verdadero lugar de la astrología en la historia de la ciencia
+|publicación = Isis
+|volumen = Vol. 46
+|número = No. 3
+|páginas = 273-278
+|ubicación = Chicago
+|editorial = The University Chicago Press en nombre de The History of Science Society
+|idioma = inglés
+|id = {{JSTOR|226346}}
+|fechaacceso = 15 de julio de 2015
+}}
+----
+3). {{cita libro
+|apellido = {{Versalitas|Cassirer}}
+|nombre = Ernst
+|año = 1965
+|título = Wesen und wirkung des symbolbegriffs
+|título-trad = Naturaleza y concepto efectivos del símbolo
+|lugar = Darmstadt
+|editorial = Wissenschaftliche Buchgesellschaft
+|idioma = alemán
+|isbn = 3534124812
+|oclc = 883058
+}}
+----
+4). {{cita libro
+|apellido = {{Versalitas|Cassirer}}
+|nombre = Ernst
+|año = 1994
+|título = Zur modernen Physik
+|título-trad = Sobre física moderna
+|lugar = Darmstadt
+|editorial = Wissenschaftliche Buchgesellschaft
+|idioma = alemán
+|isbn = 3534002733
+|oclc = 75417216
+}}</ref>
+
+<ref name="experimentos">1). {{cita publicación
+|apellidos = {{Versalitas|Carlson}}
+|nombre = Shawn
+|año = 1985
+|mes = diciembre
+|título = A double-blind test of astrology
+|títulotrad = Una prueba de doble ciego a la astrología
+|url = http://muller.lbl.gov/papers/Astrology-Carlson.pdf
+|publicación = Nature
+|volumen = Vol. 318
+|página = 419-425
+|editorial = Nature Publishing Group
+|fecha-publicación = 5 de diciembre de 1985
+|idioma = inglés
+|doi = 10.1038/318419a0
+}}
+----
+2). {{cita libro
+|apellido = {{Versalitas|Bennett}}
+|apellido2 = {{Versalitas|Donohue}}
+|apellido3 = {{Versalitas|Schneider}}
+|apellido4 = {{Versalitas|Voit}}
+|nombre = Jeffrey
+|nombre2 = Megan
+|nombre3 = Nicholas
+|nombre4 = Mark
+|año = 2007
+|título = The cosmic perspective
+|título-trad = La perspeciva cósmica
+|página = 85
+|edición = 4.ª
+|lugar = San Francisco, California, Estados Unidos de América
+|editorial = Pearson/Addison-Wesley
+|idioma = inglés
+|isbn = 0805392831
+}}
+----
+3). {{cita publicación
+|apellidos = {{Versalitas|Pingree}}
+|nombre = David
+|año = 1963
+|mes = Junio
+|título = Astronomy and Astrology in India and Iran
+|títulotrad = Astronomía y astrología en India e Irán
+|publicación = Isis
+|volumen = Vol. 54
+|número = No. 2
+|páginas = 229-246
+|editorial = The University Chicago Press
+|idioma = inglés
+|doi = 10.1086/349703
+|id = {{JSTOR|228540}}
+|fechaacceso = 19 de noviembre de 2014
+}}
+----
+4). {{cita libro
+|apellido = {{Versalitas|Eysenck}}
+|apellido2 = {{Versalitas|Nias}}
+|nombre = H. J.
+|nombre2 = D. K. B.
+|año = 1984
+|título = Astrology: science or superstition?
+|título-trad = Astrología: ¿ciencia o superstición?
+|página = 83
+|lugar = Harmondsworth, Reino Unido
+|editorial = Penguin Books
+|idioma = inglés
+|isbn = 0140223975
+|oclc = 11031588
+}}</ref>
+
+<ref name="Pingree01">{{cita web
+|url = https://www.britannica.com/topic/astrology#toc35979
+|título = Astrology — Astrology in modern times
+|fechaacceso = 9 de noviembre de 2014
+|apellido = {{Versalitas|Pingree}}
+|nombre = David Edwin
+|coautores = Gillbert, Robert Andrew
+|fecha = 11 de marzo de 2013
+|editorial = [[Enciclopedia británica|Encyclopædia Britannica]]
+|idioma = inglés
+}}</ref>
+
+<ref name="Buck">{{cita libro
+|apellido = Buck
+|apellido2 = Schaffner
+|apellido3 = Suppe
+|nombre = Roger C.
+|nombre2 = Kenneth F.
+|nombre3 = Frederick
+|coautor = Philosophy of Science Association
+|año = 1978
+|título = Proceedings of the Biennial Meeting of the Philosophy of Science Association
+|título-trad = Actas de la Reunión Bienal de la Asociación de Filosofía y Ciencias
+|url = http://www.open.uwi.edu/sites/default/files/bnccde/index.htm
+|volumen = Vol. 1
+|capítulo = Chapter 7: science and technology: public attitudes and understanding
+|capítulo-trad = Capítulo 7 — Ciencia y tecnología: la actitud del público y su comprensión
+|url-capítulo = http://www.nsf.gov/statistics/seind06/c7/c7s2.htm#c7s2l3
+|urlarchivo = https://wayback.archive-it.org/5902/20150818094952/http://www.nsf.gov/statistics/seind06/c7/c7s2.htm
+|fechaarchivo = 18 de agosto de 2015
+|lugar = Reidel u. a.
+|editorial = Dordecth u. a.
+|idioma = inglés
+|isbn = 9780917586057
+|cita = Alrededor de tres cuartas partes de los estadounidenses tienen al menos una creencia pseudocientífica, es decir, que creen en al menos uno de los diez asuntos de la encuesta [...] Esas diez unidades fueron: la percepción extrasensorial (PES), las casas habitadas por fantasmas o que los espíritus pueden volver a aparecer en ciertos lugares o situaciones; la telepatía, comunicación entre mentes sin utilizar los sentidos más comunes; clarividencia, el poder de la mente para conocer el pasado y predecir el futuro; la astrología, la creencia en que la posición de las estrellas y planetas puede afectar la vida de las personas; que la gente puede comunicarse con alguien que está muerto, las brujas, la reencarnación, el renacimiento de un alma en un cuerpo nuevo después de la muerte y la canalización, lo que permite a un “ser espiritual” tomar control temporal de un cuerpo.—
+:'''Inglés''': "About three-fourths of Americans hold at least one pseudoscientific belief; i.e., they believed in at least 1 of the 10 survey items[29]"... " Those 10 items were extrasensory perception (ESP), that houses can be haunted, ghosts/that spirits of dead people can come back in certain places/situations, telepathy/communication between minds without using traditional senses, clairvoyance/the power of the mind to know the past and predict the future, astrology/that the position of the stars and planets can affect people's lives, that people can communicate mentally with someone who has died, witches, reincarnation/the rebirth of the soul in a new body after death, and channeling/allowing a "spirit-being" to temporarily assume control of a body"
+}}</ref>
+
+<ref name="etimologia01">1). {{cita libro
+|apellido = {{Versalitas|de Echegaray}}
+|nombre = Don Eduardo
+|año = 1887
+|título = Diccionario general etimológico de la lengua española
+|url = https://archive.org/stream/diccionariogener01echeuoft#page/518/mode/2up
+|volumen = Tomo I
+|página = 518
+|lugar = Madrid
+|editorial = Faquineto
+|apellido-editor = Faquineto
+|nombre-editor = José María
+|formato = Recurso en línea
+|fechaacceso = 11 de noviembre de 2014
+}}
+----
+2). {{cita web
+|url = http://etimologias.dechile.net/?astrologi.a
+|título = Etimología de astrología
+|fechaacceso = 11 de noviembre de 2014
+|autor = {{Versalitas|Anders}}, Valentín et ál.
+|fecha = Sin fecha
+}}</ref>
+
+<ref name="etimologia02">1). {{cita libro
+|apellido = {{Versalitas|de Echegaray}}
+|nombre = Don Eduardo
+|año = 1887
+|título = Diccionario general etimológico de la lengua española
+|url = https://archive.org/stream/diccionariogener01echeuoft#page/518/mode/2up
+|volumen = Tomo I
+|página = 518
+|lugar = Madrid
+|editorial = Faquineto
+|apellido-editor = Faquineto
+|nombre-editor = José María
+|formato = Recurso en línea
+|fechaacceso = 11 de noviembre de 2014
+}}
+----
+2). {{cita web
+|url = http://dicciomed.eusal.es/lexema/estrella
+|título = astro-
+|fechaacceso = 11 de noviembre de 2014
+|fecha = Sin fecha
+|editorial = Ediciones Universidad de Salamanca
+|urlarchivo = https://web.archive.org/web/20160304094320/http://dicciomed.eusal.es/lexema/estrella
+|fechaarchivo = 4 de marzo de 2016
+}}
+----
+3). {{cita web
+|url = http://etimologias.dechile.net/?astrologi.a
+|título = Etimología de astrología
+|fechaacceso = 11 de noviembre de 2014
+|autor = {{Versalitas|Anders}}, Valentín et ál.
+|fecha = Sin fecha
+}}</ref>
+
+<ref name="etimologia03">1). {{cita libro
+|apellido = {{Versalitas|de Echegaray}}
+|nombre = Don Eduardo
+|año = 1887
+|título = Diccionario general etimológico de la lengua española
+|url = https://archive.org/stream/diccionariogener01echeuoft#page/518/mode/2up
+|volumen = Tomo I
+|página = 518
+|lugar = Madrid
+|editorial = Faquineto
+|apellido-editor = Faquineto
+|nombre-editor = José María
+|formato = Recurso en línea
+|fechaacceso = 11 de noviembre de 2014
+}}
+----
+2). {{cita web
+|url = http://dicciomed.eusal.es/lexema/estudio-sign-1-decir-razonar
+|título = -logíā
+|fechaacceso = 11 de noviembre de 2014
+|fecha = Sin fecha
+|editorial = Ediciones Universidad de Salamanca
+|urlarchivo = https://web.archive.org/web/20141219121438/http://dicciomed.eusal.es/lexema/estudio-sign-1-decir-razonar
+|fechaarchivo = 19 de diciembre de 2014
+}}
+----
+3). {{cita web
+|url = http://etimologias.dechile.net/?astrologi.a
+|título = Etimología de astrología
+|fechaacceso = 11 de noviembre de 2014
+|autor = {{Versalitas|Anders}}, Valentín et ál.
+|fecha = Sin fecha
+}}</ref>
+
+<ref name="HesiodoHomero">{{cita libro
+|apellido = [[Hesíodo]]
+|apellido2 = [[Homero]]
+|año = 1977
+|título = Hesiod — Homeric hymns — Epic cycle — Homerica
+|título-trad = Hesíodo — Himnos homéricos — Ciclo épico — Homero
+|serie = Loeb classical library
+|volumen = Vol. 57
+|páginas = 663-667
+|edición = Reimpreso
+|lugar = Cambridge, Masachuset, Estados Unidos de América
+|editorial = Havard University Press
+|apellido-editor = {{Versalitas|Hugh G.}}
+|nombre-editor = Evelyn-White (traductora)
+|idioma = griego antiguo e inglés
+|isbn = 9780674990630
+|oclc = 630659347
+|cita = Cincuenta días después del solsticio, cuando la temporada de calor sofocante ha llegado a su fin, es el momento apropiado para salir a navegar, así entonces su navío no naufragará ni el mar acabará con los marineros, a no ser que Poseidón “agitador de la tierra” o Zeus el “rey de los inmortales dioses”, se enojen contra ellos.
+:'''Inglés''': “Fifty days after the solstice, when the season of wearisome heat is come to an end, is the right time to go sailing. Then you will not wreck your ship, nor will the sea destroy the sailors, unless Poseidon the Earth-Shaker be set upon it, or Zeus, the king of the deathless gods”
+}}</ref>
+
+<ref name="Aveni">{{cita libro
+|apellido = {{Versalitas|Aveni}}
+|apellido2 = {{Versalitas|Milone}}
+|nombre = David H.
+|nombre2 = Eugene F.
+|año = 2005
+|título = Exploring ancient skies: an encyclopedic survey of archaeoastronomy
+|url = https://archive.org/details/exploringancient0000kell
+|título-trad = Explorando los cielos antiguos: estudio enciclopédico de arqueoastronomía
+|página = [https://archive.org/details/exploringancient0000kell/page/268 268]
+|lugar = Nueva York
+|editorial = Springer
+|idioma = inglés
+|formato = Libro-e
+|isbn = 9780387953106
+|oclc = 46937593
+|resumen = http://www.goodreads.com/review/show/500690725
+}}</ref>
+
+<ref name="Weidner">{{cita libro
+|apellido = {{Versalitas|Weidner}}
+|nombre = E. F.
+|año = 1928-1929
+|título = Historisches material in der babylonischen Omnia-Literatur
+|título-trad = Material histórico en la Omnia-Literatur babilónica
+|volumen = Vol. 231 y 236
+|lugar = Leipzig, Alemania
+|editorial = Bruno Meissner
+|idioma = alemán
+|cita = En estos dos volúmenes el autor hace referencia a los “augurios de Sargón”
+}}</ref>
+
+<ref name="Juvenal">{{cita libro
+|máscaraautor = Décimo Junio Juvenal
+|apellido = {{Versalitas|Juvenal}}
+|nombre = Décimo Junio
+|título = Saturae
+|título-trad = Sátiras
+|url = http://www.perseus.tufts.edu/hopper/text?doc=urn:cts:latinLit:phi1276.phi001.perseus-lat1:2.6
+|editorial = G. G. Ramsay
+|idioma = latín
+|cita = '''555''' Pero en los caldeos será mayor la confianza: todo cuanto diga un astrólogo creerán que ha sido traído de la fuente de Ammón, puesto que en Delfos los oráculos no funcionan y el género humano está condenado a la oscuridad del futuro. El más importante de éstos, con todo, es quien fue varias veces desterrado y que con su amistad y horóscopo venal provocó la muerte a un ciudadano de alcurnia temido por Otón.
+:'''Latín''': “'''555''' Chaldaeis set maior erit fiducia: quidquid dixerit astrologus, credent a fonte relatum Hammonis, quoniam Delphis oracula cessant et genus humanum damnat caligo futuri, praecipuus tamen est horum, qui saepius exul, cuius amicitia conducendaque tabella magnus civis obit et formidatus Othoni.”
+}}</ref>
+
+<ref name="Biruni">{{cita libro
+|apellido = {{Versalitas|Biruni}}
+|nombre = Muhammad ibn Ahmad
+|año = 1879
+|título = The chronology of ancient nations
+|título-trad = Cronología de las naciones antiguas
+|capítulo = Capítulo VIII
+|url = https://lccn.loc.gov/01006783
+|lugar = Londres
+|editorial = W. H. Allen and co., para el Fondo de traducciones de Gran Bretaña e Irlanda
+|idioma = inglés
+}}</ref>
+
+<ref name="Houlding">{{cita libro
+|apellido = {{Versalitas|Houlding}}
+|nombre = Deborah
+|año = 2010
+|título = Essays on the history of western astrology
+|título-trad = Ensayos sobre la historia de la astrología occidental
+|páginas = 2-7
+|capítulo = 6: Historical sources and traditional approaches
+|capítulo-trad = 6: Las fuentes históricas y los enfoques tradicionales
+|editorial = STA
+|idioma = inglés
+}}</ref>
+
+<ref name="North">{{cita libro
+|apellido = {{Versalitas|North}}
+|nombre = John David
+|año = 1986
+|título = Horoscopes and history
+|título-trad = Horóscopos e historia
+|páginas = 175-176
+|capítulo = The eastern origins of the Campanus (Prime Vertical) method. Evidence from al-Bīrūnī
+|capítulo-trad = Los orígenes del método Campano (Prima vertical). Evidencia de Al-Biruni
+|editorial = Instituto Warburg
+|idioma = inglés
+}}</ref>
+
+<ref name="Durling">{{cita publicación
+|apellidos = {{Versalitas|Durling}}
+|nombre = Robert M.
+|año = 1997
+|mes = Enero
+|título = Dante's Christian Astrology. by Richard Kay
+|títulotrad = La astrología cristiana de Dante; según Ricard Kay
+|publicación = Speculum
+|volumen = Vol. 72
+|número = No. 1
+|páginas = 185-187
+|editorial = Medieval Academy of America
+|idioma = inglés
+|doi = 10.2307/2865916
+|id = {{JSTOR|2865916}}
+|fechaacceso = 15 de noviembre de 2014
+}}</ref>
+
+<ref name="Woody">{{cita publicación
+|apellidos = {{Versalitas|Woody}}
+|nombre = Kennerly M.
+|año = 1977
+|título = Dante and the doctrine of the great conjunctions
+|títulotrad = Dante y la doctrina de las grandes conjunciones
+|publicación = Dante Studies, with the Annual Report of the Dante Society
+|número = No. 97
+|páginas = 119-134
+|editorial = Dante Society of America
+|idioma = inglés
+|id = {{JSTOR|40166243}}
+|fechaacceso = 15 de noviembre de 2014
+}}</ref>
+
+<ref name="Rabin">{{cita publicación
+|apellidos = {{Versalitas|Rabin}}
+|nombre = Sheila J.
+|fecha = 22 de diciembre de 2010
+|título = Pico and the historiography of Renaissance astrology
+|títulotrad = Pico y la historiograía de la astrología renacentista
+|url = https://www.thefreelibrary.com/Pico+and+the+historiography+of+Renaissance+astrology.-a0251858267
+|serie = Explorations in Renaissance culture
+|editorial = The free library
+|idioma = inglés
+|fechaacceso = 3 de febrero de 2017
+}}</ref>
+
+<ref name="Harkness105">{{cita libro
+|apellido = {{Versalitas|Harkness}}
+|nombre = Deborah E.
+|año = 2007
+|título = The Jewel house: Elizabethan London and the scientific revolution
+|url = https://archive.org/details/jewelhouseelizab0000hark
+|título-trad = La casa de la joya: el Londres isabelino y la revolución científica
+|página = [https://archive.org/details/jewelhouseelizab0000hark/page/105 105]
+|lugar = New Haven, Inglaterra
+|editorial = Yale university press
+|idioma = inglés
+|isbn = 9780300111965
+|oclc = 804324849
+}}</ref>
+
+<ref name="Harkness133">{{cita libro
+|apellido = {{Versalitas|Harkness}}
+|nombre = Deborah E.
+|año = 2007
+|título = The Jewel house: Elizabethan London and the scientific revolution
+|url = https://archive.org/details/jewelhouseelizab0000hark
+|título-trad = La casa de la joya: el Londres isabelino y la revolución científica
+|página = [https://archive.org/details/jewelhouseelizab0000hark/page/133 133]
+|lugar = New Haven, Inglaterra
+|editorial = Yale university press
+|idioma = inglés
+|isbn = 9780300111965
+|oclc = 804324849
+}}</ref>
+
+<ref name="Hood">{{cita publicación
+|apellidos = {{Versalitas|Hood}}
+|nombre = Thomas
+|fecha = ''[[circa|ca.]]'' 1597
+|título = Astronomical diagrams by Thomas Hood, Mathematician § Vellum, in oaken cases
+|títulotrad = Diagramas astronómicos de Thomas Hood, matemático § Vellum en los casos de la encina
+|serie = Manuscritos números 71494 y 71495
+|ubicación = Londres, Inglaterra
+|editorial = British library
+|idioma = inglés
+}}</ref>
+
+<ref name="Johnston">{{Cita conferencia
+| nombre = Stephen
+| apellido = {{Versalitas|Johnston}}
+| año = 1998
+| mes = julio
+| título = The astrological instruments of Thomas Hood
+| conferencia = XVII International Scientific Instrument Symposium
+| urlconferencia = http://www.mhs.ox.ac.uk/staff/saj/hood-astrology
+| ubicación = Soro
+| fechaacceso = 17 de noviembre de 2014
+}}</ref>
+
+<ref name="VandenBroecke">{{cita publicación
+|apellidos = {{Versalitas|Vanden Broecke}}
+|nombre = Steven
+|año = 2001
+|título = Dee, Mercator, and Louvain instrument making: an undescribed astrological disc by Gerard Mercator (1551)
+|títulotrad = Instrumentos de Dee, Mercator y Lovain: un disco astrológico no descrito por Gerardus Mercator
+|url = http://www.mhs.ox.ac.uk/staff/saj/hood-astrology/
+|publicación = Annals of science
+|volumen = Vol. 58
+|número = No. 3
+|páginas = 219-240
+|ubicación = Soro
+|editorial = Taylor & Francis online
+|fecha-publicación = 5 de noviembre de 2010 (en línea)
+|idioma = inglés
+|doi = 10.1080/00033790016703
+|fechaacceso = 18 de noviembre de 2014
+}}</ref>
+
+<ref name="Cummins03">{{cita libro
+|apellido = {{Versalitas|Cummins}}
+|nombre = Alexander
+|año = 2012
+|título = The starry rubric: seventeenth-century english astrology and magic
+|título-trad = La firma estelar: astrología y magia inglesas del siglo XVII
+|página = 3
+|lugar = Francia
+|editorial = Hadean press
+|idioma = inglés
+|isbn = 9781907881275
+}}</ref>
+
+<ref name="Cummins4345">{{cita libro
+|apellido = {{Versalitas|Cummins}}
+|nombre = Alexander
+|año = 2012
+|título = The starry rubric: seventeenth-century english astrology and magic
+|título-trad = La firma estelar: astrología y magia inglesas del siglo XVII
+|páginas = 43-45
+|lugar = Francia
+|editorial = Hadean press
+|idioma = inglés
+|isbn = 9781907881275
+}}</ref>
+
+<ref name="PierreBayle">{{cita libro
+|apellido = {{Versalitas|Bayle}}
+|nombre = Pierre
+|año = 1704
+|título = Pensées diverses écrites à un docteur de Sorbonne à l'occasion de la Comète qui parut au mois de décembre 1680
+|título-trad = Varios pensamientos escritos a un doctor de la Soborna con la ocasión de la aparición de un cometa en el mes de diciembre de 1680
+|volumen = Tomo II
+|lugar = Róterdam, Países Bajos
+|editorial = Reinier Leers
+|idioma = francés
+}}</ref>
+
+<ref name="Nicola">{{cita libro
+|apellido = {{Versalitas|Nicola}}
+|nombre = Jean-Pierre
+|año = 1977
+|título = Pour une astrologie moderne
+|título-trad = Por una astrología moderna
+|página = 36
+|lugar = París, Francia
+|editorial = Editions du Seuil
+|idioma = francés
+|isbn = 9782020046633
+|oclc = 373521748
+}}</ref>
+
+<ref name=Voltaire>
+«La [[superstición]] es a la [[religión]] lo que la astrología es a la astronomía; la hija loca de una madre muy sabia» [[Voltaire]] (1694-1778).
+</ref>
+
+<ref name="Diderot">
+«Hoy en día, el título de astrólogo se ha vuelto tan ridículo que solo la gente común, añade un poco de credibilidad a las predicciones de un almanaque». Enciclopedia de [[Denis Diderot]] (1713-1784), artículo sobre astrología; citado por ''[[Que sais-je?]]'' en Astrología
+</ref>
+
+<ref name="CorneliusHyde">{{cita libro
+|apellido = {{Versalitas|Cornelius}}
+|apellido2 = {{Versalitas|Hyde}}
+|apellido3 = {{Versalitas|Wbster}}
+|apellido4 = {{Versalitas|Appignanesi}}
+|nombre = Geoffrey
+|nombre2 = Maggie
+|nombre3 = Chris
+|nombre4 = Richard
+|año = 1995
+|título = Astrology for beginners
+|url = https://archive.org/details/introducingastro0000corn
+|título-trad = Astrología para principiantes
+|página = [https://archive.org/details/introducingastro0000corn/page/49 49]
+|lugar = Cambridge, Masachuset, Estados Unidos de América
+|editorial = Icon
+|idioma = inglés
+|isbn = 9781874166269
+|oclc = 34026009
+}}</ref>
+
+<ref name="Campion">{{cita libro
+|apellido = {{Versalitas|Campion}}
+|nombre = Nicholas
+|año = 2008
+|título = The dawn of astrology: a cultural history of Western astrology
+|título-trad = El ocaso de la astrología: historia cultural de la astrología occidental
+|páginas = 248 y 256
+|lugar-publicación = Londres
+|editorial = Bloomsbury Academic Continuum
+|idioma = inglés
+|isbn = 9781847252241
+|oclc = 865585017
+}}</ref>
+
+<ref name="Enciclopedia">{{cita enciclopedia
+|enciclopedia = The New Encyclopædia Britannica
+|idioma = inglés
+|año = 1974
+|editorial = Encyclopædia Britannica
+|volumen = Vol. 5
+|ubicación = Chicago, Estados Unidos de América
+|isbn = 0852293151
+|oclc = 174184655
+|página = 916
+}}</ref>
+
+<ref name="Dietrich">{{cita libro
+|apellido = {{Versalitas|Dietrich}}
+|nombre = Thomas K.
+|año = 2005
+|título = The origin of culture
+|título-trad = El origen de la cultura
+|página = 305
+|lugar = Austin, Texas, Estados Unidos de América
+|editorial = Turn Key Books
+|idioma = inglés
+|isbn = 0976498162
+|oclc = 71210003
+}}</ref>
+
+<ref name="Wiener">{{cita libro
+|apellido = {{Versalitas|Wiener}}
+|nombre = Phillip P.
+|año = 1973-1974
+|título = Dictionary of the history of ideas
+|título-trad = Diccionario de la historia de las ideas
+|url = http://xtf.lib.virginia.edu/xtf/view?docId=DicHist/uvaBook/tei/DicHist1.xml;chunk.id=dv1-20;toc.depth=1;toc.id=dv1-20;brand=default
+|lugar = Nueva York, Estados Unidos de América
+|editorial = Charles Scribner's Sons
+|idioma = inglés
+|formato = Recurso en Internet
+|isbn = 0684132931
+|oclc = 719773830
+}}</ref>
+
+<ref name="Hone">{{cita libro
+|apellido = {{Versalitas|Hone}}
+|nombre = Margaret Ethelwyn
+|año = 1978
+|título = The modern textbook of astrology
+|título-trad = El libro moderno de astrología
+|páginas = 21-89
+|editorial = L. N. Fowler
+|idioma = inglés
+|isbn = 0852433573
+|oclc = 16421790
+}}</ref>
+
+<ref name="Riske">{{cita libro
+|apellido = {{Versalitas|Riske}}
+|nombre = Kris Brandt
+|año = 2007
+|título = Llewellyn's complete book of astrology: the easy way to learn astrology
+|url = https://archive.org/details/llewellynscomple0000risk_k4m3
+|título-trad = El libro completo de Llewllyn sobre astrología: la manera fácil de aprenderla.
+|páginas = [https://archive.org/details/llewellynscomple0000risk_k4m3/page/5 5]-6; 27
+|lugar = Woodbury, Estados Unidos de América
+|editorial = Llewellyn Publications
+|idioma = inglés
+|isbn = 9780738710716
+|oclc = 137244718
+}}</ref>
+
+<ref name="Kremer">{{cita publicación
+|apellidos = {{Versalitas|Kremer}}
+|nombre = Richard
+|año = 1990
+|mes = enero
+|título = Horoscopes and History. by J. D. North; A History of Western Astrology. by S. J. Tester
+|títulotrad = Los horóscopos y la historia, por J. D. North. Historia de la astrología occidental según S. J. Tester
+|publicación = Speculum
+|volumen = Vol. 65
+|número = No. 1
+|páginas = 206-209
+|editorial = Medieval Academy of America
+|idioma = inglés
+|id = {{JSTOR|2864524}}
+}}</ref>
+
+<ref name="Pelletier">{{cita libro
+|apellido = {{Versalitas|Pelletier}}
+|apellido2 = {{Versalitas|Cataldo}}
+|nombre = Robert
+|nombre2 = Leonard
+|año = 1984
+|título = Be your own astrologer: all you need to know to draw up your own birth chart
+|url = https://archive.org/details/beyourownastrolo0000pell
+|título-trad = Sea su astrólogo: todo lo que necesita saber para eleborar su carta natal
+|páginas = [https://archive.org/details/beyourownastrolo0000pell/page/57 57]-60
+|lugar = Londres, Inglaterra
+|editorial = Pan
+|idioma = inglés
+|isbn = 0330284762
+|oclc = 12515872
+}}</ref>
+
+<ref name="Fenton">{{cita libro
+|apellido = {{Versalitas|Fenton}}
+|nombre = Sasha
+|año = 1992
+|año-original = 1989
+|título = Rising signs: discover the truth about your personality
+|url = https://archive.org/details/risingsignsastro0000fent
+|título-trad = Signos ascendentes: descubra la verdad sobre su personalidad
+|páginas = [https://archive.org/details/risingsignsastro0000fent/page/137 137]-139
+|lugar = Londres, Inglaterra
+|editorial = Aquarian/Thorsons
+|idioma = inglés
+|isbn = 0850307511
+|oclc = 863262362
+}}</ref>
+
+<ref name="Luhrmann">{{cita libro
+|apellido = {{Versalitas|Luhrmann}}
+|nombre = Tanya M.
+|año = 1989
+|título = Persuasions of the witch's craft: ritual magic in contemporary England
+|título-trad = Convicciones en el oficio de bruja: la magia ritual en la Inglaterra contemporánea
+|páginas = 147-151
+|lugar = Cambridge, Estados Unidos de América
+|editorial = [[Harvard University Press]]
+|idioma = inglés
+|isbn = 0674663233
+|oclc = 18834565
+}}</ref>
+
+<ref name="Pingree02">{{cita publicación
+|apellidos = {{Versalitas|Pingree}}
+|nombre = David
+|fecha = 18 de diciembre de 1978
+|título = Indian astronomy
+|títulotrad = Astronomía hindú
+|publicación = Proceedings of the American Philosophical Society
+|volumen = Vol. 122
+|número = No. 6
+|página = 361
+|editorial = American Philosophical Society
+|idioma = inglés
+|id = {{JSTOR|986451}}
+}}</ref>
+
+<ref name="Pingree03">{{cita publicación
+|apellidos = {{Versalitas|Pingree}}
+|nombre = David
+|año = 2001
+|mes = verano
+|título = From Alexandria to Baghdad to Byzantium. The Transmission of Astrology
+|títulotrad = De Alejandría a Bagdad a Bizancio. La transmisión de la astrología
+|publicación = International Journal of the Classical Tradition
+|volumen = Vol. 8
+|número = No. 1
+|páginas = 3-37
+|editorial = Springer
+|idioma = inglés
+|doi = 10.1007/bf02700227
+|id = {{JSTOR|30224155}}
+|fechaacceso = 19 de noviembre de 2014
+}}</ref>
+
+<ref name="Werner">{{cita publicación
+|apellidos = {{Versalitas|Werner}}
+|nombre = Karel
+|año = 1993
+|título = The circle of stars: an introduction to indian astrology by Valerie J. Roebuck
+|títulotrad = El círculo de estrellas: introducción a la astrología india por Valerie J. Roebuck
+|publicación = Bulletin of the School of Oriental and African Studies, University of London
+|volumen = Vol. 56
+|número = No. 3
+|páginas = 645-646
+|editorial = [[Cambridge University Press]]
+|idioma = inglés
+|doi = 10.2307/620756
+|id = {{JSTOR|620756}}
+|fechaacceso = 19 de noviembre de 2014
+}}</ref>
+
+<ref name="Burgess">{{cita publicación
+|apellidos = {{Versalitas|Burgess}}
+|nombre = James
+|año = 1893
+|mes = octubre
+|título = Notes on hindu astronomy and the history of our knowledge of it
+|títulotrad = Apuntes sobre la astronomía hindú y la historia de nuestro conocimiento de la misma
+|publicación = The Journal of the Royal Asiatic Society of Great Britain and Ireland
+|páginas = 717-761
+|editorial = Cambridge University Press
+|idioma = inglés
+|id = {{JSTOR|25197168}}
+|fechaacceso = 19 de nomviembre de 2014
+}}</ref>
+
+<ref name="Pingree04">{{cita publicación
+|apellidos = {{Versalitas|Pingree}}
+|nombre = David
+|año = 1963
+|mes = Junio
+|título = Astronomy and Astrology in India and Iran
+|títulotrad = Astronomía y astrología en India e Irán
+|publicación = Isis
+|volumen = Vol. 54
+|número = No. 2
+|páginas = 229-246
+|editorial = The University Chicago Press
+|idioma = inglés
+|doi = 10.1086/349703
+|id = {{JSTOR|228540}}
+|fechaacceso = 19 de noviembre de 2014
+}}</ref>
+
+<ref name="Stephenson">{{cita publicación
+|apellidos = {{Versalitas|Stephenson}}
+|nombre = F. Richard
+|fecha = 26 de junio de 1980
+|título = Chinese roots of modern astronomy
+|títulotrad = Raíces chinas de la astronomía moderna
+|publicación = New Scientist
+|volumen = Vol. 86
+|número = No. 1207
+|páginas = 380-383
+|ubicación = Nueva York, Estados Unidos de América
+|editorial = Publications Expediting Inc
+|idioma = inglés
+|issn = 00286664
+}}</ref>
+
+<ref name="Lau">{{cita libro |apellido = {{Versalita|Lau}}
+|nombre = Theodora
+|año = 2005
+|año-original = 1979
+|título = The handbook of Chinese horoscopes
+|título-trad = El manual de los horóscopos chinos
+|páginas = [https://archive.org/details/handbookofchines00laut_0/page/2 2-8; 30-35; 60-64; 88-94; 118-124; 148-153; 178-184; 208-213; 238-244; 270-278; 306-312; 338-344]
+|edición = 5. ª
+|lugar = Nueva York, Estados Unidos de América
+|editorial = Harper Resource
+|idioma = inglés
+|isbn = 9780060777777
+|oclc = 57663607
+|url = https://archive.org/details/handbookofchines00laut_0/page/2
+}}</ref>
+
+<ref name="Selin">{{cita libro
+|apellido = {{Versalitas|Selin}}
+|nombre = Helaine
+|año = 2008
+|título = Encyclopaedia of the history of science, technology, and medicine in non-western cultures
+|url = https://archive.org/details/encyclopaediaofh0000unse
+|título-trad = Enciclopedia de la historia de la ciencia, tecnología y medicina en las culturas no occidentales
+|lugar = Dorchet, Boston, Estados Unidos de América
+|editorial = Kluwer Academic
+|idioma = inglés
+|isbn = 0792340663
+|oclc = 35627522
+}}</ref>
+
+<ref name="tailandia">{{cita web
+|url = http://www.myhora.com/%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B9%82%E0%B8%AB%E0%B8%A3%E0%B8%B2%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B9%8C/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%99%E0%B8%B1%E0%B8%9A%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A3%E0%B8%B2%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B9%8C-004.aspx
+|título = การเปลี่ยนวันใหม่ การนับวัน ทางโหราศาสตร์ไทย การเปลี่ยนปีนักษัตร โหราศาสตร์ ดูดวง ทำนายทายทัก (La transición a las nuevas fechas astrológicas de Tailandia. Cambios en la predicción horoscópica del zodiaco)
+|fechaacceso = 26 de noviembre de 2011
+|idioma = tailandés
+}}</ref>
+
+<ref name="Livingston">{{cita publicación
+|apellidos = {{Versalitas|Livingston}}
+|nombre = John W.
+|año = 1971
+|mes = enero-marzo
+|título = Ibn Qayyim al-Jawziyyah: A Fourteenth Century Defense against Astrological Divination and Alchemical Transmutation
+|títulotrad = Ibn Qayyim al-Jawziyyah: una defensa del siglo XIV contra la adivinación astrológica y la transmutación alquímica
+|publicación = Journal of the American Oriental Society
+|volumen = Vol. 91
+|número = No. 1
+|páginas = 96-103
+|editorial = American Oriental Society
+|idioma = inglés
+|issn = 00030279
+|doi = 10.2307/600445
+|fechaacceso = 28 de noviembre de 2014
+}}</ref>
+
+<ref name="JuanPabloII">{{cita web
+|url = http://w2.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html#%241L
+|urltrad =
+|título = Carta encíclica ''Fides et ratio'' del sumo pontífice Juan Pablo II a los obispos de la iglesia católica sobre las relaciones entre fe y razón
+|fechaacceso = 28 de noviembre de 2014
+|autor = {{Versalitas|Juan Pablo II}}
+|fecha = 14 de septiembre de 1998
+|editorial = [[Libreria Editrice Vaticana]]
+|sitioweb = [[Santa Sede|La Santa Sede]]
+|ubicación = Ciudad del Vaticano
+|urlarchivo =
+|fechaarchivo =
+|cita =
+}}</ref>
+
+<ref name="UrbanoVIII">{{cita web
+|url = https://books.google.com/books?id=_-laAAAAcAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false
+|título = Constitutio contra astrologos iudiciarios
+|fechaacceso = 28 de noviembre de 2014
+|apellido = {{Versalitas|Urbano VIII}}
+|fecha = 10 de abril de 1631
+|editorial = Ex Typographia Reu. Camp. Apost.
+|ubicación = Roma
+|página = 8
+|idioma = latín
+|urlarchivo =
+|fechaarchivo =
+|cita =... Anno à natiuitate Domini noftri Iefu Chrifti millefimo fexcentefimo trigefimoprimo, die verò decima menfis Aprilis...
+}}</ref>
+
+<ref name="UrbanoVIII-3-8">{{cita web
+|url = https://books.google.com/books?id=_-laAAAAcAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false
+|título = Constitutio contra astrologos iudiciarios
+|fechaacceso = 28 de noviembre de 2014
+|apellido = {{Versalitas|Urbano VIII}}
+|fecha = 10 de abril de 1631
+|editorial = Ex Typographia Reu. Camp. Apost.
+|ubicación = Roma
+|páginas = 3-8
+|idioma = latín
+|urlarchivo =
+|fechaarchivo =
+|cita =
+}}</ref>
+
+<ref name="Contreras">{{cita publicación
+|apellidos = {{Versalitas|Contreras Mas}}
+|nombre = Antoni
+|fecha = 31 de octubre de 2013
+|título = Astrología en la facultad de Valencia en 1636 según el médico mallorquín Llorençe Fe
+|url = http://ibdigital.uib.es/greenstone/collect/bsalArticles/index/assoc/BSAL_201/3v69p223.dir/BSAL_2013v69p223.pdf
+|publicación = Bolletí de la Societat Arqueològica Luliana
+|lugar-publicación = Palma de Mallorca
+|editorial = Societat Arqueològica Luliana
+|páginas = 225-227
+|formato = pdf
+|issn = 02127458
+|oclc = 436726898
+|fechaacceso = 28 de noviembre de 2014
+|urlarchivo = https://web.archive.org/web/20180627235000/http://ibdigital.uib.es/greenstone/collect/bsalArticles/index/assoc/BSAL_201/3v69p223.dir/BSAL_2013v69p223.pdf
+|fechaarchivo = 27 de junio de 2018
+}}</ref>
+
+<ref name="Catecismo">{{cita web
+|url = http://www.vatican.va/archive/catechism_sp/p3s2c1a1_sp.html
+|título = Catecismo de la Iglesia católica § Tercera parte: la vida en Cristo § Segunda sección: los diez mandamientos § Captítulo primero «Amarás al señor tu Dios con todo tu corazón, con toda tu alma y con todas tus fuerzas» § Artículo 1: el primer mandamiento § III. “No habrá para ti otros dioses delante de mí” § Adivinación y magia § Párrafo 2116
+|fechaacceso = 28 de noviembre de 2014
+|editorial = [[Libreria Editrice Vaticana]]
+|sitioweb = [[Santa Sede|La Santa Sede]]
+}}</ref>
+
+<ref name="Isidoro">[[Isidoro de Sevilla|de Sevilla, Isidoro]] (c. 600) ''Etymologiae'' (en latín). pp. L, 82, col. 170.</ref>
+
+<ref name="Gower">[[John Gower|Gower, John]] (1390) ''[http://www.gutenberg.org/files/266/266-h/266-h.htm#link2H_4_0008 Confesio Amantis]'' (en latín). Liber VII, Versículos 670-684</ref>
+
+<ref name="Hansson">{{cita enciclopedia
+|apellidos = {{Versalitas|Hansson}}
+|nombre = Sven Ove
+|enciclopedia = Stanford encyclopedia of philosophy
+|título = Science and pseudo-science
+|idioma = inglés
+|url = http://plato.stanford.edu/entries/pseudo-science/
+|fechaacceso = 1 de diciembre de 2014
+|fecha = 10 de febrero de 2014
+}}</ref>
+
+<ref name="Fraknoi">{{cita web
+|url = http://www.astrosociety.org/education/astronomy-resource-guides/astronomical-pseudo-science-a-skeptics-resource-list/
+|título = Astronomical pseudo-science: a skeptic’s resource list
+|fechaacceso = 2 de diciembre de 2014
+|apellido = {{Versalitas|Fraknoi}}
+|nombre = Andrew
+|año = 2009
+|mes = octubre
+|editorial = Foothill College; Astronomical Society of the Pacific
+|idioma = inglés
+}}</ref>
+
+<ref name="Hartman">{{cita publicación
+|apellidos = {{Versalitas|Hartman}}
+|apellidos2 = {{Versalitas|Reuter}}
+|apellidos3 = {{Versalitas|Nyborg}}
+|nombre = Peter
+|nombre2 = Martin
+|nombre3 = Helmuth
+|año = 2006
+|mes = mayo
+|título = The relationship between date of birth and individual differences in personality and general intelligence: a large-scale study
+|títulotrad = La relación entre la fecha de nacimiento y las diferencias individuales en la personalidad y en la inteligencia en general: un estudio a gran escala
+|publicación = Personality and individual Differences
+|volumen = Vol. 40
+|número = No. 7
+|página = 1350
+|editorial = Elsevier
+|idioma = inglés
+|doi = 10.1016/j.paid.2005.11.017
+|fechaacceso = 2 de diciembre de 2014
+|cita = Para mejorar las posibilidades de encontrar incluso remotas relaciones entre la fecha de nacimiento y las diferencias individuales en la personalidad y la inteligencia, aplicamos además dos estrategias diferentes. La primera se basó en el concepto cronológico común del tiempo; por ejemplo: el mes y la estación de nacimiento. La segunda estrategia se fundamentó en el concepto pseudocientífico de la astrlogía; por ejemplo: los signos solares, los elementos y la polaridad astrológica; tal y como se discute en el libro ''Astrología: ¿ciencia o superstición?'' de [[Hans Eysenck|Eysenck]] y Nias (1982).
+:'''Inglés''': “To optimise the chances of finding even remote relationships between date of birth and individual differences in personality and intelligence we further applied two different strategies. The first one was based on the common chronological concept of time (e.g. month of birth and season of birth). The second strategy was based on the (pseudo-scientific) concept of astrology (e.g. Sun Signs, The Elements, and astrological gender), as discussed in the book Astrology: Science or superstition? by Eysenck and Nias (1982)”.
+}}</ref>
+
+<ref name="Humanist">{{cita web
+|url = http://www.americanhumanist.org/about/astrology.html
+|título = Objections to astrology: a statement by 186 leading scientists
+|fechaacceso = 2 de diciembre de 2014
+|año = 1975
+|mes = Septiembre-octubre
+|editorial = The Humanist
+|urlarchivo = https://web.archive.org/web/20090318140638/http://www.americanhumanist.org/about/astrology.html
+|fechaarchivo = 18 de marzo de 2009
+}}</ref>
+
+<ref name="Allum">{{cita publicación
+|apellidos = {{Versalitas|Allum}}
+|nombre = Nick
+|fecha = 13 de diciembre de 2010
+|título = What makes some people think astrology is scientific?
+|títulotrad = ¿Qué hace que algunas personas piensen que la astrología es científica?
+|publicación = Science Communication
+|volumen = Vol. 33
+|número = No. 3
+|página = 344
+|ubicación = Colchester, Reino Unido
+|editorial = Universidad de Essex
+|idioma = inglés
+|doi = 10.1177/1075547010389819
+|fechaacceso = 4 de diciembre de 2014
+}}</ref>
+
+<ref name="Nickerson">{{cita publicación
+|apellidos = {{Versalitas|Nickerson}}
+|nombre = Raymond S.
+|año = 1998
+|mes = Junio
+|título = Confirmation bias: A ubiquitous phenomenon in many guises
+|títulotrad = El sesgo de confirmación: un fenómeno omnipresente en muchas formas
+|publicación = Review of General Psychology
+|volumen = Vol. 2
+|número = No. 2
+|páginas = 180-181
+|editorial = American Psychological Association
+|idioma = inglés
+|doi = 10.1037/1089-2680.2.2.175
+|fechaacceso = 4 de diciembre de 2014
+}}</ref>
+
+<ref name="Thornton">{{cita enciclopedia
+|apellidos = {{Versalitas|Thornton}}
+|nombre = Stephen
+|coautores = {{Versalitas|Zalta}}, Edward
+|enciclopedia = Stanford Encyclopedia of Philosophy
+|título = Karl Popper
+|páginas = pássim
+|idioma = inglés
+|url = http://plato.stanford.edu/entries/popper/
+|fechaacceso = 4 de diciembre de 2014
+|fecha = 5 de febrero de 2013
+|año = 2013
+|editorial = Starnfor University
+}}</ref>
+
+<ref name="TheTelegraph">{{cita noticia
+|nombre = Matthews
+|apellidos = {{Versalitas|Robert}}
+|título = Astrologers fail to predict proof they are wrong
+|url = http://www.telegraph.co.uk/news/uknews/1439101/Astrologers-fail-to-predict-proof-they-are-wrong.html
+|periódico = The Telegraph
+|fecha = 17 de agosto de 2013
+|fechaacceso = 11 de diciembre de 2014
+|idioma = inglés
+|ubicación = Reino Unido
+|cita =
+}}</ref>
+
+<ref name="TheGuardian1">{{cita noticia
+|nombre = Chris
+|apellidos = {{Versalitas|French}}
+|título = Astrologers and other inhabitants of parallel universes
+|url = https://www.theguardian.com/science/2012/feb/07/astrologers-parallel-universes
+|periódico = The Guardian
+|fecha = 7 de febrero de 2012
+|fechaacceso = 11 de diciembre de 2014
+|idioma = inglés
+}}</ref>
+
+<ref name="JREF">{{cita web
+|url = http://randi.org/jr/052104uk.html
+|título = UK nonsense-again, heretic speaks up, ignored law, very true, acsh homepage, king tut curse denied, another possible modus, gellers powers eagerly sought, invasion of the quacks, please read, timorous magicians, the guardian surprises, transparent religious hoax, and in conclusion…
+|fechaacceso = 11 de diciembre de 2014
+|apellido = {{Versalitas|James}}
+|nombre = Randi
+|fecha = 21 de mayo de 2004
+|editorial = Swift — JREF
+|idioma = inglés
+|urlarchivo = https://web.archive.org/web/20110722055123/http://randi.org/jr/052104uk.html
+|fechaarchivo = 22 de julio de 2011
+}}</ref>
+
+<ref name="TSMH">{{cita noticia
+|título = The strange story of Britain's “State Seer”
+|url = http://news.google.com/newspapers?id=JrdVAAAAIBAJ&sjid=5bADAAAAIBAJ&pg=6779,6948658&dq=hitler-astrologer&hl=en
+|formato =
+|agencia =
+|periódico = The Sydney Morning Herald
+|página = 22
+|fecha = 31 de agosto de 1952
+|fechaacceso = 12 de diciembre de 2014
+|idioma = inglés
+|ubicación = Sídney, Australia
+}}</ref>
+
+<ref name="TheGuardian2">{{cita noticia
+|nombre = Richard
+|apellidos = {{Versalitas|Norton-Taylor}}
+|título = Star turn: astrologer who became SOE's secret weapon against Hitler
+|url = http://www.theguardian.com/uk/2008/mar/04/nationalarchives.secondworldwar
+|periódico = The Guardian
+|fecha = 3 de marzo de 2008
+|fechaacceso = 12 de mayo de 2015
+|idioma = inglés
+|ubicación = Reino Unido
+}}</ref>
+
+<ref name="Donald">1) {{cita libro
+|apellido = {{Versalitas|Regan}}
+|nombre = Donald T.
+|año = 1988
+|título = For the record: from Wall Street to Washington
+|título-trad = Para el expediente: desde Wall Street a Washington
+|edición = 1. ª
+|lugar = San Diego, California, Estados Unidos de América
+|editorial = Harcourt Brace Jovanovich
+|idioma = inglés
+|isbn = 0151639663
+|oclc = 17931361
+|fechaacceso = 12 de mayo de 2015
+|url = https://archive.org/details/forrecordfromwal00rega
+}}
+----
+2) {{cita libro
+|apellido = {{Versalitas|Quigley}}
+|nombre = Joan
+|año = 1990
+|mes = 1988
+|título = What does Joan say? — my seven years as White House astrologer to Nancy and Ronald Reagan
+|título-trad = ¿Qué dice Joan? — Mis siete años como astróloga de la Casa Blanca para Nancy y Ronald Reagan
+|lugar = San Diego
+|editorial = Harcourt Brace Jovanovich
+|idioma = inglés
+|isbn = 9780151639663
+|oclc = 17931361
+|url = https://archive.org/details/forrecordfromwal00rega
+}}
+----
+3) {{cita noticia
+|nombre = Cynthia
+|apellidos = {{Versalitas|Gorney}}
+|título = The Reagan Chart Watch; Astrologer Joan Quigley, Eye on the Cosmos
+|url = http://pqasb.pqarchiver.com/washingtonpost/doc/307019190.html?FMT=ABS&FMTS=ABS:FT&type=current&date=May%2011,%201988&author=Cynthia%20Gorney&pub=The%20Washington%20Post%20(pre-1997%20Fulltext)&edition=&startpage=c.01&desc=The%20Reagan%20Chart%20Watch;%20Astrologer%20Joan%20Quigley,%20Eye%20on%20the%20Cosmos
+|periódico = [[The Washington Post]]
+|fecha = 11 de mayo de 1988
+|fechaacceso = 13 de julio de 2015
+|idioma = inglés
+|fechaarchivo = 7 de marzo de 2016
+|urlarchivo = https://web.archive.org/web/20160307074722/http://pqasb.pqarchiver.com/washingtonpost/doc/307019190.html?FMT=ABS&FMTS=ABS:FT&type=current&date=May%2011,%201988&author=Cynthia%20Gorney&pub=The%20Washington%20Post%20(pre-1997%20Fulltext)&edition=&startpage=c.01&desc=The%20Reagan%20Chart%20Watch;%20Astrologer%20Joan%20Quigley,%20Eye%20on%20the%20Cosmos
+|deadurl = yes
+}}</ref>
+
+<ref name="Truzzi">{{cita publicación
+|apellidos = {{Versalitas|Truzzi}}
+|nombre = Marcello
+|año = 1972
+|mes = enero
+|título = The occult revival as popular culture: some random observations on the old and the nouveau witch
+|títulotrad = El renacimiento ocultista como cultura popular: algunas observaciones al azar de la bruja antigua y moderna
+|publicación = The Sociological Quarterly
+|volumen = Vol. 13
+|número = No. 1
+|páginas = 16-36
+|idioma = inglés
+|doi = 10.1111/j.1533-8525.1972.tb02101.x
+|fechaacceso = 13 de julio de 2015
+}}</ref>
+
+<ref name="Adorno">{{cita publicación
+|apellidos = {{Versalitas|Adorno}}
+|apellidos2 = {{Versalitas|Theodor W.}}
+|año = 1974
+|mes = Primavera
+|título = The stars down to earth: the Los Angeles Times astrology column
+|títulotrad = Las estrellas descienden a la tierra: la culmna astrológica de ''Los Angeles Times''
+|publicación = Telos
+|volumen = Vol. 1974
+|número = No. 19
+|páginas = 19-30
+|ubicación = Los Ángeles
+|idioma = inglés
+|doi = 10.3817/0374019013
+|fechaacceso = 14 de julio de 2015
+|suscripción = sí
+}}</ref>
+
+<ref name="JE99">{{cita publicación
+|apellidos = {{Versalitas|Elzo Imaz}}
+|nombre = Javier
+|año = 1999
+|título = Jóvenes españoles 99
+|lugar-publicación = Madrid, España
+|editorial = Fundación Santa María
+|isbn = 8434868318
+|oclc = 43662328
+}}</ref>
+
+<ref name="Gallup">{{cita web
+|url = http://www.gallup.com/poll/16915/Three-Four-Americans-Believe-Paranormal.aspx
+|urltrad =
+|título = Three in four americans believe in paranormal
+|fechaacceso = 14 de julio de 2015
+|apellido = {{Versalitas|Moore}}
+|nombre = David W.
+|fecha = 16 de junio de 2005
+|editorial = Gallup
+|idioma = inglés
+}}</ref>
+
+<ref name="Pew">{{cita web
+|url = http://www.pewforum.org/2009/12/09/many-americans-mix-multiple-faiths/#eastern-or-new-age-beliefs-evil-eye
+|título = Many americans mix multiple faiths § Eastern or new age beliefs, “evil eye”
+|fechaacceso = 14 de julio de 2015
+|fecha = 9 de diciembre de 2009
+|editorial = Pew Research Center
+|idioma = inglés
+}}</ref>
+
+<ref name="SEI">{{cita web
+|url = http://www.nsf.gov/statistics/seind14/index.cfm/chapter-7/c7h.htm#s2
+|título = Chapter 7. Science and technology: public attitudes and understanding § Public Knowledge about S&T
+|fechaacceso = 14 de julio de 2015
+|año = 2014
+|editorial = Science and engineering indicators
+|idioma = inglés
+|urlarchivo = https://web.archive.org/web/20150724094910/http://www.nsf.gov/statistics/seind14/index.cfm/chapter-7/c7h.htm
+|fechaarchivo = 24 de julio de 2015
+|cita = En 2012, poco más de la mitad de los estadounidenses dijeron que la astrología era “nada científica”, mientras que casi dos tercios dieron esta respuesta en 2010. El porcentaje comparado no había sido tan bajo desde 1983.
+:'''Inglés''': In 2012, slightly more than half of Americans said that astrology was “not at all scientific,” whereas nearly two-thirds gave this response in 2010. The comparable percentage has not been this low since 1983.
+}}</ref>
+
+<ref name="Kaufman">{{cita noticia
+|nombre = Michael
+|apellidos = {{Versalitas|Kaufman}}
+|título = Bangalore Venkata Raman, indian astrologer, dies at 86
+|url = http://www.nytimes.com/1998/12/23/world/bangalore-venkata-raman-indian-astrologer-dies-at-86.html
+|periódico = The New York Times
+|fecha = 23 de diciembre de 1998
+|fechaacceso = 14 de julio de 2015
+|idioma = inglés
+}}</ref>
+
+<ref name="Das">{{cita web
+|url = http://www.lifepositive.com/mind/predictive-sciences/astrology.asp
+|título = Predictive sciences - Fame and fortune
+|fechaacceso = 14 de julio de 2015
+|apellido = {{Versalitas|Das}}
+|nombre = Dipankar
+|año = 1996
+|mes = mayo
+|editorial = Life Positive
+|idioma = inglés
+|urlarchivo = https://web.archive.org/web/20140209131704/http://www.lifepositive.com/mind/predictive-sciences/astrology.asp
+|fechaarchivo = 9 de febrero de 2014
+}}</ref>
+
+<ref name="Rahul">{{cita noticia
+|nombre = Rahul
+|apellidos = {{Versalitas|Bedi}}
+|título = World: South Asia soothsayers offer heavenly help
+|url = http://news.bbc.co.uk/2/hi/south_asia/428081.stm
+|agencia = BBC de Londres
+|fecha = 2 de septiembre de 199
+|fechaacceso = 14 de julio de 2015
+|idioma = inglés
+|ubicación = Deli
+}}</ref>
+
+<ref name="Rao">{{cita publicación
+|apellidos = {{Versalitas|Rao}}
+|apellidos2 = {{Versalitas|Mohan}}
+|año = 2001
+|título = Female foeticide: where do we go?
+|títulotrad = Feticidio femenino: ¿hacia dónde vamos?
+|url = http://issuesinmedicalethics.org/index.php/ijme/article/view/1327/2941
+|publicación = Indian journal of medical ethics
+|volumen = Vol. 9
+|número = No. 4
+|idioma = inglés
+|issn = 09755691
+|fechaacceso = 14 de julio de 2015
+}}</ref>
+
+<ref name="BBC">{{cita noticia
+|título = Indian astrology vs indian science
+|url = http://www.bbc.co.uk/worldservice/sci_tech/highlights/010531_vedic.shtml
+|agencia = BBC de Londres
+|fecha = 31 de mayo de 2001
+|fechaacceso = 14 de julio de 2015
+|idioma = inglés
+}}</ref>
+
+<ref name="MHRD">{{cita web
+|url = http://www.education.nic.in/circulars/astrologycurriculum.htm
+|título = Guidelines for Setting up Departments of Vedic Astrology in Universities — Under the Purview of University Grants Commission
+|fechaacceso = 14 de julio de 2015
+|fecha = 9 de febrero de 2006
+|editorial = Ministry of human resource development
+|idioma = inglés
+|urlarchivo = https://web.archive.org/web/20110512154221/http://www.education.nic.in/circulars/astrologycurriculum.htm
+|fechaarchivo = 12 de mayo de 2011
+}}</ref>
+
+<ref name="Vyas">{{cita noticia
+|nombre = Hetal
+|apellidos = {{Versalitas|Vyas}}
+|título = Astrology is a science: Bombay HC
+|url = http://timesofindia.indiatimes.com/india/Astrology-is-a-science-Bombay-HC/articleshow/7418795.cms
+|periódico = The Times of India
+|fecha = 3 de febrero de 2011
+|fechaacceso = 14 de julio de 2015
+|idioma = inglés
+}}</ref>
+
+<ref name="Shwalb">{{cita libro
+|apellido = {{Versalitas|Shwalb}}
+|apellido2 = {{Versalitas|Shwalb}}
+|nombre = Barbara J.
+|nombre2 = David W.
+|año = 1996
+|título = Japanese childrearing: two generations of scholarship
+|url = https://archive.org/details/japanesechildrea0000unse
+|título-trad = Crianza de los niños japoneses: dos generaciones de erudición
+|lugar = Nueva York
+|editorial = Guilford Press
+|idioma = inglés
+|isbn = 9781572300811
+|oclc = 34475373
+}}</ref>
+
+<ref name="Kumon">{{cita libro
+|apellido = {{Versalitas|Kumon}}
+|apellido2 = {{Versalitas|Rosovsky}}
+|nombre = Shumpei
+|nombre2 = Henry
+|año = 1992
+|título = The political economy of Japan Vol. 3: Cultural and social dynamics
+|título-trad = La economía política de Japón Vol. 3: Dimánicas culturales y sociales
+|página = 22
+|lugar = California
+|editorial = [[Stanford University Press]]
+|idioma = inglés
+|isbn = 9780804719919
+|oclc = 489625425
+}}</ref>
+
+<ref name="DeLacy">{{cita publicación
+|apellidos = {{Versalitas|De Lacy}}
+|nombre = Hugh
+|año = 1934
+|mes = octubre
+|título = Astrology in the poetry of Edmund Spenser
+|títulotrad = La astrología en la poesía de Edmund Spenser
+|publicación = The journal of english and germanic philology
+|volumen = Vol. 33
+|número = No. 4
+|páginas = 520-543
+|ubicación = Illinois
+|idioma = inglés
+|id = {{JSTOR|27703949}}
+|fechaacceso = 14 de julio de 2015
+|suscripción = sí
+}}</ref>
+
+<ref name="Camden">{{cita publicación
+|apellidos = {{Versalitas|Camden, Jr.}}
+|nombre = Carroll
+|año = 1933
+|mes = abril
+|título = Astrology in Shakespeare's day
+|títulotrad = La astrología en los tiempos de Shakespeare
+|publicación = Isis
+|volumen = Vol. 19
+|número = No. 1
+|páginas = 26-73
+|ubicación = Chicago
+|editorial = The University of Chicago en nombre de The history of science society
+|idioma = inglés
+|doi = 10.1086/346721
+|id = {{JSTOR|225186}}
+|fechaacceso = 14 de julio de 2015
+}}</ref>
+
+<ref name="Halstead">{{cita publicación
+|apellidos = {{Versalitas|Halstead}}
+|nombre = Frank G.
+|año = 1939
+|mes = julio
+|título = The Attitude of Lope de Vega toward Astrology and Astronomy
+|títulotrad = La actitud de Lope de Vega hacia la astrología y la astronomía
+|serie = Hispanic Review
+|volumen = Vol. 1
+|número = No. 3
+|páginas = 205-219
+|lugar-publicación = Pensilvania, EE.UU.
+|editorial = University of Pennsylvania Press
+|idioma = inglés
+|doi = 10.2307/470235
+|id = {{JSTOR|470235}}
+|fechaacceso = 14 de julio de 2015
+|urlarchivo =
+|fechaarchivo =
+}}</ref>
+
+<ref name="Steiner">{{cita publicación
+|apellidos = {{Versalitas|Steiner}}
+|nombre = Arpad
+|año = 1926
+|mes = agosto
+|título = Calderón's "Astrólogo Fingido" in France
+|títulotrad = El «Astrólogo fingido» de Calderón en Francia
+|serie = Modern Philology
+|volumen = Vol. 24
+|número = No. 1
+|páginas = 27-30
+|lugar-publicación = Chicago, EE.UU.
+|editorial = [[University of Chicago Press]]
+|idioma = inglés
+|id = {{JSTOR|433789}}
+|fechaacceso = 14 de julio de 2015
+|urlarchivo =
+|fechaarchivo =
+}}</ref>
+
+<ref name="NPR">{{cita web
+|url = http://www.npr.org/templates/transcript/transcript.php?storyId=6045052
+|título = 'Pluto, the renewer' is no swan song
+|fechaacceso = 14 de julio de 2015
+|fecha = 10 de septiembre de 2006
+|editorial = NPR
+|idioma = inglés
+|cita = Transcripción de programa radial
+}}</ref>
+
+<ref name="Ashton">{{cita web
+|url = http://www.ashtonarchive.com/ballets/1938.htm
+|título = Frederick Ashton and his ballets — 1938
+|fechaacceso = 14 de julio de 2015
+|apellido = {{Versalitas|Vaughan}}
+|nombre = David
+|fecha = Sin fecha
+|editorial = Ashton Archive
+|idioma = inglés
+|urlarchivo = https://archive.today/20130117083535/http://www.ashtonarchive.com/ballets/1938.htm
+|fechaarchivo = 17 de enero de 2013
+|cita =
+}}</ref>
+
+<ref name="sounz">{{cita web
+|url = http://sounz.org.nz/works/10611
+|título = The twelve signs: an astrological entertainment
+|fechaacceso = 14 de julio de 2015
+|fecha = Sin fecha
+|editorial = Centre for New Zeland music
+|idioma = inglés
+}}</ref>
+}}
+
+== Bibliografía ==
+
+=== Libros ===
+
+==== Astrológicos ====
+
+*{{cita libro
+|apellido = {{Versalitas|Cornelius}}
+|apellido2 = {{Versalitas|Hyde}}
+|apellido3 = {{Versalitas|Wbster}}
+|apellido4 = {{Versalitas|Appignanesi}}
+|nombre = Geoffrey
+|nombre2 = Maggie
+|nombre3 = Chris
+|nombre4 = Richard
+|año = 1995
+|título = Astrology for beginners
+|url = https://archive.org/details/introducingastro0000corn
+|título-trad = Astrología para principiantes
+|lugar = Cambridge, Masachuset, Estados Unidos de América
+|editorial = Icon
+|idioma = inglés
+|isbn = 9781874166269
+|oclc = 34026009
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Fenton}}
+|nombre = Sasha
+|año = 1992
+|año-original = 1989
+|título = Rising signs: discover the truth about your personality
+|url = https://archive.org/details/risingsignsastro0000fent
+|título-trad = Signos ascendentes: descubra la verdad sobre su personalidad
+|lugar = [[Londres]], [[Inglaterra]]
+|editorial = Aquarian/Thorsons
+|idioma = inglés
+|isbn = 0850307511
+|oclc = 863262362
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Hone}}
+|nombre = Margaret Ethelwyn
+|año = 1978
+|título = The modern textbook of astrology
+|título-trad = El libro moderno de astrología
+|editorial = L. N. Fowler
+|idioma = inglés
+|isbn = 0852433573
+|oclc = 16421790
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Hood}}
+|nombre = Thomas
+|fecha = ''[[circa|ca.]]'' 1597
+|título = Astronomical diagrams by Thomas Hood, Mathematician § Vellum, in oaken cases
+|títulotrad = Diagramas astronómicos de Thomas Hood, matemático § Vellum en los casos de la encina
+|serie = Manuscritos números 71494 y 71495
+|ubicación = [[Londres]], [[Inglaterra]]
+|editorial = British library
+|idioma = inglés
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Koch-Westenholz}}
+|nombre = Ulla
+|año = 1995
+|título = Mesopotamian astrology: an introduction to Babylonian and Assyrian celestial divination
+|url = https://archive.org/details/mesopotamianastr0000koch
+|título-trad = Astrología mesopotámica: introducción a la adivinación celestial de los babilonios y los asirios
+|lugar = [[Copenhague]], [[Dinamarca]]
+|editorial = [[Museum Tusculanum Press]]
+|idioma = inglés
+|isbn = 9788772892870
+}}
+
+*{{cita libro |apellido = {{Versalita|Lau}}
+|nombre = Theodora
+|año = 2005
+|año-original = 1979
+|título = The handbook of Chinese horoscopes
+|título-trad = El manual de los horóscopos chinos
+|edición = 5. ª
+|lugar = [[Nueva York]], [[Estados Unidos de América]]
+|editorial = Harper Resource
+|idioma = inglés
+|isbn = 9780060777777
+|oclc = 57663607
+|url = https://archive.org/details/handbookofchines00laut_0
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Nicola}}
+|nombre = Jean-Pierre
+|año = 1977
+|título = Pour une astrologie moderne
+|título-trad = Por una astrología moderna
+|lugar = París, Francia
+|editorial = Editions du Seuil
+|idioma = francés
+|isbn = 9782020046633
+|oclc = 373521748
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Pelletier}}
+|apellido2 = {{Versalitas|Cataldo}}
+|nombre = Robert
+|nombre2 = Leonard
+|año = 1984
+|título = Be your own astrologer: all you need to know to draw up your own birth chart
+|url = https://archive.org/details/beyourownastrolo0000pell
+|título-trad = Sea su astrólogo: todo lo que necesita saber para eleborar su carta natal
+|lugar = Londres, Inglaterra
+|editorial = Pan
+|idioma = inglés
+|isbn = 0330284762
+|oclc = 12515872
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Riske}}
+|nombre = Kris Brandt
+|año = 2007
+|título = Llewellyn's complete book of astrology: the easy way to learn astrology
+|url = https://archive.org/details/llewellynscomple0000risk_k4m3
+|título-trad = El libro completo de Llewllyn sobre astrología: la manera fácil de aprenderla.
+|lugar = Woodbury, Estados Unidos de América
+|editorial = Llewellyn Publications
+|idioma = inglés
+|isbn = 9780738710716
+|oclc = 137244718
+}}
+
+==== Científicos y filosóficos ====
+
+*{{cita libro
+|apellido = {{Versalitas|Bappu}}
+|apellido2 = {{Versalitas|Biswas}}
+|apellido3 = {{Versalitas|Mallik}}
+|apellido4 = {{Versalitas|Vishveshwara}}
+|nombre = M. K. V.
+|nombre2 = S. K.
+|nombre3 = D. C. V.
+|nombre4 = C. V.
+|año = 1989
+|título = Cosmic perspectives: essays dedicated to the memory of M.K.V. Bappu
+|título-trad = Perspectivas cósmicas: ensayos dedicados a la memoria de M. K. V. Bappu
+|url = http://books.google.com.co/books?printsec=frontcover&vid=LCCN88028708&redir_esc=y#v=onepage&q&f=false
+|edición = 1.ª
+|lugar = Cambridge, Inglaterra
+|editorial = Cambridge university press
+|idioma = inglés
+|isbn = 0521343542
+|oclc = 18519928
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Bennett}}
+|apellido2 = {{Versalitas|Donohue}}
+|apellido3 = {{Versalitas|Schneider}}
+|apellido4 = {{Versalitas|Voit}}
+|nombre = Jeffrey
+|nombre2 = Megan
+|nombre3 = Nicholas
+|nombre4 = Mark
+|año = 2007
+|título = The cosmic perspective
+|título-trad = La perspeciva cósmica
+|edición = 4.ª
+|lugar = San Fracisco, California, Estados Unidos de América
+|editorial = Pearson/Addison-Wesley
+|idioma = inglés
+|isbn = 0805392831
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Benski}}
+|apellido2 = {{Versalitas|Nienhuys}}
+|nombre = Claude
+|nombre2 = Jan Willem
+|coautor = Comité français pour l'étude des phénomènes paranormaux
+|año = 1996
+|año-original = 1995
+|título = The "Mars effect" — A French test of over 1,000 sports champions
+|url = https://archive.org/details/marseffectfrench0000unse
+|título-trad = El «efecto Marte» — Una prueba francesa sobre más de 1000 campeones mundiales
+|lugar = Amherst, Nueva York, Estados Unidos de América
+|editorial = Prometheus Books
+|idioma = inglés
+|isbn = 0879759887
+|oclc = 33276572
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Buck}}
+|apellido2 = {{Versalitas|Schaffner}}
+|apellido3 = {{Versalitas|Suppe}}
+|nombre = Roger C.
+|nombre2 = Kenneth F.
+|nombre3 = Frederick
+|coautor = Philosophy of Science Association
+|año = 1978
+|título = Proceedings of the Biennial Meeting of the Philosophy of Science Association
+|título-trad = Actas de la Reunión Bienal de la Asociación de Filosofía y Ciencias
+|url = http://www.open.uwi.edu/sites/default/files/bnccde/index.htm
+|volumen = Vol. 1
+|capítulo = Chapter 7: science and technology: public attitudes and understanding
+|capítulo-trad = Capítulo 7 — Ciencia y tecnología: la actitud del público y su comprensión
+|url-capítulo = http://www.nsf.gov/statistics/seind06/c7/c7s2.htm#c7s2l3
+|urlarchivo = https://wayback.archive-it.org/5902/20150818094952/http://www.nsf.gov/statistics/seind06/c7/c7s2.htm
+|fechaarchivo = 18 de agosto de 2015
+|lugar = Reidel u. a.
+|editorial = Dordecth u. a.
+|idioma = inglés
+|isbn = 9780917586057
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Cassirer}}
+|nombre = Ernst
+|año = 1965
+|título = Wesen und wirkung des symbolbegriffs
+|título-trad = Naturaleza y concepto efectivos del símbolo
+|lugar = Darmstadt
+|editorial = Wissenschaftliche Buchgesellschaft
+|idioma = alemán
+|isbn = 3534124812
+|oclc = 883058
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Cassirer}}
+|nombre = Ernst
+|año = 1994
+|título = Zur modernen Physik
+|título-trad = Sobre física moderna
+|lugar = Darmstadt
+|editorial = Wissenschaftliche Buchgesellschaft
+|idioma = alemán
+|isbn = 3534002733
+|oclc = 75417216
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Carriço Marques de Moura Belo}}
+|nombre = Catarina
+|año = 2007
+|título = Chance and determinism in Avicenna and Averroës
+|título-trad = El azar y el determinismo en Avicena y Averroes
+|serie = Islamic philosophy, theology and science
+|volumen = Vol. 69
+|lugar = Leiden, Países Bajos
+|editorial = Brill
+|idioma = inglés
+|isbn = 9004155872
+|oclc = 237124875
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Carroll}}
+|nombre = Robert Todd
+|año = 2003
+|año-original = The skeptic's dictionary — A collection of strange beliefs, amusing deceptions, and dangerous delusions
+|título = Diccionario del escéptico — Una colección de extrañas creencias, divertidas decepciones y peligrosos delirios
+|lugar = Hoboken, Nueva Jersey, Estados Unidos
+|editorial = Wiley Cop.
+|idioma = inglés
+|isbn = 0471272426
+|oclc = 441899911
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Cassier}}
+|nombre = Ernst
+|año = 1965
+|año-original = 1956
+|título = Wesen und Wirkung des Symbolbegriffs
+|título-trad = Esencia y efecto del concepto simbólico
+|lugar = Darmstadt
+|editorial = Wissenschaftliche Buchgesellschaft
+|idioma = alemán
+|isbn = 9783534124817
+|oclc = 883058
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Caverini}}
+|apellido2 = {{Versalitas|Fabré}}
+|apellido3 = {{Versalitas|González}}
+|nombre = Jean-Paul
+|nombre2 = Jean-Marc
+|nombre3 = Michel
+|año = 1990
+|título = Cognitive biases
+|título-trad = Sesgos cognitivos
+|serie = Advances in psychology (Amsterdam, Netherlands)
+|volumen = Vol. 86
+|lugar = Ámsterdam, Países Bajos
+|editorial = North-Holland
+|idioma = inglés
+|isbn = 0444884130
+|oclc = 21521577
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Cogan}}
+|nombre = Robert
+|año = 1998
+|título = Critical thinking — Step by step
+|url = https://archive.org/details/criticalthinking0000coga
+|título-trad = Pensamiento crítico — Paso a paso
+|lugar = Lanham, Estados Unidos de América
+|editorial = University Press of America
+|idioma = inglés
+|isbn = 0761810676
+|oclc = 38304343
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Eysenck}}
+|apellido2 = {{Versalitas|Nias}}
+|nombre = H. J.
+|nombre2 = D. K. B.
+|año = 1984
+|título = Astrology: science or superstition?
+|título-trad = Astrología: ¿ciencia o superstición?
+|lugar = Harmondsworth, Reino Unido
+|editorial = Penguin Books
+|idioma = inglés
+|isbn = 0140223975
+|oclc = 11031588
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Gauquelin}}
+|nombre = Michel
+|año = 1955
+|título = L'influence des astres: étude critique et expérimentale
+|título-trad = La influencia de los astros: estudio crítico y experimental
+|lugar = París, Francia
+|editorial = Éditions du Dauphin
+|idioma = francés
+|oclc = 459269495
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Gieser}}
+|nombre = Suzanne
+|año = 2005
+|título = The innermost kernel depth psychology and quantum physics; Wolfgang Pauli's dialogue with C.G. Jung
+|url = https://archive.org/details/the-innermost-kernel-depth-psychology-and-quantum-physics-wolfgang-paulis-dialog
+|título-trad = El profundo núcleo de la psicología profunda y de la física cuántica; diálogo de Wolfgang Pauli con C. G. Jung
+|página = [https://archive.org/details/the-innermost-kernel-depth-psychology-and-quantum-physics-wolfgang-paulis-dialog/page/21 21]
+|lugar-publicación = Springer, Berlín
+|editorial = Heidelberg New York
+|idioma = inglés
+|isbn = 3540208569
+|oclc = 723086811
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Grim}}
+|nombre = Patrick
+|año = 1982
+|título = Philosophy of science and the occult
+|título-trad = Filosfía de la ciencia y ocultismo
+|capítulo = Objections to astrology: a statement by 186 leading scientists
+|capítulo-trad = Objeciones a la astrología: una declaración de 186 científicos destacados
+|lugar = Albany, Estados Unidos de América
+|editorial = State University of New York Press
+|isbn = 0873955722
+|oclc = 7741577
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Hurley}}
+|nombre = Patrick J.
+|año = 2005
+|año-original = 1982
+|título = A concise introduction to logic
+|título-trad = Una breve introducción a la lógica
+|lugar = Belmont, Estados Unidos de América
+|editorial = Wadsworth
+|idioma = inglés
+|isbn = 0534585051
+|oclc = 57354150
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Kremer}}
+|nombre = Richard
+|año = 1990
+|mes = enero
+|título = Horoscopes and History. by J. D. North; A History of Western Astrology. by S. J. Tester
+|títulotrad = Los horóscopos y la historia, por J. D. North. Historia de la astrología occidental según S. J. Tester
+|publicación = Speculum
+|volumen = Vol. 65
+|número = No. 1
+|páginas = 206-209
+|editorial = Medieval Academy of America
+|idioma = inglés
+|id = {{JSTOR|2864524}}
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Long}}
+|nombre = A. A.
+|año = 2005
+|título = Science and speculation: studies in Hellenistic theory and practice
+|título-trad = Ciencia y especulación: estudios en la teoría y práctica helenísticas
+|páginas = 165-191
+|capítulo = 6. Astrology: arguments pro and contra
+|capítulo-trad = 6. Astrología: argumentos en pro y en contra
+|lugar = Cambridge, Estados Unidos de América
+|editorial = Cambridge University Press
+|apellido-editor = {{Versalitas|Barnes}}
+|nombre-editor = Jonathan
+|idioma = inglés
+|isbn = 9780521022187
+|oclc = 62226456
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Pingree}}
+|nombre = David
+|fecha = 18 de diciembre de 1978
+|título = Indian astronomy
+|títulotrad = Astronomía hindú
+|publicación = Proceedings of the American Philosophical Society
+|volumen = Vol. 122
+|número = No. 6
+|páginas = 316-364
+|editorial = American Philosophical Society
+|idioma = inglés
+|id = {{JSTOR|986451}}
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Popper}}
+|nombre = Karl R.
+|año = 2004
+|año-original = 1962
+|título = Conjectures and refutations — The growth of scientific knowledge
+|título-trad = Conjeturas y refutaciones — El crecimiento del conocimiento científico
+|lugar = Londres, Reino Unido
+|editorial = Toutledge
+|idioma = inglés
+|isbn = 0415285941
+|oclc = 488779822
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Schick}}
+|nombre = Theodore
+|año = 2000
+|título = Readings in the philosophy of science — From positivism to postmodernism
+|url = https://archive.org/details/readingsinphilos0000schi
+|título-trad = Lecturas en filosofía de la ciencia — Desde el positivismo al postmodernismo
+|lugar = Mountain View, Estados Unidos de América
+|editorial = Mayfield Publisher
+|idioma = inglés
+|isbn = 0767402774
+|oclc = 41951220
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Smith}}
+|nombre = Jonathan C.
+|año = 2010
+|año-original = 2009
+|título = Pseudoscience and extraordinary claims of the paranormal — A critical thinker's toolkit
+|título-trad = Pseudociencia y afirmaciones extraordinarias de lo paranormal — Caja de herramientas de un pensador crítico
+|lugar = Malden, Estados Unidos de América
+|editorial = Wiley-Blackwell
+|idioma = inglés
+|isbn = 9781405181235
+|oclc = 319499491
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Stephenson}}
+|nombre = F. Richard
+|fecha = 26 de junio de 1980
+|título = Chinese roots of modern astronomy
+|títulotrad = Raíces chinas de la astronomía moderna
+|publicación = New Scientist
+|volumen = Vol. 86
+|número = No. 1207
+|páginas = 380-383
+|ubicación = Nueva York, Estados Unidos de América
+|editorial = Publications Expediting Inc.
+|idioma = inglés
+|issn = 00286664
+}}
+
+==== Conferencias ====
+
+*{{cita libro |apellido = {{Versalitas|Khun}}
+|nombre = Thomas
+|año = 1970
+|año-original = 1965
+|título = Criticism and the growth of knowledge
+|título-trad = La crítica y el crecimiento del conocimiento
+|lugar = Cambridge, Inglaterra
+|editorial = Cambridge University Press
+|apellido-editor = {{Versalitas|Lakatos}}
+|apellido-editor2 = {{Versalitas|Musgrave}}
+|nombre-editor = Imre
+|nombre-editor2 = Alan
+|idioma = inglés
+|isbn = 0521078261
+|oclc = 94900
+|cita = Publicación de conferencia
+|url = https://archive.org/details/criticismgrowtho00inte
+}}
+
+==== Enciclopedias ====
+
+*{{cita libro
+|máscaraautor =
+|apellido = {{Versalitas|Dean}}
+|apellido2 = {{Versalitas|Kelly}}
+|apellido3 = {{Versalitas|Mather}}
+|apellido4 = {{Versalitas|Smith}}
+|nombre = Geoffrey
+|nombre2 = Ivan W.
+|nombre3 = Arthur
+|nombre4 = Rudolf
+|año = 2002
+|título = The skeptic encyclopedia of pseudoscience
+|título-trad = La enciclopedia escéptica de pseudociencia
+|volumen = Vol. Uno
+|capítulo = Astrology
+|capítulo-trad = Astrología
+|lugar = Santa Bárbara, Estados Unidos de América
+|editorial = ABC-CLIO
+|apellido-editor = {{Versalitas|Shermer}}
+|nombre-editor = Michael
+|idioma = inglés
+|isbn = 1576076539
+|oclc = 192175643
+}}
+
+*{{cita enciclopedia
+|apellidos = {{Versalitas|Saliba}}
+|nombre = George
+|enciclopedia = Encyclopædia Iranica
+|título = Avicenna viii. Mathematics and physical sciences
+|idioma = inglés
+|url = http://www.iranicaonline.org/articles/avicenna-viii
+|fechaacceso = 28 de noviembre de 2014
+|fecha = 17 de agosto de 2011
+|año = 2011
+|editorial = Encyclopædia Iranica
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Selin}}
+|nombre = Helaine
+|año = 2008
+|título = Encyclopaedia of the history of science, technology, and medicine in non-western cultures
+|url = https://archive.org/details/encyclopaediaofh0000unse
+|título-trad = Enciclopedia de la historia de la ciencia, tecnología y medicina en las culturas no occidentales
+|lugar = Dorchet, Boston, Estados Unidos de América
+|editorial = Kluwer Academic
+|idioma = inglés
+|isbn = 0792340663
+|oclc = 35627522
+}}
+
+*{{cita enciclopedia
+|apellidos = {{Versalitas|Stravinskas}}
+|nombre = Peter M. J.
+|enciclopedia = Our Sunday visitor's Catholic encyclopedia
+|idioma = inglés
+|año = 1998
+|editorial = Our Sunday Visitor
+|ubicación = Huntington, Indiana, Estados Unidos de América
+|isbn = 0879736690
+|oclc = 39933054
+}}
+
+*{{cita enciclopedia
+|enciclopedia = The New Encyclopædia Britannica
+|idioma = inglés
+|año = 1974
+|editorial = Encyclopædia Britannica
+|volumen = Vol. 5
+|ubicación = Chicago, Estados Unidos de América
+|isbn = 0852293151
+|oclc = 174184655
+|página = 916
+}}
+
+*{{cita enciclopedia
+|apellidos = {{Versalitas|Thornton}}
+|nombre = Stephen
+|coautores = {{Versalitas|Zalta}}, Edward
+|enciclopedia = Stanford Encyclopedia of Philosophy
+|título = Karl Popper
+|idioma = inglés
+|url = http://plato.stanford.edu/entries/popper/
+|fechaacceso = 4 de diciembre de 2014
+|fecha = 5 de febrero de 2013
+|año = 2013
+|editorial = Starnfor University
+}}
+
+==== Históricos ====
+
+*{{cita libro
+|apellido = {{Versalitas|Allen}}
+|nombre = Don Cameron
+|año = 1966
+|año-original = 1941
+|título = The star-crossed renaissance; the quarrel about astrology and its influence in England
+|título-trad = El renacimiento de la buena estrella; la disputa en Inglaterra acerca de la astrología y su influencia
+|lugar = Nueva York, Estados Unidos de América
+|editorial = Octagon Books
+|idioma = inglés
+|oclc = 712005
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Porter}}
+|nombre = Roy
+|año = 2001
+|título = Enlightenment — Britain and the creation of the modern world
+|título-trad = Ilustración — Gran Bretaña y la creación del mundo moderno
+|lugar = Londres, Inglaterra
+|editorial = Penguin Books
+|idioma = inglés
+|isbn = 014025028X
+|oclc = 494530706
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Aveni}}
+|apellido2 = {{Versalitas|Milone}}
+|nombre = David H.
+|nombre2 = Eugene F.
+|año = 2005
+|título = Exploring ancient skies: an encyclopedic survey of archaeoastronomy
+|url = https://archive.org/details/exploringancient0000kell
+|título-trad = Explorando los cielos antiguos: estudio enciclopédico de arqueoastronomía
+|lugar = Nueva York
+|editorial = Springer
+|idioma = inglés
+|formato = Libro-e
+|isbn = 9780387953106
+|oclc = 46937593
+|resumen = http://www.goodreads.com/review/show/500690725
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Barton}}
+|nombre = Tamsyn
+|año = 1995
+|año-original = 1994
+|título = Ancient astrology
+|título-trad = Astrología antigua
+|serie = Sciences of antiquity
+|lugar = Londres y Nueva York
+|editorial = Routledge
+|idioma = inglés
+|isbn = 0415080665
+|oclc = 612913005
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Biruni}}
+|nombre = Muhammad ibn Ahmad
+|año = 1879
+|título = The chronology of ancient nations
+|título-trad = Cronología de las naciones antiguas
+|capítulo = Capítulo VIII
+|url = https://lccn.loc.gov/01006783
+|lugar = Londres
+|editorial = W. H. Allen and co., para el Fondo de traducciones de Gran Bretaña e Irlanda
+|idioma = inglés
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Burgess}}
+|nombre = James
+|año = 1893
+|mes = octubre
+|título = Notes on hindu astronomy and the history of our knowledge of it
+|títulotrad = Apuntes sobre la astronomía hindú y la historia de nuestro conocimiento de la misma
+|publicación = The Journal of the Royal Asiatic Society of Great Britain and Ireland
+|páginas = 717-761
+|editorial = Cambridge University Press
+|idioma = inglés
+|id = {{JSTOR|25197168}}
+|fechaacceso = 19 de nomviembre de 2014
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Campion}}
+|nombre = Nicholas
+|año = 1982
+|título = An introduction to the history of astrology
+|título-trad = Introducción a la historia de la astrología
+|lugar-publicación = Londres
+|editorial = Institute for the study of cycles in world affairs
+|idioma = inglés
+|isbn = 9780950841205
+|oclc = 60073486
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Campion}}
+|nombre = Nicholas
+|año = 2008
+|título = The dawn of astrology: a cultural history of Western astrology
+|título-trad = El ocaso de la astrología: historia cultural de la astrología occidental
+|lugar-publicación = Londres
+|editorial = Bloomsbury Academic Continuum
+|idioma = inglés
+|isbn = 9781847252241
+|oclc = 865585017
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Campion}}
+|nombre = Nicholas
+|año = 2009
+|título = History of western astrology — The Medieval and modern worlds
+|título-trad = Historia de la astrología occidental — Los mundos medieval y moderno
+|volumen = Vol. II
+|lugar = Londres
+|editorial = Continuum
+|idioma = inglés
+|isbn = 9781441181299
+|oclc = 698951080
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Coopland}}
+|nombre = George William
+|año = 1952
+|título = Nicole Oresme and the astrologers; a study of his Livre de divinacions
+|título-trad = Nicolás Oresme y los astrólogos: estudio de su ''Livre de divinacions''
+|lugar = Cambridge, Estados Unidos de América
+|editorial = Harvard University Press
+|idioma = inglés
+|oclc = 4013560
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Cummins}}
+|nombre = Alexander
+|año = 2012
+|título = The starry rubric: seventeenth-century english astrology and magic
+|título-trad = La firma estelar: astrología y magia inglesas del siglo XVII
+|lugar = Francia
+|editorial = Hadean press
+|idioma = inglés
+|isbn = 9781907881275
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Dietrich}}
+|nombre = Thomas K.
+|año = 2005
+|título = The origin of culture
+|título-trad = El origen de la cultura
+|lugar = Austin, Texas, Estados Unidos de América
+|editorial = Turn Key Books
+|idioma = inglés
+|isbn = 0976498162
+|oclc = 71210003
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Firpo}}
+|apellido2 = {{Versalitas|Quaglioni}}
+|nombre = Luigui
+|nombre2 = Diego
+|año = 1993
+|título = Il processo di Giordano Bruno
+|título-trad = El proceso de Giordano Bruno
+|serie = Profili (Salerno editrice)
+|volumen = Vol. 15
+|lugar = Roma
+|editorial = Salerno
+|idioma = italiano
+|isbn = 8884021359
+|oclc = 31006021
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Harkness}}
+|nombre = Deborah E.
+|año = 2007
+|título = The Jewel house: Elizabethan London and the scientific revolution
+|url = https://archive.org/details/jewelhouseelizab0000hark
+|título-trad = La casa de la joya: el Londres isabelino y la revolución científica
+|lugar = New Haven, Inglaterra
+|editorial = Yale university press
+|idioma = inglés
+|isbn = 9780300111965
+|oclc = 804324849
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Hess}}
+|nombre = Peter M. J.
+|año = 2007
+|título = Catholicism and science
+|url = https://archive.org/details/catholicismscien0000hess
+|título-trad = Catolicismo y ciencia
+|lugar = Westport, Estados Unidos de América
+|editorial = Greenwood
+|idioma = inglés
+|isbn = 9780313331909
+|oclc = 141384750
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Holden}}
+|nombre = James Herschel
+|año = 2006
+|año-original = 1996
+|título = A history of horoscopic astrology
+|título-trad = Historia de la astrología horoscópica
+|edición = 2. ª
+|lugar = Tempe, Arizona, Estados Unidos de América
+|editorial = American Federation of Astrologers
+|idioma = inglés
+|isbn = 9780866904636
+|oclc = 85812278
+|resumen = http://www.goodreads.com/review/show/1071568033
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Houlding}}
+|nombre = Deborah
+|año = 2010
+|título = Essays on the History of Western Astrology
+|título-trad = Ensayos sobre la historia de la astrología occidental
+|editorial = STA
+|idioma = inglés
+}}
+
+*{{cita libro
+|año = 1977
+|título = Hesiod — Homeric hymns — Epic cycle — Homerica
+|título-trad = Hesíodo — Himnos homéricos — Ciclo épico — Homero
+|serie = Loeb classical library
+|volumen = Vol. 57
+|páginas = 663-667
+|edición = Reimpreso
+|lugar = Cambridge, Masachuset, Estados Unidos de América
+|editorial = Havard University Press
+|apellido-editor = {{Versalitas|Hugh G.}}
+|nombre-editor = Evelyn-White (traductora)
+|idioma = griego antiguo e inglés
+|isbn = 9780674990630
+|oclc = 630659347
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Hughes}}
+|nombre = Richard
+|año = 2004
+|título = Lament, death, and destiny
+|título-trad = Lamentos, muerte y destino
+|serie = Studies in biblical literature
+|volumen = Vol. 68
+|página = 87
+|lugar = Nueva York, Estados Unidos de América
+|editorial = Lang Publisher
+|idioma = inglés
+|isbn = 9780820470962
+|oclc = 53831108
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Luhrmann}}
+|nombre = Tanya M.
+|año = 1989
+|título = Persuasions of the witch's craft: ritual magic in contemporary England
+|título-trad = Convicciones en el oficio de bruja: la magia ritual en la Inglaterra contemporánea
+|páginas = 147-151
+|lugar = Cambridge, Estados Unidos de América
+|editorial = Harvard University Press
+|idioma = inglés
+|isbn = 0674663233
+|oclc = 18834565
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Marshack}}
+|nombre = Alexander
+|año = 1991
+|título = The roots of civilization: the cognitive beginnings of man's first art, symbol and notation
+|título-trad = Las raíces de la civilización: los inicios cognitivos de la primera arte, símbolo y notación humanas
+|lugar = Mount Kisco, Nueva York, Estados Unidos de América
+|editorial = Moyor Bell
+|idioma = inglés
+|isbn = 9781559210416
+|oclc = 23649871
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|North}}
+|nombre = John David
+|año = 1986
+|título = Horoscopes and history
+|título-trad = Horóscopos e historia
+|capítulo = The eastern origins of the Campanus (Prime Vertical) method. Evidence from al-Bīrūnī
+|capítulo-trad = Los orígenes del método Campano (Prima vertical). Evidencia de Al-Biruni
+|editorial = Instituto Warburg
+|idioma = inglés
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Parker}}
+|apellido2 = {{Versalitas|Parker}}
+|nombre = Derek
+|nombre2 = Julia
+|año = 1984
+|título = A history of astrology
+|título-trad = Historia de la astrología
+|lugar = Londres
+|editorial = Deutsch
+|idioma = inglés
+|isbn = 9780233975764
+|oclc = 10201660
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Pingree}}
+|nombre = David Edwin
+|año = 1981
+|título = Jyotihsastra: astral and mathematical literature
+|título-trad = Jyotihsastra: literatura astral y matemática
+|serie = A history of indian literature: scientific and technical literature
+|volumen = vol. VI Fasc. 4
+|página = 81
+|apellido-editor = Gonda
+|apellido-editor2 = Harrassowitz
+|nombre-editor = Jan
+|nombre-editor2 = Otto
+|idioma = inglés
+|isbn = 3447021659
+|oclc = 489728322
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Pingree}}
+|nombre = David Edwin
+|año = 2001
+|mes = verano
+|título = From Alexandria to Baghdad to Byzantium. The Transmission of Astrology
+|títulotrad = De Alejandría a Bagdad a Bizancio. La transmisión de la astrología
+|publicación = International Journal of the Classical Tradition
+|volumen = Vol. 8
+|número = No. 1
+|páginas = 3-37
+|editorial = Springer
+|idioma = inglés
+|doi = 10.1007/bf02700227
+|id = {{JSTOR|30224155}}
+|fechaacceso = 19 de noviembre de 2014
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Robbins}}
+|nombre = Frank Egleston
+|año = 1940
+|título = Ptolomey Tetrabiblos
+|título-trad = Tetrabiblos por Claudio Ptolomeo
+|serie = Loeb classical library
+|lugar = Cambridge, Masachuset, Estados Unidos de América
+|editorial = Harvad University Press
+|idioma = inglés
+|isbn = 0674994795
+|oclc = 308121
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Saliba}}
+|nombre = George
+|año = 1994
+|título = A history of Arabic astronomy — Planetary theories during the golden age of Islam
+|título-trad = Historia de la astronomía árabe — Teorías planetarias durante la edad de oro del islam
+|serie = New York University studies in Near Eastern civilization
+|volumen = No. 19
+|lugar = Nueva York, Estados Unidos de América
+|editorial = New York University Press
+|idioma = inglés
+|isbn = 0814780237
+|oclc = 35666761
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Tester}}
+|nombre = S. Jim
+|año = 1999
+|año-original = 1987
+|título = The history of western astrology
+|título-trad = La historia de la astrología occidental
+|lugar = Woodbridge, Suffolk Coastal, Reino Unido
+|editorial = Boydell
+|idioma = inglés
+|isbn = 0851152554
+|oclc = 896734696
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Vanderjagt}}
+|nombre = Arie Johan
+|año = 1985
+|título = Laurens Pignon, OP, confessor of Philip the Good — Ideas on jurisdiction and the estates — Including the texts of his treatises and Durand of St. Pourçain's De origine iurisdictionum
+|título-trad = Laurens Pignon, OP, confesor de [[Felipe el Bueno]] — Ideas sobre la jurisdicción y los estamentos — Incluye los textos de sus tratados y de Durand de Saint Pourçain «De origine iurisdictionum»
+|lugar = Venlo; Países Bajos
+|editorial = J. Miélot
+|idioma = inglés
+|isbn = 9070474026
+|oclc = 18989518
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Veenestra}}
+|apellido2 = {{Versalitas|Pignon}}
+|nombre = Jan R.
+|nombre2 = Laurens
+|año = 1997
+|título = Magic and divination at the courts of Burgundy and France — Text and context of Laurens Pignon's Contre les devineurs (1411)
+|título-trad = La magia y la adivinación en las cortes de Borgoña y Francia — Texto y contexto de la obra “Contre les devineurs” (Contra los adivinadores) de Laurens Pignon (1411)
+|serie = Brill's studies in intellectual history
+|volumen = Vol. 83
+|lugar = Leiden, Países Bajos; Nueva York, Estados Unidos de América
+|editorial = Brill
+|idioma = inglés
+|isbn = 9789004109254
+|oclc = 367395678
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Weidner}}
+|nombre = E. F.
+|año = 1928-1929
+|título = Historisches material in der babylonischen Omnia-Literatur
+|título-trad = Material histórico en la Omnia-Literatur babilónica
+|volumen = Vol. 231 y 236
+|lugar = Leipzig, Alemania
+|editorial = Bruno Meissner
+|idioma = alemán
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Wedel}}
+|nombre = Theodore Otto
+|año = 2003
+|año-original = 1968
+|título = Medieval attitude toward astrology, particularly in England, 1920
+|título-trad = Actitud medial hacia la astrología, particularmente en Inglaterra, 1920
+|páginas = 131-156
+|capítulo = 9: Astrology in Gower and Chaucer
+|capítulo-trad = 9: Astrología en Gower y Cahucer
+|lugar = Hamden
+|editorial = Archon Books
+|idioma = inglés
+|oclc = 654910
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Werner}}
+|nombre = Karel
+|año = 1993
+|título = The circle of stars: an introduction to indian astrology by Valerie J. Roebuck
+|títulotrad = El círculo de estrellas: introducción a la astrología india por Valerie J. Roebuck
+|publicación = Bulletin of the School of Oriental and African Studies, University of London
+|volumen = Vol. 56
+|número = No. 3
+|páginas = 645-646
+|editorial = Cambridge University Press
+|idioma = inglés
+|doi = 10.2307/620756
+|id = {{JSTOR|620756}}
+|fechaacceso = 19 de noviembre de 2014
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Wood}}
+|nombre = Chauncey
+|año = 1970
+|título = Chaucer and the country of the stars: poetic uses of astrological imagery
+|url = https://archive.org/details/chausercountryof0000unse
+|título-trad = Chaucer y el país de las estrellas: usos poéticos de la imaginería astrológica
+|página = [https://archive.org/details/chausercountryof0000unse/page/5 5]
+|lugar = Princenton, Estados Unidos de América
+|editorial = Princeton University Press
+|idioma = inglés
+|isbn = 0691061726
+|oclc = 58383
+}}
+
+*{{cita libro
+|apellido = {{Versalitas|Xiaochum}}
+|apellido2 = {{Versalitas|Kistemaker}}
+|nombre = Sun
+|nombre2 = Jacob
+|año = 1997
+|título = The Chinese sky during the Han — Constellating stars and society
+|título-trad = El cielo chino durante la dinastía Han — Catasterizando estrellas y sociedad
+|serie = Sinica Leidensia
+|volumen = Vol. 38
+|lugar = Leiden, Holanda
+|editorial = Brill
+|idioma = inglés
+|isbn = 9789004107373
+|oclc = 36130680
+}}
+
+=== Revistas ===
+
+==== Astrológicas ====
+
+*{{cita publicación
+|apellidos = {{Versalitas|Kassell}}
+|nombre = Lauren
+|año = 2010
+|mes = junio
+|título = Stars, spirits, signs: towards a history of astrology 1100–1800
+|títulotrad = Estrellas, humores y signos: aproximación a una historia de la astrología entre 1100 y 1800
+|publicación = Studies in history and philosophy of science. Part C: studies in history and philosophy of biological and biomedical sciences
+|volumen = Vol. 41
+|número = No. 2
+|páginas = 67-69
+|idioma = inglés
+|doi = 10.1016/j.shpsc.2010.04.001
+|editorial = Elsevier
+|fechaacceso = 9 de noviembre de 2014
+|suscripción = sí
+}}
+
+==== Científicas ====
+
+*{{cita publicación
+|apellidos = {{Versalitas|Adorno}}
+|apellidos2 = Theodor W.
+|año = 1974
+|mes = Primavera
+|título = The stars down to earth: the Los Angeles Times astrology column
+|títulotrad = Las estrellas descienden a la tierra: la columna astrológica de ''Los Angeles Times''
+|publicación = Telos
+|volumen = Vol. 1974
+|número = No. 19
+|páginas = 19-30
+|ubicación = Los Ángeles
+|idioma = inglés
+|doi = 10.3817/0374019013
+|fechaacceso = 14 de julio de 2015
+|suscripción = sí
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Allum}}
+|nombre = Nick
+|fecha = 13 de diciembre de 2010
+|título = What makes some people think astrology is scientific?
+|títulotrad = ¿Qué hace que algunas personas piensen que la astrología es científica?
+|publicación = Science Communication
+|volumen = Vol. 33
+|número = No. 3
+|páginas = 341-366
+|ubicación = Colchester, Reino Unido
+|editorial = Universidad de Essex
+|idioma = inglés
+|doi = 10.1177/1075547010389819
+|fechaacceso = 4 de diciembre de 2014
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Carlson}}
+|nombre = Shawn
+|año = 1985
+|mes = diciembre
+|título = A double-blind test of astrology
+|títulotrad = Una prueba de doble ciego a la astrología
+|url = http://muller.lbl.gov/papers/Astrology-Carlson.pdf
+|publicación = Nature
+|volumen = Vol. 318
+|página = 419-425
+|editorial = Nature Publishing Group
+|fecha-publicación = 5 de diciembre de 1985
+|idioma = inglés
+|doi = 10.1038/318419a0
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Dean}}
+|apellidos2 = {{Versalitas|Kelly}}
+|nombre = Geoffrey
+|nombre2 = Ivan W.
+|año = 2003
+|mes = Junio-julio
+|título = Is Astrology Relevant to Consciousness and Psi?
+|títulotrad = ¿Es la astrología relevante para la consciencia y la psique?
+|url = http://www.imprint.co.uk/pdf/Dean.pdf
+|publicación = Journal of Consciousness Studies
+|volumen = Vol. 10
+|número = Nos. 6-7
+|páginas = 175-198
+|editorial = Imprint Academic
+|apellidos-editor = Alcock
+|apellidos-editor2 = Burns
+|apellidos-editor3 = Freeman
+|nombre-editor = James
+|nombre-editor2 = Jean
+|nombre-editor3 = Anthony
+|idioma = inglés
+|fechaacceso = 11 de diciembre de 2014
+|urlarchivo = https://web.archive.org/web/20160926152556/http://www.imprint.co.uk/pdf/Dean.pdf
+|fechaarchivo = 26 de septiembre de 2016
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Graubad}}
+|nombre = Mark
+|año = 1953
+|título = Astrology and alchemy: two fossile sciences
+|títulotrad = Astrología y alquimia: dos ciencias fósiles
+|url = http://onlinelibrary.wiley.com/doi/10.1525/aa.1954.56.6.02a00700/pdf
+|publicación = American Anthropologist
+|volumen = Vol. 56
+|número = No. 6
+|idioma = inglés
+|formato = pdf
+|doi = 10.1525/aa.1954.56.6.02a00700
+|fechaacceso = 14 de julio de 2015
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Hartman}}
+|apellidos2 = {{Versalitas|Reuter}}
+|apellidos3 = {{Versalitas|Nyborg}}
+|nombre = Peter
+|nombre2 = Martin
+|nombre3 = Helmuth
+|año = 2006
+|mes = mayo
+|título = The relationship between date of birth and individual differences in personality and general intelligence: a large-scale study
+|títulotrad = La relación entre la fecha de nacimiento y las diferencias individuales en la personalidad y en la inteligencia en general: un estudio a gran escala
+|publicación = Personality and individual Differences
+|volumen = Vol. 40
+|número = No. 7
+|páginas = 1349-1362
+|editorial = Elsevier
+|idioma = inglés
+|doi = 10.1016/j.paid.2005.11.017
+|fechaacceso = 2 de diciembre de 2014
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Nederman}}
+|apellidos2 = {{Versalitas|Goulding}}
+|nombre = Cary J.
+|nombre2 = James Wray
+|año = 1981
+|mes = verano
+|título = Popular occultism and critical social theory: exploring some themes in Adorno's critique of astrology and the occult
+|títulotrad = Ocultismo popular y la teoría social crítica: explorando algunos temas en la crítica de Adorno a la astrología y al ocultismo
+|publicación = Sociological Analysis
+|volumen = Vol. 42
+|número = No. 4
+|páginas = 325-332
+|ubicación = Oxford
+|editorial = [[Oxford University Press]]
+|idioma = inglés
+|doi = 10.2307/3711544
+|fechaacceso = 13 de julio de 2015
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Nickerson}}
+|nombre = Raymond S.
+|año = 1998
+|mes = Junio
+|título = Confirmation bias: A ubiquitous phenomenon in many guises
+|títulotrad = El sesgo de confirmación: un fenómeno omnipresente en muchas formas
+|publicación = Review of General Psychology
+|volumen = Vol. 2
+|número = No. 2
+|páginas = 175-220
+|editorial = American Psychological Association
+|idioma = inglés
+|doi = 10.1037/1089-2680.2.2.175
+|fechaacceso = 4 de diciembre de 2014
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Vanden Broecke}}
+|nombre = Steven
+|año = 2001
+|título = Dee, Mercator, and Louvain instrument making: an undescribed astrological disc by Gerard Mercator (1551)
+|títulotrad = Instrumentos de Dee, Mercator y Lovain: un disco astrológico no descrito por Gerardus Mercator
+|url = http://www.mhs.ox.ac.uk/staff/saj/hood-astrology/
+|publicación = Annals of science
+|volumen = Vol. 58
+|número = No. 3
+|páginas = 219-240
+|ubicación = Soro
+|editorial = Taylor & Francis online
+|fecha-publicación = 5 de noviembre de 2010 (en línea)
+|idioma = inglés
+|doi = 10.1080/00033790016703
+|fechaacceso = 18 de noviembre de 2014
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Wright}}
+|nombre = Peter
+|año = 1975
+|mes = Noviembre
+|título = Astrology and science in seventeenth-century England
+|títulotrad = La astrología y la ciencia en la Inglaterra del sigo XVII
+|publicación = Social Studies of Science
+|volumen = Vol. 5
+|número = No. 4
+|páginas = 399-422
+|idioma = inglés
+|doi = 10.1177/030631277500500402
+}}
+
+==== Filosóficas ====
+
+*{{cita publicación
+|apellidos = {{Versalitas|Thagard}}
+|nombre = Paul R.
+|año = 1978
+|título = Why astrology is a pseudoscience
+|títulotrad = El por qué la astología es una pseudociencia
+|url = http://cogsci.uwaterloo.ca/Articles/astrology.pdf
+|publicación = Proceedings of the Biennial Meeting of the Philosophy of Science Association
+|volumen = Vol. 1978
+|número = No. Uno
+|editorial = Philosophy of Science Association
+|idioma = inglés
+|formato = pdf
+|id = {{JSTOR|192639}}
+|fechaacceso = 9 de diciembre de 2014
+}}
+
+==== Históricas ====
+
+*{{cita publicación
+|apellidos = {{Versalitas|Pingree}}
+|nombre = David
+|año = 1963
+|mes = Junio
+|título = Astronomy and Astrology in India and Iran
+|títulotrad = Astronomía y astrología en India e Irán
+|publicación = Isis
+|volumen = Vol. 54
+|número = No. 2
+|páginas = 229-246
+|editorial = The University Chicago Press
+|idioma = inglés
+|doi = 10.1086/349703
+|id = {{JSTOR|228540}}
+|fechaacceso = 19 de noviembre de 2014
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Pont}}
+|nombre = Graham
+|año = 2004
+|mes = abril
+|título = Philosophy and science of music in Ancient Greece
+|títulotrad = Filosofía y ciencia de la música en la Antigua Grecia
+|publicación = Nexus Network Journal
+|volumen = Vol. 6
+|número = No. 1
+|páginas = 17-29
+|editorial = Birkhäuser-Verlag
+|fecha-publicación = 1 de abril de 2004
+|idioma = inglés
+|formato = pdf
+|issn = 15905896
+|doi = 10.1007/s00004-004-0003-x
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Rochberg-Halton}}
+|nombre = F.
+|año = 1988
+|mes = Enero-marzo
+|título = Elements of the babylonian contribution to hellenistic astrology
+|títulotrad = Elementos de la contribución babilónica a la astrología helenística
+|volumen = Vol. 108
+|número = No. 1
+|páginas = 51-62
+|editorial = Journal of the American Oriental Society
+|idioma = inglés
+|id = {{JSTOR|603245}}
+|fechaacceso = 14 de noviembre de 2014
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Thorndike}}
+|nombre = Lynn
+|año = 1955
+|mes = septiembre
+|título = The true place of astrology in the history of science
+|títulotrad = El verdadero lugar de la astrología en la historia de la ciencia
+|publicación = Isis
+|volumen = Vol. 46
+|número = No. 3
+|páginas = 273-278
+|ubicación = Chicago
+|editorial = The University Chicago Press en nombre de The History of Science Society
+|idioma = inglés
+|id = {{JSTOR|226346}}
+|fechaacceso = 15 de julio de 2015
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Vanden Broecke}}
+|nombre = Steven
+|año = 2001
+|título = Dee, Mercator, and Louvain instrument making: an undescribed astrological disc by Gerard Mercator (1551)
+|títulotrad = Instrumentos de Dee, Mercator y Lovain: un disco astrológico no descrito por Gerardus Mercator
+|url = http://www.mhs.ox.ac.uk/staff/saj/hood-astrology/
+|publicación = Annals of science
+|volumen = Vol. 58
+|número = No. 3
+|páginas = 219-240
+|ubicación = Soro
+|editorial = Taylor & Francis online
+|fecha-publicación = 5 de noviembre de 2010 {en línea}
+|idioma = inglés
+|doi = 10.1080/00033790016703
+|fechaacceso = 18 de noviembre de 2014
+}}
+
+*{{cita publicación
+|apellidos = {{Versalitas|Zarka}}
+|nombre = Phillippe
+|año = 2009
+|mes = enero
+|título = Astronomy and astrology
+|títulotrad = Astronomía y astrología
+|serie = The role of astronomy in society and culture
+|publicación = Proceedings of the International Astronomical Union
+|volumen = Vol. 5
+|número = Simposio S260
+|páginas = 420-450
+|editorial = D. Valls-Gabaud & Boksenberg
+|fecha-publicación = En línea 29 de junio de 2011
+|idioma = inglés
+|formato = pdf
+|doi = 10.1017/S1743921311002602
+|fechaacceso = 11 de noviembre de 2014
+}}
+
+=== Documentación en línea ===
+
+==== Enciclopedias ====
+
+*{{cita enciclopedia
+|apellidos = {{Versalitas|Hansson}}
+|nombre = Sven Ove
+|enciclopedia = Stanford encyclopedia of philosophy
+|título = Science and pseudo-science
+|idioma = inglés
+|url = http://plato.stanford.edu/entries/pseudo-science/
+|fechaacceso = 1 de diciembre de 2014
+|fecha = 10 de febrero de 2014
+}}
+
+*{{cita enciclopedia
+|apellidos = {{Versalitas|Pingree}}
+|nombre = David Edwin
+|coautores = {{Versalitas|Gillbert}}, Robert Andrew
+|enciclopedia = [[Enciclopedia británica|Encyclopædia Britannica]]
+|título = Astrology — Astrology in modern times
+|idioma = inglés
+|url = https://www.britannica.com/topic/astrology#toc35979
+|fechaacceso = 9 de noviembre de 2014
+|fecha = 11 de marzo de 2013
+}}
+
+==== Diccionarios ====
+
+*{{cita libro
+|apellido = {{Versalitas|Wiener}}
+|nombre = Phillip P.
+|año = 1973-1974
+|título = Dictionary of the history of ideas
+|título-trad = Diccionario de la historia de las ideas
+|url = http://xtf.lib.virginia.edu/xtf/view?docId=DicHist/uvaBook/tei/DicHist1.xml;brand=default;
+|lugar = Nueva York, Estados Unidos de América
+|editorial = Charles Scribner's Sons
+|idioma = inglés
+|formato = Recurso en Internet
+|isbn = 0684132931
+|oclc = 719773830
+}}
+
+==== Conferencias ====
+
+===== Científicas =====
+
+*{{Cita conferencia
+| nombre = Stephen
+| apellido = {{Versalitas|Johnston}}
+| año = 1998
+| mes = julio
+| título = The astrological instruments of Thomas Hood
+| conferencia = XVII International Scientific Instrument Symposium
+| urlconferencia = http://www.mhs.ox.ac.uk/staff/saj/hood-astrology
+| ubicación = Soro
+| fechaacceso = 17 de noviembre de 2014
+}}
+
+== Enlaces externos ==
+
+<!--'''ATENCIÓN:''' Wikipedia '''NO es un compendio de enlaces''' a páginas de aficionados. Favor de abstenerse de agregar enlaces de esa naturaleza a esta página.-->
+{{Wikcionario}}
+{{wikiquote}}
+* [http://cura.free.fr/DIAL.html CURA's Digital International Astrology Library] {{en idioma|en}} Repertorio de antiguas obras astrológicas.
+
+{{Control de autoridades}}
+
+[[Categoría:Astrología]]

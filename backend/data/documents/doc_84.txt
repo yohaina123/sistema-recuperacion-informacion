@@ -1,0 +1,57 @@
+{{Ficha de taxón 
+| name = ''Arrhenatherum''
+| image =Starr_010721-9002_Arrhenatherum_elatius.jpg 
+| image_caption = Avena (''Arrhenatherum elatius'') 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| ordo = [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Pooideae]]
+| tribus = [[Poeae]]
+| subtribus = [[Aveninae]]
+| genus = '''Arrhenatherum'''
+| genus_authority = [[P.Beauv.]]
+| subdivision_ranks = Especies
+| subdivision = Ver texto.
+}}
+'''''Arrhenatherum''''', comúnmente llamada '''[[avena]]''', es un [[genus|género]] de plantas de la familia de las [[poáceas]],<ref Name = Poa
+>(en inglés) {{cita web|url= http://delta-intkey.com/grass/www/arrhenat.htm|título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> con siete especies y subespecies.
+
+== Descripción ==
+Planta [[Planta perenne|perenne]] muy común, crece en [[Europa]] y en el litoral mediterráneo. Posee [[raíz (botánica)|raíces]] amarillentas y unos lustrosos tallos de hojas lisas y liguladas que llegan a tener 1,5 m de altura, aunque mueren en invierno. Las [[inflorescencia]]s crecen en un panículo con 2 espiguillas florales bisexuadas.
+
+== Taxonomía ==
+El género fue descrito por [[Ambroise Marie François Joseph Palisot de Beauvois]] y publicado en ''[[Essai d'une Nouvelle Agrostographie]]'' 55, 152–153. 1812.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40019924 |título= ''Arrhenatherum''|fechaacceso=14 de febrero de 2013 |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> La [[especie tipo]] es: ''[[Arrhenatherum avenaceum]]'' P. Beauv. ex Boiss.
+
+== Citología ==
+
+El [[cromosoma|número cromosómico]] básico del género es x = 7, con números cromosómicos somáticos de 2n = 14, 28 y 42, ya que hay especies [[diploide]]s y una serie [[poliploide]].<ref name = Poa/>
+;Etimología:
+''Arrhenatherum'': nombre genérico que deriva del [[idioma griego|griego]] ''arrhen'' = "masculino" y ''ather'' = "arista", en alusión a la arista del florete masculino.<ref Name = Poa/>
+
+== Especies ==
+* ''[[Arrhenatherum album]]'' (Vahl) W. D. Clayton
+* ''[[Arrhenatherum calderae]]
+* ''[[Arrhenatherum elatius]]'' (L.) Beauv. ex L. et C. Presl
+* ''[[Arrhenatherum elatius var. bulbosum]]''
+* ''[[Arrhenatherum elatius var. elatius]]''
+* ''[[Arrhenatherum kotschyii]]''
+* ''[[Arrhenatherum longifolium]]''
+* ''[[Arrhennatherum palaestinum]]''<ref>[http://www.theplantlist.org/tpl/search?q=Anthoxanthum ''Arrhenatherum'' en PlantList]</ref>
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+# Bailey, L. H. & E. Z. Bailey. 1976. Hortus Third i–xiv, 1–1290. MacMillan, New York.
+# Bor, N. L. 1960. Grass. Burma, Ceylon, India & Pakistan i–xviii, 1–767. Pergamon Press, Oxford.
+# Espejo Serna, A., A. R. López-Ferrari & J. Valdés-Reyna. 2000. Poaceae. Monocot. Mexic. Sinopsis Floríst. 10: 7–236 [and index].
+# Missouri Botanical Garden. MO Generic Names in Use
+# Sharp, D. & B. K. Simon. 2002. AusGrass: Grasses of Australia. CD-ROM, Version 1.0. CD–ROM.
+# Soreng, R. J. 2003. Arrhenatherum. In Catalogue of New World Grasses (Poaceae): IV. Subfamily Pooideae. Contr. U.S. Natl. Herb. 48: 119–121.
+# Soreng, R. J., G. Davidse, P. M. Peterson, F. O. Zuloaga, E. J. Judziewicz, T. S. Filgueiras & O. Morrone. 2003 and onwards. On-line taxonomic novelties and updates, distributional additions and corrections, and editorial changes since the four published volumes of the Catalogue of New World Grasses (Poaceae) published in Contr. U.S. Natl. Herb. vols. 39, 41, 46, and 48. http://www.tropicos.org/Project/CNWG:. In R. J. Soreng, G. Davidse, P. M. Peterson, F. O. Zuloaga, T. S. Filgueiras, E. J. Judziewicz & O. Morrone Internet Cat. New World Grasses. Missouri Botanical Garden, St. Louis.
+# Valdes, B. & H. Scholz. 2006. The Euro+Med treatment of Gramineae - a generic synopsis and some new names. Willdenowia 36(2): 657–669.
+
+{{Control de autoridades}}
+[[Categoría:Arrhenatherum| ]]

@@ -1,0 +1,186 @@
+{{otros usos|Azur (desambiguación)}}
+{{Ficha de color|
+ nombre=Azur|
+ colortexto=white|
+ hex=0080FF|
+ r=255|g=128|b=0|
+ c=100|m=50|y=0|k=0|
+ h=210|s=100&thinsp;|v=100&thinsp;
+ |source=Véase: círculo cromático RGB.
+}}
+
+[[Archivo:France moderne.svg|thumb|180px|El escudo del Reino de Francia «moderno», usado por los reyes de la [[dinastía de los Capetos]] desde el siglo&nbsp;XIV, llevaba tres [[Flor de lis|flores de lis]] de [[Oro (heráldica)|oro]] sobre [[Campo (heráldica)|campo]] (fondo) de azur]]
+
+'''Azur''' es un color que desde antiguo se ha aplicado a las coloraciones intensas intermedias entre el [[Celeste (color)|celeste]] y el [[añil|índigo]],<ref name=DicColor/> por lo que en la moderna teoría del color se puede considerar que el azur es un color [[Espectro visible|espectral]] intermedio entre el [[Cian (color)|cian]] y el [[azul]], y por lo mismo pertenece al [[círculo cromático]] natural.<ref>Maerz and Paul 1930. A Dictionary of Color</ref>
+
+Por otra parte, en [[heráldica]], '''azur''' es la denominación heráldica de un color [[azul]] intenso u oscuro.<ref>{{Cita DLE|azur}}</ref><ref name=DicColor>{{cita libro|apellidos=Gallego|nombre=Rosa|título=Diccionario Akal del color|año=2001|editorial=Akal|isbn=978-84-460-1083-8|apellidos2=Sanz|nombre2=Juan Carlos|fechaacceso=28 de marzo de 2013}}</ref> De entre los [[Esmalte (heráldica)|esmaltes]] heráldicos, pertenece al grupo de los colores, junto con el [[gules]] (rojo), el [[Sable (heráldica)|sable]] (negro), el [[sinople]] (verde) y el [[Púrpura (heráldica)|púrpura]].
+
+== Etimología y sinónimos ==
+El término «azur» proviene del [[Idioma francés|francés]] ''azur'',<ref>{{Cita DLE|azur|''azur''|fechaacceso=19 de enero de 2013}}</ref><ref name=OED>«[http://www.etymonline.com/index.php?term=azure ''azure'']», ''Online Etymology Dictionary'', Douglas Harper, 2001–2012, consultado el 18 de enero de 2013.</ref> que comparte origen con «azul», al que se considera derivado del [[Árabe andalusí|árabe hispánico]] ''lazawárd'', este del [[Idioma árabe|árabe]] ''lāzaward'', ‘lapislázuli’, este del [[Idioma persa|persa]] ''laǧvard'' o ''lažvard'', y este del [[sánscrito]] ''rājāvarta'', ‘rizo del rey’.<ref>{{Cita DLE|azul|''azul''|fechaacceso=19 de enero de 2013}}</ref> Otra interpretación sostiene que el persa ''laǧvard'' o ''lažvard'' derivaría de Lajward, una región de [[Turquestán]] donde, según [[Marco Polo]], se obtenía el [[lapislázuli]], piedra semipreciosa de color azul.<ref name=OED />
+
+En lengua inglesa, ''azure'' deriva del español antiguo azur. Hace referencia a un azul profundo, ocasionalmente tirando a púrpura, similar al color del cielo claro, es decir, sin nubes (azul cielo).<ref>{{Cita web|url=https://www.collinsdictionary.com/es/diccionario/ingles/azure|título=Definición de azure del Collins Diccionario inglés}}</ref> 
+
+Ocasionalmente, este esmalte ha sido llamado '''[[turquí]]'''.<ref name=DicColor />
+
+== Heráldica ==
+=== Historia ===
+
+En los inicios de la heráldica, entre los siglos&nbsp;{{Siglo|XII}} y {{Siglo|XIII}}, el azur era un esmalte poco empleado: el [[historiador]] [[Michel Pastoureau]] halló que aparecía solamente en el 10 al 15&thinsp;% de las armerías europeas.<ref>{{cita libro|apellidos=Pastoureau|nombre=Michel|título=Black: The History of a Color|año=2008|editorial=[[Princeton University Press]]|isbn=978-0-691-13930-2|ubicación=Princeton; Oxford|fechaacceso=18 de enero de 2013|página=72|idioma=inglés}}</ref> Sin embargo, hacia mediados del {{siglo|XIV||s}} había ganado terreno a expensas del [[gules]] y del [[Sable (heráldica)|sable]], volviéndose el color predominante en los blasones europeos.<ref>{{cita publicación|apellido=Ainsworth|nombre=Peter|título=Heralds, Heraldry and the Colour Blue in the ''Chronicles'' of Jean Froissart|publicación=The Medieval Chronicle: Proceedings of the 1st International Conference on the Medieval Chronicle|fecha=Enero de 1999|serie=Costerus New Series 120|url=http://books.google.es/books?id=z5YXGKO-NOYC&lpg=PP1&hl=es&pg=PA47#v=onepage&q&f=false|fechaacceso=24 de marzo de 2013|nombre-editor=Erik Kooper|página=47|editorial=Rodopi|idioma=inglés|isbn=9042005769}}</ref>
+
+[[Archivo:Heráldica - azur.svg|thumb|100px|Azur heráldico convencional y manera de representarlo mediante un rayado horizontal cuando no se dispone de colores]]
+
+=== Representación ===
+
+El azur no se encuentra definido con exactitud. En consecuencia, el [[Tono (color)|tono]] y el [[Matiz (color)|matiz]] de azul a emplear para representarlo quedan a criterio del artista heráldico. Se recomienda, sin embargo, que el azul sea fuerte y fiel a su naturaleza; no debe ser [[Púrpura|purpúreo]] ni [[Verde|verdoso]].<ref>{{cita libro|apellidos=Von Volborth|nombre=Carl A.|título=The Art of Heraldry|url=https://archive.org/details/artofheraldry0000vonv|página=[https://archive.org/details/artofheraldry0000vonv/page/18 18]|año=1991|editorial=Tiger Books International|isbn=1-85501-154-9|ubicación=Londres|fechaacceso=8 de enero de 2013|página=21|idioma=inglés}}</ref>
+
+Cuando no se dispone de colores, el azur puede representarse mediante un rayado muy fino de líneas horizontales paralelas, según el método atribuido al [[jesuita]] [[Silvestre Pietra Santa]].<ref name=Piferrer>{{cita libro|apellidos=Piferrer|nombre=Francisco|título=Tratado de heráldica y blasón|año=1858|editorial=Imprenta de Ramón Campuzano|ubicación=Madrid|fechaacceso=18 de enero de 2013}}</ref> Este es el método de representación que se ve comúnmente en [[grabado]]s a una tinta.
+
+=== Ejemplos de uso ===
+
+Siguen tres ejemplos antiguos y notables del uso del azur.
+<gallery align="center" mode="packed" heights="160">
+Archivo:Arms of Geoffrey of Anjou.svg|El escudo de [[Godofredo V de Anjou|Godofredo Plantagenet]], Conde de Anjou y Duque de Normandía, que data de alrededor de 1125
+Archivo:Shield of the County of Portugal (1095-1139).png|Armas de [[Enrique de Borgoña]], Conde de Portugal, que datan de 1095. Del azur de este escudo deriva el esmalte azur del actual [[Escudo de Portugal]].
+Archivo:EU Member States' CoA Series- Sweden.svg|Las [[Escudo de Suecia|Armas Menores de Suecia]], con las llamadas «Tres Coronas». Este escudo data de alrededor de 1336.
+</gallery>
+
+En el [[Museo de Tessé]], en [[Le Mans]], se conserva una placa esmaltada proveniente de la tumba de Godofredo Plantagenet que lo representa empuñando su espada y su escudo (''de azur, sembrado de leoncillos de [[Oro (heráldica)|oro]]''). Esta efigie, que se remonta a alrededor del año 1160,<ref>{{cita libro|apellidos=Pastoureau|nombre=Michel|título=Una historia simbólica de la Edad Media occidental|año=2006|editorial=Katz|isbn=987-1283-25-3|ubicación=Buenos Aires|fechaacceso=19 de enero de 2013|página=242}}</ref> es considerada la imagen más antigua de un escudo en color que haya llegado hasta nosotros.<ref>{{cita libro|apellidos=Bedingfeld|nombre=Henry|título=Heraldry|año=1993|editorial=Chartwell Books|isbn=1-55521-932-2|ubicación=Secaucus|apellidos2=Gwynn–Jones|nombre2=Peter|fechaacceso=19 de enero de 2013|página=14|idioma=inglés}}</ref>
+
+[[Archivo:Vair plain.svg|thumb|120px|Forro de veros convencionales, alternando plata y azur]]
+==== Uso en los veros ====
+
+De entre los forros heráldicos, los [[Vero (heráldica)|veros]] son típicamente de azur y [[Argén|plata]], aunque en raras ocasiones pueden ser de otros colores. Se cree que el azur de los veros proviene del hecho de que este motivo heráldico, hoy muy estilizado, era antiguamente un forro confeccionado con muchas pieles de ardilla gris, que se cosían entre sí alternando los retazos correspondientes al lomo (azur) con los que se tomaban de la panza de los animales (plata).<ref name=VonVolborth>{{cita libro|apellidos=Von Volborth|nombre=Carl A.|título=The Art of Heraldry|url=https://archive.org/details/artofheraldry0000vonv|año=1991|editorial=Tiger Books International|isbn=1-85501-154-9|ubicación=Londres|fechaacceso=18 de enero de 2013|página=[https://archive.org/details/artofheraldry0000vonv/page/21 21]–23|idioma=inglés}}</ref>
+
+==== Uso en las ondas ====
+
+La figura heráldica llamada «[[Anexo:Glosario de heráldica#Ondas|ondas]]», así como las [[Partición heráldica|particiones]] y [[Pieza (heráldica)|piezas]] onduladas, se han usado con cierta frecuencia para representar cuerpos y corrientes de agua (el mar, ríos, etc.); en estos casos la sugerencia de agua suele reforzarse mediante el uso del esmalte azur.
+
+En el caso de las ondas, si bien pueden representarse en cualquier combinación de color y metal, para hacer referencia al agua suele recurrirse a las de plata y azur.
+
+<gallery align="center" mode="packed" heights="160">
+Archivo:Coat of arms of Zeeland.svg|Armas del antiguo [[Condado de Zelanda]], con ondas de plata y azur.
+Archivo:Wappen Unterjesingen.svg|Armas de la localidad [[Alemania|alemana]] de [[Unterjesingen]], en el [[distrito de Tubinga]], con una [[Barra (heráldica)|barra]] ondulada de azur.
+Archivo:Simrishamn vapen.svg|Armas del municipio [[Suecia|sueco]] de [[Simrishamn]], con una partición ondulada.
+</gallery>
+
+=== Nombres, atribuciones y significados en desuso ===
+Hacia el inicio del Renacimiento<ref>{{cita web|título=Precious Peers and Planetary Princes|url=http://pages.ripco.net/~clevin/gemarms.html|fechaacceso=31 de diciembre de 2012|idioma=inglés|apellido=Levin|nombre=Craig|urlarchivo=https://web.archive.org/web/20120314015244/http://pages.ripco.net/~clevin/gemarms.html|fechaarchivo=14 de marzo de 2012}}</ref> se desarrolló un sistema de correspondencias simbólicas para los colores heráldicos que hoy se encuentra en desuso.
+Es de notar que hacia 1828 este sistema era considerado absurdo por el [[heraldista]] inglés [[William Berry]],<ref name=Berry>{{cita libro|apellidos=Berry|nombre=William|título=Encyclopædia Heraldica, Vol. 1|editorial=Sherwood, Gilbert and Piper|ubicación=Londres|fechaacceso=18 de enero de 2013|idioma=inglés|fecha=c. 1828}}</ref><ref group="Nota" name="Berry1">«Algunos heraldos imaginativos de tiempos pasados, para mayor distinción y honor del portador de las armas, han llamado en su ayuda no solo a los cuerpos celestes, sino a las más preciosas piedras del orbe para describir los colores de las armas de los príncipes soberanos y nobles de la tierra; y han llevado su imaginación aún más lejos, atribuyendo a cada planeta, signo celestial [zodiacal], piedra preciosa, metal y color las virtudes que representan, así como a los meses, días, flores, elementos, estaciones del año, complexiones y números que por estos se entendían. Sin suscribir a estos caprichos y fantasías, ni con el deseo de perpetuar estas locuras, sino simplemente con el objeto de mostrar el entusiasmo extravagante con que la heráldica ha sido practicada algunas veces, el autor ha anexado un paradigma de estos absurdos...»</ref> aunque el español [[Francisco Piferrer]], en 1858, lo comenta como si todavía fuese válido.<ref name=Piferrer />
+
+Si bien [[Jean Courtois]], Heraldo Sicilia del [[Reino de Aragón]], menciona en su tratado ''Le blason des couleurs'' (1414) que cualquiera de estas asociaciones del azur puede usarse para [[Blasonamiento|blasonar]],<ref name=Sicille>{{cita libro|título=Le blason des couleurs en armes, livrées et devises|año=1809 [reedición anotada de un tratado de 1414]|editorial=Auguste Aubry|editor=Hippolyte Cocheris|autor=Jean Courtois (Sicille), Heraldo de Alfonso V, Rey de Aragón|ubicación=París|fechaacceso=18 de enero de 2013|idioma=francés}}</ref> en la práctica es posible que solamente se hayan usado el sistema planetario y el sistema de [[Gema|piedras preciosas]]. Para Alberto y Arturo García Caraffa (1919), el blasonado con gemas correspondía a los títulos y el de planetas a los soberanos.<ref name=GarciaCaraffa>{{cita libro|apellidos=García Caraffa|nombre=Alberto y Arturo|título=Enciclopedia heráldica y genealógica hispano–americana, Tomo Primero|año=1919|editorial=Imprenta de Antonio Marzo|ubicación=Madrid|fechaacceso=18 de enero de 2013}}</ref>
+[[Arthur Fox-Davies]] cita un ejemplo de blasonado con piedras preciosas que data de 1458.<ref>{{cita libro|apellidos=Fox–Davies|nombre=Arthur C.|título=A Complete Guide to Heraldry|año=1909|editorial=T.C. & E.C. Jack|ubicación=Londres, Edimburgo|url=http://openlibrary.org/books/OL7101030M/A_complete_guide_to_heraldry|fechaacceso=18 de enero de 2013|página=77|idioma=inglés}}</ref><ref group="Nota" name="Fox-Davies">Blasonado de las armas otorgadas a Mödling bei Wien en 1458:
+''Mit namen ain Schilt gleich getailt in fasse, des ober und maister tail von Rubin auch mit ainer fasse von Berlein, der under thail von grunt des Schilts von Schmaragaden, darinneain Pantel von Silber en Rampannt.''
+«A saber, un escudo cortado en partes iguales: la parte superior y mayor de rubí, también con una faja de perla; la parte inferior del campo del escudo de esmeralda, y en él una pantera de plata, rampante.»</ref>
+
+Debajo se dan algunas de las antiguas correspondencias simbólicas del azur, así como algunos de los nombres que se le atribuyeron.
+
+{| class="wikitable"
+|-
+| '''Nombres «griegos»'''<ref group="Nota" name="Piferrer">Los tratadistas heráldicos de siglos pasados sostenían que los blasones se habían originado en el [[antiguo Egipto]], en la [[antigüedad clásica]] o incluso en sucesos relatados en el [[Antiguo Testamento]] (ver García Caraffa, op. cit., p. 6). Para Piferrer, los nombres citados corresponderían a las épocas anterior y posterior a la destrucción de [[Troya]].</ref> || ''sidero'', ''veneto'', ''stagonne'', ''detrady''<ref name=Sicille />
+|-
+| '''Metal''' || el [[cobre]],<ref name=Berry /><ref name=DeBara>{{cita libro|apellidos=De Bara|nombre=Jérôme|título=Le blason des armoiries|año=1579|editorial=Imprenta de Claude Rauot|ubicación=Lyon|fechaacceso=18 de enero de 2013|idioma=francés}}</ref> el [[hierro]],<ref name=Sicille /> el [[acero]]<ref name=LopezdeHaro>{{cita libro|apellidos=López de Haro|nombre=Alonso|título=Nobiliario genealógico de los reyes y títulos de España. Libro I|año=1622|editorial=Imprenta de Luis Sánchez|ubicación=Madrid|fechaacceso=27 de marzo de 2013|página=5}}</ref>
+|-
+| '''Planeta''' || [[Júpiter (planeta)|Júpiter]],<ref name=Berry /><ref name=Sicille /> [[Venus (planeta)|Venus]]<ref name=DeBara /><ref name=LopezdeHaro />
+|-
+| '''Piedra preciosa''' || el [[zafiro]]<ref name=Berry /><ref name=Sicille /><ref name=DeBara /><ref name=LopezdeHaro />
+|-
+| '''Signo del Zodíaco''' || [[Tauro (astrología)|Tauro]] y [[Libra (astrología)|Libra]]<ref name=Berry /><ref name=DeBara /><ref name=LopezdeHaro />
+|-
+| '''Elemento''' || el aire<ref name=Berry /><ref name=Sicille /><ref name=DeBara /><ref name=LopezdeHaro />
+|-
+| '''Estación del año''' || la [[primavera]],<ref name=Berry /> el [[otoño]],<ref name=Sicille /> el [[verano]]<ref name=DeBara />
+|-
+| '''Mes''' || abril y septiembre<ref name=Berry /><ref name=DeBara /><ref name=LopezdeHaro />
+|-
+| '''Día de la semana''' || el viernes,<ref name=DeBara /><ref name=LopezdeHaro /> el jueves,<ref name=Berry /> el martes<ref name=Sicille />
+|-
+| '''Números''' || 4, 9<ref name=Berry /><ref name=DeBara />
+|-
+| '''Árbol''' || el [[Populus|álamo]],<ref name=Piferrer /> el [[Quercus|roble]]<ref name=LopezdeHaro />
+|-
+| '''Flor''' || la [[Lilium|azucena]] azul,<ref name=Berry /> el [[Centaurea cyanus|aciano]],<ref name=DeBara /> la [[Viola (género)|violeta]]<ref name=LopezdeHaro />
+|-
+| '''Ave''' || el [[Pavo cristatus|pavo real]]<ref name=Piferrer />
+|-
+| '''Cuadrúpedo''' || el [[Chamaeleonidae|camaleón]]<ref name=LopezdeHaro />
+|-
+| '''Edad del hombre''' || la segunda infancia,<ref name=Berry /><ref name=Sicille /><ref name=DeBara /> los quince años<ref name=LopezdeHaro />
+|-
+| '''Complexión humana''' || [[Temperamento#Temperamento sanguíneo|sanguínea]],<ref name=Berry /><ref name=Sicille /><ref name=DeBara /> [[Temperamento#Temperamento colérico|colérica]]<ref name=Sicille /><ref name=LopezdeHaro />
+|-
+| '''[[Virtudes teologales]] y [[Virtudes cardinales|cardinales]]''' || la [[Justicia (virtud)|justicia]],<ref name=Berry /><ref name=Sicille /><ref name=DeBara /> la [[Fortaleza (virtud)|fortaleza]]<ref name=LopezdeHaro />
+|-
+| '''Virtudes y cualidades mundanas''' || la lealtad,<ref name=Berry /><ref name=Sicille /> la ciencia,<ref name=Sicille /><ref name=DeBara /> la hermosura,<ref name=DeBara /><ref name=LopezdeHaro /> la alabanza, la dulzura, la claridad, la pureza, el renombre,<ref name=DeBara /> la nobleza, la perseverancia, la vigilancia, la recreación, el celo<ref name=Piferrer />
+|-
+| '''Obligaciones del portador''' || defender a los servidores de los príncipes que se han quedado sin remuneración de sus servicios<ref name=LopezdeHaro />
+|}
+
+== El color azur en la actualidad ==
+
+Actualmente, el azur es un color usado en ocasiones en el ámbito de la pintura decorativa, cosmética y otros. Es importante la influencia del idioma italiano, donde el color ''[[azzurro]]'' (vèase [[azzurri]]) es más claro que el ''[[blu]]'', pero más intenso que el [[Celeste (color)|celeste]]. En inglés [[Azure (color)|''azure'']] se define como el color del cielo despejado.<ref>[http://www.merriam-webster.com/dictionary/azure azure] Merriam-Webster Dictionary, Encyclopædia Britannica Company</ref> En ruso, [[Голубой цвет|Голубой]] (''goluboi'' = celeste y azul claro) está definido como un color diferente de [[Синий цвет|Синий]] (''sinii'' = azul y azul oscuro).
+
+Se puede llamar azur a los tonos que se perciben como intermedios entre el azul y el cian. Su color complementario es el [[Naranja (color)|naranja]].
+
+En la [[:File:RBG color wheel.svg|rueda de colores RGB]], "azul" ([[Colores web|hexadecimal]] #0080FF) se define como el color a 210 grados, es decir, el tono a medio camino entre el azul y el cian. En el modelo de color RGB, que se utiliza para crear todos los colores en una pantalla de televisión o computadora, el azul se crea agregando un 50 % de luz verde al 100 % de luz azul.
+
+En el sistema de color [[X11]], que se convirtió en un modelo para los primeros colores web, el azul se representa como un cian pálido o un cian blanco.
+
+=== Variaciones y coloraciones similares ===
+{{Colort cabecera}}
+{{Colort|name=''Azure'' ([[colores web|web]], [[Crayola]])|hex=F0FFFF|r=240|g=255|b=255|h=180|s=100|v=100}}
+{{Colort|name=Azur claro (pintura)<ref>[http://encycolorpedia.com/92cbf1 Light Azure] Dunn-Edwards Light Azure - 748 y California Paints DE 5842 - Light Azure</ref>|hex=92CBF1|r=146|g=203|b=241|h=204|s=39|v=95}}
+{{Colort|name=Celeste intenso (X11)|hex=00BFFF|r=0|g=191|b=255|h=195|s=100|v=100}}
+{{Colort|name=[[Cian (color)#Cian sustractivo (color primario)|Azul cian]] (CMYK)<ref>Cian sustractivo en: Gallego, Rosa; Sanz, Juan Carlos (2005). Guía de coloraciones. Madrid: H. Blume</ref>|hex=00B0F6|r=0|g=176|b=246|h=197|s=100|v=96}}
+{{Colort|name=Azul azur<ref>[https://web.archive.org/web/20081004183044/http://colors.bravo9.com/nbs-iscc-f-colors-for-ready-mixed-paints/ Colors; (for) Ready-Mixed Paints] Kelly & Judd 1976, NBS/ISCC F (AN 609, USA 308) </ref>|hex=8791BF|r=135|g=145|b=191|h=229|s=29|v=75}}
+{{Colort|name=Azur<ref>Maerz and Paul 1930. A Dictionary of Color. Color sample L12, Plate 33, Page 89</ref>|hex=007FFF|r=0|g=127|b=255|h=210|s=100|v=100}}
+{{Colort|name=[[Cerúleo]] genuino<ref>Gallego, Rosa; Sanz, Juan Carlos (2005). Guía de coloraciones. Madrid: H. Blume</ref>|hex=0087D1|r=0|g=135|b=209|h=201|s=100|v=82}}
+{{Colort|name=Azur (HTML)<ref>[http://tx4.us/mh/mh216.htm Azure HTLM] Colo(u)r Charts o azul Crayola</ref>|hex=0066FF|r=0|g=102|b=255|h=216|s=100|v=100}}
+{{Colort|name=Azur (óleo)<ref>[http://www.art-paints.com/Paints/Oil/Etude-Art/Azure-Blue/Azure-Blue.html Azure Blue Student Oil Paint] </ref>|hex=0071D1|r=0|g=113|b=209|h=208|s=100|v=82}}
+{{Colort|name=Azul azur (RAL)<ref>[http://www.coloresral.es/ Azul azur] </ref>|hex=025669|r=2|g=86|b=105|h=191|s=98|v=41}}
+|}
+
+=== Galería ===
+<gallery>
+Lapis lazuli block.jpg | Los términos azul y azur derivan del [[lapislázuli]].
+Azurblau Pigment.JPG | Pigmento azur.
+Copper sulfate.jpg | [[Calcantita]] ([[Sulfato de cobre (II)|sulfato de cobre]]).
+Spring Gentian.jpg | La [[Gentiana verna|gitanilla menuda]] es de color azur.
+Mountain Bluebird.jpg | [[Azulejo de las montañas]].
+Dodecagrama cromático natural.PNG | Posición del azur en el [[círculo cromático]] RGB.
+</gallery>
+
+== Véase también ==
+{{columnas}}
+* [[Esmalte (heráldica)]]
+* [[Azul]]
+* [[Azul marino]]
+* [[Turquí]]
+* Una lista de colores en el [[Anexo:Colores]]
+
+{{nueva columna}}
+Y además, en [[heráldica]]:
+*Los metales heráldicos:
+** [[Oro (heráldica)|Oro]]
+** [[Argén|Plata]]
+*Los otros esmaltes heráldicos principales:
+** [[Gules]]
+** [[Sable (heráldica)|Sable]]
+** [[Sinople]]
+** [[Púrpura (heráldica)|Púrpura]]
+
+{{final columnas}}
+
+== Notas ==
+{{Listaref|grupo="Nota"}}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{commonscat|Azure (heraldry)}}
+{{wikcionario}}
+
+{{Control de autoridades}}
+[[Categoría:Esmaltes heráldicos]]
+[[Categoría:Azul]]
+[[Categoría:Tonalidades de azul]]

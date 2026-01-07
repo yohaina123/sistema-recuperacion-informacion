@@ -1,0 +1,70 @@
+{{Museo}}<div align="left" valign="top" style="border: 1px #B0B0FF solid; background: #f3f3ff; padding: 8px;">
+
+{|
+| 
+
+<div style="margin:0px; text-align: center;"><big>'''Índice de artículos principales'''</big></div>
+
+----
+
+<div class="portal-column-left-50">
+
+[[Archivo:P physics.svg|50px|izquierda|link=Ciencias naturales]]
+
+; [[Ciencias naturales]]
+
+[[Astronomía]] • [[Biología]] • [[Física]] • [[Geología]] • [[Matemáticas]] • [[Química]] • [[Tierra]]
+
+----
+
+[[Archivo:Sciences humaines.svg|50px|izquierda|link=Ciencias sociales]]
+
+; [[Ciencias humanas]] y [[ciencias sociales|sociales]]
+
+[[Administración]] • [[Antropología]] • [[Comunicación]] • [[Derecho]] • [[Economía]] • [[Educación]] • [[Filosofía]] • [[Geografía]] • [[Historia]] • [[Lingüística]] • [[Medicina]] • [[Política]] • [[Psicología]] • [[Religión]] • [[Sexualidad humana|Sexualidad]] • [[Sociología]]
+
+----
+
+[[Archivo:Gnome-globe.svg|50px|izquierda|link=Wikipedia:Contenidos/Geografía]]
+
+; [[Wikipedia:Contenidos/Geografía|Geografía]]
+
+[[Océanos]] ([[Océano Antártico|Antártico]] • [[Océano Ártico|Ártico]] • [[Océano Atlántico|Atlántico]] • [[Océano Índico|Índico]] • [[Océano Pacífico|Pacífico]]) • [[Continentes]] ([[Antártida]] • [[África]] • [[América]] • [[Asia]] • [[Europa]] • [[Oceanía]])
+
+----
+
+</div>
+
+<div class="portal-column-right-50">
+
+[[Archivo:Tecno-rueda.svg|50px|izquierda|link=Tecnología]]
+
+; [[Ciencias aplicadas]] y [[tecnología]]
+
+[[Agricultura]] • [[Ciencias de la Salud]] • [[Electrónica]] • [[Informática]] • [[Ingeniería]] • [[Telecomunicación|Telecomunicaciones]] • [[Transporte]]
+
+----
+
+[[Archivo:Crystal_Clear_app_kcoloredit.png|50px|izquierda|link=Wikipedia:Contenidos/Cultura y arte]]
+
+; [[Wikipedia:Contenidos/Cultura y arte|Cultura, arte y entretenimiento]]
+
+[[Arquitectura]] • [[Artesanía]] • [[Artes gráficas]] • [[Cine]] • [[Danza]] • [[Deporte]] • [[Escultura]] • [[Fotografía]] • [[Gastronomía]] • [[Historieta]] • [[Juego]] • [[Literatura]] • [[Manga]] y [[Anime]] • [[Música]] • [[Pintura]] • [[Teatro]] • [[Videojuego]]
+
+----
+
+[[Archivo:Telecom-icon.svg|50px|izquierda|link=Medio de comunicación]]
+
+; [[Medio de comunicación|Medios de comunicación]]
+
+[[Internet]] • [[Prensa escrita]] • [[Radio (medio de comunicación)|Radio]] • [[Televisión]]
+
+----
+
+</div>
+
+|}
+
+</div>
+
+{{Wikipedia:Contenidos/Tabla de contenidos}}

@@ -1,0 +1,147 @@
+[[Archivo:Phönizisch-5Sprachen.svg|thumb|El [[alfabeto fenicio]] (centro) dio lugar los alfabetos [[alfabeto griego|griego]] y [[alfabeto latino|latino]] (izquierda) y a los alfabetos [[alfabeto arameo|arameo]]/[[alfabeto hebreo|hebreo]] y [[alfabeto árabe|árabe]] (derecha)]]
+
+Un '''alfabeto''' o '''sistema de escritura alfabético''' es un [[sistema de escritura]] formado por signos que en general representan [[fonema]]s, es decir, sonidos contrastivos para una lengua determinada; estos signos, llamados [[letra]]s, se escriben en secuencias lineales de orden equivalente a las de los sonidos en la lengua oral. Un alfabeto contrasta con otros [[Fonograma (lingüística)|sistemas de escritura fonográficos]] como los [[silabario]]s, en los que no se representan fonemas individuales sino grupos de fonemas (idealmente sílabas). Contrasta también con sistemas no fonográficos, como los basados en [[logograma]]s, tales como los [[caracteres chinos]].
+
+Por otro lado, se puede distinguir entre los alfabetos propiamente dichos, en los que se representan tanto vocales como consonantes de manera similar, de otros sistemas alfabéticos en los que las vocales o no se representan en absoluto o en todo caso se representan de manera secundaria y diferente que las consonantes:
+* en los [[abyad]]s, las vocales normalmente no se escriben, si bien en la mayoría se pueden representar opcionalmente como signos auxiliares;
+* en los [[abugida]]s, lo que se representan son sílabas pero tomando como base del signo el de una consonante más una vocal ''por defecto'', con signos modificados cuando la vocal es otra. Vienen a ser sistemas intermedios entre los silabarios propiamente dichos y los alfabetos.
+
+También se denomina ''alfabeto'' o ''abecedario'' de una lengua al conjunto ordenado de sus letras. Es también la agrupación que se lee con un orden determinado de las [[grafía]]s utilizadas para representar el lenguaje que sirve de sistema de comunicación.
+
+== Etimología ==
+
+El término ''alfabeto'' procede del [[Griego antiguo|griego]] ἀλφάβετον (''alfábeton''), derivado de las dos primeras letras [[alfabeto griego|griegas]] ἄλφα (''alfa'', α) y βῆτα (''beta'', β), derivadas a su vez de las letras [[idioma fenicio|fenicias]] [[ʾalp]] y [[bēt]], que significaban ‘buey’ y ‘casa’ respectivamente. El [[alfabeto griego]] es una adaptación del [[alfabeto fenicio]], que también dio lugar entre otros al [[alfabeto hebreo|hebreo]] y al [[alfabeto árabe|árabe]]. Por su parte, el término «abecedario» proviene del [[latín tardío]] ''abecedārium'', también derivado del nombre de las primeras letras, en este caso cuatro: ''a'' (a), ''b'' (be), ''c'' (ce) y ''d'' (de).
+
+Algunas letras pueden recibir uno o varios [[Signo diacrítico|signos diacríticos]] con el fin de diferenciar los sonidos de la lengua o poder evitar las ambigüedades. De la misma forma, el alfabeto puede ser extendido por el uso de letras suplementarias. Las evoluciones fonéticas de una lengua van a un ritmo diferente al de la forma escrita. Debido principalmente a esto, las escrituras alfabéticas no garantizan una correspondencia unívoca entre [[fonema]]s y [[grafema]]s; ejemplos extremos son las ortografías del [[Idioma inglés|inglés]] y del [[Idioma francés|francés]], altamente irregulares.
+
+En otros ámbitos ([[matemáticas]], y otros [[sistema formal|sistemas formales]], por ejemplo), un alfabeto es un [[conjunto finito]] y [[conjunto ordenado|ordenado]] de símbolos a partir del cual se construyen [[palabra (matemáticas)|palabras]] y [[fórmula bien formada|fórmulas bien formadas]]. En [[arqueología]], un [[Abecedario (arqueología)|abecedario]] es una epigrafía antigua que contiene las letras de un alfabeto.
+
+== De la escritura antigua al alfabeto ==
+El paso de la escritura al alfabeto es uno de los procesos más importantes de la historia. Se trata de un reflejo clave de la cultura del Próximo Oriente Antiguo, así como posteriormente de la civilización mediterránea. El alfabeto supuso una innovación frente a los sistemas de escrituras anteriores, como la escritura cuneiforme de Mesopotamia y la escritura jeroglífica de Egipto. El alfabeto permitió simplificar el modo de representar el lenguaje escrito, pero esta innovación surge como el resultado del contacto cultural entre distintas sociedades del II milenio a.&nbsp;C. <ref name="dup-0-56">{{Cita publicación|url=https://ri.ufg.edu.sv/jspui/handle/11592/8334|título=El desarrollo de la escritura en las primeras civilizaciones|apellidos=Barraza Ibarra|nombre=Jorge|fecha=2011|publicación=Realidad y Reflexión.|volumen=31|fechaacceso=2025-12-17|issn=}}</ref>
+
+Los estudios sobre la escritura señalan que el alfabeto es el último escalón de un proceso evolutivo que parte de sistemas logográficos y silábicos, que estaban solo destinados a las élites de estas civilizaciones. La transición nace de la búsqueda de representación de sonidos individuales del habla mediante un número reducido de signos, creando un sistema más sencillo y diferenciado de los sistemas anteriores. A su vez, esto permitió que fuese más sencillo aprender a escribir, por lo que más sectores de la sociedad pudieron comenzar a utilizar la escritura. Su éxito no se relaciona solo con un avance técnico, sino también con una respuesta eficiente a las necesidades lingüísticas, y se convirtió en una herramienta única para la difusión cultural.<ref>{{Cita publicación|url=https://doi.org/10.24215/23468971e048|título=Lyons, Martyn. Historia de la lectura y de la escritura en el mundo occidental, Editoras del Calderón, Buenos Aires, 2012, 429 páginas|apellidos=Mengual de Gracia|nombre=Darío Daniel|fecha=2017-10-19|publicación=Trabajos y comunicaciones|número=46|páginas=048|fechaacceso=2025-12-17|issn=2346-8971|doi=10.24215/23468971e048}}</ref>
+
+== Alfabeto semita==
+En el templo de Serabit el-Khadim, en la costa oeste de la península de Sinaí, [[Flinders Petrie]] halló en 1904-1905 una estatua [[votiva]] dirigida a Hathor, una [[Esfinge de Serabit el-Jadim|esfinge de piedra arenisca]] con unas inscripciones en dos escrituras: [[jeroglífico egipcio|jeroglífica egipcia]] y protosinaítica. El [[egiptólogo]] y [[lingüista]] británico [[Alan Gardiner]] descifró las dos inscripciones, «como si de una [[piedra de Rosetta]] se tratase»<ref>{{cita web|url=http://www.codex99.com/typography/11.html|nombre=|apellidos= |título= The Serabit el-Khadim Sphinx|editor=|año=|página=|idioma= inglés|fechaacceso=4 de noviembre de 2015}}</ref>
+
+El proto-sinaítico muestra una importante relación con Egipto, ya que se trataba de una simplificación del [[Jeroglíficos egipcios|sistema jeroglífico]] (unos 23 signos, de los que al menos la mitad son claramente egipcios). Aplicaron la regla de acrofonía, utilizando los jeroglíficos de objetos para representar el sonido de la palabra semítica que nombraba ese objeto, lo que quiere decir que el alfabeto proto-sinaítico usó los pictogramas de los jeroglíficos, como la cabeza de un buey, solo para poder representar el sonido inicial de la palabra semítica (''aleph''). Este nuevo sistema dio el paso del uso de los pictogramas al sistema fonético. <ref>{{Cita publicación|url=https://repositorio.ual.es/handle/10835/5958|título=El Alfabeto: una aproximación histórica y arqueológica a una revolución social y comunicativa en el Mediterráneo durante la Edad del Hierro (siglos VIII-VI a. C.)|apellidos=Gil Orduña|nombre=Enrique|fecha=2017|fechaacceso=2025-12-17|idioma=es}}</ref>
+
+Al parecer los primeros en escribir las consonantes aisladas fueron los pueblos [[semítico]]s occidentales de las orillas del [[mar Rojo]] y del [[Mar Mediterráneo|Mediterráneo]], [[hebreos]] y [[Fenicia|fenicios]]. La cadena secuencial sería: [[Signo lingüístico|signo]]-[[palabra]]; los signos-sonidos consonánticos mezclados a los signos-palabras (Egipto); los signos-sonidos silábicos mezclados con signos palabras ([[sumerio]]-[[acadio]]); signos-sonidos que representan sílabas de tipo constante (tipo [[Civilización egea|egeo]]). Alfabeto silábico usado también por los [[tartessos]] en el sur de la [[península ibérica]] y que supone el primer alfabeto de toda la [[Europa occidental]]. Aún hoy, a pesar de tantas muestras escritas como existen en [[Andalucía]] y el sur de [[Portugal]], esa lengua está por descifrarse o traducirse.
+
+== Alfabeto fenicio ==
+Los fenicios, establecidos en el actual Líbano, inventaron el primer sistema alfabético plenamente desarrollado, que contaba con 22 letras. Se caracterizaba por ser un sistema ''abjad, es decir,'' por ser un sistema con ausencia de vocales. En las inscripciones arcaicas de Biblos se encontraron las formas más antiguas de esta escritura, cuyo origen se remonta a los siglos XIII y XI a.&nbsp;C. Este nuevo sistema carecía de ideogramas, determinativos y silabismo. <ref>{{Cita publicación|url=https://doi.org/10.36707/palaeohispanica.v24i1.559|título=Del &lt;i&gt;abjad &lt;/i&gt;fenicio al alfabeto griego y los semisilabarios paleohispánicos|apellidos=García Alonso|nombre=Juan Luis|fecha=2024-10-28|publicación=Palaeohispanica. Revista sobre lenguas y culturas de la Hispania Antigua|volumen=24|fechaacceso=2025-12-17|issn=1578-5386|doi=10.36707/palaeohispanica.v24i1.559}}</ref> haciéndolo más sencillo que los sistemas de escritura anteriores, que permitió que su difusión fuese más rápida.
+
+Gracias a su difusión por las rutas comerciales, generó dos grandes ramas de transmisión: la occidental, que incluye el púnico y la oriental, que marcó los alfabetos arameos y hebreos. El alfabeto fenicio se convirtió en el antecedente directo de los alfabetos modernos, puesto que siguió una línea de transmisión fenicia-griega-etrusca-latina. <ref name="dup-0-56" />
+
+== Otros alfabetos ==
+El [[alfabeto paleohebraico]] proviene del [[Alfabeto fenicio|fenicio]], del que se fue alejando progresivamente. Otras ramas son: el [[alfabeto samaritano]], el [[moabita]], el [[Idioma púnico|púnico]] y el [[Idioma arameo|arameo]] (del que han derivado los alfabetos árabes, a través del [[alfabeto nabateo]], los [[hebraicos]], los [[sirios]], los [[uraloaltaicos]], etc.) El [[alfabeto árabe]] ha servido para idiomas como el [[Idioma persa|persa]], el [[Idioma turco|turco]], las [[lenguas bereberes]], el [[Idioma malgache|malgache]], etc. En cuanto a los alfabetos [[sursemíticos]] ([[surarábigo]] y [[nortearábigo]]) parecen provenir, con reservas, del fenicio. El alfabeto [[pehlvi]] y el [[avéstico]] son derivaciones del arameo. El origen del [[alfabeto libio]] está en discusión: fenicio, [[alfabeto árabe|árabe]], etc. El [[brahmi]] y el [[kharosthi]], según la tesis clásica, derivan del fenicio, con la particularidad del cambio de [[Escritura de derecha a izquierda|dirección de la escritura]] y la [[notación]] de [[consonantes]] y [[vocales]].
+
+== Historia de los alfabetos occidentales ==
+{{AP|Historia del alfabeto}}
+Los principales alfabetos occidentales han tenido su origen en el alfabeto semítico septentrional o [[cananeo]], datado hace más de 3500 años, entre el 1700 y el 1500&nbsp;a.&nbsp;C., en el [[Próximo Oriente]].
+
+El precedente del alfabeto occidental se ideó en las regiones orientales de la costa mediterránea y se encargaron de divulgarlo los mercaderes [[Fenicia|fenicios]]. Probablemente los griegos conocieron este sistema de escritura en la ciudad Gibl (en el [[Líbano]] de hoy), un importante centro cultural y de comercio que llamaron [[Biblos]]; lo adoptaron en [[Grecia]], aunque transformaron algunas consonantes y semiconsonantes en vocales. También variaron la dirección de algunas letras y generalizaron el escribir de izquierda a derecha. Se suele fechar hacia el 900&nbsp;a.&nbsp;C.
+
+El alfabeto griego adoptó el fenicio y modificó el valor de ciertos sonidos consonánticos y designó las vocales. Del griego proceden el [[alfabeto gótico]], [[alfabeto copto|copto]], [[alfabeto armenio|armenio]], [[alfabeto georgiano|georgiano]], [[alfabeto albanés|albanés]], eslavo ([[alfabeto glagolítico|glagolítico]] y [[alfabeto cirílico|cirílico]]) y [[alfabeto etrusco|etrusco]].
+
+El [[alfabeto latino]] es uno de los alfabetos locales que los etruscos tomaron del griego. Se diferencia de este no solo en la forma de las letras, sino también en su empleo. En el {{siglo|I||s}} de nuestra era estaba constituido por 23 letras. Con la expansión de la [[civilización grecolatina]] y del [[cristianismo]], el alfabeto latino terminó por conquistar toda Europa: [[celta]]s, [[Pueblos eslavos|eslavos]], [[Pueblos germánicos|germanos]], [[escandinavo]]s, etc. escriben con las letras latinas. Este alfabeto, adaptado por los romanos con las variantes propias, se difundió por todo el [[Mar Mediterráneo|Mediterráneo]], y posteriormente a todo [[Occidente]].
+
+Los alfabetos ibéricos parecen haberse derivado del fenicio y griego.
+
+El alfabeto de los pueblos germánicos, llamado ''[[futhark]]'' (las [[runa]]s y los [[ogham]]s) por el nombre de sus seis primeras letras, se redujo de 26 signos a 16. La teoría más firme es la que le da un origen [[etrusco]].
+
+== Orden alfabético: pasado y presente ==
+Aunque hay muchas similitudes entre los alfabetos de distintos idiomas, se observan también diferencias peculiares en cada uno.
+
+No siempre está claro qué es lo que constituye un alfabeto específico, único. El [[idioma francés|francés]] utiliza básicamente el mismo alfabeto que el [[idioma inglés|inglés]], pero muchas de las letras usan marcas adicionales, como la «é», la «à» y la «ô». En francés, estas combinaciones no se consideran letras adicionales. Sin embargo, en [[idioma islandés|islandés]] letras acentuadas tales como la «á», la «í» y la «ö» se consideran letras distintas del alfabeto. En el [[idioma español|español]], la «ñ» es una letra distinta, pero vocales acentuadas como la «á» y la «é» no lo son. El alfabeto español consta de 27 letras. Asimismo, se emplean también cinco [[dígrafo]]s para representar otros tantos fonemas: «[[ch]]», «[[ll]]», «[[rr]]», «[[g|gu]]» y «[[q|qu]]», considerados estos dos últimos como variantes posicionales para los fonemas /g/ y /k/.<ref>{{cita OLE|p=64}}{{cita|5.4.1.1 '''Letras y dígrafos: el estatus de ch y ll'''
+
+:Como ya se ha explicado (v. § 5.2), solo son propiamente letras los grafemas, esto es, los signos gráficos simples. Por esta razón, no deben formar parte del abecedario las secuencias de grafemas que se emplean para representar ciertos fonemas.
+
+:En español, además de las veintisiete letras arriba indicadas, existen cinco dígrafos o combinaciones de dos letras, que se emplean para representar gráficamente los siguientes fonemas:
+
+:a) El dígrafo ''ch'' representa el fonema /ch/: ''chapa'', ''abochornar''.
+
+:b) El dígrafo ''ll'' representa el fonema /ll/ (o el fonema /y/ en hablantes yeístas): ''lluvia'', ''rollo''.
+
+:c) El dígrafo ''gu'' representa el fonema /g/ ante e, i: ''pliegue'', ''guiño''.
+
+:d) El dígrafo ''qu'' representa el fonema /k/ ante e, i: ''queso'', ''esquina''.
+
+:e) El dígrafo ''rr'' representa el fonema /rr/ en posición intervocálica: ''arroz'', ''tierra''.}}
+</ref> Los [[dígrafo]]s ''[[ch]]'' y ''[[ll]]'' tienen valores [[fonética|fonéticos]] específicos, por lo que en la edición de 1754 de la ''Ortografía de la lengua española''<ref>{{cita OLE|pp=64-65|cita=Desde la segunda edición de la ortografía académica, publicada en 1754, venían considerándose letras del abecedario español los dígrafos ''ch'' y ''ll'' (con los nombres respectivos de ''che'' y ''elle''), seguramente porque cada uno de ellos se usaba para representar de forma exclusiva y unívoca un fonema del español (antes que la extensión del yeísmo alcanzara los niveles actuales y diera lugar a que hoy el dígrafo ''ll'' represente dos fonemas distintos, según que el hablante sea o no yeísta). Es cierto que se diferenciaban en esto de los demás dígrafos, que nunca han representado en exclusiva sus respectivos fonemas: el fonema /g/ lo representa también la letra ''g'' ante ''a'', ''o'', ''u'' (''gato'', ''goma'', ''gula''); el fonema /k/ se escribe además con ''c'' ante ''a'', ''o'', ''u'' y con ''k'' (''cama'', ''cola'', ''cuento'', ''kilo'', ''Irak''); y el fonema /rr/ se representa con ''r'' en posición inicial de palabra o detrás de consonante con la que no forma sílaba (''rama'', ''alrededor'', ''enredo'').<br><br>Sin embargo, este argumento no es válido desde la moderna consideración de las letras o grafemas como las unidades mínimas distintivas del sistema gráfico, con independencia de que representen o no por sí solas una unidad del sistema fonológico. Por lo tanto, a partir de este momento, los dígrafos ''ch'' y ''ll'' dejan de ser considerados letras del abecedario español, lo cual no significa, naturalmente, que desaparezcan de su sistema gráfico; es decir, estas combinaciones seguirán utilizándose como hasta ahora en la escritura de las palabras españolas. El cambio consiste, simplemente, en reducir el alfabeto a sus componentes básicos, ya que los dígrafos no son sino combinaciones de dos letras, ya incluidas de manera individual en el inventario. Con ello, el español se asimila al resto de las lenguas de escritura alfabética, en las que solo se consideran letras del abecedario los signos simples, aunque en todas ellas existen combinaciones de grafemas para representar algunos de sus fonemas.
+}}
+</ref> comenzó a considerárseles como letras del alfabeto español, y a partir de la publicación de la cuarta edición del ''[[Diccionario de la lengua española]]'', en 1803,<ref>[http://lema.rae.es/drae/?val=ch Ch], en el ''[[Diccionario de la lengua española]]'' de la [[Real Academia Española]]</ref><ref>[http://buscon.rae.es/draeI/SrvltConsulta?TIPO_BUS=3&LEMA=ll Ll], en el ''[[Diccionario de la lengua española]]'' de la [[Real Academia Española]]</ref> se ordenaron separadamente de ''c'' y ''l'',<ref>{{cita OLE|p=65|cita=
+Debido a su anterior consideración de letras del abecedario, los dígrafos ''ch'' y ''ll'' tuvieron un apartado propio en el diccionario académico desde su cuarta edición (1803) hasta la vigesimoprimera (1992), de modo que las palabras que comenzaban por esos dígrafos o los contenían se ordenaban alfabéticamente aparte, es decir, después de completarse la serie de palabras con ''c'' y ''l''. En el X Congreso de la Asociación de Academias de la Lengua Española, celebrado en Madrid en 1994, sin dejar de considerar aún los dígrafos ''ch'' y ''ll'' como letras del abecedario, se acordó no tenerlos en cuenta como signos independientes a la hora de ordenar alfabéticamente las palabras del diccionario. Así, en la vigesimosegunda edición del ''DRAE'' (2001), primera publicada con posterioridad a dicho congreso, las palabras que incluían esos dígrafos ya se alfabetizaron en el lugar que les correspondía dentro de la ''c'' y de la ''l'', respectivamente.
+}}
+</ref> y fue durante el X Congreso de la [[Asociación de Academias de la Lengua Española]], celebrado en Madrid en 1994, y por recomendación de varios organismos, que se acordó reordenar los dígrafos ''ch'' y ''ll'' en el lugar que el alfabeto latino universal les asigna, aunque todavía seguían formando parte del abecedario.<ref>[[dpd:abecedario#2|Diccionario panhispánico de dudas]], Santillana Ediciones Generales, ISBN 958-704-368-5, pág. 5-6</ref> Con la publicación de la ''Ortografía de la lengua española'' de 2010, ambas dejaron de considerarse letras del abecedario.<ref>{{cita web|url=http://www.rae.es/consultas/exclusion-de-ch-y-ll-del-abecedario|título=Exclusión de los dígrafos ''ch'' y ''ll'' del abecedario|año=2010|editor=Real Academia Española|fechaacceso = 30 de noviembre de 2014}}</ref>
+
+En [[idioma alemán|alemán]], las palabras que comienzan con «sch-» (que constituyen el fonema alemán «ʃ») se intercalaron entre las palabras que empiezan con «sca-» y las palabras que empiezan con «sci-» (todas ellas, casualmente, palabras tomadas como préstamo de otros idiomas), en vez de que este grupo gráfico apareciera después de la letra «s», como si fuera una sola letra – una decisión [[lexicografía|lexicográfica]] que resulta obligatoria en un diccionario de [[idioma albanés|albanés]], donde «dh-», «gj-», «ll-», «rr-», «th-», «xh-» y «zh-» (todos los cuales representan fonemas y se consideran letras por separado) aparecen después de las letras «d», «g», «l», «n», «r», «t», «x» y «z», respectivamente. Asimismo, en un diccionario de inglés las palabras que inician con «th-» tampoco tienen un lugar especial después de la letra «t», sino que quedan incluidas dentro de esta, entre «te-» y «ti-». Las palabras alemanas con [[diéresis]] se ordenan alfabéticamente como si no hubiera diéresis alguna – contrario a lo que ocurre con el [[alfabeto turco]], que supuestamente adoptó los [[grafema]]s «ö» y «ü» alemanes, y donde una palabra como «tüfek» (‘arma’), aparece en el diccionario después de «tuz» (‘sal’).
+
+Los alfabetos [[idioma danés|danés]] y [[idioma noruego|noruego]] terminan con «æ» – «ø» – «å», mientras que los alfabetos [[idioma sueco|sueco]], [[idioma finlandés|finlandés]] y [[idioma estonio|estonio]] colocan, convencionalmente, las letras «å», «ä», y «ö» al final.
+
+Algunas adaptaciones del alfabeto latino se ven incrementadas con el uso de [[ligadura (tipografía)|ligaduras]] como, por ejemplo, «[[æ]]» en el [[inglés antiguo]] y en el islandés y la «[[Ou (letra)|Ȣ]]» en el [[algonquín]]; a través de préstamos de otros alfabetos como, por ejemplo, la [[þ|letra thorn]] del inglés antiguo y del islandés, que provenían de las [[alfabeto rúnico|runas futhark]], y a través de la modificación de letras existentes, como la [[Ð|eth]] («ð» minúscula) del inglés antiguo y del islandés, que es una modificación de la «d». Otros alfabetos utilizan únicamente un subconjunto del alfabeto latino, como por ejemplo el [[idioma hawaiano|hawaiano]] y el [[idioma italiano|italiano]], que usa las letras «j», «k», «x» «y» y «w» únicamente en las palabras de origen extranjero.
+
+No se sabe si los primeros alfabetos tenían un orden definido. Algunos alfabetos actuales, como por ejemplo la [[escritura Hanuno'o]] de algunas poblaciones originales de las [[Filipinas]], en la cual se enseña una letra a la vez, sin ningún orden en particular, y no se usan para el ordenamiento alfabético. Sin embargo, varias tablillas [[alfabeto ugarítico|ugaríticas]] del {{siglo|XIV||s}}&nbsp;a.&nbsp;C. preservan el alfabeto en dos secuencias. Una de ellas, el orden «ABCDE», utilizado más adelante por los [[fenicios]], se sigue utilizando hoy en día, con cambios menores, en los alfabetos [[alfabeto hebreo|hebreo]], [[alfabeto griego|griego]], [[alfabeto armenio|armenio]], [[alfabeto gótico|gótico]], [[alfabeto cirílico|cirílico]] y [[alfabeto latino|latino]]; la otra, «HMĦLQ», se utilizaba en el sur de [[Arabia]] y actualmente se sigue usando en el [[alfabeto Ge'ez]] (véase también [[alfabeto etíope]]).<ref>Millard, A. R. The Infancy of the Alphabet, ''World Archaeology'', ''17''(3), Early Writing Systems (February 1986): 390–398. Véase p. 395.</ref> Ambos tipos de [[orden alfabético]] se han mantenido más o menos estables, por consiguiente, por lo menos durante los últimos tres mil años.
+
+Este ordenamiento histórico ya no persistió en el caso del [[alfabeto rúnico]], ni tampoco en el del [[alfabeto arábigo]], aunque este último sigue usando el llamado «[[orden abjadí]]» para la numeración.
+
+La [[escrituras brahámicas|familia brahámica]] de alfabetos que se usa en la [[India]] aplica un orden único que se basa en la [[fonología]]: las letras se ordenan en función de cómo y dónde se generan en la boca. Esta organización se utiliza en el sureste de Asia, en el [[Tíbet]], en el [[hangul]] [[corea]]no, e incluso en el [[kana]] de [[Japón]], que no es un alfabeto.
+
+Los nombres de las letras fenicias, cada una de ellas asociada con una palabra que inicia con ese sonido, siguen usándose en los alfabetos [[alfabeto samaritano|samaritano]], [[alfabeto arameo|arameo]], [[alfabeto sirio|sirio]], hebreo y griego. Sin embargo, dejaron de usarse en el [[alfabeto árabe]], en el [[alfabeto cirílico|cirílico]] y en el [[alfabeto latino|latino]].
+
+== Alfabetos especiales ==
+* [[Alfabeto Braille]]
+* [[Alfabeto Morse]]
+* [[Alfabeto por palabras]]
+* [[Silbo gomero]] (no exactamente alfabeto, sino interpretación del alfabeto en los silbos)
+* [[Alfabeto manual]]
+
+== Véase también ==
+* [[Abyad]]
+* [[Abúgida]]
+* [[Escritura (lingüística)|Escritura]]
+* [[Grafema]]
+* [[hangul]] coreano
+* [[Historia de la escritura]]
+* [[Historia del alfabeto]]
+* [[Sistema de escritura]]
+* [[Silabario (sistema de escritura)|Silabario]]
+{{Portal|Educación}}
+
+== Referencias ==
+{{Enciclopedia GER}}
+{{Listaref}}
+
+== Bibliografía ==
+
+* Aguirre, M. (1961). La escritura en el mundo. Madrid.
+* Alonso, J. L. G. (2024). Del <nowiki><i>abjad </i></nowiki>fenicio al alfabeto griego y los semisilabarios paleohispánicos. Palaeohispanica Revista Sobre Lenguas y Culturas de la Hispania Antigua, 24. https://doi.org/10.36707/palaeohispanica.v24i1.559
+* Barraza Ibarra, Jorge (2011). «El desarrollo de la escritura en las primeras civilizaciones». Realidad y Reflexión. 31.
+* De Gracia, D. D. M. (2017). Lyons, Martyn. Historia de la lectura y de la escritura en el mundo occidental, Editoras del Calderón, Buenos Aires, 2012, 429 páginas. Trabajos y Comunicaciones, 46, 048. https://doi.org/10.24215/23468971e048
+* Diringer, D. (1937). L'alfabeto nella storia della tita. Florencia.
+* Février, I. G. (1959). Histoire de l'écriture. París.
+* García, G. M. El origen del alfabeto: Breve estado de la cuestión.
+* Gelb, I. J. (1976). Historia de la escritura. Alianza Editorial Sa.
+* Idarraga, O. L. (2017). La historia del lenguaje escrito: La evolución de la escritura hasta nuestros días. Ánfora, 11(18), 125-144. https://doi.org/10.30854/anf.v11.n18.2003.257
+* Moorhoiise, A. G. (1965). Historia del alfabeto, 2a. ed. México.
+* Orduña, E. G. (2017). El Alfabeto: una aproximación histórica y arqueológica a una revolución social y comunicativa en el Mediterráneo durante la Edad del Hierro (siglos VIII-VI a. C.). http://repositorio.ual.es/handle/10835/5958
+* Peyró, M. El universo de las escrituras.
+* Schmandt-Besserat, D. (1992). Dos precursores de la escritura: cuentas simples y complejas. WM Senner (comp.): Los orígenes de la escritura.
+
+== Enlaces externos ==
+{{Wikcionario|alfabeto}}
+* [http://www.proel.org/index.php?pagina=alfabetos Alfabetos de ayer y de hoy]
+* [http://www.proel.org/img/alfabetos/alfabet.gif Tabla: egipcio-fenicio-romano]
+* [https://web.archive.org/web/20110713051213/http://www.rodurago.net/en/index.php?site=alphabet Lista de los distintos alfabetos con transliteración] {{en}}
+* [http://www.virtual-egypt.com/newhtml/articles/Discovery%20of%20Egyptian%20Inscriptions%20Indicates%20an%20Earlier%20Date%20for%20Origin%20of%20the%20Alphabet.htm El descubrimiento de inscripciones egipcias sugiere épocas más tempranas del surgimiento del alfabeto]
+* [https://web.archive.org/web/20110727065635/http://www.sarasuati.com/evolucion-del-alfabeto-desde-las-figuras-egipcias-hasta-las-latinas/ La evolución del alfabeto desde las figuras Egipcias hasta las latinas]
+* [https://web.archive.org/web/20140115125312/https://skydrive.live.com/?cid=e39b50d7d9ea3235&id=E39B50D7D9EA3235%21105#!/view.aspx?cid=E39B50D7D9EA3235&resid=E39B50D7D9EA3235%21126&app=WordPdf An Early Hellenic Alphabet for Common, Ikonogrammaton & Paleogrammikon, System Writing and Reading of the Ancient Speech]
+* {{cita web|url=https://drive.google.com/folderview?id=0BybinYAsW7IyUlZXU0VOMGExVEU&usp=sharing |nombre=Bouzanis K.|apellidos= |título= Elements of the common of writing-reading Hellenic system of ancient speech. A step in the approach of Code of Inscription-Reading of the godlike Drivers-Teachers of the Human Genous|editor=|año=2013|página=|idioma= griego |fechaacceso=4 de noviembre de 2015}}
+* {{cita web|url=http://es.blastingnews.com/ocio-cultura/2015/10/identifican-el-abecedario-mas-antiguo-del-mundo-en-un-ostracon-de-luxor-00618689.html|nombre=|apellidos= |título=Identifican el abecedario más antiguo del mundo en un ostracon de Luxor |editor=|año=23 de octubre de 2015|página=|idioma= |fechaacceso=4 de noviembre de 2015}}
+
+* Thamis, & Amin, O. S. M. (2020). El idioma y alfabeto fenicios. ''Enciclopedia de la Historia del Mundo''. https://www.worldhistory.org/trans/es/2-17/el-idioma-y-alfabeto-fenicios/
+* ''El origen de los alfabetos''. (s. f.). http://www.egiptomania.com/jeroglificos/articulo/origen_alfabetos.htm
+{{Control de autoridades}}
+[[Categoría:Alfabetos]]
+[[Categoría:Lenguajes formales]]
+[[Categoría:Ortografía]]

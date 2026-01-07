@@ -1,0 +1,942 @@
+{{Otros usos}}
+{{Ficha de territorio
+|Mapa       = {{Imagemap Asia}}
+|Superficie = 44&nbsp;541&nbsp;138
+|Población  = 4&nbsp;753&nbsp;080&nbsp;000 (2023 est.)<ref name=":12">{{Cita web|url=https://ourworldindata.org/grapher/population-with-un-projections?tab=table&time=2023|título=Population, including UN proyections 2023|fechaacceso=2023-07-25|autor=Our World in Data|idioma=Inglés}}</ref>
+|Densidad   = 103,2
+|Gentilicio = asiático, -a
+|Países     = {{Lista desplegable
+  |título = [[Anexo:División política de Asia|49]]
+  |texto  = {{bandera2|Afganistán}}<br />{{bandera2|Arabia Saudita}}<br />{{bandera2|Bangladés}}<br />{{bandera2|Baréin}}<br />{{bandera2|Birmania}}<br />{{bandera2|Brunéi}}<br />{{bandera2|Bután}}<br />{{bandera2|Camboya}}<br />{{Bandera2|Qatar}}<br />{{bandera2|China}}<br />{{bandera2|Corea del Norte}}<br />{{bandera2|Corea del Sur}}<br />{{bandera2|Emiratos Árabes Unidos}}<br />{{bandera2|Filipinas}}<br />{{bandera2|India}}<br />{{bandera2|Irak}}<br />{{bandera2|Irán}}<br />{{bandera2|Israel}}<br />{{bandera2|Japón}}<br />{{bandera2|Jordania}}<br />{{bandera2|Kirguistán}}<br />{{bandera2|Kuwait}}<br />{{bandera2|Laos}}<br />{{bandera2|Líbano}}<br />{{bandera2|Malasia}}<br />{{bandera2|Maldivas}}<br />{{bandera2|Mongolia}}<br />{{bandera2|Nepal}}<br />{{bandera2|Omán}}<br />{{bandera2|Pakistán}}<br />{{bandera2|Singapur}}<br />{{bandera2|Siria}}<br />{{bandera2|Sri Lanka}}<br />{{bandera2|Tailandia}}<br />{{bandera2|Tayikistán}}<br />{{bandera2|Timor Oriental}}<br />{{bandera2|Turkmenistán}}<br />{{bandera2|Uzbekistán}}<br />{{bandera2|Vietnam}}<br />{{bandera2|Yemen}}<br>
+'''[[Anexo:Países transcontinentales|Países transcontinentales]]:'''<br />{{bandera2|Armenia}}<ref name="geograf_asia">Aunque geográficamente pertenece a Asia, es considerado en numerosas ocasiones parte de Europa por motivos culturales, históricos y políticos</ref><br />{{bandera2|Azerbaiyán}}<br />{{bandera2|Chipre}}<ref name="geograf_asia"/><br />{{bandera2|Egipto}}<br />{{bandera2|Georgia}}<br />{{bandera2|Indonesia}}<br />{{bandera2|Kazajistán}}<br />{{bandera2|Rusia}}<br />{{bandera2|Turquía}}
+}}
+|Países no reconocidos = {{Lista desplegable
+  |título = 5
+  |texto  = {{bandera2|Abjasia}}<ref name="europayasia">Se encuentra entre el límite entre Europa y Asia</ref><br />{{bandera2|República Turca del Norte de Chipre}}<ref name="geograf_asia"/><br />{{bandera2|Osetia del Sur}}<ref name="europayasia"/><br />{{bandera2|Palestina}}<br />{{bandera2|Taiwán}}
+}}
+|Dependencias = {{Lista desplegable
+  |título = 6
+  |texto  = {{bandera2|Acrotiri y Dhekelia}}<ref name="geograf_asia"/><br />{{bandera2|Hong Kong}}<br />{{bandera2|Islas Cocos}}<br />{{bandera2|Isla de Navidad}}<br />{{bandera2|Macao}}<br />{{IOT|Territorio Británico del Océano Índico}}
+}}
+|Subdivisiones = [[Sudeste Asiático]]<br />[[Asia Occidental]]
+|Idiomas       = <div style="text-align:left;">&nbsp;'''[[Lenguas de Asia]]'''</div> [[Chino mandarín|mandarín]], [[Idioma cantonés|cantonés]], [[Idioma hindi|hindi]], [[Idioma árabe|árabe]], [[Idioma hebreo|hebreo]], [[Idioma bengalí|bengalí]], [[Idioma ruso|ruso]], [[Idioma japonés|japonés]], [[Idioma coreano|coreano]], [[Idioma tailandés|tailandés]], [[Idioma javanés|javanés]], [[Idioma télugu|télugu]], [[Idioma maratí|maratí]], [[Idioma vietnamita|vietnamita]], [[Idioma tamil|tamil]], [[Idioma turco|turco]], [[Idioma panyabí oriental|panyabí oriental]], [[Idioma panyabí occidental|panyabí occidental]], [[Idioma francés|francés]], [[Idioma persa|persa]], [[Idioma inglés|inglés]], [[Idioma lao|laosiano]],<!--idiomas nacionales importantes no consecutivos--> [[Idioma birmano|birmano]], [[Idioma malayo|malayo]], [[Idioma tagalo|tagalo]], [[Idioma portugués|portugués]], [[Idioma español|español]].
+|Zona horaria  = [[UTC+2]]<br />[[UTC+12]]
+|Internet      = [[.asia]]
+|Ciudades más pobladas = {{Lista desplegable
+  |texto  = {{bandera|Japón}} [[Tokio]]<br />{{bandera|Corea del Sur}} [[Seúl]]<br />{{bandera|India}} [[Bombay]]<br />{{bandera|India}} [[Nueva Delhi]]<br />{{bandera|República Popular China}} [[Shanghái]]<br />{{bandera|Filipinas}} [[Manila]]<br />{{bandera|Japón}} [[Osaka]]<br />{{bandera|India}} [[Calcuta]]<br />{{bandera|Pakistán}} [[Karachi]]<br />{{bandera|Indonesia}} [[Yakarta]]<br />{{bandera|República Popular China}} [[Pekín]]<br />{{Bandera|Omán}} [[Mascate]]<br />{{bandera|Kuwait}} [[Kuwait (ciudad)|Kuwait]] <br />{{bandera|Baréin}} [[Manama]]<br />{{bandera|Emiratos Árabes Unidos}} [[Abu Dabi]]<br />{{bandera|Catar}} [[Doha]]<br />{{bandera|República Popular China}} [[Cantón (China)|Cantón]]<br />{{bandera|Bangladés}} [[Daca]]<br />{{bandera|República Popular China}} {{bandera|Hong Kong}} [[Hong Kong]]<br />{{bandera|Irán}} [[Teherán]]<br />{{bandera|Iraq}} [[Bagdad]]<br />{{bandera|India}} [[Bangalore]]<br />{{bandera|República Popular China}} [[Shenzhen]]<br /> {{bandera|Tailandia}} [[Bangkok]]<br />{{bandera|República Popular China}} [[Nankín]]<br />{{bandera|República Popular China}} [[Tianjin]]<br />{{bandera|Vietnam}} [[Ciudad Ho Chi Minh]]<br />{{bandera|Emiratos Árabes Unidos}} [[Dubái]]<br />{{bandera|Arabia Saudita}} [[Riad]]<br />{{bandera|Rusia}} [[Novosibirsk]]<br />{{bandera|Uzbekistán}} [[Taskent]]<br />{{bandera|Rusia}} [[Ekaterimburgo]]<br />{{bandera|Turquía}} [[Ankara]]<br />{{bandera|Rusia}} [[Omsk]]<br />{{bandera|Azerbaiyán}} [[Bakú]]}}
+}}
+
+'''Asia''' es el [[continente]] más grande y poblado de la [[Tierra]].<ref name="Boudreau">{{cita noticia |autor1=Boudreau, Diane |autor2=McDaniel, Melissa |autor3=Sprout, Erin |autor4=Turgeon, Andrew |url=https://education.nationalgeographic.org/resource/asia/ |título=Asia: Physical Geography |periódico=[[National Geographic (revista)|National Geographic]] |fecha=1 de mayo de 2023 |fechaacceso=15 de agosto de 2023 |idioma=inglés |urlarchivo=https://web.archive.org/web/20220630200953/https://education.nationalgeographic.org/resource/asia |fechaarchivo=30 de junio de 2022 |urlmuerta=no}}</ref> Con 44,6 millones de [[Kilómetro cuadrado|km²]] aproximadamente,<ref>{{cita web |capítulo=Asia. Continent |título=[[Enciclopedia Británica]] en línea |fecha=15 de agosto de 2023 |idioma=inglés |url=https://www.britannica.com/place/Asia |fechaacceso=15 de agosto de 2023 |urlarchivo=https://web.archive.org/web/20230815131058/https://www.britannica.com/place/Asia |fechaarchivo=15 de agosto de 2023 |urlmuerta=no }}</ref> representa el 8,7{{esd}}% de la superficie total de la tierra y el {{Esd|30 %}} de las tierras emergidas.<ref name="Boudreau"/> En agosto de 2023 tiene alrededor de 4757 millones de habitantes, que representan el 59{{esd}}% de la población mundial.<ref>{{cita web |url=https://www.worldometers.info/world-population/asia-population/ |título=Population of Asia (2023) |fechaacceso=15 de agosto de 2023 |fecha=15 de agosto de 2023 |obra=Worldometer |idioma=inglés |urlarchivo=https://web.archive.org/web/20230815123815/https://www.worldometers.info/world-population/asia-population/ |fechaarchivo=15 de agosto de 2023 |urlmuerta=no }}</ref> Se extiende sobre la mitad oriental del [[hemisferio norte]], desde el [[Océano Ártico|océano Glacial Ártico]], al norte, hasta el [[océano Índico]], al sur. Limita, al oeste con los [[montes Urales]] ([[Rusia]]), y al este con el [[océano Pacífico]]. Asia es la cuna de muchas civilizaciones antiguas como la [[Mesopotamia|mesopotámica]], la [[civilización del valle del Indo]] y la [[Historia de China|china]], entre otras.
+
+En la división convencional de continentes, de origen europeo, Asia y [[Europa]] aparecen como dos entidades diferentes por razones culturales e históricas. En términos geográficos, forman en realidad un único continente, llamado [[Eurasia]]. Además, [[África]] está unida a Eurasia por el [[istmo de Suez]] por lo que también se puede considerar toda la extensión conjunta de Europa, Asia y África como un único [[supercontinente]], ocasionalmente denominado [[Eurafrasia]], o Afro-Eurasia.
+
+== Etimología y eponimia ==
+El antónimo «Asia», como topónimo, corresponde a la [[Cultura de Grecia|civilización griega]], para la cual Asia eran las tierras al este del [[mar Egeo]], sometidas al [[Imperio aqueménida|Imperio persa]], sin otro límite que la [[Historia de la India#Conquistas persa y griega del noroeste del subcontinente indio|India]] y el [[Mar de Eritrea|mar Eritreo]] ([[mar Rojo]] y [[océano Índico]]).<ref>{{cita libro|autor=Reid, T. R.|título=Confucius Lives Next Door: What living in the East teaches us about living in the West|idioma=inglés|año=1999|editorial=Vintage Books|ubicación=Nueva York|oclc=416126208}}</ref><ref>{{cite encyclopedia|url=http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3D*%29asi%2Fa|title=Ἀσία|author=Liddell, Henry George|author2=Scott, Robert|author3=Jones, Henry Stuart|author4=McKenzie, Roderick|encyclopedia=A Greek-English Lexicon|year=2007|location=Medford|publisher=Perseus Digital Library, Tufts University|origyear=1940|archiveurl=https://web.archive.org/web/20110427042823/http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3D*%29asi%2Fa|archivedate=27 de abril de 2011}}</ref>
+
+El nombre se origina en 𐀀𐀯𐀹𐀊, (a-si-wi-ja) ''Aswia'', atestiguado como gentilicio en [[griego micénico]],<ref>{{harvnb|Ventris|Chadwick|1973|p=410}}</ref> una entidad política de [[Anatolia]] conocida en los documentos [[Hatti|hititas]] como ''𒀸𒋗𒉿'' ''[[Assuwa]]'', derrotada en el {{siglo|XV|a|s}}, pero cuyo nombre subsistió para la región más occidental de Anatolia (por ejemplo ''[[Aso (Misia)|Assos]]'').<ref>{{cita libro|autor=Bossert, Helmut T.|título=Asia|idioma=alemán|año=1946|ubicación=Estambul|oclc=3574949}}</ref> 
+
+Se ha sugerido que ''Assuwa'' contiene la raíz egea ''asis'' «barroso»<ref>{{cita libro|autor=Umar, Bilge|título=Türkiye’deki Tarihsel Adlar|título-trad=Nombres históricos en Turquía|idioma=turco|año=1993|editorial=İkilâp Kitabevi|ubicación=Estambul|oclc=27884074|página=119}}</ref> o bien sea un derivado del [[Idioma acadio|acadio]] ''𒀀𒍮'' ''aṣû,'' «salir fuera», bien en el sentido de rebelarse,<ref>{{cita web|url=http://dergiler.ankara.edu.tr/dergiler/14/705/8900.pdf|título=Batı Anadolu’da Son Araştırmalar Ahhiyava Sorunu|fechaacceso=15 de agosto de 2023|autor=Boysal, Yusuf|editor=[[Universidad de Ankara]]|página=sh. 65|idioma=turco|urlarchivo=https://web.archive.org/web/20180602223452/https://dergiler.ankara.edu.tr/dergiler/14/705/8900.pdf|fechaarchivo=2 de junio de 2018|urlmuerta=sí|título-trad=Últimas investigaciones sobre el problema de Ahhiyava en Anatolia occidental}}</ref> dado que se la menciona como una alianza «contra» el [[Hatti|Imperio hitita]], o bien en el sentido de «amanecer», si bien este último es problemático al encontrarse al oeste respecto de [[Hattusa|Hattusas]]. El mismo vocablo acadio ''Asu'', por otra parte, podría ser el origen del nombre, sin hacer referencia a ''Assuwa'' con el sentido de Oriente, así como [[Europa]] significaría Occidente.<ref>{{Cita web|url=https://www.etymonline.com/word/Asia|título=Asia|sitioweb=Online Etymology Dictionary}}</ref><sup>Se necesita mejor fuente.</sup> 
+
+En la [[mitología griega]] la [[eponimia]] de Asía (Ἀσία) tienen dos versiones. Unos dicen que se trata de una hija de [[Océano (mitología)|Océano]], [[Asia (mitología)|Asia]],<ref>[[Tzetzes]]: ''sobre [[Licofrón]]'', § 894</ref> pero los propios [[Licia|licios]] cuentan el nombre del continente no proviene de esta, sino de Asies, nieto de [[Manes (Lidia)|Manes]].<ref>[[Heródoto]]: ''[[Historias (Heródoto)|Historias]]'' IV 45, 1</ref>
+
+== Geografía física ==
+[[Archivo:Diagrammatic T-O world map - 12th c.jpg|miniaturadeimagen|derecha|[[Mapa de T en O]]]]
+[[Archivo:Hunza Valley, view from Eagle's Nest.jpg|thumb|El [[valle de Hunza]]]]
+El concepto europeo de tres continentes (Asia, Europa y África) se remonta a la [[Antigüedad clásica]], y se difundió durante la Edad Media debido a los estudios del erudito del {{siglo|VII||s}} [[Isidoro de Sevilla]] (véase [[Mapa de T en O]]). 
+
+La delimitación entre Asia y África forma el [[istmo]] de Suez<ref name="Enciclopedia Británica 2023">{{cita web |capítulo=Asia. Continent |título=[[Enciclopedia Británica]] en línea |fecha=15 de septiembre de 2023 |idioma=inglés |url=https://www.britannica.com/place/Asia |fechaacceso=15 de septiembre de 2023 |urlarchivo=https://web.archive.org/web/20230915152517/https://www.britannica.com/place/Asia |fechaarchivo=15 de septiembre de 2023 |urlmuerta=no }}</ref> y el [[mar Rojo]]. Los límites entre Asia y Europa, convencionalmente, se considera que discurren entre el [[mar Egeo]], los [[Dardanelos]], el [[Bósforo]], el [[mar Negro]], el Cáucaso, el [[mar Caspio]], el [[río Ural]] y los [[montes Urales]].<ref name="International geographic encyclopedia">{{cita libro |título=The international geographic encyclopedia and atlas |idioma=inglés |año=1979 |editorial=The Macmillan Press Limited |ubicación=Londres |isbn=0-333-27498-9 |oclc=59060744 |página=50 |url=https://archive.org/details/internationalgeo0000unse/mode/1up}}</ref>
+
+En el lejano noreste de Asia, [[Siberia]] está separada de Norteamérica por el [[estrecho de Bering]].<ref name="International geographic encyclopedia" /> Asia está rodeada por el sur por el océano Índico<ref name="Enciclopedia Británica 2023" /> (específicamente, de oeste a este, el [[golfo de Adén]], el [[mar Arábigo]] y la [[Golfo de Bengala|bahía de Bengala]]), al este por las aguas del [[océano Pacífico]] (incluyendo, en contra las manecillas del reloj, el [[mar de la China Meridional]], el [[mar de la China Oriental]], el [[mar Amarillo]], el [[mar del Japón]], el [[mar de Ojotsk]] y el [[mar de Bering]]) y por el norte por el [[océano Ártico]]. Australia (u [[Oceanía]]) permanece en el sudeste. El límite geológico y ecológico entre Asia y Oceanía en el sector que separa a la [[Austronesia]] de la [[Australasia]] es la [[Línea de Wallace]] aunque histórica y culturalmente el límite con Oceanía está dado más frecuentemente por la [[Línea de Weber]]. (Tras ser una colonia [[Países Bajos|neerlandesa]], a mediados del recién pasado {{siglo|XX||s}}, el Estado de núcleo asiático llamado [[Indonesia]] heredó territorios de Oceanía como las [[islas Aru]] y el oeste de la isla de [[Nueva Guinea]] por lo que actualmente los neófitos suelen confundirse con los límites del sudeste asiático y la Oceanía.)
+
+Algunos geógrafos no consideran que Asia y [[Europa]] sean continentes separados,<ref>"[https://web.archive.org/web/20091028022525/http://encarta.msn.com/encyclopedia_761574726/Asia.html Asia]." ''[[Encarta|MSN Encarta Encyclopedia]]''. 2007. 31 de octubre de 2009.</ref> ya que no existe una separación física lógica entre ambas.<ref name="McG-H">"[http://www.answers.com/topic/asia-2010#Science_and_Technology_Encyclopedia Asia]". ''[[McGraw-Hill Encyclopedia of Science and Technology]].'' 2006. New York: McGraw-Hill Inc.</ref> Por ejemplo, Barry Cunliffe, el profesor emérito de [[arqueología]] europea de [[Oxford]], sostiene que Europa ha sido geográficamente y culturalmente la "excrecencia occidental del continente asiático".<ref>{{cita web|url=http://www.theatlantic.com/doc/200812/editors-choice |título=Geography Is Destiny&nbsp;— The Atlantic (December 2008) |editorial=The Atlantic |fecha=1 de diciembre de 2008 |fechaacceso=20 de abril de 2009}}</ref> 
+
+Geográficamente, Asia es la mayor parte oriental del continente denominado [[Eurasia]] con Europa constituyendo una [[península]] noroccidental de la masa continental denominada [[Eurafrasia]]: geológicamente, Asia, Europa y África constituyen un territorio único y continuo (salvo el artificial [[canal de Suez]]) y comparten una [[plataforma continental]] común. La mayor parte de Europa y Asia se asientan en la [[placa tectónica]] euroasiática, que bordea a la [[placa arábiga]] y la [[placa de India|placa India]] por el sur; la parte más nororiental de Siberia (al este de los [[Montes Cherski]]) forma parte de la [[placa Norteamericana]].
+
+En geografía, existen dos escuelas de pensamiento principales. Una escuela obedece a las convenciones históricas y trata [[Europa]] y Asia como continentes diferentes, categorizando [[Subregión|subregiones]] dentro de ellos para un análisis más detallado. La otra escuela compara la palabra "continente" con una región geográfica cuando se refiere a Europa, y utiliza el término "región" para describir a Asia en términos de la fisiografía. Dado que, en términos lingüísticos, "continente" implica una masa distinta, cada vez es más común sustituir el término "región" por el de "continente" para evitar el problema de la desambiguación.
+
+Dado el alcance y diversidad de la masa de tierra, a veces no está siquiera claro en qué consiste "Asia" exactamente. Algunas definiciones excluyen [[Turquía]], [[Oriente Medio]], [[Asia Central]] y [[Rusia]], y solo consideran que componen Asia el Lejano Oriente, el Sureste Asiático y el subcontinente indio,<ref>Welty, Paul Thomas. ''The Asians Their Evolving Heritage,'' 6th ed., p. 21. New York: Harper & Row Publishers, 1984. ISBN 978-0-06-047001-2.</ref><ref>World University Service of Canada. Asia-WUSC WorldWide. 2006. 7 de octubre de 2006. {{Cita web |url=http://www.wusc.ca/expertise/worldwide/asia/ |título=Copia archivada |fechaacceso=3 de febrero de 2011 |urlarchivo=https://web.archive.org/web/20070930041552/http://www.wusc.ca/expertise/worldwide/asia/ |fechaarchivo=30 de septiembre de 2007 }}</ref> especialmente en [[Estados Unidos]] después de la [[II Guerra Mundial]].<ref>Menon, Sridevi. Duke University. [http://socialtext.dukejournals.org/cgi/reprint/24/1_86/55.pdf Where is West Asia in Asian America?: "Asia" and the Politics of Space in Asian America.] 2004. 26 de abril de 2007. page 71</ref> 
+
+El término a veces se reduce de forma más estrecha para referirse a la región [[Asia-Pacífico]], que no incluye Oriente Medio, el Sureste Asiático ni Rusia,<ref>[http://www.bbc.co.uk/news/world/asia_pacific/ Asia-Pacific. BBC News.]</ref> pero sí incluye las islas del océano Pacífico y puede incluir partes de [[Australasia]] u [[Oceanía]], a pesar de que los isleños del Pacífico no son considerados asiáticos.<ref>[http://www.bartleby.com/64/C006/007.html American Heritage Book of English Usage] Asian. 1996. 29 de septiembre de 2006. {{Wayback|url=http://www.bartleby.com/64/C006/007.html |date=20060216060110 }}</ref>
+
+=== Relieve ===
+
+[[Archivo:Asia-map.png|miniaturadeimagen|derecha|[[Mapa físico]] de Asia, excluyendo a la casi totalidad del [[Cercano Oriente]].]]
+El relieve de Asia está constituido por una dilatada meseta, en cuyos bordes se levanten fuertes cordilleras y a cuyo pie septentrional se extienden las llanuras que alcanzan el océano Ártico, en tanto que la vertiente sur se disponen, como en Europa, tres dilatadas penínsulas. En el núcleo central de todo el sistema orográfico es la meseta de [[Cordillera del Pamir|Pamir]] o apodada junto a la del [[Tíbet]] como «El Techo del Mundo» (3600&nbsp;[[m s. n. m.]] de altura media), de la que en direcciones a amplias cordilleras. Al sureste del «nudo orográfico» del Pamir se extiende otra meseta excelsa, que es la del Tíbet (la meseta más extensa y elevada actual del planeta Tierra), de mayor extensión y altura (5000&nbsp;m) que el propio Pamir.
+
+Entre las cadenas del sudoeste del Pamir y del Tíbet destacan las siguientes: del este de la meseta nace la cadena de los [[Kunlun]] que, con los [[Tian Shan]], encierra la depresión del [[Tarim]]; más al sur, las formaciones de [[Hedin]] (7000&nbsp;m) y del [[Cordillera del Karakórum|Karakorum]] (8611&nbsp;m); en los bordes del suroeste y sur del Tíbet se levantan las alturas más importantes de la Tierra en el [[Himalaya]] ([[Everest]], 8848&nbsp;m; [[Kanchenjunga]], 8585&nbsp;m). La zona montañosa central es, pues, una extensa región de mesetas de gran altura en cuyos bordes se eleva la crestería montañosa. De este modo las mesetas quedan confinadas, a manera de depresiones, en el cerco de sus montañas limitantes, por lo que son desérticas o subdesérticas (faja de desiertos: [[desierto de Arabia]], [[Desierto de Lut|desierto de Persia]], [[Turquestán]] o [[Turán]], [[desierto de Gobi]], etc).
+
+=== Hidrografía ===
+[[Archivo:Bagbazar Ghat, Kolkata.jpg|thumb|El [[Ganges|Río Ganges]]]]
+Por la vertiente septentrional corren hacia el océano Glacial, entre otros, los ríos [[Río Obi|Obi]] (4100&nbsp;km) [[Yenisei]] (4750&nbsp;km) y [[río Lena|Lena]] (4270&nbsp;km). Es muy interesante el régimen peculiar de estos ríos siberianos: como sus fuentes están a millares de kilómetros, más al sur que su desembocadura, al sobrevenir a flujos de agua en el curso alto, todavía permanece helado el tramo inferior, lo que es causa de grandes inundaciones. 
+
+En el Pacífico desemboca el [[Amur]] (en el golfo de Ojotsk), procedentes de los Kuen-lun, vierten sus aguas en el golfo de Pechili y en el [[mar de la China Oriental]], respectivamente; el Sikiang y el Song-ka, que desaguan por Cantón y Hanói. De la vertiente meridional del Himalaya descienden hasta el [[golfo de Bengala]] y el [[mar Arábigo]], dependencias del [[océano Índico]], el [[Ganges]] y el [[Indo]]: ambos de una longitud aproximada de unos 3000&nbsp;km que construyen amplios deltas. 
+
+En Asia occidental, los ríos más notables son el [[río Éufrates|Éufrates]] (2700&nbsp;km) y el [[Tigris]] (2000&nbsp;km) que tienen su arranque en la meseta de Armenia,<ref name="Encyclopedic World Atlas">[https://books.google.com/books?id=8UD0kOEb1XIC&printsec=frontcover&dq=Encyclopedic+World+Atlas&hl=en&sa=X&ved=0ahUKEwiy5dfN5IjUAhUKRiYKHTOyCCEQ6AEIIjAA#v=onepage&q=Encyclopedic%20World%20Atlas&f=false ''Encyclopedic World Atlas''] (en inglés). George Philip & Son, Oxford University Press, Estados Unidos, 26 de diciembre de 2002.</ref> y fundidos en un solo río al final de su curso, desaguan en el [[golfo Pérsico]], al que poco a poco van colmando con sus aluviones. En las estepas centrales son numerosas las cuencas interiores, cerradas, que desembocan en lagos. Así por ejemplo ocurre con los ríos [[Sir Daria]] y [[Amu Daria]], que vierten en el [[mar de Aral]], que, a pesar de su nombre, es un lago.
+
+== Geografía política ==
+Las circunstancias históricas y humanas han marcado la verdadera división entre el Asia Occidental desde la [[India]] hacia el oeste y el Asia Oriental conocida como el [[Extremo Oriente|Lejano Oriente]], desde la India hacia el este. Geográficamente, gran parte de [[Rusia]] pertenece al norte de Asia (el resto está en Europa).<ref>[https://books.google.com/books?id=KI-vCwAAQBAJ&pg=PR7&dq=international+geographic+encyclopedia+and+atlas&hl=en&sa=X&ved=0ahUKEwieoKSG5ojUAhUKJiYKHW5GDyYQ6AEIKTAB#v=onepage&q=international%20geographic%20encyclopedia%20and%20atlas&f=false ''International Geographic Encyclopaedia and Atlas.''] Springer, 24 de noviembre de 1979.</ref> La mayor parte de [[Turquía]] está en Asia (el resto en Europa). Una pequeña parte de [[Egipto]], la [[península del Sinaí]], pertenece a Asia Occidental (la mayor parte está en África).
+
+[[Archivo:Location-Asia-UNsubregions orthographic projection.png|250px|miniatura|[[Subregión|Subregiones]] geográficas de Asia:
+{{Leyenda|#0000E0|[[Norte de Asia]]}}
+{{Leyenda|#AD7fA8|[[Asia Central]]}}
+{{Leyenda|#8AA678|[[Asia Occidental]]}}
+{{Leyenda|#E00000|[[Sur de Asia]]}}
+{{Leyenda|#f5D479|[[Asia Oriental]]}}
+{{Leyenda|#FFC000|[[Sureste Asiático]]}}
+]]
+
+{| class="wikitable sortable"
+! width="120px" | Región, según la [[ONU]]
+! width="120px" | Población (2020)
+! width="120px" | Superficie (km²)
+! width="90px" |[[Densidad de población|Dens.Pob.]] (hab./km²)
+! width="80px" |Número de países
+|-
+|[[Asia del Norte]] || align="center" | 38 000 000 || align="center" | 13 138 242|| align="center" |2,9|| align="center" |1
+|-
+|[[Asia del Sur]] || align="center" | 1 931 046 000 || align="center" | 6 748 000|| align="center" |271,3|| align="center" |8<br>
+|-
+|[[Asia del Este]] || align="center" | 1 620 807 000 || align="center" | 12 000 000|| align="center" |135,1|| align="center" |6<br>
+|-
+|[[Asia Central]] || align="center" | 64 370 000 || align="center" | 4 003 451|| align="center" |16,1|| align="center" |5
+|-
+|[[Sudeste asiático]] || align="center" | 668 793 000 || align="center" | 4 500 000|| align="center" |137,5|| align="center" |11
+|-
+|[[Asia Occidental]] || align="center" | 313 707 000 || align="center" | 4 607 160|| align="center" |35,5|| align="center" |19<br>
+|-
+|'''Total:''' || align="center" | 4 686 723 000 || align="center" | 44 996 853|| align="center" |96,4|| align="center" |49
+|-
+|}
+
+=== Organizaciones internacionales y regionales ===
+El continente asiático está plenamente integrado en las organizaciones internacionales. Todos los países asiáticos, salvo los [[estados con reconocimiento limitado]] ([[Abjasia]]<ref name="europayasia"/>, [[Chipre del Norte]]<ref name="geograf_asia"/>, [[Osetia del Sur]]<ref name="europayasia"/>, [[Estado de Palestina|Palestina]] y [[Taiwán]]), pertenecen a la [[Organización de las Naciones Unidas|ONU]], contando entre sus fundadores con la República de China (sustituida por la RP China en 1971) o [[Arabia Saudí]]. Recientemente, la Organización de las Naciones Unidas aceptó al Estado de Palestina como Estado observador (2012). Previamente, en 1974, le había otorgado la condición de observadora a la [[Organización para la Liberación de Palestina]] como representante del pueblo palestino.
+
+A nivel económico los estados asiáticos forman parte del [[Fondo Monetario Internacional]] (salvo Corea del Norte), aunque algunos no cumplen con el artículo VIII como son Siria, Irak, Turkmenistán, Afganistán, Bután, Birmania y Laos. En el caso de la [[Organización Mundial del Comercio]] se integran todos salvo Turkmenistán y Corea del Norte, además de países como Irán, Uzbekistán, Iraq, Siria, Bután o Timor Oriental que tienen el estatus de observadores. Dentro del continente tiene un papel destacado la [[Organización de Países Exportadores de Petróleo|OPEP]], pues de los trece países miembros seis son asiáticos, concretamente del Golfo Pérsico, como Arabia Saudí, Kuwait, Iraq, Irán, Emiratos Árabes Unidos y Catar.
+
+En materia de justicia y seguridad todos los países asiáticos están integrados en la [[INTERPOL]], salvo Corea del Norte. Por otro lado en el caso de la [[Corte Penal Internacional]] veintiún países no han firmado ni ratificado el [[Estatuto de Roma]]. Mientras que son diez los firmantes que aún no lo han ratificado. En el resto de países se acepta la jurisdicción del [[Corte Penal Internacional]] para juzgar casos de crímenes contra la humanidad.
+
+En caso del [[Movimiento de Países No Alineados]] (1961) son 38 naciones asiáticas las que forman parte de esta organización en favor de la neutralidad.
+
+Existen otras organizaciones de tipo transcontinental como la [[Organización para la Cooperación y el Desarrollo Económicos|OCDE]] en 1961 (países americanos, europeos y asiáticos) a la que se adhirieron países como Japón (1964), Corea del Sur (1996) o Israel (2010) o el [[Foro de Cooperación Económica Asia-Pacífico]] (1989) que aglutina a 12 países asiáticos (incluidas las dos Chinas) más [[Rusia]], [[Estados Unidos]], [[Canadá]], [[México]], [[Perú]] y [[Chile]] por [[América]]; y [[Nueva Zelanda]], [[Australia]] y [[Papúa Nueva Guinea]] por [[Oceanía]]. Así mismo, en este ámbito transcontinental destaca el [[Plan Colombo]] (1950) para fomentar el desarrollo económico y social de 27 países (22 asiáticos). Finalmente la [[Asociación ribereña del Océano Índico para la cooperación regional]] (1997) que engloba países asiáticos, africanos más Australia.
+
+A nivel regional no existen ninguna organización al mismo nivel que la [[Unión Europea]], pero si muchos bloques regionales que buscan favorecer la integración de sus miembros sobre todo a nivel económico. En el año 2002 se fundó [[Diálogo para la Cooperación Asiática]] (ACD) con el objetivo de coordinar a nivel continental las distintas organizaciones políticas y económicas de Asia.
+
+Desde 2005 se vienen realizando cumbres de jefes de Estado dentro de la [[Cumbre de Asia Oriental]] (más Estados Unidos y Rusia) con el objetivo de fomentar las relaciones de paz y la estabilidad de las regiones asiáticas. Existen otras dos organizaciones que buscan la cooperación pacífica, una entre continentes, como Cumbre Asia-Europa (ASEM) y otra a nivel regional como [[Secretaría para la Cooperación Trilateral]] (2011) entre Japón, la República Popular de China y Corea del Sur.
+
+Destacan dos instituciones financieras internacionales que compiten entre sí. Por un lado el [[Banco Asiático de Desarrollo]] (1966), con 48 países regionales y 19 no regionales, donde Estados Unidos y Japón son los máximos accionistas y otro el [[Banco Asiático de Inversión en Infraestructura]], a iniciativa de la República Popular de China en 2014, que engloba a 31 estados asiáticos y algunos europeos como España, Alemania o Francia.
+
+La organización regional más importante y más antigua es la [[Asociación de Naciones del Sudeste Asiático]] (1967) que tiene como objetivos acelerar el crecimiento económico, fomentar la paz y la estabilidad regional. También destaca la [[Asociación Sudasiática para la Cooperación Regional]] (1985) entre cuyos miembros destacan India o Pakistán. Además de esta dos organizaciones, dentro de la ACD está también el [[Consejo de Cooperación para los Estados Árabes del Golfo]] (1981) y la [[Unión Económica Euroasiática]] (2015) entre Rusia y algunas de las [[Estados postsoviéticos|repúblicas exsoviéticas]] de [[Asia Central]].
+
+Existen otras organismos de tipo regional como la [[Organización de Cooperación de Shanghái]] (1996) de tipo militar y que incluye a potencias nucleares como la República Popular de China y Rusia, y en 2017 se unieron India y Pakistán. La [[Organización de Cooperación Económica]] (1985) de países de Asia Central o [[Consejo de Cooperación de los Estados de Habla Túrquica]] (2009).
+
+Rusia tienen una fuerte influencia en países asiáticos de la antigua órbita soviética, de ello se desprende la creación de la [[Comunidad de Estados Independientes]] (1992) o la alianza de tipo militar de la [[Organización del Tratado de la Seguridad Colectiva]] (1994).
+
+En la región también destaca la ''Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation'' ([[Iniciativa de la Bahía de Bengala para la Cooperación Técnica y Económica Multisectorial|BIMSTEC]]) que engloba países del Golfo de Bengala, la [[Comisión del Río Mekong]] en la península de Indochina o la [[Cooperación Mekong-Ganges]].
+
+=== División política ===
+{{AP|División política de Asia}}
+
+==== Estados soberanos miembros de Naciones Unidas ====
+{| class="references-small sortable wikitable" style="white-space:nowrap; font-size:100"
+|+Estados soberanos miembros de Naciones Unidas
+! style="text-align: left;" |  Nombre
+! Establecido
+!Superficie<br>(km²)
+!Población
+!Habitantes<br> por km²
+!Capital
+! Idioma(s) 
+oficial(es)
+!Moneda
+|-
+|{{bandera|Afganistán}} [[Afganistán]]
+| style="text-align:center;" |2021
+| style="text-align:right;" |{{formatnum|652,230}}
+| style="text-align:right;" |{{formatnum|33,332,025}}
+| style="text-align:right;" | 51,1
+|[[Kabul]]
+|[[Idioma pastún|ps]]/[[Persa darí|b]]
+|[[Afgani]]
+|-
+|{{bandera|Arabia Saudita}} [[Arabia Saudita]]
+| style="text-align:center;" |1927
+| style="text-align:right;" |{{formatnum|2,149,690}}
+| style="text-align:right;" |{{formatnum|28,160,273}}
+| style="text-align:right;" |{{formatnum|13.0}}
+|[[Riad]]
+|[[Idioma árabe|ar]]
+|[[Riyal saudí]]
+|-
+|{{bandera|Armenia}} [[Armenia]]
+| style="text-align:center;" |1991
+| style="text-align:right;" |{{formatnum|29749}}
+| style="text-align:right;" |{{formatnum|3229900}}
+| style="text-align:right;" |{{formatnum|108.5}}
+|[[Ereván]]
+|[[Idioma armenio|hy]]
+|[[Dram armenio]]
+|-
+|{{bandera|Azerbaiyán}} [[Azerbaiyán]]
+| style="text-align:center;" |1991
+| style="text-align:right;" |{{formatnum|86600}}
+| style="text-align:right;" |{{formatnum|9872765}}
+| style="text-align:right;" |{{formatnum|114}}
+|[[Bakú]]
+|[[Idioma azerí|az]]
+|[[Manat azerbaiyano]]
+|-
+|{{bandera|Bangladesh}} [[Bangladés]]
+| style="text-align:center;" |1971
+| style="text-align:right;" |{{formatnum|148,460}}
+| style="text-align:right;" |{{formatnum|156,186,882}}
+| style="text-align:right;" | 1052,0
+|[[Daca]]
+|[[Idioma bengalí|bn]]
+|[[Taka bangladesí]]
+|-
+|{{bandera|Bahrein}} [[Baréin]]
+| style="text-align:center;" |1971
+| style="text-align:right;" |{{formatnum|760}}
+| style="text-align:right;" |{{formatnum|1,378,904}}
+| style="text-align:right;" |{{formatnum|1814.3}}
+|[[Manama]]
+|[[Idioma árabe|ar]]
+|[[Dinar bareiní]]
+|-
+|{{bandera|Birmania}} [[Birmania]]
+| style="text-align:center;" |1948
+| style="text-align:right;" |{{formatnum|676,578}}
+| style="text-align:right;" |{{formatnum|56,890,418}}
+| style="text-align:right;" |{{formatnum|84.0}}
+|[[Naipyidó]]
+|[[Idioma birmano|my]]
+|[[Kyat birmano]]
+|-
+|{{bandera|Brunei}} [[Brunéi]]
+| style="text-align:center;" |1984
+| style="text-align:right;" |{{formatnum|5,765}}
+| style="text-align:right;" |{{formatnum|436,620}}
+| style="text-align:right;" |{{formatnum|75.7}}
+|[[Bandar Seri Begawan]]
+|[[Idioma malayo|ms]]
+|[[Dólar de Brunéi]]
+|-
+|{{bandera|Bután}} [[Bután]]
+| style="text-align:center;" |1885
+| style="text-align:right;" |{{formatnum|38,394}}
+| style="text-align:right;" |{{formatnum|750,125}}
+| style="text-align:right;" |{{formatnum|19.5}}
+|[[Timbu]]
+|[[Idioma dzongkha|dz]]
+|[[Ngultrum butanés]]
+|-
+|{{bandera|Camboya}} [[Camboya]]
+| style="text-align:center;" |1953
+| style="text-align:right;" |{{formatnum|181,035}}
+| style="text-align:right;" |{{formatnum|15,957,223}}
+| style="text-align:right;" |{{formatnum|88.1}}
+|[[Nom Pen]]
+|[[Idioma camboyano|km]]
+|[[Riel camboyano]]
+|-
+|{{bandera|China}} [[China]]
+| style="text-align:center;" |1949
+| style="text-align:right;" |{{formatnum|9,596,960}}<ref>Los datos dados son sólo para [[China continental]] y no incluyen a [[Hong Kong]], [[Macao]] y [[Taiwán]].</ref>
+| style="text-align:right;" |{{formatnum|1,373,541,278}}
+| style="text-align:right;" |{{formatnum|143.1}}
+|[[Pekín]]
+|[[Chino mandarín|zh]]
+|[[Yuan chino]]
+|-
+|{{bandera|Chipre}} [[Chipre]]
+| style="text-align:center;" |1960
+| style="text-align:right;" |{{formatnum|9251}}
+| style="text-align:right;" |{{formatnum|1205575}}
+| style="text-align:right;" |{{formatnum|130.3}}
+|[[Nicosia]]
+|[[Idioma griego|el]]/[[Idioma turco|tk]]
+|[[Euro]]
+|-
+|{{bandera|Corea del Norte}} [[Corea del Norte]]
+| style="text-align:center;" |1948
+| style="text-align:right;" |{{formatnum|120,538}}
+| style="text-align:right;" |{{formatnum|25,115,311}}
+| style="text-align:right;" |{{formatnum|208.3}}
+|[[Pionyang]]
+|[[Idioma coreano|ko]]
+|[[Won norcoreano]]
+|-
+|{{bandera|Corea del Sur}} [[Corea del Sur]]
+| style="text-align:center;" |1948
+| style="text-align:right;" |{{formatnum|99,720}}
+| style="text-align:right;" |{{formatnum|50,924,172}}
+| style="text-align:right;" |{{formatnum|510.6}}
+|[[Seúl]]
+|[[Idioma coreano|ko]]
+|[[Won surcoreano]]
+|-
+|{{bandera|EAU}} [[Emiratos Árabes Unidos]]
+| style="text-align:center;" |1971
+| style="text-align:right;" |{{formatnum|83,600}}
+| style="text-align:right;" |{{formatnum|5,927,482}}
+| style="text-align:right;" |{{formatnum|70.9}}
+|[[Abu Dabi]]
+|[[Idioma árabe|ar]]/[[Idioma inglés|en]]
+|[[Dírham]]
+|-
+|{{bandera|PHI}} [[Filipinas]]
+| style="text-align:center;" |1946
+| style="text-align:right;" |{{formatnum|300,000}}
+| style="text-align:right;" |{{formatnum|102,624,209}}
+| style="text-align:right;" |{{formatnum|342.0}}
+|[[Manila]]
+|[[Idioma filipino|tl]]/[[Idioma inglés|en]]
+|[[Peso filipino]]
+|-
+|{{bandera|Georgia}} [[Georgia]]
+| style="text-align:center;" |1991
+| style="text-align:right;" |{{formatnum|69,700}}
+| style="text-align:right;" |{{formatnum|4,928,052}}
+| style="text-align:right;" |{{formatnum|70.7}}
+|[[Tiflis]]
+|[[Idioma georgiano|ka]]
+|[[Lari georgiano]]
+|-
+|{{bandera|India}} [[India]]
+| style="text-align:center;" |1947
+| style="text-align:right;" |{{formatnum|3,287,263}}<ref>Incluye [[Cachemira (región)|Jammu y Cachemira]], un territorio disputado entre India, [[Pakistán]] y [[República Popular de China|China]].</ref>
+| style="text-align:right;" |{{formatnum|1,266,883,598}}
+| style="text-align:right;" |{{formatnum|385.3}}
+|[[Nueva Delhi]]
+|[[Hindi|hi]]/[[Idioma inglés|en]]
+|[[Rupia india]]
+|-
+|{{bandera|Indonesia}} [[Indonesia]]
+| style="text-align:center;" |1949
+| style="text-align:right;" |{{formatnum|1,904,569}}
+| style="text-align:right;" |{{formatnum|258,316,051}}
+| style="text-align:right;" |{{formatnum|135.6}}
+|[[Yakarta]]
+|[[Idioma indonesio|id]]
+|[[Rupia indonesia]]
+|-
+|{{bandera|Irak}} [[Irak]]
+| style="text-align:center;" |1932
+| style="text-align:right;" |{{formatnum|438,317}}
+| style="text-align:right;" |{{formatnum|38,146,025}}
+| style="text-align:right;" |{{formatnum|87.0}}
+|[[Bagdad]]
+|[[Idioma árabe|ar]]
+|[[Dinar iraquí]]
+|-
+|{{bandera|Irán}} [[Irán]]
+| style="text-align:center;" |1501
+| style="text-align:right;" |{{formatnum|1,648,195}}
+| style="text-align:right;" |{{formatnum|82,801,633}}
+| style="text-align:right;" |{{formatnum|50.2}}
+|[[Teherán]]
+|[[Idioma persa|fa]]
+|[[Rial iraní]]
+|-
+|{{bandera|Israel}} [[Israel]]
+| style="text-align:center;" |1948
+| style="text-align:right;" |{{formatnum|20,770}}
+| style="text-align:right;" |{{formatnum|8,174,527}}
+| style="text-align:right;" |393,5
+|[[Jerusalén]]<ref>La ONU no reconoció la anexión y capitalidad de Jerusalén Este y recomendó a sus miembros establecer sus embajadas en Tel Aviv, donde se encuentran prácticamente todas en la actualidad.</ref>
+|[[Idioma hebreo|he]]/[[Idioma árabe|ar]]
+|[[Nuevo séquel]]
+|-
+|{{bandera|Japón}} [[Japón]]
+| style="text-align:center;" |660 a.&nbsp;C.
+| style="text-align:right;" |{{formatnum|377,915}}
+| style="text-align:right;" |{{formatnum|126,702,133}}
+| style="text-align:right;" |{{formatnum|335.2}}
+|[[Tokio]]
+|[[Idioma japonés|ja]] (''de facto'')
+|[[Yen japonés]]
+|-
+|{{bandera|Jordania}} [[Jordania]]
+| style="text-align:center;" |1946
+| style="text-align:right;" |{{formatnum|89,342}}
+| style="text-align:right;" |{{formatnum|8,185,384}}
+| style="text-align:right;" |{{formatnum|91.6}}
+|[[Amán]]
+|[[Idioma árabe|ar]]
+|[[Dinar jordano]]
+|-
+|{{bandera|Kazajistán}} [[Kazajistán]]
+| style="text-align:center;" |1991
+| style="text-align:right;" |{{formatnum|2,724,900}}
+| style="text-align:right;" |{{formatnum|18,360,353}}
+| style="text-align:right;" |{{formatnum|6.7}}
+|[[Astaná]]
+|[[Idioma kazajo|kk]]/[[Idioma ruso|ru]]
+|[[Tenge kazajo]]
+|-
+|{{bandera|Kirguistán}} [[Kirguistán]]
+| style="text-align:center;" |1991
+| style="text-align:right;" |{{formatnum|199,951}}
+| style="text-align:right;" |{{formatnum|5,727,553}}
+| style="text-align:right;" |{{formatnum|28.6}}
+|[[Biskek]]
+|[[Idioma kirguís|ky]]/[[Idioma ruso|ru]]
+|[[Som kirguís]]
+|-
+|{{bandera|Kuwait}} [[Kuwait]]
+| style="text-align:center;" |1961
+| style="text-align:right;" |{{formatnum|17,818}}
+| style="text-align:right;" |{{formatnum|2,832,776}}
+| style="text-align:right;" |{{formatnum|158.9}}
+|[[Kuwait (ciudad)|Ciudad de Kuwait]]
+|[[Idioma árabe|ar]]
+|[[Dinar kuwaití]]
+|-
+|{{bandera|Laos}} [[Laos]]
+| style="text-align:center;" |1953
+| style="text-align:right;" |{{formatnum|236,800}}
+| style="text-align:right;" |{{formatnum|7,019,073}}
+| style="text-align:right;" |{{formatnum|29.6}}
+|[[Vientián]]
+|[[Idioma lao|lo]]
+|[[Kip laosiano]]
+|-
+|{{bandera|Líbano}} [[Líbano]]
+| style="text-align:center;" |1943
+| style="text-align:right;" |{{formatnum|14,400}}
+| style="text-align:right;" |{{formatnum|6,237,738}}
+| style="text-align:right;" |{{formatnum|433.1}}
+|[[Beirut]]
+|[[Idioma árabe|ar]]
+|[[Libra libanesa]]
+|-
+|{{bandera|Malasia}} [[Malasia]]
+| style="text-align:center;" |1957
+| style="text-align:right;" |{{formatnum|329,847}}
+| style="text-align:right;" |{{formatnum|30,949,962}}
+| style="text-align:right;" |{{formatnum|93.8}}
+|[[Kuala Lumpur]]
+|[[Idioma malayo|ms]]
+|[[Ringgit]]
+|-
+|{{bandera|Maldivas}} [[Maldivas]]
+| style="text-align:center;" |1965
+| style="text-align:right;" |{{formatnum|298}}
+| style="text-align:right;" |{{formatnum|317,960}}
+| style="text-align:right;" |{{formatnum|1066.9}}
+|[[Malé]]
+|[[Idioma maldivo|dv]]
+|[[Rupia de Maldivas]]
+|-
+|{{bandera|Mongolia}} [[Mongolia]]
+| style="text-align:center;" |1911
+| style="text-align:right;" |{{formatnum|1,564,116}}
+| style="text-align:right;" |{{formatnum|3,031,330}}
+| style="text-align:right;" |{{formatnum|1.9}}
+|[[Ulán Bator]]
+|[[Idioma mongol|mn]]
+|[[Tugrik mongol]]
+|-
+|{{bandera|Nepal}} [[Nepal]]
+| style="text-align:center;" |1768
+| style="text-align:right;" |{{formatnum|147,181}}
+| style="text-align:right;" |{{formatnum|29,033,914}}
+| style="text-align:right;" |{{formatnum|197.2}}
+|[[Katmandú]]
+|[[Idioma nepalí|ne]]
+|[[Rupia nepalí]]
+|-
+|{{bandera|Omán}} [[Omán]]
+| style="text-align:center;" |1650
+| style="text-align:right;" |{{formatnum|309,500}}
+| style="text-align:right;" |{{formatnum|3,355,262}}
+| style="text-align:right;" |{{formatnum|10.8}}
+|[[Mascate]]
+|[[Idioma árabe|ar]]
+|[[Rial omaní]]
+|-
+|{{bandera|Pakistán}} [[Pakistán]]
+| style="text-align:center;" |1947
+| style="text-align:right;" |{{formatnum|796,095}}
+| style="text-align:right;" |{{formatnum|201,995,540}}
+| style="text-align:right;" |{{formatnum|253.7}}
+|[[Islamabad]]
+|[[Urdu|ur]]/[[Idioma inglés|en]]
+|[[Rupia pakistaní]]
+|-
+|{{bandera|Catar}} [[Catar]]
+| style="text-align:center;" |1971
+| style="text-align:right;" |{{formatnum|11,586}}
+| style="text-align:right;" |{{formatnum|2,258,283}}
+| style="text-align:right;" |{{formatnum|194.9}}
+|[[Doha]]
+|[[Idioma árabe|ar]]
+|[[Riyal catarí|Riyal qatarí]]
+|-
+|{{bandera|Rusia}} [[Rusia]]
+| style="text-align:center;" |1991
+| style="text-align:right;" |{{formatnum|17098242}}
+| style="text-align:right;" |{{formatnum|142355415}}
+| style="text-align:right;" |{{formatnum|8.3}}
+|[[Moscú]]
+|[[Idioma ruso|ru]]
+|[[Rublo ruso]]
+|-
+|{{bandera|Singapur}} [[Singapur]]
+| style="text-align:center;" |1965
+| style="text-align:right;" |{{formatnum|697}}
+| style="text-align:right;" |{{formatnum|5,781,728}}
+| style="text-align:right;" |{{formatnum|8295.1}}
+|Ciudad de Singapur
+|[[Idioma inglés|en]]/[[Idioma malayo|ms]]/[[Chino mandarín|zh]]/[[Idioma tamil|ta]]
+|[[Dólar de Singapur]]
+|-
+|{{bandera|Siria}} [[Siria]]
+| style="text-align:center;" |1946
+| style="text-align:right;" |{{formatnum|185,180}}
+| style="text-align:right;" |{{formatnum|17,185,170}}
+| style="text-align:right;" |{{formatnum|92.8}}
+|[[Damasco]]
+|[[Idioma árabe|ar]]
+|[[Libra siria]]
+|-
+|{{bandera|Sri Lanka}} [[Sri Lanka]]
+| style="text-align:center;" |1961
+| style="text-align:right;" |{{formatnum|65,610}}
+| style="text-align:right;" |{{formatnum|22,235,000}}
+| style="text-align:right;" |{{formatnum|338.8}}
+|[[Sri Jayawardenapura Kotte|Kotte]]
+|[[Idioma cingalés|si]]/[[Idioma tamil|ta]]
+|[[Rupia de Sri Lanka]]
+|-
+|{{bandera|Tailandia}} [[Tailandia]]
+| style="text-align:center;" |1767
+| style="text-align:right;" |{{formatnum|513,120}}
+| style="text-align:right;" |{{formatnum|68,200,884}}
+| style="text-align:right;" |{{formatnum|132.9}}
+|[[Bangkok]]
+|[[Idioma tailandés|th]]
+|[[Baht tailandés]]
+|-
+|{{bandera|Tayikistán}} [[Tayikistán]]
+| style="text-align:center;" |1991
+| style="text-align:right;" |{{formatnum|144,100}}
+| style="text-align:right;" |{{formatnum|8,330,946}}
+| style="text-align:right;" |{{formatnum|57.8}}
+|[[Dusambé]]
+|[[Idioma tayiko|tg]]
+|[[Somoni tayiko]]
+|-
+|{{bandera|Timor Oriental}} [[Timor Oriental]]
+| style="text-align:center;" |2002
+| style="text-align:right;" |{{formatnum|14,874}}
+| style="text-align:right;" |{{formatnum|1,261,072}}
+| style="text-align:right;" |{{formatnum|84.7}}
+|[[Dili]]
+|[[Idioma portugués|pt]]/[[Idioma tetun|tet]]
+|[[Dólar estadounidense]]
+|-
+|{{bandera|Turkmenistán}} [[Turkmenistán]]
+| style="text-align:center;" |1991
+| style="text-align:right;" |{{formatnum|488,100}}
+| style="text-align:right;" |{{formatnum|5,291,317}}
+| style="text-align:right;" |{{formatnum|10.8}}
+|[[Asjabad]]
+|[[Idioma turcomano|tk]]
+|[[Manat turcomano]]
+|-
+|{{bandera|TUR}} [[Turquía]]
+| style="text-align:center;" |1923
+| style="text-align:right;" |{{formatnum|783562}}
+| style="text-align:right;" |{{formatnum|80274604}}
+| style="text-align:right;" |{{formatnum|102.4}}
+|[[Ankara]]
+|[[Idioma turco|tk]]
+|[[Lira turca]]
+|-
+|{{bandera|Uzbekistán}} [[Uzbekistán]]
+| style="text-align:center;" |1991
+| style="text-align:right;" |{{formatnum|447,400}}
+| style="text-align:right;" |{{formatnum|29,473,614}}
+| style="text-align:right;" |{{formatnum|65.8}}
+|[[Taskent]]
+|[[Idioma uzbeko|uz]]
+|[[Som uzbeko]]
+|-
+|{{bandera|Vietnam}} [[Vietnam]]
+| style="text-align:center;" |1945
+| style="text-align:right;" |{{formatnum|331,210}}
+| style="text-align:right;" |{{formatnum|95,261,021}}
+| style="text-align:right;" |{{formatnum|287.6}}
+|[[Hanói]]
+|[[Idioma vietnamita|vi]]
+|[[Đồng vietnamita]]
+|-
+|{{bandera|Yemen}} [[Yemen]]
+| style="text-align:center;" |1990
+| style="text-align:right;" |{{formatnum|527,968}}
+| style="text-align:right;" |{{formatnum|27,392,779}}
+| style="text-align:right;" | 51,8
+|[[Saná]]
+|[[Idioma árabe|ar]]
+|[[Rial yemení]]
+|- class="sortbottom" style="font-weight:bold;"
+| style="text-align:right;" |
+| style="text-align:center;" | Total
+| style="text-align:right;" | 44.945.165
+| style="text-align:right;" |{{formatnum|4,467,639,762}}
+| style="text-align:right;" |{{formatnum|91.2}}
+| colspan="2" |
+|
+|}
+<blockquote>Datos de superficie y población consultados en {{enlace roto|1=[https://www.cia.gov/library/publications/the-world-factbook/%7CCIA The World factbook] |2=https://www.cia.gov/library/publications/the-world-factbook/%7CCIA |bot=InternetArchiveBot }} actualizados 1 junio de 2016.</blockquote>
+
+==== Estados con reconocimiento limitado ====
+Recoge los estados europeos con una independencia [[de facto]] como naciones con un limitado reconocimiento (o irreconocimiento) internacional, y ninguno es miembro de la [[Organización de las Naciones Unidas]]. El contencioso entre RP China y la República de China se remonta al final de la guerra civil china en 1949, los aliados occidentales se negaron a reconocer al gobierno comunista hasta 1971 cuando la República Popular de China ocupó su asiento en la ONU. La República de China esta reconocida por 21 estados.
+Así mismo, el conflicto árabe-israelí, iniciado en 1948, dio como resultado un conflicto por la región de Palestina entre Israel y la Autoridad palestina. Palestina esta reconocida por 136 países y es miembro observador de la ONU.
+
+{| class="references-small sortable wikitable" style="white-space:nowrap; font-size:100"
+! Bandera
+! Nombre/Nombre Oficial
+! Declaración
+![[Anexo:Países por superficie|Superficie]]<br>(km²)
+![[Anexo:Países por población|Población]]
+![[Anexo:Países por densidad de población|Densidad de población]]<br>(por km²)
+![[capital (política)|Capital]]
+! Idioma(s) oficial(es)
+|-
+| style="text-align:center" |{{bandera|Abjasia}}
+| style="text-align:center;" |[[Abjasia]]<br><small>República de Abjasia</small>
+| style="text-align:center;" |1992
+| style="text-align:right;" |{{formatnum|8,661}}
+| style="text-align:right;" |{{formatnum|245,246}}
+| style="text-align:right;" | 28,3
+|[[Sujumi]]<br>
+|[[Idioma abjasio|ab]]/[[Idioma ruso|ru]]
+|-
+| style="text-align:center" |{{bandera|Osetia del Sur}}
+| style="text-align:center;" |[[Osetia del Sur]]<br><small>República de Osetia del Sur</small>
+| style="text-align:center;" |1991
+| style="text-align:right;" |{{formatnum|3,885}}
+| style="text-align:right;" |{{formatnum|56,520}}
+| style="text-align:right;" | 14,5
+|[[Tsjinvali]]<br>
+|[[Idioma osetio|os]]/[[Idioma ruso|ru]]
+|-
+| style="text-align:center" |{{bandera|Palestina}}
+| style="text-align:center;" |[[Estado de Palestina|Palestina]]<br><small>Estado de Palestina</small>
+| style="text-align:center;" |1988
+| style="text-align:right;" |{{formatnum|6,220}}
+| style="text-align:right;" |{{formatnum|4,451,014}}
+| style="text-align:right;" | 715,5
+|[[Ramala]]<br>
+|[[Idioma árabe|ar]]
+|-
+| style="text-align:center" |{{bandera|Northern Cyprus}}
+| style="text-align:center;" |[[Chipre del Norte]]<br><small>República Turca del Norte de Chipre</small>
+| style="text-align:center;" |1983
+| style="text-align:right;" |{{formatnum|3,355}}
+| style="text-align:right;" |{{formatnum|265,100}}
+| style="text-align:right;" |{{formatnum|86}}
+|[[Nicosia]]
+|[[Idioma turco|tk]]
+|-
+| style="text-align:center" |{{bandera|ROC}}
+| style="text-align:center;" |[[Taiwán]]<br><small>República de China</small>
+| style="text-align:center;" |1949
+| style="text-align:right;" |{{formatnum|35,980}}
+| style="text-align:right;" |{{formatnum|23,464,787}}
+| style="text-align:right;" |652,1
+|[[Taipéi]]
+|[[Chino mandarín|zh]]
+|- class="sortbottom" style="font-weight:bold;"
+| style="text-align:right;" |
+| style="text-align:right;" |
+| style="text-align:right;" | Total
+| style="text-align:right;" |{{formatnum|58,101}}
+| style="text-align:right;" |{{formatnum|28,482,667}}
+| style="text-align:right;" |{{formatnum|490.2}}
+| colspan="2" |
+|}
+
+<blockquote>Datos de superficie y población consultados en {{enlace roto|1=[https://www.cia.gov/library/publications/the-world-factbook/%7CCIA The World factbook] |2=https://www.cia.gov/library/publications/the-world-factbook/%7CCIA |bot=InternetArchiveBot }} actualizados 1 junio de 2016.</blockquote>
+
+==== Dependencias ====
+{| class="references-small sortable wikitable" style="white-space:nowrap; font-size:100"
+! Bandera
+! Nombre/Tipo de dependencia
+! Estatus
+! Estado
+![[Anexo:Países por superficie|Superficie]]<br>(km²)
+![[Anexo:Países por población|Población]]
+![[Anexo:Países por densidad de población|Habitantes]]<br> por [[km²]]
+![[Ciudad capital|Capital]]
+! Idioma(s) oficial(es)
+|-
+| style="text-align:center;" |{{bandera|Reino Unido}}
+| style="text-align:center;" |[[Acrotiri y Dhekelia]]<br><small>Territorio de Ultramar</small>
+| style="text-align:center;" |1960
+| style="text-align:center;" |{{bandera|Reino Unido}} [[Reino Unido]]
+| style="text-align:right;" |{{formatnum|254}}
+| style="text-align:right;" |{{formatnum|19,000}}
+| style="text-align:right;" |{{formatnum|74.8}}
+|[[Episkopi]]
+|[[Idioma inglés|en]]
+|-
+| style="text-align:center;" |{{bandera|Isla de Navidad}}
+| style="text-align:center;" |[[Isla de Navidad]]<br><small>Territorio externo</small>
+| style="text-align:center;" |1958
+| style="text-align:center;" |{{bandera|Australia}} [[Australia]]
+| style="text-align:right;" |{{formatnum|135}}
+| style="text-align:right;" |{{formatnum|2,205}}
+| style="text-align:right;" |{{formatnum|16,3}}
+|[[Flying Fish Cove]]
+|[[Idioma inglés|en]]
+|-
+| style="text-align:center;" |{{bandera|Islas Cocos}}
+| style="text-align:center;" |[[Islas Cocos]]<br><small>Territorio externo</small>
+| style="text-align:center;" |2002
+| style="text-align:center;" |{{bandera|Australia}} [[Australia]]
+| style="text-align:right;" |{{formatnum|14}}
+| style="text-align:right;" |{{formatnum|596}}
+| style="text-align:right;" |{{formatnum|42.6}}
+|[[West Island]]
+|[[Idioma inglés|en]]
+|-
+| style="text-align:center;" |{{bandera|Territorio Británico del Océano Índico}}
+| style="text-align:center;" |[[Territorio Británico del Océano Índico]] <br><small>Territorio de ultramar</small>
+| style="text-align:center;" |2002
+| style="text-align:center;" |{{bandera|Reino Unido}} [[Reino Unido]]
+| style="text-align:right;" |{{formatnum|60}}
+| style="text-align:right;" |{{formatnum|3,000}}
+| style="text-align:right;" |{{formatnum|50}}
+| -
+|[[Idioma inglés|en]]
+|- class="sortbottom" style="font-weight:bold;"
+| style="text-align:right;" |
+| style="text-align:right;" |
+| style="text-align:center;" |
+| style="text-align:center;" | Total
+| style="text-align:right;" |{{formatnum|463}}
+| style="text-align:right;" |{{formatnum|24,801}}
+| style="text-align:right;" |{{formatnum|53.6}}
+| colspan="2" |
+|}
+<blockquote>Datos de superficie y población consultados en {{enlace roto|1=[https://www.cia.gov/library/publications/the-world-factbook/%7CCIA The World factbook] |2=https://www.cia.gov/library/publications/the-world-factbook/%7CCIA |bot=InternetArchiveBot }} actualizados 1 junio de 2016.</blockquote>
+
+==== Regiones administrativas especiales ====
+{| class="references-small sortable wikitable" style="white-space:nowrap; font-size:100"
+! Bandera
+! Nombre/Tipo de dependencia
+! Estatus
+![[Anexo:Países por superficie|Superficie]]<br>(km²)
+![[Anexo:Países por población|Población]]
+![[Anexo:Países por densidad de población|Densidad de población]]<br>(por km²)
+![[capital (política)|Capital]]
+! Idioma(s) oficial(es)
+|-
+! colspan="8" style="color:#00CC00;" |{{CHN}}
+|-
+| style="text-align:center;" |{{bandera|Hong Kong}}
+| style="text-align:center;" |[[Hong Kong]]<br><small>Región administrativa especial</small>
+| style="text-align:center;" |1997
+| style="text-align:right;" |{{formatnum|1,108}}
+| style="text-align:right;" |{{formatnum|7,167,403}}
+| style="text-align:right;" |{{formatnum|6468.8}}
+|[[Hong Kong]]
+|[[Idioma chino|zh]]/[[Idioma inglés|en]]
+|-
+| style="text-align:center;" |{{bandera|Macao}}
+| style="text-align:center;" |[[Macao]]<br><small>Región administrativa especial</small>
+| style="text-align:center;" |1999
+| style="text-align:right;" |{{formatnum|28.2}}
+| style="text-align:right;" |{{formatnum|597,425}}
+| style="text-align:right;" |{{formatnum|21185.3}}
+|[[Ciudad de Macao]]
+|[[Idioma chino|zh]]/[[Idioma portugués|pt]]
+|-
+|- class="sortbottom" style="font-weight:bold;"
+| style="text-align:right;" |
+| style="text-align:right;" |
+| style="text-align:center;" | Total
+| style="text-align:center;" |{{formatnum|1136.2}}
+| style="text-align:right;" |{{formatnum|7,764,828}}
+| style="text-align:right;" |{{formatnum|6834}}
+| colspan="2" |
+|}
+<blockquote>Datos de superficie y población consultados en {{enlace roto|1=[https://www.cia.gov/library/publications/the-world-factbook/%7CCIA The World factbook] |2=https://www.cia.gov/library/publications/the-world-factbook/%7CCIA |bot=InternetArchiveBot }} actualizados 1 junio de 2016.</blockquote>
+
+== Historia ==
+{{Extracto|Historia de Asia|marcador=sí}}{{AP|Historia de Asia}}
+
+=== Colonización de Asia por ''Homo sapiens'' ===
+Un modelo común para la colonización de Asia, asume que esta se dio a través de varios eventos migratorios desde [[África]] y [[Oriente Medio]]. Una primera migración temprana a través de la costa sur del continente dio origen a ciertas poblaciones actuales de Oceanía como los [[Idioma Onge|onge]] de las [[islas Andamán]], mientras que una migración posterior hacia el Norte dio origen a europeos orientales y asiáticos.
+
+El hallazgo del [[Hombre de Ust’-Ishim]] en [[Siberia]] y el estudio de su [[genoma]] han permitido conocer nuevos datos sobre los procesos migratorios que se produjeron hacia este continente. El hecho de que el individuo de Ust'-Ishim no esté más estrechamente relacionado con los onge de las [[islas Andamán]] (descendientes de la primera migración costera) que con los actuales asiáticos orientales o nativos americanos (descendientes de la migración hacia el Norte), muestra que al menos otro grupo, al cual pertenecieron los ancestros del individuo de Ust’-Ishim, colonizaron Asia antes de 45&nbsp;000&nbsp;BP.
+
+Además, el individuo probablemente vivió durante un periodo cálido (Interestadio de [[Groenlandia]] 12), que ha sido propuesto como tiempo de expansión por [[Eurasia]].
+Este individuo podría entonces representar una radiación humana temprana hacia Europa y Asia Central que pudo haber fracasado en cuanto a la presencia de descendientes en las poblaciones actuales.<ref>{{cita publicación|apellidos1=Qiaomei Fu, Heng Li,	Priya Moorjani,	Flora Jay, Sergey M. Slepchenko, Aleksei A. Bondarev, Philip L. F. Johnson, Ayinuer Aximu-Petri, Kay Prüfer, Cesare de Filippo, Matthias Meyer,	Nicolas Zwyns, Domingo C. Salazar-García, Yaroslav V. Kuzmin, Susan G. Keates,	Pavel A. Kosintsev, Dmitry I. Razhev, Michael P. Richards, Nikolai V. Peristov, Michael Lachmann,	Katerina Douka,	Thomas F. G. Higham, Montgomery Slatkin,	Jean-Jacques Hublin, David Reich|título=Genome sequence of a 45,000-year-old modern human from western Siberia|publicación=Nature|fecha=23 de octubre de 2014|número=Nature 514|páginas=445–449|fechaacceso=10 de enero de 2015}}</ref>
+
+== Demografía ==
+
+=== Características de la población ===
+[[Archivo:Korea Spring of Insadong 08.jpg|miniaturadeimagen|250px|[[Corea del Sur]].]]
+La población del continente asiático se estima en más de 4,463 millones de habitantes, concentrándose en la costa del mar de la China y en la península indostánica, en regiones que llegan a alcanzar densidades de mil habitantes por kilómetro cuadrado. Aunque en los últimos lustros su crecimiento ha disminuido, todavía en países del Medio Oriente se mantienen importantes tasas de crecimiento demográfico; en general cerca del 70% de los nacimientos en el mundo se producen en Asia de manera que el envejecimiento no es tan progresivo. Además, cuenta con una alta proporción poblacional cuya edad es inferior a los 30 años y en la que los ancianos son un porcentaje relativamente minoritario.
+
+La [[población estadística|población]] asiática presenta diferentes características, no es homogénea entre sí; algunos rasgos comunes en ciertas zonas de Asia son los [[brida mongolica|ojos rasgados]] (en el Lejano Oriente desde Siberia, China, Vietnam, la península de Corea, las islas de Taiwán, Japón, el archipiélago malayo y filipino). Dentro de ese grupo étnico se destacan los nativos malayos, de piel morena u oscura que se dividen en diferentes ramas, ya que de ellos descienden los tagalos, visayos, iloacanes, polinesios, melanesios, micronesios, etc. Las etnias de fenotipo [[Caucasoide|caucásico]] comprenden el Medio y Próximo [[Oriente]]. Entre ellas se destacan los [[Pueblo árabe|árabes]], [[pueblo armenio|armenios]], [[pueblo judío|judíos]], [[Persia|persas]], [[asiria|asirios]], [[Turquía|turcos]], [[pueblo ruso|rusos]], etc. Existen también algunas etnias no originarias de Asia, provenientes de Europa y África, producto de la migración.
+
+=== Población por sexo ===
+En la mayor parte de los países del continente asiático tanto del [[Lejano Oriente]] como [[Oriente Medio]], predominan los hombres, excepto en [[Vietnam]], [[Laos]], [[Camboya]], [[Tailandia]], [[Birmania]], [[Líbano]], [[Rusia]], [[Kazajistán]], [[Armenia]], [[Sri Lanka]] entre otros, donde predominan las mujeres. En [[Israel]] y [[Japón]], los hombres menores de 65 años son la mayoría de la población, no así en [[Filipinas]], donde las mujeres entre 15 y 65 años (y de ahí en adelante) son mayoría. En Rusia el alto número de mujeres que tiene se debe a las guerras que atravesó el país, lo que ha hecho que los varones hayan ido disminuyendo como en otros países de [[Europa Oriental]], así como otros casos también en Europa y Asia.
+
+Los más de 4200 millones de habitantes, suponen casi el 61% de la [[población mundial]]. Es, además, el continente más densamente poblado.
+{| class="wikitable"
+! colspan="3" |Proyecciones de población
+|-
+!Año
+!Población Asiática
+!Fuente
+|-
+|2030
+|{{Incremento}} {{formatnum|5038794929}}
+|<ref name=":02">{{Cita web|url=https://www.youtube.com/watch?v=p2HfSAfLWv4|título=Highest Population in Asia (2023 - 200,000) Asia's Population by Country|títulotrad=Población más alta de Asia (2023 - 200.000) Población de Asia por país|fechaacceso=2023-12-04|autor=GeMaLu Stats|idioma=Inglés}}</ref>
+|-
+|2040
+|{{Incremento}} {{formatnum|5322610684}}
+|<ref name=":02" />
+|-
+|2050
+|{{Incremento}} {{formatnum|5547579837}}
+|<ref name=":02" />
+|-
+|2060
+|{{Incremento}} {{formatnum|5757729729}}
+|<ref name=":02" />
+|-
+|2070
+|{{Incremento}} {{formatnum|5984290259}}
+|<ref name=":02" />
+|-
+|2080
+|{{Incremento}} {{formatnum|6226167344}}
+|<ref name=":02" />
+|-
+|2090
+|{{Incremento}} {{formatnum|6495172140}}
+|<ref name=":02" />
+|-
+|2100
+|{{Incremento}} {{formatnum|6875330647}}
+|<ref name=":02" />
+|}
+
+=== Lenguas ===
+{{AP|Lenguas de Asia}}
+En Asia se hablan numerosas lenguas. Las lenguas autóctonas del continente se clasifican en unas doce grandes familias de lenguas y un número mayor de pequeñas familias, lenguas aisladas o de difícil clasificación. Las principales familias de lenguas por número de hablantes en Asia son:
+
+* [[Lenguas indoeuropeas]], habladas principalmente en Rusia, Irán, Pakistán, India y Bangladés.
+* [[Lenguas sinotibetanas]], habladas especialmente en [[Extremo Oriente]] y en el [[Sudeste Asiático]].
+* [[Lenguas austronesias]], habladas en Indonesia, el Sudeste Asiático continental y Filipinas.
+* [[Lenguas dravídicas]], habladas principalmente en el sur de la India y Sri Lanka.
+* [[Lenguas túrquicas]], habladas en Turquía, el centro de Asia y numerosos enclaves en toda Asia.
+* [[Lenguas austroasiáticas]], habladas en algunos enclaves en la India, en el Sudeste Asiático, Birmania, Laos, Camboya y Vietnam.
+* [[Lenguas kra-dai]], habladas principalmente en Tailandia, Birmania y China.
+
+Dos lenguas usualmente consideradas lenguas aisladas, el [[idioma japonés|japonés]] y el [[idioma coreano|coreano]], se acercan en número de hablantes a algunas de estas familias.
+
+==== Lenguas autóctonas ====
+Entre las [[Lengua autóctona|lenguas autóctonas]], la más hablada es el [[chino mandarín]], seguido del [[hindi]], el [[idioma cantonés|chino cantonés]], el [[urdu]], el [[Idioma árabe|árabe]] y el [[Idioma tamil|tamil]]. Entre otras, destacan como lenguas oficiales y nativas el [[Idioma japonés|japonés]], [[idioma indonesio|indonesio]], [[Idioma coreano|coreano]], [[Idioma turco|turco]], [[Idioma hebreo|hebreo]], [[idioma persa|persa]], [[Idioma birmano|birmano]], [[idioma tailandés|tailandés]], [[Idioma tagalo|tagalo]], [[Idioma mongol|mongol]], [[Idioma armenio|armenio]], [[Idioma tibetano|tibetano]] y [[Idioma tetun|tetun]].
+
+==== Lenguas europeas ====
+Debido a la colonización europea en diferentes países asiáticos, algunos idiomas europeos son también de uso habitual. Por ejemplo, el [[idioma inglés|inglés]] es utilizado como lengua oficial y comercial en la [[India]], [[Malasia]], [[Filipinas]], [[Singapur]], [[Birmania]], [[Sri Lanka]], [[Pakistán]], [[Líbano]], [[Bangladés]], [[Israel]], [[Maldivas]], [[Brunéi]], [[Emiratos Árabes Unidos]], la región [[china]] de [[Hong Kong]], el [[Territorio Británico del Océano Índico]], entre otros. El [[idioma francés|francés]] se utiliza en las naciones de la península de [[península de Indochina|Indochina]] como [[Camboya]], [[Laos]] y [[Vietnam]], parte de la [[India]] (en el territorio de [[Puducherry]]) y en [[Líbano]] como segunda lengua oficial junto con el [[Idioma árabe|árabe]].
+
+La [[idioma español|lengua española]] es hablada por minorías en las [[Filipinas]], aunque del español en esta parte de la región oriental del [[Sudeste Asiático]], ha derivado una [[lengua criolla]] como el [[idioma chabacano|chabacano]]. También es hablado en determinados sectores de las Filipinas, así como al norte del estado de [[Sabah]] en [[Malasia]]. Además, es hablado en la ciudad de [[Ternate]] en [[Indonesia]]. También el español es hablado por las comunidades [[sefardí]]es en [[Israel]], [[Turquía]], [[Pueblo palestino|Palestina]] y [[Líbano]]. Además, del español ha derivado, también, un dialecto hablado por los sefarditas como el [[Idioma judeoespañol|judeoespañol o ladino]] y que está presente también en Oriente Próximo.
+
+El [[idioma griego|griego]] es hablado en la isla de [[Chipre]] junto con el turco. 
+
+El [[idioma portugués|portugués]] es lengua oficial junto con el [[idioma tetun|tetun]] en [[Timor Oriental]] y se habla también en algunos sectores de la [[India]] como [[Goa]], [[Dadra y Nagar Haveli]] y [[Damán y Diu]], en el estado de [[Malaca]] en [[Malasia]] y en la región [[china]] de [[Macao]].
+
+El [[idioma neerlandés|neerlandés]] es hablado por una minoría de la población de [[Indonesia]], principalmente entre los sectores de mayor edad, aunque se está produciendo un repunte en su uso gracias al interés en aprenderlo entre las generaciones más jóvenes.{{Cita requerida}}
+
+=== Religión ===
+[[Archivo:Jokhang-1234.jpg|miniaturadeimagen|[[Budismo tibetano]].]]
+[[Archivo:The King of World Arrives.jpg|miniaturadeimagen|[[Hinduismo]].]]
+Asia es un continente de gran riqueza espiritual y de diametral importancia religiosa ya que las [[religión|religiones]] más practicadas del mundo surgieron en Asia, siendo cuna de las cinco grandes religiones mundiales – el [[judaísmo]], el [[cristianismo]], el [[islam]], el [[budismo]] y el [[hinduismo]]. Debido a ello, países y Estados asiáticos como [[Israel]] y [[Estado de Palestina|Palestina]] (lugares sagrados para [[pueblo judío|judíos]], [[cristianismo|cristianos]] y [[musulmán|musulmanes]]), [[Arabia Saudita]] (donde se encuentran las dos ciudades más sagradas para los [[musulmán|musulmanes]]) e [[India]] (donde se encuentran los lugares santos de [[hindú]]es y [[budismo|budistas]]), reciben millones de [[peregrino]]s de todo el mundo.
+
+Otras importantes religiones surgidas en Asia son el [[bahaísmo]] ([[Irán]]), el [[confucianismo]] ([[República Popular China|China]]), el [[jainismo]] ([[India]]), el [[sijismo]] ([[India]]), el [[taoísmo]] ([[República Popular China|China]]), el [[zoroastrismo]] ([[Irán]]) y el [[sintoísmo]] ([[Japón]]).
+
+Entre diferentes pueblos asiáticos también se practica el [[animismo]] y el [[chamanismo]], desde los seguidores del culto [[Bön]] en [[Tíbet]], y la [[religión tradicional china]], hasta las creencias animistas de diferentes tribus indígenas de todo el continente asiático.
+
+La religión mayoritaria de Asia es el [[budismo]], practicado principalmente en el [[Este de Asia|Este]] y [[Sureste Asiático|Sudeste Asiático]], aunque en muchos países es practicado de forma sincrética al lado de otra religión nacional (por ejemplo, el [[taoísmo]], [[confucianismo]] y la [[religión tradicional china]] en [[República Popular China|China]]).
+De cerca le sigue el [[islam]] predominante en el [[Oriente Medio|Medio Oriente]] y el [[Asia Central]] (desde la [[sinaí|península del Sinaí]] hasta [[Pakistán]]) más [[Malasia]] e [[Indonesia]]. El [[hinduismo]] es otra de las grandes religiones de Asia aunque más geográficamente concentrada en el [[subcontinente indio]], es mayoritario solo en [[India]] y [[Nepal]], pero con minorías en muchos países asiáticos.
+
+El [[judaísmo]] es mayoritario en Israel (único país donde es mayoría en el mundo), y el [[cristianismo]] es mayoritario en [[Filipinas]] y [[Timor Oriental]], y tiene un alto porcentaje en [[Corea del Sur]] y [[Armenia]]<ref name="Encyclopedic World Atlas" /> pero tiene importantes minorías en Asia, por ejemplo en [[Líbano]], [[Siria]], [[Turquía]] e [[Israel]].
+
+A diferencia de otros continentes, la religión en Asia es de gran importancia y en muchos países es vista como parte de la identidad étnica, lo que ha motivado más de un [[conflicto étnico]], como lo son el [[conflicto árabe-israelí]], el enfrentamiento entre hindúes y musulmanes en [[India]], [[Pakistán]] y [[Bangladés]], entre hindúes y budistas en [[Sri Lanka]], entre musulmanes y budistas en [[Indonesia]], entre musulmanes y cristianos en [[Líbano]] y entre hindúes y sikhs en [[India]].
+
+== Economía ==
+
+=== Antigüedad, Edad Media y Edad Moderna ===
+Durante la [[dinastía Han]] la población de China era de unos 60 millones de habitantes y se extendía sobre unos 6 millones de km², mientras que el [[Imperio romano]] tenía una unos 55 millones habitantes y se extendía sobre un área de unos 4,5 millones de km². Por la misma época la India, que no era en ese entonces un Estado unificado, tendría unos 60 millones de habitantes, con una extensión inferior a los 4 millones de km².<ref name="ggdc.net">{{cite web|url=http://www.ggdc.net/maddison/other_books/appendix_B.pdf|title=Growth of World Population, GDP and GDP Per Capita before 1820|author=Maddison}}</ref> El mayor peso demográfico de Asia hizo que sólo hasta bien entrado el {{siglo|XIX||s}} la economía europea no tuviera un peso sustancial dentro de la economía mundial, que durante milenios estuvo dominada por las poblaciones de Asia.
+
+Así, tanto durante la [[Edad Media]], como durante la [[Edad Moderna]], la economía asiática fue muy superior a la del resto del mundo. Durante la Edad Moderna, Asia aún siguió siendo el continente económicamente más productivo. Hacia 1500, [[Oriente Medio]], [[India]] y [[China]] concentraban cerca del 60{{esd}}% de la producción mundial, y poco antes de 1800, el 80{{esd}}%. Durante el {{siglo|XVIII||s}}, los textiles de India se exportaban extensivamente a Francia e Inglaterra. Y gran cantidad de productos industriales chinos estaban presentes, tanto en la América colonial desde el {{siglo|XVII||s}}, como en Europa. Se estima que un 75{{esd}}% de la plata extraída por los españoles en América acabó en China a cambio de la compra de productos manufacturados en China. La [[revolución industrial]] europea alteró este equilibrio, y mediante conquista militar gran parte de Asia y África pasaron a estar controladas por potencias europeas, durante la [[Expansión europea#Las tres oleadas|segunda y tercera oleadas]] de la [[Expansión europea]].
+
+=== Edad Contemporánea ===
+{{VT|Asociación de Naciones del Sureste Asiático}}
+[[Archivo:The_Tokyo_Stock_Exchange_-_main_room_3.jpg|miniaturadeimagen|izquierda|La [[Bolsa de Tokio]] es la segunda más grande del mundo.]]
+Asia es el mayor productor global de alimentos, pero también el mayor consumidor y tiene las mayores reservas de la mayoría de los minerales. Asia es el continente que concentra el mayor crecimiento económico, consume la mayoría del crédito global, tiene un 80{{esd}}% del crecimiento económico mundial, también el mayor crecimiento de inversión en ciencia y tecnología, inversión en educación, y en el sector económico. La cooperación entre el gobierno, las industrias y el dominio de la tecnología han llevado a Asia al éxito económico. El [[Producto interno bruto|PIB]] [[Paridad de poder adquisitivo|(PPA)]] estimado para 2022 fue de $72.7 billones de dólares,<ref>{{Cite web|url=https://www.imf.org/external/datamapper/PPPGDP@WEO/OEMDC/ADVEC/WEOWORLD|title=GDP PPP, current prices|publisher=[[Fondo Monetario Internacional]]|year=2022|access-date=16 de enero de 2022|archive-date=22 de enero de 2021|archive-url=https://web.archive.org/web/20210122001107/https://www.imf.org/external/datamapper/PPPGDP@WEO/OEMDC/ADVEC/WEOWORLD}}</ref> un 48,1{{esd}}% del PIB (PPA) mundial. Aunque el [[Producto_interno_bruto#Valoración:_PIB_nominal_y_PIB_real|PIB nominal]] es $39 billones,<ref>{{cite web|title=GDP Nominal, current prices|url=https://www.imf.org/external/datamapper/NGDPD@WEO/OEMDC/ADVEC/WEOWORLD|publisher=[[Fondo Monetario Internacional]]|year=2022|access-date=16 de enero de 2022|archive-date=25 de febrero de 2017|archive-url=https://web.archive.org/web/20170225211431/https://www.imf.org/external/datamapper/NGDPD@WEO/OEMDC/ADVEC/WEOWORLD}}</ref> por lo que, para el mismo año, el [[Renta per cápita|PIB per cápita]] era $8{{esd}}890.<ref>{{Cite web|url=https://www.imf.org/external/datamapper/NGDPDPC@WEO/OEMDC/ADVEC/WEOWORLD|title=Nominal GDP per capita|publisher=[[Fondo Monetario Internacional]]|year=2022|access-date=16 de enero de 2022|archive-date=11 de enero de 2020|archive-url=https://web.archive.org/web/20200111084550/https://www.imf.org/external/datamapper/NGDPDPC@WEO/OEMDC/ADVEC/WEOWORLD}}</ref>
+
+En [[minería]], el continente tiene una gran producción de [[oro]] (principalmente en China, Rusia, Indonesia, Kazajistán y Uzbekistán);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-gold.pdf Estadísticas de producción de oro del USGS] </ref> [[plata]] (principalmente en China y Rusia);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-silver.pdf Estadísticas de producción de plata de USGS] </ref> [[cobre]] (principalmente en China, Rusia y Kazajistán);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-copper.pdf Estadísticas de producción de cobre del USGS] </ref> [[platino]] (Rusia);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-platinum.pdf Estadísticas de producción de platino del USGS] </ref> [[mineral de hierro]] (China, India, Rusia, Kazajistán y Turquía);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-iron-ore.pdf Estadísticas de producción de mineral de hierro del USGS] </ref> [[zinc]] (China, India, Kazajistán y Rusia);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-zinc.pdf Estadísticas de producción de zinc del USGS] </ref> [[molibdeno]] (China, Armenia, Irán, Rusia, Mongolia y Turquía);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-molybdenum.pdf Estadísticas de producción de molibdeno del USGS] </ref> [[litio]] (China);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-lithium.pdf Estadísticas de producción de litio del USGS] </ref> [[plomo]] (China, Rusia, India, Turquía, Tayikistán y Kazajistán);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-lead.pdf Estadísticas de producción de Plomo de USGS] </ref> [[bauxita]] (China, India, Indonesia, Kazajistán, Rusia, Vietnam y Malasia);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-bauxite-alumina.pdf Estadísticas de producción de bauxita del USGS] </ref> [[estaño]] (China, Indonesia, Myanmar, Vietnam, Malasia, Rusia y Laos);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-tin.pdf Estadísticas de producción de estaño del USGS] </ref> [[manganeso]] (China, India, Myanmar, Malasia, Vietnam, Kazajistán y Georgia);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-manganese.pdf Estadísticas de producción de manganeso del USGS] </ref> [[Mercurio (elemento químico) | mercurio]] (China, Tayikistán y Kirguistán);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-mercury.pdf Estadísticas de producción de mercurio del USGS] </ref> [[antimonio]] (China, Rusia, Tayikistán, Myanmar, Turquía, Irán, Vietnam, Kazajistán y Laos);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-antimony.pdf Producción de antimonio del USGS Estadísticas] </ref> [[niquel]] (Indonesia, Filipinas, Rusia y China);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-nickel.pdf Estadísticas de producción de níquel del USGS] </ref> [[renio]] (Corea del Sur, China, Kazajistán, Uzbekistán y Armenia);<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-rhenium.pdf Estadísticas de producción de renio del USGS] </ref> [[yodo]] (Japón, Turkmenistán, Azerbaiyán, Indonesia y Rusia),<ref> [https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-iodine.pdf Estadísticas de producción de yodo del USGS] </ref> otros.
+En la producción de [[petróleo]], el continente tenía 14 de los 30 mayores productores mundiales en 2020: Rusia (segundo), Arabia Saudita (tercero), Irak (quinto), China (sexto), Emiratos Árabes Unidos (séptimo), Irán (9.º), Kuwait (10.º), Kazajistán (12.º), Catar (15.º), Omán (18.º), Indonesia (21.º), Azerbaiyán (22.º), India (23.º) y Malasia (25.º).<ref>[https://www.eia.gov/international/data/world/petroleum-and-other-liquids/annual-petroleum-and-other-liquids-production Annual petroleum and other liquids production]</ref>
+
+En la producción de [[gas natural]], el continente tenía 18 de los 30 mayores productores mundiales en 2015: Rusia (2.º), Irán (3.º), Catar (4.ª), China (6.º), Arabia Saudita (8.º), Indonesia (9.º), Turkmenistán (10.º), Malasia (13.º), Emiratos Árabes Unidos (14.º), Uzbekistán (15.º), Tailandia (22.º), Pakistán (23.º), Omán (24.º), Azerbaiyán (25.º), India (26.º), Bangladés (27.º), Kazajistán (28.º) y Baréin (30.º).<ref>[http://www.iea.org/publications/freepublications/publication/KeyWorld2014.pdf IEA. Key World Energy Statistics 2014. Natural Gas.] {{Wayback|url=http://www.iea.org/publications/freepublications/publication/KeyWorld2014.pdf |date=20141021020232 }} Access date - 01/17/2021</ref><ref>{{Cita web |url=https://www.cia.gov/library/publications/the-world-factbook/rankorder/2249rank.html |título=CIA. The World Factbook. Natural gas - production. |fechaacceso=9 de mayo de 2021 |fechaarchivo=15 de marzo de 2016 |urlarchivo=https://web.archive.org/web/20160315051210/https://www.cia.gov/library/publications/the-world-factbook/rankorder/2249rank.html |urlmuerta=sí }}</ref>
+
+En la producción de [[carbón]], el continente tenía 10 de los 30 mayores productores mundiales en 2018: China (1°), India (2°), Indonesia (5°), Rusia (6°), Kazajistán (10°), Turquía (11°), Mongolia (14°), Vietnam (18°), Tailandia (23°) y Filipinas (28°).<ref>[https://www.bp.com/en/global/corporate/energy-economics/statistical-review-of-world-energy.html Statistical Review of World Energy 2018]</ref>
+
+En la producción de [[Industria del automóvil | vehículos]], el continente tenía 10 de los 30 mayores productores mundiales en 2020: China (1°), Japón (3°), Corea del Sur (5°), India (6°), Rusia (10°), Tailandia (11°), Turquía (14°), Irán (18°), Indonesia (20°) y Malasia (23°).<ref>[https://www.oica.net/category/production-statistics/2019-statistics/ World vehicle production in 2019]</ref>
+
+En la producción de [[acero]], el continente tenía 12 de los 30 mayores productores mundiales en 2019: China (1°), India (2°), Japón (3°), Rusia (5°), Corea del Sur (6°), Turquía (8.º), Irán (10.º), Taiwán (12.º), Vietnam (14.º), Bangladés (20.º), Indonesia (25.º) y Arabia Saudita (29.º).<ref>{{Cita web |url=https://www.worldsteel.org/en/dam/jcr:391fbe61-488d-46d1-b611-c9a43224f9b8/2019%2520global%2520crude%2520steel%2520production.pdf |título=World crude steel production |fechaacceso=9 de mayo de 2021 |fechaarchivo=30 de enero de 2020 |urlarchivo=https://web.archive.org/web/20200130161636/https://www.worldsteel.org/en/dam/jcr:391fbe61-488d-46d1-b611-c9a43224f9b8/2019%2520global%2520crude%2520steel%2520production.pdf |urlmuerta=sí }}</ref><ref>[https://www.worldsteel.org/media-centre/press-releases/2020/Global-crude-steel-output-increases-by-3.4--in-2019.html Global crude steel output increases by 3.4% in 2019]</ref>
+
+Desde 2004 la [[Unión Europea|UE]] es el principal socio comercial de China, que a su vez es el segundo socio comercial de la organización europea.
+
+En 2005, China se convirtió en la sexta economía mundial. Con un crecimiento oficial del 9,5 % anual, la economía china está considerada como la de mayor crecimiento del planeta, manteniendo una tasa media superior al 8% desde los años 1980.
+
+También se destaca el [[Asia meridional]] con [[Asociación Sudasiática para la Cooperación Regional|crecimientos anuales de 8 %]].
+[[Archivo:20091002 Hong Kong 6269.jpg|miniaturadeimagen|[[Hong Kong]]]]
+Muchas zonas de Asia están económicamente subdesarrolladas. Un elevado porcentaje de la población del continente se dedica a la agricultura, pese a lo cual gran parte de la actividad agrícola se caracteriza por cosechas y productividad laboral relativamente bajas. En conjunto, una minoría de los asiáticos está empleada en actividades de manufactura; en muchas ocasiones los centros urbanos y las industrias no se han integrado adecuadamente con el sector rural. Los sistemas de transporte locales e internacionales de los países asiáticos todavía están poco desarrollados en muchas zonas, pero han mejorado notablemente en los últimos años.
+
+Sin embargo, hay un creciente número de excepciones. Japón ha modernizado con éxito su economía, al igual que Israel, Corea del Sur, Singapur, Hong Kong y, en menor grado, Indonesia, Malasia, Tailandia, Turquía y los estados petrolíferos de la [[arabia|península arábiga]]. En general han conseguido tasas de crecimiento económico que superan el 5% anual, un porcentaje que se aleja de sus tasas de crecimiento demográfico. En cambio, aunque los países del suroeste de Asia han hecho progresos, la distribución de los ingresos ha quedado más concentrada que en otros países. Estimulada por las inversiones extranjeras a gran escala, la rápida privatización y la industrialización, la República Popular China consiguió el crecimiento más rápido de Asia a principios de la década de 1990. Se estima que la economía china creció un 12% en 1992, aunque los niveles de renta per cápita permanecieron relativamente bajos. Vietnam y Laos, dos de los países más pobres de Asia, están empezando a conseguir un significativo crecimiento económico y a captar un notable nivel de inversión extranjera.
+
+=== La crisis financiera asiática de 1997 ===
+En julio de 1997, la moneda tailandesa (el [[baht]]) se devaluó, contradiciendo las repetidas declaraciones de las autoridades gubernamentales de que eso no ocurriría. En cuestión de días, las monedas de Indonesia, Filipinas y Malasia fueron fuertemente atacadas y comenzaron a derrumbarse. Para fines de octubre, el [[won]] de Corea del Sur se colapsó y la crisis se generalizó en el continente asiático.
+
+Puede sonar paradójico que apenas unos cuantos meses antes de las [[crisis]] estas economías eran vistas como sólidas y estables, con muy buen futuro económico. Incluso, días antes de las crisis, los analistas financieros y económicos parecían no tener la mínima noción de lo que pasaría. El hecho de que ambas economías formaran parte del grupo de las economías más vigiladas por la comunidad financiera internacional hace a estas dos características todavía más insólitas.
+
+El hecho es que la mayoría de las economías de [[Asia Oriental]] sufrió una severa recesión en 1998; el [[PIB]] se desplomó: 14 % en Indonesia, 9 % en Tailandia, 7% en Malasia, 6 % en Corea, 5 % en Hong Kong y 3 % en Japón.Turismo[[Archivo:Temple of the Emerald of buddha or Wat Phra Kaew.jpg|miniaturadeimagen|220x220px|[[Templo del Buda de Esmeralda]] en [[Bangkok]] es una de las principales atracciones turísticas de [[Tailandia]].]]
+Con el creciente turismo regional con el dominio de los visitantes chinos, [[MasterCard]] ha publicado el Índice de Ciudades de Destino Global 2019 con 13 de 20 dominados por las ciudades de la región de Asia y el Pacífico y también por primera vez una ciudad de un país de Asia ([[Bangkok]]) en el primer puesto con 22.78 visitantes internacionales más. [[Dubái]] (4 °), [[Singapur]] (5 °), [[Kuala Lumpur]] (6 °), [[Estambul]] (8 °), [[Tokio]] (9 °), [[Seúl]] (11 °), [[Osaka]] (12 °), [[La Meca]] (13 °), [[Provincia de Phuket|Phuket]] (14 °), [[Pattaya]] (15 °), [[Provincia de Bali|Bali]] (19), [[Hong Kong]] (20).<ref>{{Cita web|url=https://www.businessinsider.com/most-visited-cities-around-the-world-ranked-2019-9|título=The 19 most visited cities around the world in 2019|fechaacceso=10 de junio de 2020|apellido=Millington|nombre=Alison|sitioweb=Business Insider}}</ref><ref>{{Cita web|url=https://newsroom.mastercard.com/wp-content/uploads/2019/09/GDCI-Global-Report-FINAL-1.pdf|título=Global Destination Cities Index 2019|fechaacceso=10 de junio de 2020|fechaarchivo=6 de septiembre de 2019|urlarchivo=https://web.archive.org/web/20190906144341/https://newsroom.mastercard.com/wp-content/uploads/2019/09/GDCI-Global-Report-FINAL-1.pdf|urlmuerta=sí}}</ref>
+
+== Deportes ==
+[[Archivo:Musashi ts pic.jpg|miniaturadeimagen|150px|derecha|[[Miyamoto Musashi]], una representación de las [[arte marcial|artes marciales]] de [[Japón]].]]
+En el continente se practican diferentes estilos deportivos, aunque en el [[Extremo Oriente|Lejano Oriente]], los más populares son las [[arte marcial|artes marciales]] como el [[judo]], el [[karate]], el [[aikido]], el [[kenjutsu]], el [[bojutsu]], el [[ninjutsu]], el [[kenpō]], entre otros originarios de [[Japón]]. El [[Tai chi chuan|taichi]], el [[kung-fu]], el [[Choy LiFat|Choy Lee Fut]], el [[shaolin]], entre otros originarios de [[República Popular China|China]]. El [[taekwondo]], el [[hapkido]], el [[taekkyon]], el [[tangsudo]], entre otros en [[Corea]]. El [[eskrima]], el [[Eskrima|kali filipino]] y otros son originarios de [[Filipinas]]. Además también en el continente se han hecho famosos otros deportes como el [[béisbol]], [[fútbol]], [[baloncesto]], [[natación]], [[esgrima]], [[tenis]], [[voleibol]], etcétera.
+
+Ciertos países asiáticos, agrupados a través del [[Consejo Olímpico de Asia]], han destacado en diferentes torneos a nivel continental o internacional, como los [[Juegos Asiáticos]] celebrados a partir de 1951 en diferentes países del continente; los [[Juegos de la Mancomunidad]]; los [[Juegos de la Francofonía]]; [[Filipinas]] y [[Timor Oriental]] han participado en uno de los eventos deportivos de los [[Juegos Iberoamericanos]].
+
+[[Japón]] fue el primer país del continente en inaugurar los [[Juegos Olímpicos]] en [[Juegos Olímpicos de Tokio 1964|Tokio 1964]]. También han sido sede olímpica [[Corea del Sur]] en [[Juegos Olímpicos de Seúl 1988|Seúl 1988]] y [[República Popular China|China]] en [[Juegos Olímpicos de Pekín 2008|Pekín 2008]]. Además por primera vez dos países juntos, [[Japón]] y [[Corea del Sur]], fueron los anfitriones de la [[Copa Mundial de Fútbol de 2002]]. También [[Catar]] fue sede de la [[Copa Mundial de Fútbol de 2022]]. [[Yao Ming]] es el mejor deportista de la historia china, juega en la [[NBA]] en los [[Houston Rockets]], también [[Ji Sung Park]] uno de los mejores futbolistas sur-coreano que juega al fútbol. [[Selección de fútbol de Japón|Japón]] es el seleccionado que más veces ha conquistado la [[Copa Asiática]], en cuatro ocasiones.
+
+También cabe destacar que [[Selección de fútbol de Australia|Australia]], a pesar de estar geográficamente ubicada en [[Oceanía]], forma parte desde 2006 de la [[Confederación Asiática de Fútbol]]. Con la obtención de la [[Copa Asiática 2015]] se convirtió en la primera selección del mundo en lograr el curioso récord de ser el único país campeón de dos continentes distintos, ya que anteriormente conquistó la [[Copa de las Naciones de la OFC]] en cuatro ocasiones.
+
+== Véase también ==
+{{Portal}}
+* [[Anexo:División política de Asia|División política de Asia]]
+* [[:Categoría:Cultura de Asia]]
+* [[Orientalismo]]
+* [[Gastronomía de Asia]]
+* [[Cuatro tigres asiáticos]]
+
+== Referencias ==
+{{listaref|2}}
+
+== Bibliografía ==
+*{{cita libro |apellido1=Ventris |nombre1=Michael |apellido2=Chadwick |nombre2=John |título=Documents in Mycenaean Greek |idioma=inglés |año=1973 |edición=2<sup>a</sup> |editorial=University Press |ubicación=Cambridge |oclc=863902 }}
+
+{{Control de autoridades|wiktionary=Asia}}
+[[Categoría:Asia]]

@@ -1,0 +1,23 @@
+{{otros usos|Abasia (medicina)|el término médico}}
+{{Ficha de taxón
+| name = ''Astasia''
+| image = FMIB_40826_Astasia_contorta--Two_Aspects.jpeg 
+| image_caption = ''Astasia contorta''
+| regnum = [[Protista]]
+| unranked_phylum = [[Excavata]]
+| phylum = [[Euglenozoa]]
+| classis = [[Euglenoidea]]
+| ordo = [[Rhabdomonadida]]
+| genus = '''''Astasia'''''
+}}
+'''''Astasia''''' es un género de [[alga]]s unicelulares perteneciente al grupo de los [[Euglénidos]]. Son [[osmotrofo]]s, carecen de [[pigmento]]s y de [[mancha ocular]]; en lo demás, son idénticas a algunas especies de ''[[Euglena]]''.<ref name="Adl2012">Adl, S.M. et al. (2012). [http://onlinelibrary.wiley.com/doi/10.1111/j.1550-7408.2012.00644.x/pdf The revised classification of eukaryotes]. Journal of Eukaryotic Microbiology, 59(5), 429-514</ref>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{Wikiespecies|Euglenaceae|Euglenaceae}}
+{{Commonscat|Euglenales|Euglenales}}
+
+{{Control de autoridades}}
+[[Categoría:Euglenophyta]]

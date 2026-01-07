@@ -1,0 +1,62 @@
+{{Ficha de taxón
+| name = Castaño de Ozark
+| image = 
+| image_width = 240px
+| image_caption = 
+| regnum = [[Plantae]] 
+| divisio = [[Magnoliophyta]] 
+| classis = [[Magnoliopsida]] 
+| ordo = [[Fagales]] 
+| familia = [[Fagaceae]]
+| subfamilia = [[Quercoideae]]
+| tribus =
+| genus = [[Castanea]]
+| species = '''C. ozarkensis'''
+| binomial = Castanea ozarkensis
+| binomial_authority = [[William Willard Ashe|Ashe]], ''Bull. Torrey Bot. Club.'', 50: 360, 1923.
+| range_map = Castanea ozarkensis range map 1.png
+| range_map_width = 240px
+}}
+'''''Castanea ozarkensis''''', el '''castaño de Ozark''', es un [[árbol]] del género ''Castanea'' en la familia [[Fagaceae]].
+
+== Descripción ==
+[[Árbol]]es o [[arbusto]]s, a menudo masivos, de hasta 20 m de altura, aunque hoy día rara vez pasa de los 10 m. La corteza es parduzca, profundamente o moderadamente fisurada. Tiene las ramitas jóvenes glabras. Las [[hoja]]s tienen un [[pecíolo]] de generalmente 8-15 mm y el limbo estrechamente obovado u oblanceolado de 4-26 por 3-10 cm con la base redondeada o ligeramente cordada o cuneiforme, los márgenes marcadamente aserrado, con los dientes normalmente de más de 2 mm y ápice agudo o acuminado. El envés es más o menos densamente cubierto de [[tricoma]]s estrellados, adpresos, blanquecinos y diminutos. Hay una [[flor]] femenina por [[inflorescencia]] que da un [[fruto]] en [[nuez (fruto)|nuez]] con [[calibio]] bivalva [[dehiscencia|dehiscente]] por 2 suturas, con espinas generalmente de más de 1 cm, un [[aquenio]] por [[Cúpula (botánica)|cúpula]], oval-cónico de 9-19 por 8-14 mm, de sección redonda, no aplanada, con pico de menos de 3 mm excluyendo los estilos.<ref name = FNA>[http://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=233500326 ''Castanea ozarkensis'' en Flora of North America]</ref>
+
+== Hábitat y distribución ==
+Es una especie nativa de los bosques de [[caducifolio]]s de las [[montañas Ozark]] al oeste del [[río Misisipi]] en [[América del Norte]], florece en junio en altitudes comprendidas entre 15 y 600m y se extiende por los Estados de [[Alabama]], [[Arkansas]], [[Luisiana]], [[Misuri]], [[Oklahoma]] y [[Texas]].<ref name = FNA/>
+
+== Taxonomía ==
+''Castanea ozarkensis'' fue descrita por [[William Willard Ashe]] y publicado en ''[[Bulletin of the Torrey Botanical Club]]'' 50(11): 360–361. 1923.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/13100251 |título= ''Castanea ozarkensis''|fechaacceso=12 de febrero de 2013 |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref>
+;[[Etimología]]: 
+'''''Castanea''''': nombre genérico que deriva del [[idioma griego|Griego]] ''χάστανον'' y luego el Latín ''castănĕa, -ae'', nombre del castaño y de la castaña ([[Virgilio]], [[Bucolicas]],1, 82), esta última también llamada ''castanea nux'' (Virgilio, Bucolicas, 2, 52), la nuez del castaño.<ref>[http://www.lexilogos.com/latin/gaffiot.php?q=castanea Gaffiot F., Dictionnaire Latin-Français, p. 271, Hachette, Paris, 1934]</ref> También podría derivar de ''Castanaea, -ae'' o ''Castana, -ae'', ciudad de Asia Menor o, según otros, del nombre armenio de este árbol.<ref name = FLIB>[http://www.floraiberica.es/floraiberica/texto/pdfs/02_041_02_Castanea.pdf ''Castanea'' en Flora Ibérica, RJB/CSIC, Madrid]</ref>
+
+'''''ozarkensis''''': [[epíteto]] geográfico que alude a su localización en [[Ozark (Arkansas)]].
+
+;[[sinonimia (biología)|Sinonimia]]:
+* ''Castanea pumila var. ozarkensis'' ([[William Willard Ashe|Ashe]]) [[G.E.Tucker]], Proc. Arkansas Acad. Sci. 29: 68 (1975).
+* ''Castanea pumila subsp. ozarkensis'' (Ashe) [[A.E.Murray]], Kalmia 13: 4 (1983).
+* ''Castanea arkansana'' Ashe, Bull. Torrey Bot. Club 50: 361 (1923).
+* ''Castanea alabamensis'' Ashe, Quart. Charleston Mus. 1(2): 30 (1925).<ref name = Kew>{{cita web |url=http://apps.kew.org/wcsp/synonomy.do;jsessionid=906BFBF47A8C371FE4F93948E3003312?accepted_id=35021&repSynonym_id=-9998&name_id=35021&status=true |título= ''Castanea ozarkensis''|fechaacceso=19 de marzo de 2010 |obra=  [[Real Jardín Botánico de Kew]]: World Checklist of Selected Plant Families}}</ref><ref>[http://www.theplantlist.org/tpl/search?q=Castanea+ozarkensis ''Castanea ozarkensis'' en PlantList]</ref>
+
+== Véase también ==
+*[[Magosto]], fiesta de las castañas asadas.
+
+==Referencias==
+{{listaref}}
+==Bibliografía==
+# Fernald, M. 1950. Manual (ed. 8) i–lxiv, 1–1632. American Book Co., New York.
+# Flora of North America Editorial Committee, e. 1997. Magnoliidae and Hamamelidae. 3: i–xxiii, 1–590. In Fl. N. Amer.. [[Oxford University Press]], New York.
+# Gleason, H. A. 1968. The Choripetalous Dicotyledoneae. vol. 2. 655 pp. In H. A. Gleason Ill. Fl. N. U.S. (ed. 3). New York Botanical Garden, New York.
+# Small, J. K. 1933. Man. S.E. Fl. i–xxii, 1–1554. Published by the Author, New York.
+
+== Enlaces externos ==
+{{commonscat}}
+{{wikispecies}}
+*[https://www.google.es/search?q=castanea+ozarkensis&rls=com.microsoft:es:%7Breferrer:source%3F%7D&source=lnms&tbm=isch&sa=X&ei=XzmSUvCTNIW-0QWD34CwCA&ved=0CAkQ_AUoAQ&biw=1014&bih=633 Imágenes en Google]
+  
+{{Control de autoridades}}
+[[Categoría:Castanea|ozarkensis]]
+[[Categoría:Flora de Estados Unidos]]
+[[Categoría:Nueces y semillas oleaginosas]]
+[[Categoría:Árboles de clima continental húmedo]]
+[[Categoría:Plantas descritas en 1923]]

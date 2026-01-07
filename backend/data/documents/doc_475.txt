@@ -1,0 +1,58 @@
+{{Ficha de enfermedad
+| nombre = Cinetosis
+|síntomas = 	[[Náuseas]] , [[vómitos]] , sudor frío, aumento de la salivación 
+|factores de riesgo =	Embarazo , [[Migraña|migrañas]] , [[Enfermedad de Ménière|enfermedad de Meniere]]
+| DiseasesDB = 11908
+| CIE-10 = {{CIE-10|T|75|3|t|66}}
+| CIE-9 = {{CIE-9|994.6}}
+| CIE-O = 
+| OMIM = 158280
+| MedlinePlus = 
+| eMedicineSubj = 
+| eMedicineTopic = 
+| MeshID = D009041
+| sinónimos = * Mal de movimiento, Kinetosis, mareo por viaje, mareo, mareo en el aire , mareo en el automóvil, mareo por simulación, mareo por movimiento espacial , síndrome de adaptación espacial
+}}
+La '''cinetosis''' o '''mareo del viajero''' es un trastorno que sufren algunas personas durante los viajes. Puede manifestarse en automóviles, aeronaves, trenes o navíos, y más raramente durante el uso de simuladores virtuales, como videojuegos o simuladores de vuelo. Sus síntomas más comunes son náuseas, vómitos, sudor frío, dolor de cabeza, somnolencia, bostezos, pérdida de apetito y aumento de la salivación.
+
+Los astronautas pueden sufrir el [[síndrome de adaptación espacial]].
+
+== Causas ==
+Su causa primaria es la estimulación excesiva del [[Sistema vestibular|aparato vestibular]] por movimientos de baja frecuencia.  
+
+La [[Teoría científica|teoría]] aceptada, llamada «teoría del conflicto sensorial y desajuste neuronal» describe la discrepancia entre los patrones visuales y somatosensoriales experimentados durante el viaje y los memorizados como "normales" por el individuo como la causa del trastorno.<ref>{{Cita publicación|url=https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6492910/|título=Motion Sickness: Current Knowledge and Recent Advance|apellidos=Zhang|nombre=Li‐Li|apellidos2=Wang|nombre2=Jun‐Qin|fecha=2015-10-09|publicación=CNS Neuroscience & Therapeutics|volumen=22|número=1|páginas=15–24|fechaacceso=2020-12-28|issn=1755-5930|doi=10.1111/cns.12468|pmc=6492910|pmid=26452639|apellidos3=Qi|nombre3=Rui‐Rui|apellidos4=Pan|nombre4=Lei‐Lei|apellidos5=Li|nombre5=Min|apellidos6=Cai|nombre6=Yi‐Ling}}</ref> 
+
+La susceptibilidad individual es muy variable, pero virtualmente cualquier persona cuyo aparato vestibular es funcional puede sufrirlo si el estímulo es suficientemente intenso o duradero.<ref>{{Cita publicación|url=http://dx.doi.org/10.1016/j.autneu.2006.07.019|título=Motion sickness susceptibility|apellidos=Golding|nombre=John F.|fecha=2006-10|publicación=Autonomic Neuroscience|volumen=129|número=1-2|páginas=67–76|fechaacceso=2020-12-28|issn=1566-0702|doi=10.1016/j.autneu.2006.07.019}}</ref>  
+
+Los estímulos visuales como un horizonte en movimiento, junto a otros factores, en muchas circunstancias asociados al vehículo de transporte como mala ventilación, humos, [[monóxido de carbono]] o [[Vapor (estado)|vapor]], y los factores emocionales como el [[miedo]] o la [[ansiedad]], actúan junto con el movimiento para precipitar un ataque. 
+
+== Tratamientos ==
+Mantener la cabeza quieta y acostarse boca arriba pueden ayudar a controlar la cinetosis. Si es posible, se debe fijar la vista en el horizonte. Hay que evitar leer o consultar mapas.<ref name=":0" />
+
+Se pueden usar técnicas de [[habituación]], pero su efectividad se manifiesta a medio plazo y debe mantenerse mediante práctica continuada.<ref name=":1">{{Cita libro|título=StatPearls|url=http://www.ncbi.nlm.nih.gov/books/NBK539706/|editorial=StatPearls Publishing|fecha=2020|fechaacceso=2020-12-28|nombre=Veronica|apellidos=Takov|nombre2=Prasanna|apellidos2=Tadi}}</ref>
+
+Hay varios medicamentos que ayudan a evitar la cinetosis: [[Antagonista muscarínico|antimuscarínicos]], como la [[escopolamina]], [[Antihistamínico|antihistamínicos]], como el [[dimenhidrinato]] y simpaticomiméticos, por ejemplo, la [[dextroanfetamina]].<ref name=":0">{{Cita libro|título=Cinetosis. Handbook of Clinical Neurology|apellidos=Golding|página=|ubicación=|editor=|isbn=|año=|enlaceautor=|apellido-editor=Furman|nombre-editor=Joseph M.|nombre=J. F.|url=http://www.sciencedirect.com/science/article/pii/B9780444634375000273|idioma=en|doi=10.1016/b978-0-444-63437-5.00027-3|serie=Neuro-Otology|volumen=137|páginas=371–390|fechaacceso=2020-12-28|fecha=2016-01-01|editorial=Elsevier|capítulo=}}</ref> La escopolamina es el más eficaz, especialmente si se usa de manera preventiva.<ref>{{Cita publicación|url=https://doi.org/10.1002/14651858.CD002851.pub4|título=Scopolamine (hyoscine) for preventing and treating motion sickness|apellidos=Spinks|nombre=Anneliese|apellidos2=Wasiak|nombre2=Jason|fecha=2011-06-15|publicación=Cochrane Database of Systematic Reviews|fechaacceso=2020-12-28|issn=1465-1858|doi=10.1002/14651858.cd002851.pub4|pmc=7138049|pmid=21678338}}</ref> Deben tenerse en cuenta los posibles efectos adversos. Durante el embarazo solo son recomendables la meclizina y el dimenhidrinato.<ref name=":1" />
+
+== Véase también ==
+* [[Equilibriocepción|Equilibrio]]
+* [[Neurootología]]
+* [[Vértigo]]
+* [[Mareo]]
+* [[Medicina aeronáutica]]
+* [[Aeronáutica]]
+* [[Transporte aéreo]]
+
+== Referencias ==
+{{Listaref}}
+
+== Enlaces externos ==
+{{traducido ref|en|Motion sickness}}
+
+{{Control de autoridades}}
+[[Categoría:Síntomas]]
+[[Categoría:Sistema auditivo]]
+[[Categoría:Neurología]]
+[[Categoría:Enfermedades otorrinolaringológicas]]
+[[Categoría:Medicina aeronáutica]]
+[[Categoría:Enfermedades neurológicas]]
+[[Categoría:Vómito]]

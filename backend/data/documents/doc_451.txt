@@ -1,0 +1,69 @@
+{{Ficha de taxón
+| name = ''Cryptochloa''
+| image = 
+| image_width = 250px
+| image_caption = 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Bambusoideae]]
+| tribus = [[Olyreae]]
+| subtribus = 
+| alliance = 
+| genus = '''Cryptochloa'''
+| genus_authority = [[Swallen]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = 
+
+Ver texto.
+}}
+'''''Cryptochloa''''' es un [[Genus|género]] de plantas [[herbácea]]s perteneciente a la [[familia (biología)|familia]] de las [[poáceas]].<ref name = Poa>(en inglés) {{cita web|url=http://delta-intkey.com/grass/www/cryptoch.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=26 de enero de 2010 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario de la región del [[Caribe (zona)|Caribe]], el [[Amazonas (Brasil)|Amazonas]] y los [[Andes]].
+== Descripción ==
+Son plantas perennes [[cespitosa]]s; tallos con muchos nudos, simples, monomorfos o dimorfos; plantas monoicas. Pseudopecíolo corto; [[lígula]] membranácea, asimétrica, adnada a la aurícula de la vaina; láminas aplanadas, oblongas a ovadas, asimétricas, basalmente redondeadas. Inflorescencias racemiformes o paniculiformes, generalmente 1–8 surgiendo desde los nudos foliosos más superiores, a veces desde los nudos sin láminas más inferiores, inflorescencia terminal en general estrictamente estaminada, a veces bisexual, inflorescencias axilares usualmente bisexuales, rara vez estrictamente pistiladas; pedúnculos generalmente ocultos en las vainas, raramente exertos en inflorescencias terminales; pedicelos estaminados delgados, pedicelos pistilados engrosados en la punta; espiguillas unisexuales, dorsalmente comprimidas, solitarias o las estaminadas a veces pareadas, con 1 [[flósculo]], espiguillas estaminadas en la base de la inflorescencia en inflorescencias bisexuales, más cortas que las espiguillas pistiladas, [[gluma]]s ausentes, lema y [[pálea]] membranáceas, pálea 2-nervia, lodículas 3, estambres 2 o 3; espiguillas pistiladas en las puntas de las ramas más superiores en inflorescencias bisexuales, fusiformes, desarticulación por encima de las glumas, glumas 2, subiguales o iguales, más largas o tan largas como el flósculo, herbáceas, no largamente persistentes, flósculo dispuesto en y cayendo con un entrenudo de la [[raquilla]] alargado y engrosado, lema y [[pálea]] endurecidas, brillantes y con manchas cafés en la madurez, [[lodícula]]s 3, estilo 1, estigmas 2. Fruto una [[cariopsis]]; hilo linear, tan largo como la cariopsis; embrión ca 1/6 de la longitud de la cariopsis.<ref name = Trop/>
+== Taxonomía ==
+El género fue descrito por [[Jason Richard Swallen]] y publicado en ''[[Annals of the Missouri Botanical Garden]]'' 29(4): 317. 1942.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40017386 |título= ''Cryptochloa''|fechaacceso=17 de febrero de 2013 |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> La [[especie tipo]] es: ''[[Cryptochloa variana]]'' Swallen
+;[[Etimología]]:
+;[[Citología]]:
+Número de la base del [[cromosoma]], x = 10 y 11. 2n = 20 y 22. Cromosomas "pequeños".<ref name = Poa/>
+
+== [[Especies]] ==
+* ''[[Cryptochloa capillata]]'' ([[Trin.]]) [[Soderstr.]]
+* ''[[Cryptochloa concinna]]'' ([[Hook.f.]]) [[Swallen]]
+* ''[[Cryptochloa decumbens]]'' Soderstr. & [[Fernando Omar Zuloaga|Zuloaga]]
+* ''[[Cryptochloa dressleri]]'' Soderstr.
+* ''[[Cryptochloa granulifera]]'' Swallen
+* ''[[Cryptochloa soderstromii]]'' [[Davidse]]
+* ''[[Cryptochloa strictiflora]]'' ([[E.Fourn.]]) Swallen
+* ''[[Cryptochloa unispiculata]]'' Soderstr.
+* ''[[Cryptochloa variana]]'' Swallen<ref>[http://www.theplantlist.org/tpl/search?q=Cryptochloa ''Cryptochloa'' en PlantList]</ref><ref>{{cita web|url=http://apps.kew.org/wcsp/namedetail.do?name_id=405993 |título=''Cryptochloa'' |obra= World Checklist of Selected Plant Families}}</ref>
+
+== Véase también ==
+* [[Terminología descriptiva de las plantas]]
+* [[Anexo:Cronología de la botánica]]
+* [[Historia de la Botánica]]
+* [[poaceae#Descripción|Características de las poáceas]]
+== Referencias ==
+{{listaref}}
+== Bibliografía ==
+# Filgueiras, T. S. & A. P. Santos-Gonçalves. 2004. A checklist of the basal grasses and bamboos in Brazil (Poaceae). J. Amer. Bamboo Soc. 18(1): 7–18.
+# Forzza, R. C. & et al. 2010. 2010 Lista de espécies Flora do Brasil. https://web.archive.org/web/20150906080403/http://floradobrasil.jbrj.gov.br/2010/. 
+# Idárraga-Piedrahíta, A., R. D. C. Ortiz, R. Callejas Posada & M. Merello. (eds.) 2011. Fl. Antioquia: Cat. 2: 9–939. Universidad de Antioquia, Medellín.
+# Judziewicz, E. J. 2000. Cryptochloa. In Catalogue of New World Grasses (Poaceae): I. Subfamilies Anomochlooideae, Bambusoideae, Ehrhartoideae, and Pharoideae. Contr. U.S. Natl. Herb. 39: 53–54. 
+# Longhi-Wagner, H.M., V. Bittich, M. d. G. L. Wanderley & G. J. Shepherd. 2001. Poaceae. Fl. Fanerogâm. Estado São Paulo 1: i–xxv,.
+# McClure, F. A. 1955. Bamboos. In: J. R. Swallen, (ed.), Flora of Guatemala. Fieldiana, Bot. 24(2): 38–331.
+# Missouri Botanical Garden. MO Generic Names in Use
+# Morales, J. F. 2003. Poaceae. En: Manual de Plantas de Costa Rica. Vol. 3. B.E. Hammel, M.H. Grayum, C. Herrera & N. Zamora (eds.). Monogr. Syst. Bot. Missouri Bot. Gard. 93: 598–821.
+# Renvoize, S. A. 1998. Gram. Bolivia i–xxx,. The Royal Botanic Gardens, Kew.
+# Soreng, R. J., G. Davidse, P. M. Peterson, F. O. Zuloaga, E. J. Judziewicz, T. S. Filgueiras & O. Morrone. 2003 and onwards. On-line taxonomic novelties and updates, distributional additions and corrections, and editorial changes since the four published volumes of the Catalogue of New World Grasses (Poaceae) published in Contr. U.S. Natl. Herb. vols. 39, 41, 46, and 48. http://www.tropicos.org/Project/CNWG:. In R. J. Soreng, G. Davidse, P. M. Peterson, F. O. Zuloaga, T. S. Filgueiras, E. J. Judziewicz & O. Morrone Internet Cat. New World Grasses. Missouri Botanical Garden, St. Louis.
+
+== Enlaces externos ==
+
+{{wikispecies}}
+* {{en}} [http://www.kew.org/data/grasses-db/www/gen00157.htm Grassbase - The World Online Grass Flora]
+* [http://images.google.co.uk/images?q=Cryptochloa&safe=active Imágenes en Google]
+
+{{Control de autoridades}}
+[[Categoría:Cryptochloa]]

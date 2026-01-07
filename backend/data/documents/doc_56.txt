@@ -1,0 +1,498 @@
+{{redirige aquí|Palmera}}
+{{Ficha de taxón
+| name = Arecáceas (Palmeras)
+| image = Manila dwarf coconut palm.jpg
+| image_caption = El cocotero, ''[[Cocos nucifera]]''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Monocotyledoneae]]
+| subclassis = [[Commelinidae]]
+| ordo    = [[Arecales]]
+| familia = '''Arecaceae''' 
+| familia_authority = [[Carl Heinrich Schultzenstein Schultz|Schultz Sch.]] ('''Palmae'''  [[nomen conservandum|nom.cons.]]) familia nº 76 en el LAPG III 2009<ref name="LAPG III 2009">Elspeth Haston, James E. Richardson, Peter F. Stevens, Mark W. Chase, David J. Harris. The Linear Angiosperm Phylogeny Group (LAPG) III: a linear sequence of the families in APG III Botanical Journal of the Linnean Society, Vol. 161, No. 2. (2009), pp. 128-131. doi:10.1111/j.1095-8339.2009.01000.x Key: citeulike:6006207 pdf: http://onlinelibrary.wiley.com/doi/10.1111/j.1095-8339.2009.01000.x/pdf</ref>
+| subdivision_ranks = Subfamilias
+| subdivision =
+* [[Arecoideae]]
+* [[Calamoideae]]
+* [[Ceroxyloideae]]
+* [[Coryphoideae]]
+* [[Nypoideae]]
+* [[Phytelephantoideae]]
+}}
+Las '''arecáceas''' (familia '''Arecaceae''') son una [[familia (biología)|familia]] de plantas [[monocotiledónea]]s del [[Orden (biología)|orden]] '''Arecales'''.
+
+Normalmente se las conoce como '''palmeras''' o '''palmas'''. Los individuos de esta importante familia son fáciles de reconocer visualmente, aunque puede haber confusión con especies de las familias [[Cycadaceae]] y [[Zamiaceae]] debido a las similitudes morfológicas. Son [[Planta leñosa|plantas leñosas]] (pero sin crecimiento secundario del tronco, solo primario). A pesar de ser monocotiledóneas muchas de ellas son arborescentes, con grandes [[hoja]]s en corona al final del tallo, generalmente [[Hoja pinnada|pinnadas]] ([[Pinnado|pinnatisectas]]) o palmadas ([[Palmatisecto|palmatisectas]]). Sus [[flor]]es poseen 3 sépalos y 3 pétalos, y se disponen en [[inflorescencia]]s provistas de una o varias [[espata]]s. El [[fruto]] es carnoso: una baya o una drupa. Están ampliamente distribuidas en regiones tropicales a templadas, pero principalmente en regiones cálidas.
+
+La familia fue reconocida por sistemas de clasificación modernos como el [[sistema de clasificación APG III]] (2009)<ref name="APG III 2009">{{cita publicación
+|autor=The Angiosperm Phylogeny Group III ("APG III", en orden alfabético: Brigitta Bremer, Kåre Bremer, Mark W. Chase, Michael F. Fay, James L. Reveal, Douglas E. Soltis, Pamela S. Soltis y Peter F. Stevens, además colaboraron Arne A. Anderberg, Michael J. Moore, Richard G. Olmstead, Paula J. Rudall, Kenneth J. Sytsma, David C. Tank, Kenneth Wurdack, Jenny Q.-Y. Xiang y Sue Zmarzty)
+|coautores=
+|año=2009
+|título=An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants: APG III.
+|revista=Botanical Journal of the Linnean Society
+|volumen=
+|número=161
+|páginas=105-121
+|id=
+|url=http://www3.interscience.wiley.com/journal/122630309/abstract
+|formato=pdf
+|fechaacceso=
+|publicación=
+|urlarchivo=https://wayback.archive-it.org/all/20170525104318/http://onlinelibrary.wiley.com/doi/10.1111/j.1095-8339.2009.00996.x/abstract
+|fechaarchivo=25 de mayo de 2017
+}}</ref> y el [[Angiosperm Phylogeny Website|APWeb]] (2001 en adelante).<ref name="APW">{{cita web
+|url =http://www.mobot.org/mobot/research/apweb/
+|título =Angiosperm Phylogeny Website (Versión 9, junio de 2008, y actualizado desde entonces)
+|fechaacceso = 12 de enero de 2009
+|apellido = Stevens
+|nombre =P. F.
+|año =2001 en adelante
+|idioma = inglés
+}}</ref> Tradicionalmente también fue reconocida en otros sistemas de clasificación debido a sus caracteres morfológicos distintivos. En estos sistemas de clasificación, se ubican en su propio orden monotípico [[Arecales]], en la subclase [[Commelinidae]]. 
+
+Entre las palmeras se encuentran especies de importancia económica y especies de valor ornamental, además de otras como el [[cocotero]], la [[Elaeis guineensis|palma de aceite]], la [[palmera datilera|palma datilera]], el [[Chamaerops humilis|palmito]], el [[ratán]], la [[cera de carnaúba]], la [[rafia]], entre otras.
+
+En el mundo crecen como especies propias de zonas tropicales, existen concentraciones de ellas en países como [[Madagascar]]. Colombia es el país con mayor número de variedades y una de ellas es el árbol nacional. Adicionalmente hay varios jardines botánicos especializados en las palmeras y son a menudo llamados [[palmetum|''palmétum'']]. Entre algunas de estas colecciones se pueden citar el [[Palmetum de Santa Cruz de Tenerife|palmétum de Santa Cruz de Tenerife]] y el [[palmeral de Elche]], en [[España]]; el [[parque nacional El Palmar]] en [[Provincia de Entre Ríos|Entre Ríos]], [[Argentina]], y en menor medida, el [[Jardín Botánico de Caracas]], en Venezuela, y el [[Jardín Botánico Nacional de Cuba]] en [[La Habana]], Cuba. También existen colecciones importantes de palmeras en el [[Jardín Botánico Molino de Inca]] en [[Torremolinos]] (Málaga), el [[Jardín Botánico La Concepción]] en [[Málaga]] y el [[Jardín Botánico de Barcelona]].
+
+== Descripción ==
+[[Archivo:Nibung palm.jpg|thumb|right|''[[Oncosperma filamentosum]]''.]]
+[[Árbol]]es o [[arbustos]] con tallos sin ramificar o raramente,<ref>{{cita web|url=https://www.youtube.com/watch?v=YSP40xXRNzQ&feature=youtu.be|título=Vídeo}}</ref> ocasionalmente hierbas largamente rizomatosas, o [[palmeras trepadoras]] no lianas (p.ej. ''[[Calamus (palma)|Calamus]]''). El sexo de la [[Vegetal|planta]] es variable. El crecimiento secundario está ausente. Ápice del tallo con un [[meristema]] apical grande, las hojas se desarrollan helicoidalmente. [[Tanino]]s y [[polifenol]]es muchas veces presentes. Pelos variados, y plantas a veces espinosas debido a segmentos de hojas modificados, fibras expuestas, raíces puntiagudas, o crecimientos del pecíolo.<ref name="Cañizo" />
+
+El [[sistema radical]] es siempre adventicio con origen en el hipocótilo y nudos inferiores del tallo, ya que la raíz seminal primaria es reemplazada en una fase temprana del desarrollo de la plántula, por lo cual la raíz de las palmas resulta fasciculada (fibrosa), con ramificaciones abundantes, generalmente cortas y muy densas formando un bulbo en la base del tronco, el cual da soporte mecánico además de las funciones de absorción de agua y elementos minerales. Las palmas pueden presentar simbiosis [[micorriza|micorrícica]]<nowiki/>s.
+
+El [[tallo]] es usualmente arborescente con un tronco único sin ramificar (ramificado dicotómicamente en ''[[Hyphaene]]'') o en un grupo cespitoso de tallos erectos, o en un rizoma erecto ramificado dicotómicamente Nypa, o en un tallo delgado elongado similar al del bambú, pero apoyante ([[ratán|ratanes]]). En algunas especies alcanza más de 30&nbsp;m de altura. 
+
+[[Hoja]]s típicas son bastante grandes, alternas y espirales (raramente dísticas o trísticas), muchas veces agrupadas en una corona terminal (acrocaulis), pero a veces bien separadas, enteras, envainadoras en la base, con un elongado, erecto pecíolo (a veces referido como pseudopecíolo) entre la base envainadora y la lámina. En los taxones arborescentes las bases envainadoras de las hojas adyacentes pueden solaparse una a la otra, formando un [[Capitel (Botánica)|capitel]] en el ápice del tronco. Las hojas pueden ser simples, usualmente divididas en forma pinada o palmada a medida que la hoja se expande, y en la madurez pareciendo palmadamente lobadas (con segmentos irradiando de un solo punto), costapalmadamente lobadas (con segmentos más o menos palmados divergiendo de un eje central corto, o "costa"), pinadamente lobadas o compuestas (con un eje central bien desarrollado portando segmentos pinados), o raramente dos veces pinadamente compuestas. A veces bífidas. Con foliolos convertidos en espinas presentes en algunos taxones. Lámina "plicada", y los segmentos o bien induplicados (con forma de V en la sección transversal), o bien reduplicados (con forma de Λ en sección transversal), cada segmento con venas más o menos paralelas a divergentes. 
+
+[[Archivo:Livistona-chinensis-Palermo01.jpg|thumb|Ejemplares de ''[[Livistona chinensis]]''.]]
+[[Inflorescencia]]s determinadas o indeterminadas, panículas o espigas de flores solitarias o de unidades cimosas, típicamente axilares o también terminales, con brácteas de persistentes pequeñas a grandes y caducas. Las inflorescencias emergen de debajo (infrafoliares) o entre (interfoliares) o por encima de (suprafoliares) las hojas. El pedúnculo tiene por debajo un profilo muchas veces grande con 1 a numerosas espatas.
+
+[[Flor]]es bisexuales o unisexuales (y entonces plantas monoicas a dioicas), radiales, usualmente sésiles, con perianto usualmente diferenciado en cáliz y corola, hipóginas.
+
+Usualmente 3 [[sépalo]]s, separados a connados, usualmente imbricados.
+
+Usualmente 3 [[pétalo]]s usualmente, separados a connados, imbricados a valvados.
+
+[[Estambre]]s 3 o 6 a numerosos, filamentos separados a connados, libres o adnatos a los pétalos. [[Estaminodio]]s presentes en algunas especies. Anteras longitudinales, raramente poricidas en dehiscencia.
+
+[[Polen]] usualmente monosulcado.
+
+[[Carpelo]]s usualmente 3, pero ocasionalmente tantos como 10, a veces pareciendo que hay uno solo, separados a connados. Ovario súpero, usualmente con placentación axilar, pero placentación variable. Estilos, si presentes, separados o connados, estigmas sésiles o en la punta de los estilos, estigma variado. Óvulos 1 por lóculo, anátropo a ortótropo, bitégmico.
+
+[[Nectario]]s en los septos del ovario o sin nectarios.
+
+El [[fruto]] es una [[drupa]], usualmente de una sola semilla, muchas veces fibrosa, o raramente una [[baya]]. Raramente dehiscente. Algunos presentan escamas externas (Calamoideae), pelos, [[espina (botánica)|aguijones]], u otras estructuras de protección.
+
+[[Semilla]]s usualmente una por fruto y con [[endosperma]] rico en aceites o carbohidratos (hemicelulosas), a veces ruminado. Almidón ausente.
+
+== Ecología ==
+[[Archivo:Washingtonia robusta Habitus 2010-10-26 ArboretoParqueElPilarCiudadReal.jpg|thumb|right|''[[Washingtonia filifera]]'']]
+Ampliamente distribuidas en regiones tropicales y subtropicales,<ref>{{Cita web|url=https://biogeografia.net/distribucion08.html|título=Áreas de distribución|fechaacceso=2025-06-19|sitioweb=biogeografia.net}}</ref> principalmente lugares con alta humedad, con más de 2400&nbsp;mm de precipitación media anual, más de 160 días con lluvia y más de 21&nbsp;°C. Por su abundancia, muchas veces son ecológicamente importantes donde están presentes. Tiene representantes también en las zonas templadas (por ejemplo ''[[Chamaerops]]''), sobreviven en ambientes desérticos (''[[Phoenix (género)|Phoenix spp.]])'', desde bosques tropicales hasta [[manglar]]es (''[[Nypa fruticans]]''), y desde el nivel del mar (''[[Cocos nucifera]]'') hasta altitudes muy elevadas (''[[Trachycarpus]]'').<ref name="Cañizo">{{cita libro | título=Palmeras |autor=José Antonio del Cañizo |editorial=Ediciones Mundi-Prensa |año=2002 |isbn=84-7114-989-3}}</ref><ref name="Izco, Jesús">{{cita libro | título=botánica |autor=Izco, J., Barreno, E. |editorial=McGraw_Hill |año=1997 |isbn=84-486-0182-3}}</ref>
+
+A nivel mundial existen más de 2400 especies, que pertenecen a 27 tribus en cinco subfamilias. En el Neotrópico crecen de forma silvestre alrededor de 790 especies (Dransfield et al. 2008). Las regiones neotropicales más ricas en especies se encuentran en la región del Chocó, donde se pueden encontrar hasta 83 especies en una cuadrícula de alrededor de 10&nbsp;000 km², y le sigue la región del Istmo Mesoamericano ([[Panamá]] y [[Costa Rica]]) (Bjorholm et al. 2005). Tan solo [[Colombia]] cuenta con 289 especies agrupadas en 66 géneros, por lo cual es considerado el país más rico en palmas del continente americano, además cuenta con el mayor número de endemismos con un total de 33 especies que equivalen al 15&nbsp;% del total de palmas del territorio; desafortunadamente Colombia también es el país con el mayor número de palmas amenazadas en América con 30 especies que se ubican en alguna categoría de peligro de las cuales 17 son endémicas). Los géneros más representativos en Colombia son: ''[[Astrocaryum]], [[Bactris]], [[Chamaedorea]], [[Desmoncus]], [[Euterpe]], [[Geonoma]], [[Mauritia (planta)|Mauritia]], [[Oenocarpus]]'' y'' [[Syagrus]]''<ref>Galeano, G.2000. Estado de conservación de las palmas en Colombia. En: Revista Pérez – Arbelaezia, Volumen 5, Nº 11 (abril); Pág. 68 – 70.</ref>
+
+Las flores de las palmeras son usualmente [[polinización|polinizadas]] por insectos, especialmente por escarabajos, abejas y moscas. Muchas veces el [[néctar (Botánica)|néctar]] es utilizado como recompensa de la polinización (Henderson 1986<ref name="Henderson 1986">{{Cita publicación
+|autor =Henderson, A.
+|año=1986
+|título=A review of pollination studies in the palms.
+|revista=Bot. Rev.
+|número=52
+|páginas=221-259
+|fechaacceso= 25 de febrero de 2008
+}}</ref>).
+
+Los frutos de las palmeras son usualmente carnosos y [[dispersión (Botánica)|dispersados]] por una gran variedad de mamíferos y aves, si bien algunos (como ''[[Nypha]]'' y ''[[Cocos]]'') son dispersados por agua y flotan en las corrientes oceánicas (Zona y Henderson 1989<ref name="Zona y Henderson 1989">{{Cita publicación
+|autor =Zona, S.
+|autor2=Henderson, A.
+|año=1989
+|título=A review of animal-mediated seed dispersal in palms.
+|revista=Selbyana
+|número=11
+|páginas=6-21
+|fechaacceso= 25 de febrero de 2008
+}}</ref>).
+
+== Filogenia ==
+Un gran cúmulo de trabajos en un período de unos 30 años ha clarificado nuestra comprensión de las palmeras (ver por ejemplo Dransfield 1986,<ref name="Dransfield 1986">{{Cita publicación
+|autor =Dransfield, J.
+|año=1986
+|título=A guide to collecting palms.
+|url =https://archive.org/details/biostor-12469
+|revista=Ann. Missouri Bot. Gard.
+|número=73
+|páginas=166-176
+|fechaacceso= 25 de febrero de 2008
+}}</ref> Dransfield y Uhl 1998,<ref name="Dransfield y Uhl 1998">{{cita libro
+| apellido =Dransfield
+| nombre =J.
+| autor2 =Uhl, N. W.
+| editor =K. Kubitzki
+| título =The families and genera of vascular plants. vol. 4, Monocotyledons: Alismatanae and Commelinanae (except Gramineae).
+| año =1998
+| editorial = Springer-Verlag
+| ubicación =Berlin
+| páginas =306-389
+| capítulo =Palmae.
+}}</ref> Henderson 1995,<ref name="Henderson 1995">{{cita libro
+| apellido =Henderson
+| nombre =A.
+| título =The palms of the Amazon.
+| año =1995
+| editorial = [[Oxford University Press]]
+| ubicación =Nueva&nbsp;York
+}}</ref> Henderson ''et al.'' 1995,<ref name="Henderson et al. 1995">{{cita libro
+| apellido =Henderson
+| nombre =A.
+| coautores =Galeano, G., y Bernal, R.
+| título =Field guide to the palms of the Americas.
+| url =https://archive.org/details/fieldguidetopalm0000hend
+| año =1995
+| editorial = [[Princeton University Press]]
+| ubicación =Princeton, NJ.
+}}</ref> Moore 1973,<ref name="Moore 1973">{{Cita publicación
+|autor =Moore, H. E.
+|año=1973
+|título=The major groups of palms and their distribution.
+|revista=Gentes Herb.
+|número=11
+|páginas=27-141
+|fechaacceso= 25 de febrero de 2008
+}}</ref> Moore y Uhl 1982,<ref name="Moore y Uhl 1982">{{Cita publicación
+|autor =Moore, H. E.
+|autor2=Uhl, N. W.
+|año=1982
+|título=The major trends of evolution in palms.
+|revista=Bot. Rev.
+|número=48
+|páginas=1-69
+|fechaacceso= 25 de febrero de 2008
+}}</ref> Tomlinson 1990,<ref name="Tomlinson 1990">{{cita libro
+| apellido =Tomlinson
+| nombre =P. B.
+| título =The structural biology of palms.
+| url =https://archive.org/details/structuralbiolog0000toml
+| año =1990
+| editorial = Clarendon Press
+| ubicación =Oxford
+}}</ref> Uhl y Dransfield 1987,<ref name="Uhl y Dransfield 1987">{{cita libro
+| apellido =Uhl
+| nombre =N. W.
+| autor2 =Dransfield, J.
+| título =Genera palmarum.
+| url =https://archive.org/details/generapalmarumcl0000uhln
+| año =1987
+| editorial = L. H. Bailey Hortorium and International Palm Society
+| ubicación =Ithaca, NY
+}}</ref> Zona 1997<ref name="Zona 1997">{{Cita publicación
+|autor =Zona, S.
+|año=1997
+|título=The genera of Palmae (Arecaceae) in the Southeastern United States.
+|revista=Harvard Pap. Bot.
+|número=11
+|páginas=71-107
+|fechaacceso= 25 de febrero de 2008
+}}</ref>). Dransfield ''et al.'' (2005<ref name="Dransfield et al. 2005">{{Cita publicación
+|autor =Dransfield, J.
+|coautores=Uhl, N., Asmussen, C. B., Baker, W. J., Harley, M. M., y Lewis, C. E.
+|año=2005
+|título=A new phylogenetic classification of the palm family, Arecaceae.
+|revista=Kew Bull.
+|número=60
+|páginas=559-569
+|fechaacceso= 25 de febrero de 2008
+}}</ref>) presenta una clarificación de la familia basado en [[análisis moleculares de ADN|relaciones moleculares]] (ver especialmente Asmussen ''et al.'' 2006<ref name="Asmussen et al. 2006">{{Enlace roto|1={{Cita publicación
+ |autor       = Asmussen, C. B.
+ |coautores   = Dransfield, J., Deichmann, V., Barfod, A. S., Pintaud, J. -C., y Baker, W. J.
+ |año        = 2006
+ |título     = A new subfamily classification of the palm family (Arecaceae): evidence from plastid DNA phylogeny.
+ |revista     = Bot. J. Linnean Soc.
+ |número     = 151
+ |páginas    = 15-38
+ |url         = http://www.blackwell-synergy.com/doi/abs/10.1111/j.1095-8339.2006.00521.x?cookieSet=1&journalCode=boj
+ |fechaacceso = 25 de febrero de 2008
+}} |2=http://www.blackwell-synergy.com/doi/abs/10.1111/j.1095-8339.2006.00521.x?cookieSet=1&journalCode=boj |bot=InternetArchiveBot }}</ref>).
+
+Arecaceae es fácil de reconocer y [[monofilia|monofilética]]. Las palmas se identifican fácilmente aunque no habría [[sinapomorfia]]<nowiki/>s consistentes para la familia. Uhl y Dransfield (1987) y Uhl ''et al.'' (1995<ref name="Uhl et al. 1995" />) habrían identificado dos caracteres diagnósticos principales: 1) tallos "leñosos" (debido a la presencia de esclerénquima fibroso, no a crecimiento secundario), y 2) hojas plisadas en las yemas y subsecuente división en la mayoría de los grupos.
+
+[[Calamoideae]] tiene hojas pinadas a palmadas y frutos distintivos que están cubiertos con escamas reflejas imbricadas (un carácter sinapomórfico). Géneros notables son ''[[Raphia]]'', ''[[Mauritia (planta)|Mauritia]]'', ''[[Lepidocaryum]]'', ''[[Metroxylon]]'', y ''[[Calamus (palma)|Calamus]]''.
+
+''[[Nypa]]'' (Nypoideae) tiene un tallo postrado que se divide dicotómicamente, y hojas erectas, pinadas, y los tépalos indiferenciados. Los fósiles se conocen en Europa y América temprano en el [[Era Cenozoica|Terciario]].
+
+Análisis filogenéticos de múltiples secuencias de ADN muestran que la subfamilia [[Calamoideae]] es hermana de todas las demás palmeras. ''[[Nypa]]'' (el único género de [[Nypoideae]]), un distintivo género de las comunidades de [[manglar]]es de Asia y el oeste del Pacífico, quedaría como hermana del resto de las palmeras (salvo Calamoideae). Entonces ''[[Nypa]]'' y [[Calamoideae]] forman un complejo parafilético, con hojas usualmente pinadas y reduplicadas, mientras que el resto de los géneros, con hojas usualmente costapalmadas o palmadas e induplicadas —las Coryphoideae— forman un grupo monofilético (Hahn 2002,<ref name="Hahn 2002">{{Cita publicación
+|autor =Hahn, W. J.
+|año=2002
+|título=A molecular phylogenetic study of the Palmae (Arecaceae) based on ''atpB, rucL,'' and 18S nrDNA sequences.
+|revista=Syst. Biol.
+|número=51
+|páginas=92-112
+|fechaacceso= 25 de febrero de 2008
+}}</ref> Uhl ''et al.'' 1995<ref name="Uhl et al. 1995">{{cita libro
+| apellido =Uhl
+| nombre =N. W.
+| coautores =Dransfield, J., Davis, J. I., Luckow, M. A., Hansen, K. H., y Doyle, J. J.
+| editor =Rudall, P. J., Cribb, P. J., Cutler, D. F., y Humphries, C. J.
+| título =Monocotyledons: Systematics and evolution.
+| edición =Royal Botanic Gardens
+| año =1995
+| ubicación =Kew
+| páginas =623-661
+| capítulo =Phylogenetic relationships among palms: cladistic analyses of morphological and chloroplast DNA restriction site variation.
+}}</ref>).
+
+[[Arecoideae]] tiene hojas pinadas y flores en grupos de 3 (tríadas), con una flor carpelada rodeada de dos flores estaminadas (probablemente una sinapomorfía, pero perdida en algunos subgrupos). Dentro de Arecoideae, unos pocos grupos monofiléticos bien definidos son evidentes.
+
+[[Hyophorbeae]] (que tiene por ejemplo a ''[[Chamaedorea]]'', ''[[Hyophorbe]]''), tiene flores imperfectas en líneas.
+
+[[Cocoseae]] tiene la inflorescencia asociada con una bráctea persistente, grande, leñosa, y los frutos con endocarpo de aspecto de hueso, triporado, e incluye géneros como ''[[Elaeis]], [[Cocos]], [[Syagrus]], [[Attalea]], [[Bactris]], [[Desmoncus]]'' y ''[[Jubaea]]''.
+
+[[Iriarteae]] (que tiene por ejemplo a ''[[Iriartea]], [[Socratea]]'') tiene raíces "stilt", y segmentos de hojas con ápices despuntados y venas divergentes.
+
+La mayoría de las [[Arecoideae]] están ubicadas dentro de un [[Areceae]] heterogéneo (Baker ''et al.'' 2006<ref name="Baker et al. 2006">{{Cita publicación
+|autor =Baker, W. J.
+|coautores=Zona, S., Heatubun, C. D., Lewis, C. E., Maturbongs, R. A., y Norup, M. V.
+|año=2006
+|título=''Dransfieldia'' (Arecaceae): a new palm genus from western New Guinea.
+|revista=Syst. Bot.
+|número=31
+|páginas=61-69
+|fechaacceso= 25 de febrero de 2008
+}}</ref>), los géneros representativos incluyen a ''[[Areca]]'', ''[[Dypsis]]'', ''[[Wodyetia]]'', ''[[Veitchia]]'', ''[[Ptychosperma]]'' y ''[[Dictyosperma]]''. Estas palmeras a veces tienen una estructura formada de una serie de bases de hojas grandes o solapadas, que parece una prolongación vertical del tallo.
+
+[[Coryphoideae]] son tradicionalmente divididas en las 3 primeras tribus que siguen, aquí se incluye una cuarta:
+* Las monogenéricas [[Phoeniceae]] (''[[Phoenix (género)|Phoenix]]'', las datileras) tienen distintivas hojas pinadas den las cuales los segmentos basales son como espinas.
+* [[Borasseae]] (que contiene por ejemplo a ''[[Latania]], [[Borassus]], [[Lodoicea]],'' y ''[[Hyphaene]]'') tienen flores estaminadas embuidas en ejes de la inflorescencia engrosados.
+* La mayoría de los géneros de Coryphoideae están ubicados en una tercera tribu, la heterogénea "[[Corypheae]]". Géneros notables incluyen ''[[Chamaerops]], [[Rhapis]], [[Licuala]], [[Copernicia]], [[Corypha]], [[Washingtonia]], [[Serenoa]], [[Livistona]], [[Rhapidophyllum]],'' y ''[[Acoelorraphe]]'', y son difíciles de caracterizar en conjunto. Géneros como ''[[Sabal]], [[Thrinax]]'', y ''[[Coccothrinax]]'' son fenéticamente similares, y han sido incluidos aquí, pero su inclusión haría a la tribu no monofilética.
+* [[Caryoteae]] (palmeras cola de pez) incluye por ejemplo a ''[[Caryota]]'' y ''[[Arenga (botánica)|Arenga]]'', forman un clado distintivo dentro de [[Coryphoideae]] (Asmussen ''et al.'' 2000,<ref name="Asmussen et al. 2000">{{cita libro
+| apellido =Asmussen
+| nombre =C. B.
+| coautores =Baker, W. J., y Dransfield, J.
+| editor =Wilson, K. L. y Morrison, D. A.
+| título =Monocots: Systematics and evolution.
+| edición =CSIRO Publ.
+| año =2000
+| ubicación =Collingwood, Australia
+| páginas =525-535
+| capítulo =Phylogeny of the palm family (Arecaceae) based on ''rps16'' intron and ''trnL-trnF'' plastid DNA sequences.
+}}</ref> Asmussen y Chase 2001,<ref name="Asmussen y Chase 2001">{{Cita publicación
+ |autor        = Asmussen, C. B.
+ |autor2       = Chase, M. W.
+ |año         = 2001
+ |título      = Coding and noncoding plastid DNA in palm systematics.
+ |revista      = Amer. J. Bot.
+ |número      = 88
+ |páginas     = 1103-1117
+ |url          = http://www.amjbot.org/cgi/content/full/88/6/1103
+ |fechaacceso  = 25 de febrero de 2008
+ |publicación = 
+ |urlarchivo   = https://web.archive.org/web/20080229111637/http://www.amjbot.org/cgi/content/full/88/6/1103
+ |fechaarchivo = 29 de febrero de 2008
+}}</ref> Hahn 2002<ref name="Hahn 2002" />) debido a sus tríadas de flores (que evolucionaron en paralelo con las de [[Arecoideae]]). Este grupo tiene segmentos de hoja induplicados, despuntados, con venas divergentes.
+
+== Taxonomía ==
+La familia fue reconocida por el APG III (2009<ref name="APG III 2009" />), el Linear APG III (2009<ref name="LAPG III 2009" />) le asignó el número de familia 76. La familia ya había sido reconocida por el APG II (2003<ref name="APG II 2003">{{Enlace roto|1={{Cita publicación
+ |autor       = APG II
+ |año        = 2003
+ |título     = An Update of the Angiosperm Phylogeny Group Classification for the orders and families of flowering plants: APG II.
+ |revista     = Botanical Journal of the Linnean Society
+ |número     = 141
+ |páginas    = 399-436
+ |url         = http://www.blackwell-synergy.com/doi/pdf/10.1046/j.1095-8339.2003.t01-1-00158.x
+ |formato     = pdf
+ |fechaacceso = 12 de enero de 2009
+}} |2=http://www.blackwell-synergy.com/doi/pdf/10.1046/j.1095-8339.2003.t01-1-00158.x |bot=InternetArchiveBot }}</ref>).
+
+En el sistema APG III se encuentra en el orden monotípico Arecales, subclase [[Commelinidae]], clase [[Monocotyledoneae]]. El [[sistema de clasificación APG II]], que no emplea [[nomenclatura botánica|nombres formales]] por encima del nivel de orden, la ubicaban dentro del [[clado]] de las [[comelínida]]s, que se mantenía desde la publicación del [[sistema APG]] de 1998 hasta la actualidad. 
+
+Sistemas anteriores ubicaban el grupo en la [[subclase]] Arecidae ([[sistema Cronquist|Cronquist]], 1981) o en el superorden Arecanae ([[sistema Dahlgreen|Dahlgreen]], [[sistema Thorne|Thorne]]).
+
+El nombre Arecales, formado de acuerdo a las normas del [[Código Internacional de Nomenclatura Botánica]] a partir del género tipo ''[[Areca]]'' (que incluye la palma de betel, ''[[Areca catechu]]'') es de uso relativamente reciente. Las nomenclaturas tradicionales usaban el [[nombre descriptivo]] Principales, del latín ''las primeras''.
+
+Como excepción a la [[Nomenclatura (biología)|regla de prioridad]], para esta familia se pueden todavía utilizar los antiguos nombres usados por Linneo: Palmae para la familia y Palmales para el orden. Los nombres palmáceas o Palmaceae son rechazados por el [[Código Internacional de Nomenclatura Botánica]]. Son llamadas palmeras en España, Perú, Uruguay, Argentina y Chile, y palmas en la mayoría de los países de América.
+
+La extensa familia posee 200 géneros, 2780 especies. Los géneros más representados son ''[[Calamus (palma)|Calamus]]'' (370 especies), ''[[Bactris]]'' (200 especies), ''[[Daemonorops]]'' (115 especies), ''[[Licuala]]'' (100 especies), y ''[[Chamaedorea]]'' (100 especies).
+
+A continuación, algunos géneros de la familia, con algunas de sus especies, su autoría botánica y sus nombres comunes, según se utilizan en distintos países de habla hispana.
+* ''[[Aiphanes]]''
+:: ''[[Aiphanes caryotifolia]]'' <small>([[H.B.K.]]) [[J.C.Wendl.]]</small> - Mararay (Venezuela, Ecuador y Colombia)
+* ''[[Areca]]''
+* ''[[Arenga (botánica)|Arenga]]''
+* ''[[Astrocaryum]]''
+:: ''[[Astrocaryum aculeatum]]'' <small>[[G.Mey.]]</small> - cumare (Venezuela y Colombia)
+:: ''[[Astrocaryum standleyanum]]'' - Guerregue, Wérregue, Chunga (Chocó).
+* ''[[Attalea]]''
+* ''[[Bactris]]''
+:: ''[[Bactris gasipaes]]'' <small>[[Kunth]]</small> - chontaduro (Perú, Colombia y Venezuela)
+:: ''[[Bactris brongniartii]]'' - Cubarro, Palma de Cubarro, Albarico.
+:: ''[[Bactris guineensis]]'' <small>([[L.]]) [[H.E.Moore]]</small> 
+* ''[[Borassus]]''
+* ''[[Ceroxylon]]''
+* ''[[Cocos nucifera]]'' <small>[[L.]]</small> - cocotero
+* ''[[Copernicia]]''
+::''[[Copernicia tectorum]]''-Sará, Palmiche (Colombia y Venezuela)
+* ''[[Chamaedorea]]''
+:: ''[[Chamaedorea pauciflora]]'' -Iakake (Miraña)
+* ''[[Chamaerops]]''
+:: ''[[Chamaerops humilis]]'' <small>L.</small>: Palmito, Margalló (España, en castellano y catalán)
+* ''[[Desmoncus]]''
+:: ''[[Desmoncus polyacanthos]]'' -Matamba, Bejuco alcalde (Venezuela y Colombia)
+:: ''[[Desmoncus mitis]]''-Atajadanta (Amazonas), Bejuco alcalde
+* ''[[Elaeis]]''
+:: ''[[Elaeis guineensis]]'' <small>[[Jacq.]]</small> - Palma de aceite, Palmera del aceite, Palma africana
+:: ''[[Elaeis oleifera]]'' <small>([[H.B.K.]]) [[Santiago Cortes|Cortes]]</small> - Nolí (Venezuela y Colombia)
+* ''[[Euterpe (género)|Euterpe]]'' 
+:: ''[[Euterpe oleracea]]'' - Murrapo, Palmito, Naidí, Palmiche, Manaca (Colombia y Venezuela)
+:: ''[[Euterpe precatoria]]'' - Asaí, Palmiche, Palma Manaca (Colombia y Venezuela)
+* ''[[Geonoma]]'' 
+:: ''[[Geonoma deversa]]'' - Goguire de centro de monte (Uitoto), Tataba (Miraña)
+:: ''[[Geonoma macrostachys]]'' - Ucsha (Ecuador), Palmiche (Perú)
+* ''[[Iriartea]]''
+:: ''[[Iriartea deltoidea]]'' - Bombona, Bombonaje, Corneto, Trompeto, Barrigona, Cachudo (Venezuela y Colombia)
+* ''[[Jessenia]]'' <small>[[H.Karst.]]</small>
+:: ''[[Jessenia bataua]]'' <small>[[Max Burret|Burret]]</small> Nombre correcto: ''Oenocarpus bataua''
+* ''[[Jubaea]]''
+:: ''[[Jubaea chilensis]]'' <small>([[Juan Ignacio Molina|Molina]]) [[Baill.]]</small> (Chile)
+* ''[[Jubaeopsis]]''
+:: ''[[Jubaeopsis caffra]]'' <small>[[Becc.]]</small>
+* ''[[Howea]]''
+:: ''[[Howea forsterana]]'' <small>([[C.Moore]] & [[F.Muell.]]) Becc.</small>
+* ''[[Leopoldinia]]'' 
+:: ''[[Leopoldinia piassaba]]''- Chiquichiqui (Colombia), Málama (Vaupés), Piassava (Brasil), Fibra
+* ''[[Lepidocaryum]]'' 
+:: ''[[Lepidocaryum tenue]]'' - Pui, Caraná, Erere (Uitoto)
+* ''[[Livistona]]''
+:: ''[[Livistona australis]]'' <small>([[R.Br.]]) [[Mart.]]</small>
+* ''[[Lodoicea]]''
+:: ''[[Lodoicea maldivica]]'' Coco de mer (Seychelles), Coco de mar o Coco de las [[Seychelles|Seicheles]])
+* ''[[Manicaria]]''
+:: ''[[Manicaria saccifera]]'' <small>[[Gaertn.]]</small> - Napa (Panamá y Colombia) o Cabecinegro (Colombia)
+* ''[[Mauritia (planta)|Mauritia]]''
+:: ''[[Mauritia minor]]'' <small>Burret</small>
+:: ''[[Mauritia flexuosa]]'' <small>[[L.f.]]</small> - Moriche (Venezuela), Canangucha (Colombia) o Aguaje (Ecuador)
+* ''[[Oenocarpus]]'' <small>[[Mart.]]</small>
+:: ''[[Oenocarpus bataua]]''- Seje, Milpesos (Colombia), Milpé, Komaña (Uitoto), Ungurahua (Perú)
+* ''[[Orbignya]]'' <small>[[Mart.]] ex [[Endl.]]</small>
+* ''[[Phytelephas]]'' <small>[[James Cook|Cook]]</small>
+:: ''[[Phytelephas seemanii]]'' - Tagua, Palma Tagua. Palma de marfil.
+* ''[[Phoenix (género)|Phoenix]]''
+:: ''[[Phoenix canariensis]]'' <small>[[Chabaud]]</small>- palmera canaria
+:: ''[[Phoenix dactylifera]]'' <small>[[L.]]</small> - palmera datilera
+* ''[[Rhapis]]'' <small>[[L.f.]]</small>º
+* ''[[Roystonea]]'' <small>[[O.F.Cook]]</small> 
+** ''[[Roystonea regia]]'' <small>H.B.K.</small> - palmera real, Palma real cubana
+** ''[[Roystonea oleracea]]'' <small>[[O.F.Cook]]</small> - Chaguaramo (Venezuela), palmera real (otros países)
+* ''[[Sabal]]'' <small>[[Adans.]]</small>
+* ''[[Salacca]]'' <small>[[Reinw.]]</small>
+* ''[[Syagrus]]''
+* ''[[Trachycarpus]]'' <small>[[L.]]</small>
+:: ''[[Trachycarpus fortunei]]'' <small>([[Hook.]]) [[H.Wendl.]]</small>
+* ''[[Veitchia]]'' <small>[[H.Wendl.]] in [[Seem.]]</small>
+* ''[[Wallichia]]'' <small>[[Roxb.]]</small>
+* ''[[Washingtonia]]'' <small>[[H.Wendl.]]</small>
+:: ''[[Washingtonia filifera]]'' <small>([[Jean Jules Linden|Linden]]) [[H.Wendl.]]</small>
+:: ''[[Washingtonia robusta]]''
+* ''[[Weittinia]]''
+La siguiente clasificación fue propuesta por [[N.W.Uhl]] y [[J.Dransf.|J.Dransfield]] en 1987 en ''Genera palmarum: una clasificación basada en el trabajo de [[H.E.Moore|Harold E. Moore, Jr.]]'' (pero ver nuevas clasificaciones como la de [[Asmussen]] ''et al.'' 2006<ref name="Asmussen et al. 2006" />):
+
+La lista de todos los géneros de la familia botánica Arecaceae en [[Anexo:Géneros y tribus de Arecaceae]].
+
+=== Sinonimia ===
+[[Sinonimia (biología)|Sinonimia]], según el [[Angiosperm Phylogeny Website|APWeb]]<ref name="APW" /> (visitado en enero de 2009):
+* de Arecales: '''Cocosales''' <small>[[Dumort.]]</small> - '''Arecanae''' <small>[[Takht.]]</small> - '''Arecidae''' <small>Takht.</small> - '''Phoenicopsida''' <small>[[Brongn.]]</small>
+* de Calamoideae: '''Calamaceae''' <small>[[Perleb]]</small>, '''Lepidocaryaceae''' <small>[[O.F.Cook]]</small>
+* de Nypoideae: '''Nypaceae''' <small>[[Le Maout]]</small> & <small>[[Decne.]]</small>
+* de Coryphoideae: '''Borassaceae''' <small>[[Schultz Sch.]]</small>, '''Coryphaceae''' <small>Schultz Sch.</small>, '''Phoeniciaceae''' <small>Burnett</small>, '''Sabalaceae''' <small>Schultz Sch.</small> 
+* de Ceroxyloideae: '''Phytelephaceae''' <small>[[Perleb]]</small>,
+* de Arecoideae: '''Acristaceae''' <small>O.F.Cook</small>, '''Ceroxylaceae''' <small>O.F.Cook</small>, '''Chamaedoraceae''' <small>O.F.Cook</small>, '''Cocosaceae''' <small>[[Schultz Sch.]]</small>, '''Geonomataceae''' <small>O.F.Cook</small>, '''Iriarteaceae''' <small>O.F.Cook</small> & <small>[[Doyle]]</small>, '''Malortieaceae''' <small>O.F.Cook</small>, '''Manicariaceae''' <small>O.F.Cook</small>, '''Pseudophoeniciaceae''' <small>O.F.Cook</small>, '''Synechanthaceae''' <small>O.F.Cook</small>
+
+== Importancia económica ==
+[[Archivo:Parque Nacional El Palmar (5).jpg|thumb|right|El [[parque nacional El Palmar]], [[Provincia de Entre Ríos|Entre Ríos]], [[Argentina]], es con 8500 hectáreas un inmenso territorio protegido con abundantes ejemplares de [[Butia yatay|palmeras yatay]]. El parque atrae a miles de turistas anualmente.]]
+En general, los [[palmerales]] constituyen uno de los elementos más importantes para las comunidades amazónicas por su valor económico, cultural y ecológico, ya que de este recurso obtienen su alimento, su vivienda y múltiples artículos que satisfacen sus necesidades materiales. Muchas especies de palmas tienen un gran valor actual y potencial como fuentes de alimento, aceites, fibras, medicinas y otros productos, incluyendo su valor como plantas ornamentales; todas las anteriores potencialidades (aprovechadas de manera sustentable) pueden llegar a ser una fuente de recursos valiosa para la economía<ref>Galeano, G. 1992. Las palmas de la región de Araracuara. Estudios en la Amazonia colombiana. Facultad de Ciencias Naturales, Universidad Nacional De Colombia. Segunda Edición. Bogotá, Colombia. 179 Pág.</ref> 
+
+Es una de las familias botánicas de mayor importancia económica.
+
+Plantas para alimentación provienen de ''[[Areca]]'', ''[[Butia]]'', ''[[Attalea]]'', ''[[Bactris]]'', ''[[Cocos]]'' (cocotero, ''[[Cocos nucifera]]''), ''[[Elaeis]]'' (que dan aceite, por ejemplo ''[[Elaeis oleifera]]''), ''[[Metroxylon]]'' (que proveen almidón), y ''[[Phoenix (planta)|Phoenix]]'' (datilera). Muchos géneros poseen un brote apical comestible. ''[[Euterpe edulis]]'' es el palmito comestible en el [[Cono Sur]], reemplazado por ''[[Bactris gasipaes]]'' que permite una explotación sustentable.<ref>{{Cita publicación|url=https://www.mdpi.com/2223-7747/11/22/3134|título=Peach Palm (Bactris gasipaes Kunth.): Ancestral Tropical Staple with Future Potential|apellidos=González-Jaramillo|nombre=Nancy|apellidos2=Bailon-Moscoso|nombre2=Natalia|fecha=2022-01|publicación=Plants|volumen=11|número=22|páginas=3134|fechaacceso=2022-11-27|idioma=en|issn=2223-7747|doi=10.3390/plants11223134|pmc=9695847|apellidos3=Duarte-Casar|nombre3=Rodrigo|apellidos4=Romero-Benavides|nombre4=Juan Carlos}}</ref>
+
+Otras palmeras económicamente importantes son ''[[Calamus (palma)|Calamus]]'' (y otras llamadas [[ratán]]), ''[[Butia]]'' (las hojas tienen varios usos), ''[[Copernicia]]'' (cera de carnaúba, ''[[Copernicia cerifera]]'': palmera de la cera), ''[[Phytelephas]] ''([[Tagua (semilla)|tagua]]), ''[[Raphia]]'' (rafia), y muchos géneros que proveen paja o fibras para amarrado.
+
+Finalmente la familia incluye un gran número de ornamentales, ''[[Caryota]]'', ''[[Chamaerops]]'', ''[[Butia]]'', ''[[Livistona]]'', 
+''[[Phoenix]]'', ''[[Roystonea]]'', ''[[Sabal]]'', ''[[Syagrus]]'', ''[[Washingtonia]]'', ''[[Chamaedorea]]'', ''[[Trithrinax]]'', ''[[Rhapidophyllum]]'', ''[[Thrinax]]'', ''[[Coccothrinax]]'', ''[[Licuala]]'', ''[[Veitchia]]'', ''[[Acoelorraphe]]'', ''[[Butia]]'', ''[[Copernicia]]'', ''[[Dypsis]]'', y ''[[Wodyetia]]''. Entre las ornamentales destacan ''[[Phoenix canariensis]]'' (palmera canaria) y ''[[Roystonea regia]]'' (palma real cubana) y muchas otras.
+
+Algunas especies son cultivadas en grandes extensiones, como el cocotero ''[[Cocos nucifera]]'', la palmera del aceite ''[[Elaeis guineensis]]'' y la datilera ''[[Phoenix dactylifera]]''.
+
+La [[savia]] de algunas especies es concentrada o fermentada para elaborar "mieles" y "vinos" de palmera.
+
+El fruto de diversas de especies del género ''[[Areca]]'' se masca en Asia como estimulante y se conoce como [[Areca catechu|betel]].
+
+== Otras especies confundidas con las arecáceas ==
+Algunas especies también se conocen comúnmente como palmeras, aunque no pertenecen a las arecáceas:
+*''[[Cordyline australis]]''<ref name="FAO Tropical Palms" /> (familia [[Asparagaceae]]) y otros representantes del género ''[[Cordyline]]'' y también de ''[[Dracaena]]'' con el que ''[[Cordyline]]'' se puede confundir. 
+*Destaca la ''[[Cycas revoluta]]'',<ref name="FAO Tropical Palms" /> pero por lo general muchas especies de la clase [[Cycadopsida]] son similares y confundidas con las arecaceaes. 
+*''[[Ravenala]]''<ref name="FAO Tropical Palms" /> (familia [[Strelitziaceae]])
+*''[[Pandanus spiralis]]'',<ref name="FAO Tropical Palms">(c) FAO 1995. ''Tropical Palms.''. Introduction. {{cita web|url=http://www.fao.org/docrep/X0451E/X0451e03.htm|título=Tropical palms|urlarchivo=https://web.archive.org/web/20060831134230/http://www.fao.org/docrep/X0451E/X0451e03.htm|fechaarchivo=31 de agosto de 2006}}''NON-WOOD FOREST PRODUCTS'' 10. FAO - Food and Agriculture Organization of the United Nations. ISBN 92-5-104213-6</ref> y quizás otras especies de ''[[Pandanus]]''
+*''[[Cyathea cunninghamii]]''<ref name="FAO Tropical Palms" /> y otros [[helechos arborescentes]] (familias [[Cyatheaceae]] y [[Dicksoniaceae]]) también se pueden confundir con palmeras.
+*''[[Setaria palmifolia]]'',<ref name="FAO Tropical Palms" /> una [[Poaceae|gramínea]].
+*''[[Carludovica palmata]]''<ref name="FAO Tropical Palms" /> y otros miembros de la familia [[Cyclanthaceae]].
+*''[[Pachypodium lamerei]]''{{cita requerida}} (familia [[Apocynaceae]]) y quizás otras especies del género ''[[Pachypodium]]''
+*''[[Yucca gigantea]]''{{cita requerida}} y otras especies del género [[Yucca]]''[[Yucca]]'' y de la subfamilia [[Agavoideae]]
+*Diversas especies de la subfamilia ''[[Nolinoideae]]''{{cita requerida}}
+*Diversas especies del género ''[[Kingia]]''{{cita requerida}}
+*Diversas especies del género ''[[Cyperus]]''{{cita requerida}}
+*Diversas especies de la familia ''[[Pandanaceae]]''{{cita requerida}}
+*Diversas especies del género ''[[Beaucarnea]]''{{cita requerida}}
+*Diversas especies de la subfamilia ''[[Xanthorrhoeoideae]]''{{cita requerida}}
+*Diversas especies del género [[Wilkesia]]{{cita requerida}}
+*La [[Puya raimondii]]{{cita requerida}}
+
+== Véase también ==
+<!-- Esta lista fue alfabéticamente ordenada, gracias por manternerla así -->
+* [[Anexo:Especies de palmeras en Argentina]]
+* [[Palmeral]]
+* [[Palmeras trepadoras]]
+* [[Palmito (gastronomía)|Palmito]]
+* [[Ratán]]
+
+== Referencias citadas ==
+{{Listaref|2}}
+
+== Bibliografía ==
+* {{cita libro
+| apellido =Judd
+| nombre =W. S.
+| coautores =C. S. Campbell, E. A. Kellogg, P. F. Stevens, M. J. Donoghue
+| título =Plant Systematics: A Phylogenetic Approach, 3ª ed.
+| año =2007
+| editorial = Sinauer Associates
+| ubicación =Sunderland, Massachusetts
+| id = ISBN 978-0-87893-407-2
+| páginas =278-280
+| capítulo =Arecaceae
+}}
+* {{cita libro
+| apellido =Simpson
+| nombre =Michael G.
+| título =Plant Systematics.
+| año =2005
+| editorial = Elsevier Inc.
+| id = ISBN 0-12-644460-9 ISBN 978-0-12-644460-5
+| páginas =185-188
+| capítulo =Arecaceae
+}}
+
+== Enlaces externos ==
+* {{cita web
+ |url          = http://delta-intkey.com/angio/www/palmae.htm
+ |título      = Palmae
+ |fechaacceso  = 25 de enero de 2009
+ |apellido     = Watson
+ |nombre       = L.
+ |autor2       = Dallwitz, M. J.
+ |obra         = [http://web.archive.org/web/http://delta-intkey.com/angio/www/index.htm The families of flowering plants: descriptions, illustrations, identification, and information retrieval.]  Versión: 25 de noviembre de 2008
+ |idioma       = inglés
+ |urlarchivo   = https://web.archive.org/web/20090201130101/http://delta-intkey.com/angio/www/palmae.htm
+ |fechaarchivo = 1 de febrero de 2009
+}}
+* [https://web.archive.org/web/20090219052320/http://webpages.ull.es/users/jmferpal/Palmeras%20e%20Islas%20Libro%20Cap.%2003.pdf Palmeras e Islas, tratado sobre la biogeografía de las palmeras en las islas del mundo]
+* [http://catalogoplantasdecolombia.unal.edu.co/es/resultados/familia/ARECACEAE/ Catálogo de Plantas de Colombia] {{Wayback|url=http://catalogoplantasdecolombia.unal.edu.co/es/resultados/familia/ARECACEAE/ |date=20191102165450 }}
+
+{{Control de autoridades}}
+
+[[Categoría:Arecales| ]]

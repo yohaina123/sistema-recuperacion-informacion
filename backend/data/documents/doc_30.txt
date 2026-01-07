@@ -1,0 +1,115 @@
+{{Ficha de taxón
+| name = Araliáceas
+| image =(MHNT) Hedera helix - immature inflorescences.jpg
+| image_width = 250px
+| image_caption = ''[[Hedera helix]]''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| ordo = [[Apiales]]
+| familia = '''Araliaceae'''
+| familia_authority = [[Antoine Laurent de Jussieu|Juss.]]
+| subdivision_ranks = Géneros
+| subdivision = Ver texto
+| synonyms =
+*Anomopanaceae [[Hutch]]
+*Botryodendraceae [[J. Agardh]]
+*Eremopanaceae [[Viguier]]
+*Hederaceae [[Giseke]] 
+*Hydrocotylaceae [[Bercht]] & [[J. Presl]]
+*Lagoeciaceae Bercht. & J. Presl
+*Panaceae [[Hook.f.]] in [[Le Maout]] & [[Decne]]. 
+*Pseudopanaceae [[Seem]].<ref>[//species.wikimedia.org/wiki/Araliaceae Sinonimia en wikispecies]</ref>
+}}
+
+Las '''araliáceas''', familia '''Araliaceae''' (1300 especies, 50 géneros), son una [[familia (biología)|familia]] de [[Vegetal|planta]]s del [[orden (biología)|orden]] de las [[apiales]],<ref name="APGIII">{{cita publicación
+|autor=The Angiosperm Phylogeny Group III ("APG III", en orden alfabético: Brigitta Bremer, Kåre Bremer, Mark W. Chase, Michael F. Fay, James L. Reveal, Douglas E. Soltis, Pamela S. Soltis y Peter F. Stevens, además colaboraron Arne A. Anderberg, Michael J. Moore, Richard G. Olmstead, Paula J. Rudall, Kenneth J. Sytsma, David C. Tank, Kenneth Wurdack, Jenny Q.-Y. Xiang y Sue Zmarzty)
+|coautores=
+|año=2009
+|título=An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants: APG III.
+|revista=Botanical Journal of the Linnean Society
+|volumen=
+|número=161
+|páginas=105-121
+|id=
+|url=http://www3.interscience.wiley.com/journal/122630309/abstract
+|formato=pdf
+|fechaacceso=
+|publicación=
+|urlarchivo=https://wayback.archive-it.org/all/20170525104318/http://onlinelibrary.wiley.com/doi/10.1111/j.1095-8339.2009.00996.x/abstract
+|fechaarchivo=25 de mayo de 2017
+}}</ref> que incluye las [[Hedera|hiedras]] (''[[Hedera]]'' spp., en particular ''[[Hedera helix]]'') y el [[ginseng]] (''[[Panax]]'' spp., oriundas de [[Corea]] y de uso [[planta medicinal|medicinal]]). 
+==Descripción==
+Son plantas leñosas o raramente [[Hierba|herbáceas]], a menudo lianas. [[Hoja]]s alternas, simples o divididas. [[Flor]]es inconspicuas, regulares, generalmente bisexuales, casi siempre pentámeras, con [[estambre]]s alternipétalos y con [[gineceo]] ínfero con 5 estilos (carácter definitorio de familia). [[Inflorescencia]]s umbelares. [[Fruto]] en [[baya]] o en [[drupa]]. Existen 49 géneros y unas 700 especies originarios de las zonas tropicales y subtropicales.
+
+== Géneros ==
+*Subfamilia [[Aralioideae]]
+{|
+|-valign=top
+|
+*''[[Anakasia]]''
+*''[[Apiopetalum]]''
+*''[[Aralia]]''
+*''[[Arthrophyllum]]''
+*''[[Astrotricha]]''
+*''[[Boninofatsia]]''
+*''[[Brassaiopsis]]''
+*''[[Cephalaralia]]''
+*''[[Cheirodendron]]''
+*''[[Cromapanax]]''
+*''[[Cuphocarpus]]''
+*''[[Cussonia]]''
+
+*''[[Dendropanax]]''
+*''[[Didymopanax]]''
+*''[[Eleutherococcus]]''
+*''[[Fatsia]]''
+|
+*''[[Gamblea]]''
+*''[[Gastonia (planta)|Gastonia]]''
+*''[[Harmsiopanax]]''
+*''[[Hedera]]''
+*''[[Heteropanax]]''
+*''[[Hunaniopanax]]''
+*''[[Kalopanax]]''
+*''[[Mackinlaya]]''
+*''[[Macropanax]]''
+*''[[Megalopanax]]''
+*''[[Merrilliopanax]]''
+*''[[Meryta]]''
+*''[[Motherwellia]]''
+*''[[Munroidendron]]''
+
+*''[[Oplopanax]]''
+*''[[Oreopanax]]''
+|
+*''[[Osmoxylon]]''
+*''[[Panax]]''
+*''[[Pentapanax]]''
+*''[[Polyscias]]''
+*''[[Pseudopanax]]''
+*''[[Pseudosciadium]]''
+*''[[Reynoldsia]]''
+*''[[Schefflera]]''
+*''[[Sciadodendron]]''
+*''[[Seemannaralia]]''
+*''[[Sinopanax]]''
+*''[[Stilbocarpa]]''
+*''[[Tetrapanax]]''
+*''[[Tetraplasandra]]''
+*''[[Trevesia]]''
+*''[[Woodburnia]]''
+|}
+*Subfamilia [[Hydrocotyloideae]]
+**''[[Azorella]]''
+**''[[Centella]]''
+**''[[Hydrocotyle]]''
+**''[[Platysace]]''
+**''[[Xanthosia]]''
+
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+
+{{Control de autoridades}}
+[[Categoría:Araliaceae| ]]

@@ -1,0 +1,60 @@
+{{Ficha de taxón
+| name = Algas verdes
+| image = FMIB 53672 Algues vertes, Chlorophycees.jpg
+| image_caption = Algas verdes [[Ulvophyceae|ulvoficeas]] en la obra '' Atlas Colorie des Plantes '' (1906), de [[Maurice Charles Pierre Langeron|M. Langeron]]
+| domain = [[Eukarya]]
+| regnum = [[Protista]]
+| subregnum = [[Viridiplantae]]
+| subdivision_ranks = Divisiones
+| subdivision = [[Chlorophyta]]<br />
+[[Charophyta]]
+}}
+
+Las '''algas verdes''' o '''Chlorophyta ''sensu lato''''' es el grupo [[parafilético]] de las [[alga]]s del que han evolucionado las [[plantas terrestres]].<ref name="palmer">{{Cita publicación | url= http://www.amjbot.org/cgi/content/full/91/10/1437 | título= The plant tree of life: an overview and some points of view | autor= Jeffrey D. Palmer, Douglas E. Soltis and Mark W. Chase | revista= American Journal of Botany | año= 2004 | volumen= 91 | páginas= 1437–1445 | publicación=  | fechaacceso= 11 de mayo de 2008 | fechaarchivo= 9 de octubre de 2010 | urlarchivo= https://web.archive.org/web/20101009220630/http://www.amjbot.org/cgi/content/full/91/10/1437 | deadurl= yes }}</ref> Algunas fuentes usan aún el término [[Chlorophyta]]<ref>C. Van Den Hoek et al 1995, [http://books.google.co.uk/books?id=xuUoiFesSHMC&printsec=frontcover#v=onepage&q&f=false Algae: An Introduction to Phycology] [[Cambridge University Press]], Cambridge. ISBN 0-521-30419-9</ref> y más antiguamente [[Chlorophyceae]], pero luego estos términos se han usado para delimitar subgrupos, de tal manera que el grupo de "algas verdes" como taxón ha devenido en informal, considerándose que taxonómicamente incluye a los grupos de algas Chlorophyta y [[Charophyta]].
+
+Como algas verdes se han descrito hasta ahora unas 10&nbsp;000 especies diferentes, siendo las más diversas de todas las algas. Aunque se encuentran también en los mares, son más diversas en las aguas continentales (agua dulce) abarcando una amplia variedad de hábitat. Muchas son unicelulares, frecuentemente flageladas, pero otras desarrollan formas pluricelulares que nunca son muy complejas.
+
+Hay presencia de pigmentos como [[clorofila]] a y b, β-[[caroteno]] y [[xantófila]]s, además de sustancias de reserva ([[almidón]]), tal como se encuentra también en las plantas terrestres (reino [[Plantae]] ''[[stricto sensu]]''), lo que revela su parentesco con ellas. Hoy en día se admite que las plantas terrestres se derivan de algas verdes de agua dulce de la división [[Charophyta]].
+
+== Generalidades ==
+Se encuentran en hábitats muy diversos, incluso en condiciones muy raras. Tan solo un 20% de las especies son marinas, el resto son de agua dulce. Existen formas, como ''[[Pleurococcus]]'', capaces de desarrollarse al aire en medios muy húmedos. Los gonidios, algas, de los líquenes son las más de las veces algas verdes. En el mar están distribuidas donde quiera que llegue la luz solar suficiente para realizar la [[fotosíntesis]]. 
+
+Las algas verdes pueden ser unicelulares, frecuentemente flageladas, o pluricelulares con tallos que nunca son muy complejos.  La mayor parte de las especies son [[bentos|bentónicas]] (ligadas al fondo) pero las hay [[plancton|planctónicas]], que viven en suspensión y son uno de los principales componentes del [[fitoplancton]]. Presentan células flageladas (isocontas), fotosintéticas y contienen [[clorofila]] a y b; los [[cloroplasto]]s contienen [[almidón]]; y los [[tilacoide]]s están anastomosados. 
+
+Pueden reproducirse asexualmente, mediante [[espora]]s móviles, o sexualmente, mediante la fecundación de una oosfera (gameto femenino) por un gameto masculino frecuentemente flagelado (anterozoide).<ref>{{Cita libro|título=Diccionario de ciencias|url=https://books.google.es/books?id=_5-yHvJ61eQC&pg=PA62&dq=anterozoide+gameto+masculino&hl=es&sa=X&ved=0ahUKEwjV1K24xvjlAhUBgRoKHavVBZsQ6AEIMDAB#v=onepage&q=anterozoide%20gameto%20masculino&f=false|editorial=Editorial Complutense|fecha=2000|fechaacceso=20 de noviembre de 2019|isbn=9788489784802|idioma=es}}</ref> Tienen estructuras reproductoras simples, los más complejos (''[[Chara (alga)|Chara]]'') presentan los [[oogonio]]s envueltos. Las [[espora]]s y [[gameto]]s se forman a partir de todo el contenido de una célula madre. Gran diversidad de formas y tamaños. Algunas se parecen a plantas superiores pues tienen "órganos" semejantes a tallos, hojas y raíces. Algunas viven asociadas con hongos formando [[líquen]]es.
+
+== Denominación ==
+Alga verde hace referencia por traducción al [[nombre científico]] '''''Chlorophyta''''' —castellanizado como '''clorófitas''' o '''clorófitos'''—. Todos estos nombres, salvo aclaración de su circunscripción, son de uso generalmente indistinto en la literatura no especializada. Sin embargo, taxonómicamente el grupo comprende tanto a [[Chlorophyta]] (algas verdes clorófitas) como a  [[Charophyta]] (algas verdes no clorófitas), que es la parte del [[clado]] [[Streptophyta]] que no incluye a [[Embryophyta]] (plantas terrestres).
+
+== Filogenia ==
+
+Conceptualmente las "algas verdes" pueden ser consideradas [[sistemática]]mente como un grupo [[parafilético]], aunque el grupo que incluye a las algas verdes y a las plantas terrestres es [[monofilético]] y constituye el [[clado]] [[Viridiplantae]] (a veces considerado restrictivamente como el reino [[Plantae]]).
+
+{| align=center
+|[[Archivo:Filogenia-viridofitas.gif|thumb|575px|<div style='text-align:center'>'''Árbol filogenético actualizado'''<small> de los diferentes grupos de viridofitas.</small></div>]]
+|}
+
+Taxonómicamente las algas verdes se suelen clasificar en dos [[División (biología)|divisiones]] (o [[filo]]s):
+
+* [[Chlorophyta]] es un [[clado]] que con dependencia de los criterios de clasificación, queda enmarcado o en el reino [[Protista]] o en el reino [[Plantae]]. 
+
+* [[Charophyta]] es un grupo [[parafilético]] dentro del clado [[Streptophyta]].
+
+== Referencias==
+{{Listaref}}
+
+== Véase también ==
+* [[Clasificación de los organismos vegetales]].
+* [[Cladophora]], [[Streptophyta]] y [[Embryophyta]].
+* [[Cladophora prolifera]]
+* [[Cianobacteria]]
+* [[Prasinofita]]
+
+== Enlaces externos ==
+
+{{commonscat|Chlorophyta|Algas verdes}}
+{{wikispecies|Algas verdes}}
+
+{{Control de autoridades}}
+[[Categoría:Viridiplantae]]
+[[Categoría:Algas verdes]]

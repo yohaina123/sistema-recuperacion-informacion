@@ -1,0 +1,43 @@
+{{Ficha de taxón
+| name = ''Antinoria''
+| image = 
+| image_caption = Nos falta una [[Wikipedia:Imágenes solicitadas|imagen]] para este artículo.
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Pooideae]]
+| tribus = [[Aveneae]]
+| subtribus = 
+| alliance = 
+| genus = '''Antinoria'''
+| genus_authority = [[Parl.]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = 
+Ver texto.
+}}
+'''''Antinoria''''' es un [[Género (biología)|género]] de [[plantas]] [[herbácea]]s de la familia de las [[poáceas]].<ref name = Poa>{{cita web|url= http://delta-intkey.com/grass/www/antinori.htm|título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World }}</ref> Es originario de la región del [[Mar Mediterráneo|Mediterráneo]]. Comprende 3 [[especies]] descritas y de estas, solo 2 aceptadas.<ref>{{cita web |url= http://www.theplantlist.org/browse/A/Poaceae/Antinoria/ |título= ''Antinoria''|obra= [[The Plant List]] |fechaacceso=15 de septiembre de 2014}}</ref>
+
+== Taxonomía ==
+El género fue descrito por [[Filippo Parlatore]] y publicado en ''[[Flora Palermitana]]'' 1: 92. 1845.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40030215 |título= ''Antinoria''|fechaacceso=15 de septiembre de 2014 |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> La [[especie tipo]] es: ''[[Antinoria agrostidea]]'' (DC.) Parl.
+== Especies aceptadas ==
+*''[[Antinoria agrostidea]]'' (DC.) Parl.
+*''[[Antinoria herminii]] Welw.
+*''[[Antinoria insularis]]'' Parl.
+;Citología :
+
+El [[cromosoma|número cromosómico]] básico del género es x = 7, con números cromosómicos somáticos de 2n = 14, [[diploide]].<ref name = Poa/>
+
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+
+* [http://images.google.co.uk/images?q=Antinoria&safe=active Imágenes en Google]
+* [http://www.kew.org/data/grasses-db/www/gen00046.htm Grassbase - The World Online Grass Flora]
+
+{{Control de autoridades}}
+[[Categoría:Antinoria| ]]
+[[Categoría:Géneros de plantas]]
+[[Categoría:Plantas descritas por Parlatore]]

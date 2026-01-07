@@ -1,0 +1,873 @@
+{{Otros usos}}
+{{Ficha de localidad de España
+| nombre = Alicante<!-- oficial en castellano -->
+| nombre_oficial = Alacant<!-- oficial en valenciano -->
+| tipo = [[municipio (España)|municipio]]
+| bandera = Flag of Alicante.svg
+| escudo = Escudo de Alicante corona abierta.svg
+| imagen = {{Imagen múltiple
+|borde = infobox
+|image_style = background-color:white; border:1px solid white;
+|posición_tabla = center
+|perrow = 1-3-2-2-2
+|ancho_total = 296
+|foto1 = Vista de Alicante, España, 2014-07-04, DD 49.JPG{{!}}Puerto de Alicante desde el Castillo de Santa Bárbara
+|foto2 = Alicante - Paseo de la Explanada de España 18 edited.jpg{{!}}Explanada de España
+|foto3 = Alacant 021.jpg{{!}}Edificio Gran Sol Alicante
+|foto4 = Alicante - Puerto deportivo 7 (cropped).jpg{{!}}Castillo de Santa Bárbara desde el puerto deportivo
+|foto5 = Alacant 231.jpg{{!}}Casa Carbonell
+|foto6 = Ayuntamiento de Alicante, España, 2014-07-04, DD 34.JPG{{!}}Casa consistorial de Alicante
+|foto7 = Playa del Postiguet, paseo marítimo del Postiguet y calle de Jovellanos retouched.jpg{{!}}Playa del Postiguet
+| foto8 = Tabarca Island-Alicante (Spain) - 48502403002 (cropped).jpg{{!}}Isla de Tabarca
+| foto9 = Playa de San JuanALC.jpg{{!}}Playa de San Juan
+| foto10 = Alicante - Playa de la Albufereta, Torre Vistamar y Residencial Monte y Mar.jpg{{!}}Albufereta
+}}
+| pie_de_imagen = De izquierda a derecha y de arriba abajo: panorámica del [[Puerto de Alicante|puerto]], el [[paseo de la Explanada]], el [[Gran Sol (edificio)|Hotel Alicante Gran Sol]], el [[castillo de Santa Bárbara]] desde el puerto deportivo, la [[casa Carbonell]], el [[Ayuntamiento de Alicante]], el [[Paseo de Gómiz|paseo marítimo]] de la [[playa del Postiguet]], la [[Isla de Tabarca]], la [[Playa de San Juan (Alicante)|Playa de San Juan]] y el barrio de [[Albufereta]] con la [[Sierra Grossa (Alicante)|Serra Grossa]] detrás
+| mapa_loc = España
+| mapa_loc_1 = Alicante
+| lema = Muy Ilustre, Siempre Fiel y Heroica ciudad de Alicante.<ref name="Tri">{{cita web|url=https://www.alicanteturismo.com/wp-content/uploads/2016/11/Triptico_Ayuntamiento_Alicante_castellano.pdf|título=Tríptico, Ayuntamiento de Alicante|fechaacceso=31 de marzo de 2023|sitio web=Alicante Turismo}}</ref>
+| artículo bandera = Bandera de Alicante
+| bandera_borde = Si
+| artículo escudo = Escudo de Alicante
+| mapa = {{Mapa interactivo}}
+| pie_mapa = Mapa interactivo
+| ccaa = [[Comunidad Valenciana]]
+| provincia = Alicante
+| cod_municipio = 014
+| comarca = [[Campo de Alicante]]
+| partido = [[Partido judicial de Alicante|Alicante]]<ref>{{Cita web|url=https://demarcacion.cgpe.es/partido.aspx?idprovincia=3&numpartido=3|título=CGPE. Municipios del partido judicial de Alicante |fechaacceso=4 de junio de 2023}}</ref>
+| altitud = 5<ref name=Alt>{{Cita web|url=http://www.aemet.es/es/eltiempo/prediccion/municipios/alacant-alicante-id03014|título=Municipio de Alicante|otros=Altitud de Alicante en página de previsión meteorológica de la AEMET|sitio web=Agencia Estatal de Meteorología}}</ref>
+| altitud_min = 0
+| altitud_max = 1209<ref name=Cab>{{cita web|título=Altitud de Cabeçó d'Or|url=https://componentes.cnig.es/api-core/?center=-42790.13777009324,4653986.984513374&zoom=15&controls=scale*true&plugins=toc,zoompanel,measurebar,mousesrs&layers=WMTS*https://www.ign.es/wmts/mapa-raster?*MTN*GoogleMapsCompatible*Mapa*false*image/jpeg*false*false*true&projection=EPSG:3857*m|fechaacceso=31 de marzo de 2023|sitio web=Instituto Geográfico Nacional}}</ref>
+| superficie = 201.27
+| fundación = {{esd|324 a. C.}}
+| gentilicio = Alicantino, -a<br>([[Idioma valenciano|val.]]) ''alacantí, -na''<ref>{{Cita web |url=http://www.cjg.es/web/files/gentilicis%20AVL.pdf |título=Els gentilicis valencians |obra=Diccionari ortogràfic i de pronunciació del valencià (DOPV) |idioma=valenciano |tipo=pdf |urlarchivo=https://web.archive.org/web/20120129190811/http://www.cjg.es/web/files/gentilicis%20AVL.pdf |fechaarchivo=29 de enero de 2012}}</ref>
+| predoling = [[Idioma valenciano|Valenciano]]<ref>{{Cita web |url=https://cadenaser.com/comunitat-valenciana/2023/09/28/vox-retira-la-iniciativa-para-pedir-que-alicante-sea-declarado-municipio-de-predominio-linguistico-castellano-radio-alicante/ |título=Vox retira la iniciativa para pedir que Alicante sea declarado municipio de predominio lingüístico castellano |idioma=español |fechaacceso=25 de junio de 2024 |sitio web=[[Cadena SER]] |fecha=28 de septiembre de 2023 |nombre=S. |apellido=Martín}}</ref>
+| cp = 03000-03016
+| prefijo = 96
+| alcalde = [[Luis Barcala]] ([[Partido Popular de la Comunidad Valenciana|PPCV]])
+| alcalde_año = 2023
+| presupuesto = {{unidad|313871224|€}}<ref>{{cita web|url=https://www.alicante.es/es/noticias/alicante-aprueba-inicialmente-pleno-sus-presupuestos-mas-expansivos-313-millones#:~:text=El%20Ayuntamiento%20de%20Alicante%20ha,creaci%C3%B3n%20de%20empleo%2C%20atenci%C3%B3n%20e|título=Las cuentas municipales de 2022|fecha=16 de marzo de 2022|fechaacceso=15 de febrero de 2023|sitio web=Ayuntamiento de Alicante}}</ref><ref>{{Cita noticia|periódico=Alicante Plaza|título=El presupuesto del desgaste|url=https://alicanteplaza.es/presupuesto-desgaste-alicante-pulso-electoral|fecha=10 de febrero de 2023|fechaacceso=15 de febrero de 2023}}</ref><ref>{{Cita noticia|periódico=Información|título=Barcala no contempla recurrir a una cuestión de confianza para aprobar los Presupuestos de Alicante|url=https://www.informacion.es/alicante/2023/02/28/barcala-contempla-recurrir-cuestion-confianza-83912430.html|fecha=28 de febrero de 2023|fechaacceso=4 de marzo de 2023}}</ref>
+| presupuesto_año = 2022
+| fiestas_mayores = [[Hogueras de Alicante|Hogueras de San Juan]]<br />(19-24 de junio)
+| patrón = [[Nicolás de Bari|San Nicolás de Bari]]
+| patrona = [[Virgen de los Remedios|Virgen del Remedio]]
+| web = [https://www.alicante.es/ Sitio web oficial]
+}}
+
+'''Alicante''' (cooficial {{Lang-ca|Alacant|variant=valencia}})<ref name="cooficialidad">{{Cita web |url=https://www.dogv.gva.es/datos/1990/02/06/pdf/1990_816478.pdf |título=Decreto 25/1990, de 31 de enero, del Consell de la Generalitat Valenciana, por el que se aprueba la nueva denominación del municipio en bilingüe: Alacant en Valenciano y Alicante en Castellano |publicación=Diario Oficial de la Comunidad Valenciana |fechaacceso=9 de octubre de 2022 |cita=El actual Municipio de Alicante adoptará la forma bilingüe para su denominación: Alacant en valenciano y Alicante en castellano. Las referencias que al antiguo nombre se hubieren realizado por los órganos del Estado u otros organismos públicos se entenderán hechas, en lo sucesivo, a la nueva denominación}}</ref><ref>{{cita web|url=http://www.entidadeslocales.gva.es/index.php?option=com_reglocal_entloc&task=muestraEntidad&tipo=1&id=3014&Itemid=9&lang=es|título=Registro de Entidades Locales|fechaacceso=11 de abril de 2023|sitio web=Generalitat Valenciana}}</ref> es un [[Municipio de España|municipio]] y una ciudad [[España|española]], capital de la [[provincia de Alicante|provincia homónima]], en la [[Comunidad Valenciana]]. Ciudad portuaria, está en la costa [[Mar Mediterráneo|mediterránea]]. Con {{Población-es wd}},<ref name="Ine">{{cita web|url=https://www.ine.es/buscar/searchResults.do?Menu_botonBuscador=&searchType=DEF_SEARCH&startat=0&L=0&searchString=%22Alicante/Alacant%22|título=Población de municipios|fecha=1 de enero de 2022|fechaacceso=31 de marzo de 2023|sitio web=Instituto Nacional de Estadística}}</ref> es el segundo municipio más poblado de la comunidad autónoma y el décimo del país. Forma una [[conurbación]] de 503&nbsp;268 habitantes con muchas de las localidades de [[Campo de Alicante|su comarca]]: [[San Vicente del Raspeig]], [[San Juan de Alicante]], [[Muchamiel]] y [[Campello]]. Por estadística se asocia con el [[área metropolitana de Alicante-Elche]], que cuenta con {{Formatnum|849053}} habitantes. Es uno de los destinos turísticos más destacados de España.<ref>{{cita web|url=https://www.spain.info/es/destino/alicante-alacant/|título=Alicante-Alacant|fechaacceso=11 de abril de 2023|sitio web=Portal oficial de turismo de España}}</ref>
+
+Es sede de organismos como la [[Oficina de Propiedad Intelectual de la Unión Europea]] (EUIPO), [[Casa Mediterráneo]], de la Consejería de Innovación, Universidades, Ciencia y Sociedad Digital de la [[Generalidad Valenciana]] o del [[Síndico de Agravios de la Comunidad Valenciana]]. Cuenta con un importante [[Puerto de Alicante|puerto mediterráneo]] y el [[Aeropuerto de Alicante-Elche Miguel Hernández|Aeropuerto de Alicante-Elche]] se ubica a escasos kilómetros en el término municipal de Elche, siendo este el quinto de España en número de pasajeros. La capital y su área metropolitana están conectados a través del [[TRAM Metropolitano de Alicante]]. Entre sus infraestructuras culturales destaca la [[Ciudad de la Luz]].
+
+Sus fiestas más importantes son las [[Hogueras de Alicante|Hogueras de San Juan]], que se celebran del 19 al 24 de junio y están declaradas de Interés Turístico Internacional. Destacan museos como el [[Museo Arqueológico de Alicante]], el [[Museo de Arte Contemporáneo de Alicante|Museo de Arte Contemporáneo]] o el [[Museo The Ocean Race]].
+
+== Toponimia ==
+El primer topónimo que se conoce, en relación con Alicante, es el [[Idioma griego|griego]] de ''[[Akra Leuké]]'' (Ἂκρα Λευκῆ, ''Akra Leukḗ'' o Λευκῆ Ἂκρα, ''Leukḗ Akra'', 'Promontorio Blanco'), referido a una factoría o asentamiento [[Cartago|cartaginense]] anterior, cuyo nombre [[Idioma púnico|púnico]] se desconoce.<ref name=akrleuenci>{{Cita libro |editorial=Editorial Prensa Valenciana |título=Gran enciclopedia temática de la Comunidad Valenciana |año=2009 |volumen=Historia |capítulo=Akra Leuké}}</ref> Aunque no se tiene certeza, se cree que se trata del mismo lugar al que las primeras fuentes [[República romana|romanas]] denominan ''Castrum Album'' ('Fortaleza Blanca').<ref name=akrleuenci/> Sin embargo, no se ha confirmado que se trate de la misma ciudad,{{Sfn|Pérez Oca|2014|p=19}}{{Sfn|Llobregat Conesa y otros|1990|pp=113-114}} aunque parece clara la relación [[Etimología|etimológica]] entre ''Akra Leuké'' y la posterior denominación [[Latín|latina]] de ''[[Lucentum]]'' o ''Leukante'', relacionada con el [[Tossal de Manises]].<ref name=akrleuenci/> Con la llegada de los [[Conquista musulmana de la península ibérica|árabes]], esta denominación evolucionó a ''medina [[Laqant]]''{{Sfn|Azuar Ruiz y otros|1990|pp=96-97}} o ''al-Laqant'' (en [[Idioma árabe|árabe]] {{lang|ar|لَقَنْت}} o {{lang|ar|اللَّقَنْت}}), denominación que se retuvo en la forma [[Idioma valenciano|valenciana]] ''Alacant'' y que se [[Idioma español|castellanizó]] en ''Alicante''.<ref name=laqenci>{{Cita libro |editorial=Editorial Prensa Valenciana |título=Gran enciclopedia temática de la Comunidad Valenciana |año=2009 |volumen=Historia |capítulo=Laqant}}</ref>
+
+El topónimo oficial es actualmente Alicante para la forma en castellano y ''Alacant'' para la forma en valenciano.<ref name="cooficialidad" />
+
+== Símbolos ==
+{{AP|Escudo de Alicante}}
+[[Archivo:Escut d'Alacant 02.svg|miniatura|izquierda|Escudo oficial. Diseño según el [[Alfonso de Pardo y Manuel de Villena|Marqués de Rafal]], informe oficial de la [[Real Academia de Historia|RAH]], 1941]]
+
+El [[Escudo de Alicante|escudo de la ciudad de Alicante]] es uno de sus símbolos representativos. Fue aprobado mediante Orden de 29 de marzo de 1941 del Ministerio de la Gobernación, con el informe previo favorable de la [[Real Academia de la Historia]] de 31 de enero, con el siguiente [[blasonamiento]]:
+
+{{Cita|1=En [[campo (heráldica)|campo]] de [[gules]], bajo las [[Señal Real de Aragón|barras de Aragón]], un [[Castillo (heráldica)|castillo]] [[Oro (heráldica)|dorado]] sobre una roca batida por el mar. Encuadrando el fuerte, las iniciales A.L.L.A. Y fuera del blasón, sirviéndole de [[timbre (heráldica)|timbre]] y orla, respectivamente, un coronel abierto y el [[Orden del Toisón de Oro|Toisón de Oro]].<ref name="WebAjuntament">{{cita web |url=http://www.alicante.es/es/contenidos/escudo-alicante |título=Escudo de Alicante |fechaacceso=1 de abril de 2016 |obra=Alicante.es}} [Aprobado por Orden del Ministerio de la Gobernación de 29 de marzo de 1941 (¿?), pero no se ha encontrado la publicación en el ''BOE''].</ref><ref name="DePardo1943">{{cita libro |título=Informe sobre modificación del escudo de armas de la ciudad de Alicante |autor=Marqués de Rafal |enlaceautor=Alfonso de Pardo y Manuel de Villena |editorial=Viuda de Estanislao Maestre |año=1946 |url=http://bivaldi.gva.es/es/consulta/registro.cmd?id=5772}}</ref>}}
+
+Aparece descrito en diversos tratados de heráldica de manera diferente, asociado también en algunos periodos, a las armas propias de la provincia. Así, [[Francisco Piferrer]] en su Nobiliario de los reinos y señoríos de España<ref>Francisco Piferrer, ''Nobiliario de los reinos y señoríos de España'', tomo VI, pág. 31, Madrid, 1860.</ref> lo describe como un castillo sobre un peñasco bañado por las olas del mar, y en el jefe, las cuatro barras de Aragón. Más recientemente, [[Vicente de Cadenas y Vicent|Vicente de Cadenas]], cronista de armas de España fallecido en 2005, lo describe incluyendo la orden del Toisón de Oro y timbrado, como corresponde a la tradición de las capitales de provincia, con una corona real cerrada. Este autor también asocia al peñasco con una figura humana, alusión a la popularmente conocida como peña del moro, y letras representativas del lema ''Acra Leuka, Lucentum Alicante'', que refleja en color oro.<ref>Ampelio Alonso de Cadenas, Vicente de Cadenas, «Escudo de Alicante», pág. 54, en ''Heráldica de las comunidades autónomas y de las capitales de provincia''. Madrid, Ed. Hidalgía, 1985, ISBN 84-00-06040-7. «En campo de gules, sobre ondas de azur y plata, una peña de rostro humano, sumada de un castillo de oro, almenado, mazonado y aclarado de gules, sumado a su vez de un losange, de oro, con cuatro palos de gules, y acompañado a la diestra por las letras A y L (''Acra Leuka''), y a la siniestra L y A (''Lucentum'' Alicante) de oro y puestas en palo. Rodea al escudo el toisón de oro».</ref>
+
+Bajo la alcaldía de Lassaletta, el Ayuntamiento de Alicante realiza una consulta al heraldista local Félix Ortiz, sobre la cuestión de las letras y su disposición en el escudo. Como respuesta a ello, dicho autor publica su estudio ''El escudo heráldico municipal de Alicante''<ref>''El escudo heráldico municipal de Alicante'', ISBN 84-87367-10-0.</ref> en el que se compone el escudo con corona abierta, de acuerdo con las normas del Consejo Técnico de Heráldica valenciano, y sin las letras alusivas al lema en latín, por considerar como añadidos personales de diferentes cronistas de la ciudad en cada época.{{Sfn|Pérez Oca|2014|p=20}} El ayuntamiento viene empleando una representación heráldica con coronel abierto y sigue usando las letras «A-L-L-A» (''Akra Leuka-Lucentum-Alicante'').
+
+== Geografía ==
+[[Archivo:Término municipal de Alicante (Nombres).PNG|miniatura|Entidades de población del término municipal de Alicante]]
+La ciudad se halla a orillas del [[Mar Mediterráneo|Mediterráneo]], en una planicie sorteada por una serie de colinas y elevaciones.<ref>{{cita web|url= https://www.ign.es/iberpix/?center=-51313.75036402799,4629890.662840116&zoom=13&srs=EPSG:3857|título=Mapa situación Alicante|fechaacceso=31 de marzo de 2023|sitio web=Instituto Geográfico Nacional}}</ref> El monte [[Benacantil]], con 169&nbsp;m de altura, sobre el que se asienta el [[castillo de Santa Bárbara (Alicante)|castillo de Santa Bárbara]], domina la fachada urbana y constituye la imagen más característica de la urbe. En esta encontramos también el [[monte Tossal]], donde se asienta el [[castillo de San Fernando (Alicante)|castillo de San Fernando]], la [[Sierra Grossa (Alicante)|Sierra Grossa]] (o sierra de San Julián), las [[Lomas del Garbinet]] y el [[Tossal de Manises]].{{Sfn|López Gómez y otros|1978|p=532}} Entre estas discurren barrancos y vaguadas, algunos completamente ocultos por el crecimiento urbano como las ramblas de [[Rambla de Canicia|Canicia]], Bon Hivern o San Blas-Benalúa; otras, de más envergadura, se hallan canalizadas como la [[Rambla de las Ovejas]]{{Sfn|López Gómez y otros|1978|p=536}} o la del [[Rambla del Juncaret|Juncaret]].<ref>{{cita web|url=http://www.alicantevivo.org/2008/06/ramblas-barrancos-e-inundaciones.html|título=Ramblas, barrancos e inundaciones|fecha=6 de junio de 2008| fechaacceso=31 de marzo de 2023|sitio web=Asociación Cultural Alicante Vivo}}</ref> Al sur de la ciudad hay una zona pantanosa, el [[saladar de Agua Amarga]]<ref>{{Cita noticia|periódico=Información-Verde y azul|título=Las aves regresan a Agua Amarga|url=https://verdeyazul.diarioinformacion.com/las-aves-regresan-a-agua-amarga-alicante-humedal-amenazado.html|fecha=2 de junio de 2021|fechaacceso=31 de marzo de 2023}}</ref> y al noroeste se encuentran las [[Lagunas de Rabasa]].
+[[Archivo:Playa de San Juan, Alicante.jpg|miniatura|Playa de San Juan]]
+En la línea de costa cabe señalar las playas que son, de norte a sur: [[Playa de San Juan (Alicante)|San Juan]], [[Playa de la Almadraba (Alicante)|La Almadraba]], la [[Albufereta]], [[Playa del Postiguet|El Postiguet]], [[Playa de Agua Amarga|Agua Amarga]], [[Playa de los Saladares|El Saladar]], y las de la [[isla de Tabarca]]. Entre las playas de La Albufereta y la de San Juan está el [[Cabo de la Huerta]], con varias calas: Calabarda, [[Cala Cantalares|Cantalares]], [[Cala de los Judíos|Los Judíos]], [[Cala de la Palmera|La Palmera]].{{Sfn|López Gómez y otros|1978|p=532}}{{Sfn|López Gómez y otros|1978|p=547}}<ref>{{cita web|url=https://www.alicanteturismo.com/calas-del-cabo-de-la-huerta/|título=Calas del Cabo de la Huerta|fechaacceso=31 de marzo de 2023|sitio web=Alicante Turismo}}</ref>
+
+Hay un gran desnivel dentro de la misma ciudad: mientras que la casa consistorial está a 0&nbsp;m y se toma como referencia para medir la altura de cualquier punto de España, hay [[Organización político-administrativa de Alicante|barrios]] al mismo nivel, como la playa de San Juan, otros a más altura como el [[Pla del Bon Repós]] y [[San Blas-Santo Domingo|San Blas]] sobre 30&nbsp;m, [[Los Ángeles (Alicante)|Los Ángeles]]<ref>{{cita web|url=http://www.ign.es/iberpix/visor/?center=-55236.250307243216,4630972.697510283&zoom=16&srs=EPSG:3857|título=Los Ángeles - Altitud|fechaacceso=31 de marzo de 2023|sitio web=Instituto Geográfico Nacional}}</ref> a 73&nbsp;m o la [[Ciudad Jardín (Alicante)|Ciudad Jardín]] y [[Virgen del Remedio (Alicante)|Virgen del Remedio]] a más de 80&nbsp;m.
+
+El término municipal tiene 201,27&nbsp;km² de superficie<ref name=Sup>{{cita web|url=https://www.alicante.es/es/contenidos/ciudad-alicante|título=Ciudad de Alicante-Datos Generales|fecha=16 de diciembre de 2021|fechaacceso=31 de marzo de 2023|sitio web=Ayuntamiento de Alicante}}</ref> y destacan como máxima elevación los 1209&nbsp;m del [[Cabezón de Oro]], en un exclave del municipio situado al norte entre [[Relleu]], [[Busot]] y [[Aguas de Busot]].<ref name="Cab" /> También hay sierras de menor altura como la [[sierra de las Águilas]], al oeste, en el límite con [[Monforte del Cid]] (monte San Pascual, 555&nbsp;m), Sierra Mediana (407&nbsp;m), [[sierra de Fontcalent]] (446&nbsp;m), sierra de Sancho (229&nbsp;m), al suroeste, en el límite con [[Elche]], y sierra de los Tajos (426&nbsp;m), al noroeste, en el límite con [[Agost]]. Estas elevaciones son formaciones compuestas por materiales [[caliza|calizos]], [[marga]]s y [[arenisca]]s.{{Sfn|López Gómez y otros|1978|p=532}} En cuanto a la hidrografía cabe señalar las cuencas del río [[Monnegre]] o Seco y de la [[Rambla de las Ovejas]].{{Sfn|López Gómez y otros|1978|p=536}}{{Sfn|Bermúdez Bermúdez y otras|1990|p=70}} Destaca también la [[isla de Tabarca]], frente al [[cabo de Santa Pola]] y que forma parte del municipio.{{Sfn|Bermúdez Bermúdez y otras|1990|p=34}}
+
+{{Ubicación geográfica|width=40%|center=1
+|N=[[San Vicente del Raspeig]], [[Muchamiel]] y [[San Juan de Alicante]]|S=[[Elche]]|E=[[Mar Mediterráneo]]|O=[[Monforte del Cid]]
+|NE=[[Campello]] y [[Mar Mediterráneo]]|SE=[[Mar Mediterráneo]]|SO=[[Elche]]|NO=[[Agost]], [[Tibi]]}}
+
+{{Panorama|Panoramic view of Alicante from the castle of San Fernando.JPG|1210px|border=yes|Vista panorámica de Alicante desde el [[castillo de San Fernando (Alicante)|castillo de San Fernando]]}}
+
+=== Clima ===
+[[Archivo:Clima Alicante (España).PNG|miniatura|Climograma de Alicante. Valores del observatorio de Ciudad Jardín]]
+
+De acuerdo con la [[clasificación climática de Köppen]] el clima de Alicante es [[Clima semiárido cálido|semiárido cálido]] (BSh).<ref name=grce>{{Cita web |título=Guía resumida del clima en España |url=http://www.aemet.es/es/conocermas/recursos_en_linea/publicaciones_y_estudios/publicaciones/detalles/guia_resumida_2010 |editor=Agencia Estatal de Meteorología (AEMET) |fechaacceso=3 de abril de 2016}}</ref> y dentro de este es la variedad [[Clima mediterráneo seco|mediterránea seca]], que se da en el sureste de la península ibérica. Con temperaturas muy suaves en el invierno y cálidas en el verano, lluvias concentradas principalmente en el otoño (de septiembre a noviembre) y con un verano marcadamente seco.<ref name=valnor>{{Cita web |título=Datos de la Agencia Estatal de Meteorología: Valores climatológicos normales en el observatorio de Alicante |url=http://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=8025&k=val}}</ref>
+[[Archivo:Vista de Alicante, España, 2014-07-04, DD 67-70 PAN.JPG|miniatura|Vista de la ciudad desde el castillo de Santa Bárbara]]
+
+Los inviernos son suaves. El mes más frío (enero) presenta una temperatura media de 12&nbsp;°C, unas máximas de unos 17&nbsp;°C y mínimas de entre 6 y 7&nbsp;°C. Las heladas son extremadamente raras, mientras que la nieve es prácticamente desconocida en la ciudad, la última nevada en la ciudad de Alicante ocurrió en 1926.<ref>{{Cita noticia|periódico=Hoja del lunes|título=Navidades 1926. La gran nevada|url=https://www.hojadellunes.com/navidades-1926-la-gran-nevada/|fecha=23 de diciembre de 2019|fechaacceso=4 de abril de 2023}}</ref> Los veranos son cálidos, siendo agosto el mes más cálido, con una media de alrededor de los 26&nbsp;°C. En este mes las máximas no son demasiado altas (debido a la influencia marítima), situándose poco por encima de los 30&nbsp;°C y siendo por tanto más suaves que en gran parte del centro y sur peninsular. Sin embargo, las noches suelen ser tropicales en julio y agosto, con una media en las mínimas de alrededor de los 21&nbsp;°C. La amplitud térmica diaria es pequeña (de unos 10&nbsp;°C), aunque en episodios ocasionales de viento de poniente puede superar los 15&nbsp;°C. La oscilación térmica anual es también reducida, rondando los 14&nbsp;°C.<ref name=grce/><ref name=valnor/>
+
+Las precipitaciones apenas superan los 300&nbsp;mm y con una regularidad en los meses de otoño y primavera. Los meses de julio y agosto resultan muy secos (con una media de unos 4&nbsp;mm en julio), en contraste con los meses más lluviosos: septiembre y octubre, debido a las lluvias torrenciales causadas por la [[gota fría]], que han llegado a superar en varias ocasiones los 200&nbsp;mm en 24 horas causando severas [[inundación|inundaciones]]. En la ciudad hay aproximadamente 37 días de lluvia, siendo octubre el que más tiene. Desde que hay registros históricos pluviométricos, año 1938, las tres jornadas de lluvias más copiosas en la capital alicantina han sido: la del 30 de septiembre de 1997, con 270,3&nbsp;mm, en la que la ciudad se inundó y cinco personas fallecieron. A esa fecha le sigue el 20 de octubre de 1982, con 233,1&nbsp;mm, y la tercera jornada más lluviosa en la ciudad ha sido la noche del 13 al 14 de marzo de 2017 con 137&nbsp;mm.<ref name="EP1">{{Cita web|título=Alicante despierta del diluvio del siglo |año=2017 |url=http://politica.elpais.com/politica/2017/03/14/actualidad/1489473256_373879.html?rel=lom |suscripción=si|fechaacceso=2017|sitio web=El País}}</ref><ref>{{Cita noticia|periódico=Información|título=La gota fría más fuerte de los últimos 20 años deja 150 litros en un día en Alicante|url=https://www.informacion.es/alicante/2017/03/14/gota-fria-fuerte-ultimos-20-5961862.html|fecha=14 de marzo de 2017|fechaacceso=4 de abril de 2023}}</ref>
+
+Debido a que Alicante es una ciudad costera, la humedad media anual es alta (en torno al 66 %), variando poco a lo largo del año.<ref name=grce/><ref name=valnor/>
+
+A continuación, se muestra una tabla con los valores climatológicos en el periodo de referencia 1981-2010 del observatorio de la AEMET, ubicado en el barrio de [[Ciudad Jardín (Alicante)|Ciudad Jardín]] y situado a 81&nbsp;m sobre el nivel del mar<ref name=grce/><ref name=valnor/> y los extremos históricos del observatorio que registra datos desde 1938.<ref>{{cita web|url=https://datosclima.es/Aemethistorico/Meteostation.php|título=Datos AEMET|fechaacceso=4 de abril de 2023|sitio web=AEMET-Open Data}}</ref>
+
+<center>
+{{Clima
+|lugar = Observatorio de Alicante ({{esd|81 m s. n. m.}}) (periodo de referencia: 1991-2020; extremas: 1938-actualidad)
+<!--Temperaturas máximas (ºC)--> <!--Temperaturas máximas registradas (ºC)-->
+|ene_max=17.2                |ene_max_reg=29.8
+|feb_max=17.7                |feb_max_reg=29.4
+|mar_max=19.6                |mar_max_reg=32.6
+|abr_max=21.6                |abr_max_reg=33.8
+|may_max=24.5                |may_max_reg=37.0
+|jun_max=28.3                |jun_max_reg=38.4
+|jul_max=30.7                |jul_max_reg=41.4
+|ago_max=31.1                |ago_max_reg=42.0
+|sep_max=28.5                |sep_max_reg=38.4
+|oct_max=25.0                |oct_max_reg=36.2
+|nov_max=20.5                |nov_max_reg=30.6
+|dic_max=17.9                |dic_max_reg=26.6
+|anual_max=23.5              |anual_max_reg=42.0
+<!--Temperaturas mínimas (ºC)--> <!--Temperaturas mínimas registradas (ºC)-->
+|ene_min=6.7                 |ene_min_reg=-2.6
+|feb_min=7.2                 |feb_min_reg=-4.6
+|mar_min=9.1                 |mar_min_reg=-1.0
+|abr_min=11.4                |abr_min_reg=2.6
+|may_min=14.6                |may_min_reg=4.8
+|jun_min=18.5                |jun_min_reg=10.4
+|jul_min=21.3                |jul_min_reg=13.4
+|ago_min=21.8                |ago_min_reg=13.2
+|sep_min=18.8                |sep_min_reg=9.4
+|oct_min=14.8                |oct_min_reg=4.0
+|nov_min=10.3                |nov_min_reg=0.2
+|dic_min=7.5                 |dic_min_reg=-2.6
+|anual_min=13.5              |anual_min_reg=-4.6
+<!--Temperatura diaria promedio (ºC)-->
+|ene_prom=12.0
+|feb_prom=12.4
+|mar_prom=14.4
+|abr_prom=16.5
+|may_prom=19.6
+|jun_prom=23.4
+|jul_prom=26.0
+|ago_prom=26.5
+|sep_prom=23.7
+|oct_prom=19.9
+|nov_prom=15.4
+|dic_prom=12.7
+|anual_prom=18.5
+<!--Precipitación total (mm)-->
+|ene_precip=24
+|feb_precip=17
+|mar_precip=29
+|abr_precip=29
+|may_precip=19
+|jun_precip=8
+|jul_precip=3
+|ago_precip=13
+|sep_precip=51
+|oct_precip=33
+|nov_precip=33
+|dic_precip=25
+|anual_precip=285
+<!--Días de Precipitación -->
+|u_precip_días = 1 mm
+|ene_precip_días=3.1
+|feb_precip_días=2.6
+|mar_precip_días=3.8
+|abr_precip_días=3.8
+|may_precip_días=2.9
+|jun_precip_días=1.4
+|jul_precip_días=0.4
+|ago_precip_días=1.5
+|sep_precip_días=3.4
+|oct_precip_días=4.2
+|nov_precip_días=4.0
+|dic_precip_días=3.6
+|anual_precip_días=34.7
+<!--Media de horas de sol (h)-->
+|ene_sol=192
+|feb_sol=192
+|mar_sol=236
+|abr_sol=258
+|may_sol=301
+|jun_sol=321
+|jul_sol=344
+|ago_sol=319
+|sep_sol=261
+|oct_sol=229
+|nov_sol=186
+|dic_sol=174
+|anual_sol=3032
+<!--Media de % de humedad-->
+|ene_hum=66
+|feb_hum=65
+|mar_hum=64
+|abr_hum=62
+|may_hum=62
+|jun_hum=61
+|jul_hum=63
+|ago_hum=65
+|sep_hum=68
+|oct_hum=69
+|nov_hum=67
+|dic_hum=68
+|anual_hum=65
+|fuente = [[Agencia Estatal de Meteorología]]<ref name=aemetopendata>{{Cita web|título=Aemet Open Data.|url=https://opendata.aemet.es/centrodedescargas/inicio}}</ref>
+}}
+</center>
+
+A continuación algunos récords climatológicos registrados en el observatorio de la AEMET situado en Alicante, considerados a partir del año 1938 para la temperatura y precipitación y a partir de 1939 para el viento. El récord de temperatura máxima absoluta es de 42,0&nbsp;°C registrada el 13 de agosto de 2022, y la mínima de -4,6&nbsp;°C registrada el 12 de febrero de 1956. La precipitación máxima en un día es de 270,2&nbsp;mm registrados el 30 de septiembre de 1997, y la máxima racha de viento es de 120&nbsp;km/h registrada el 12 de abril de 1941.<ref>{{Cita web |título=Datos de la AEMET: Valores climatológicos extremos en el observatorio de Alicante |url=http://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/efemerides_extremos*?w=0&k=val&l=8025&datos=det&x=8025&m=13&v=todos}}</ref>
+
+=== Naturaleza ===
+;Flora
+La vegetación natural en el municipio se limita a zonas que no han sufrido excesiva erosión de origen humano, es decir, playas, acantilados, ríos, saladares, barrancos, montes, etc. En el campo de Alicante, en los cerros rocosos y tierras yermas, suele haber [[Chamaerops humilis|palmito]], [[Rhamnus lycioides|espino negro]], [[Thymus vulgaris|tomillo]], [[rabo de gato]], [[Stipa tenacissima|esparto]], [[Astragalus hispanicus|boja rosada]] o prados de [[Stipa retorta|stipa]] en lugares cercanos a la costa. Además, en el fondo de los valles se puede encontrar [[Lygeum spartum|albardín]] y en los barrancos [[Nerium oleander|adelfas]]. Asimismo, en los montes puede haber matorral de [[Quercus coccifera|coscoja]] y, también, [[Pistacia lentiscus|lentisco]], [[Salvia rosmarinus|romero]], [[Juniperus oxycedrus|enebro]] o [[Erica multiflora|brezo]]. Ocasionalmente, pueden encontrarse ejemplares aislados de [[Pinus halepensis|pino carrasco]].{{Sfn|López Gómez y otros|1978|p=535}}<ref>{{cita web|url=https://www.alicante.es/sites/default/files/documentos/noticias/catalogo-proteccion-alicante-version-modificada/anejo-1-estudio-paisaje-version-modificada-24012017.pdf|título=Estudio de paisaje del municipio de Alicante (Pág. 17-21)|fecha=enero de 2017|fechaacceso=4 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+
+;Fauna
+La existencia y desarrollo de las especies está muy condicionada por el espacio que pueden ocupar. Por ello, la erosión de origen humano y sus consecuencias, influye en la distribución de los animales. Aun así, en el municipio se pueden encontrar algunos anfibios, allí donde hay alguna zona de agua. También, un mayor número de reptiles, que sobreviven en espacios secos y soleados, y una variedad de pequeños mamíferos y aves, que han sabido adaptarse a las condiciones del entorno. De los grupos mencionados se pueden citar individualmente: [[Pelophylax perezi|rana común]], [[Pelodytes punctatus|sapillo moteado]], [[Epidalea calamita|sapo corredor]], [[Mauremys leprosa|galápago leproso]], [[Tarentola mauritanica|salamanquesa común]], [[Timon lepidus|lagarto ocelado]], [[Natrix maura|culebra de agua]], [[Apodemus sylvaticus|ratón de campo]], [[Erinaceus europaeus|erizo común]], [[Oryctolagus cuniculus|conejo]], [[Lepus granatensis|liebre ibérica]], [[Vulpes vulpes|zorro común]], [[Falco tinnunculus|cernícalo vulgar]], [[Alectoris rufa|perdiz]], [[Streptopelia turtur|tórtola europea]], [[Upupa epops|abubilla]], [[Passer domesticus|gorrión común]], etc.<ref>{{cita web|url=https://www.alicante.es/sites/default/files/documentos/noticias/catalogo-proteccion-alicante-version-modificada/anejo-1-estudio-paisaje-version-modificada-24012017.pdf|título=Estudio de paisaje del municipio de Alicante (Pág. 23-27)|fecha=enero de 2017|fechaacceso=4 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref><ref>{{cita web|url=https://www.alicante.es/sites/default/files/documentos/noticias/informacion-publica-del-catalogo-protecciones/patrimonio-natural-1-ambiental-n1-n33.pdf|título=Catálogo de Protecciones de Alicante|fechaacceso=4 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+
+;Isla de Tabarca
+[[Archivo:Tabarca (2005).jpg|miniatura|Isla de Tabarca]]
+La flora terrestre de la [[isla de Tabarca]] no es muy diferente de la que aparece en la costa cercana peninsular, aunque con menor número de especies. Se pueden mencionar el [[Pallenis maritima|asterisco de mar]], la [[Echium vulgare|viborera]], el [[Hyoscyamus albus|beleño blanco]], la [[Lycium intricatum|cambronera]] o la [[Opuntia ficus-indica|chumbera]].<ref name="Gui">{{cita web|url=https://www.alicante.es/sites/default/files/documentos/equipamientos/museo-nueva-tabarca/guia-visual-tabarca.pdf|título=Guía visual de Tabarca|fechaacceso=4 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+
+En relación con los artrópodos y vertebrados, la isla se caracteriza por la pobreza en especies, en comparación con la costa peninsular. Pese a ello, destaca la presencia del [[Chalcides bedriagai|eslizón ibérico]] o el dermáptero ''Anisolabis marítima'', localizado en pequeñas playas. La isla cuenta con algunas especies exclusivas del lugar como ''Cryptocefalus espagnoli'' y ''Brachynema espagnoli''. Además, abundan las aves marinas, como el [[Phalacrocorax aristotelis|cormorán moñudo]], el [[Morus bassanus|alcatraz común]], la [[Ichthyaetus audouinii|gaviota de Audouin]] o el [[Hydrobates pelagicus|paiño común]].<ref name="Gui" /><ref name="Res">{{cita web|url=https://www.alicante.es/es/contenidos/reserva-marina-tabarca|título=Reserva Marina de Tabarca|fecha=15 de noviembre de 2016|fechaacceso=4 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+
+Desde su protección en 1986<ref>{{cita web|url=https://www.boe.es/buscar/doc.php?id=BOE-A-1986-11543|título=Orden de 4 de abril de 1986 por la que se establece una reserva marina en la isla de Tabarca|fecha=10 de mayo de 1986|fechaacceso=4 de abril de 2023|sitio web=BOE}}</ref> los fondos marinos de Tabarca presentan una escasa contaminación por aguas residuales, siendo un enclave magnífico para el desarrollo de comunidades de algas feofíceas del género [[cystoseira]] y especies de carácter tropical como ''Hypnea cervicornis'', ''Penicillus capitatus'' y ''Anadyomene stellata''. Por otra parte, se encuentran muy desarrolladas las praderas de fanerógamas marinas, con plantas de los géneros [[cymodocea]] y [[Posidoniaceae|posidonia]], particularmente la [[posidonia oceánica]] que abarca todo el contorno de la isla entre 0 y 30&nbsp;m de profundidad. Esta pradera de posidonia presenta una abundante y rica [[Sesilidad (biología)|fauna vágil]] –con peces como la [[Sarpa salpa|salpa]] o la [[Oblada melanura|oblada]]–. Además, las poblaciones de grandes crustáceos reptadores como la [[Palinuridae|langosta]] y la [[Scyllarides latus|cigarra de mar]] han aumentado significativamente.<ref name="Res" />
+
+Son frecuentes en la zona de la isla de Tabarca ejemplares adultos de [[Caretta caretta|tortuga boba]]. Entre los peces de estas aguas destacan los grandes [[Serranidae|serránidos]] como el [[Polyprion americanus|cherne]], el [[Epinephelinae|mero]] o el [[Mycteroperca|«gitano»]] y los grandes [[Sparidae|espáridos]] como la [[Sparus aurata|dorada]], el [[Pagrus pagrus|pargo]] o el [[Dentex dentex|dentón]]. Entre los invertebrados de interés faunístico, destacan los moluscos vermétidos que construyen atolones y almohadillas en toda la [[plataforma de abrasión]] de la isla. También destacan las [[Gorgonacea|gorgonias]], las [[Pinna nobilis|nacras]], los abundantes [[cangrejo]]s, las [[caracola]]s, las [[Porifera|esponjas]], los [[Echinoidea|erizos de mar]] o las [[Asteroidea|estrellas de mar]].<ref name="Res" />
+
+== Historia ==
+
+=== Prehistoria y Edad Antigua ===
+[[Archivo:Skyline de Alicante.JPG|miniatura|Vista del puerto con el castillo de Santa Bárbara al fondo]]
+[[Archivo:Castillo de Santa Bárbara, Alicante, España, 2014-07-04, DD 80.JPG|miniatura|Vista lateral del castillo de Santa Bárbara sobre el monte Benacantil]]
+Dentro de los límites territoriales del municipio, es probable que hubiera arraigado algún grupo humano en el <span style="font-variant:small-caps;text-transform:lowercase">IV</span>{{esd| milenio a. C.}} Los restos encontrados en yacimientos de la zona podrían respaldar esta hipótesis.{{Sfn|Llobregat Conesa y otros|1990|p=11}} En el área del [[Campo de Alicante]] ya se encontraban, en el <span style="font-variant:small-caps;text-transform:lowercase">III</span>{{esd| milenio a. C.}}, algunos grupos humanos ocupados en la agricultura y el pastoreo.{{Sfn|Llobregat Conesa y otros|1990|p=27}} A lo largo del <span style="font-variant:small-caps;text-transform:lowercase">II</span>{{esd| milenio a. C.}}, en la [[Edad del Bronce]], se fue desarrollando la ocupación humana de Alicante y su entorno. Se trataba de pequeños poblados dispersos por el territorio.{{Sfn|Llobregat Conesa y otros|1990|p=19}} En el <span style="font-variant:small-caps;text-transform:lowercase">I</span>{{esd| milenio a. C.}} fue formándose la cultura ibérica, la referida a los pobladores autóctonos, que la [[Período orientalizante|orientalización]] impulsó. Esta aculturación se veía favorecida por el comercio marítimo con los [[Fenicia|fenicios]], [[Antigua Grecia|griegos]] y otros aliados.{{Sfn|Llobregat Conesa y otros|1990|p=39}} Los orígenes del asentamiento urbano en la huerta y alrededores de Alicante se remontan a la aparición de poblados [[iberos]] que datan del {{Siglo|III|a|s}}{{Sfn|Llobregat Conesa y otros|1990|pp=84-86}} Uno de estos asentamientos fue en el [[Lucentum|Tossal de Manises]].{{Sfn|Llobregat Conesa y otros|1990|p=264}}
+
+Hubo historiadores que hablaron en esta época de viajes de colonos procedentes de [[Focea]], polis griega en [[Anatolia|Asia Menor]], y que habían tomado como referencia marítima para la navegación de cabotaje al monte [[Benacantil]] llamándolo [[Akra Leuké]] («Promontorio Blanco»). También, se dijo que no había certeza de edificaciones en ese lugar hasta que [[Amílcar Barca]], el líder cartaginés, situó allí su principal acuartelamiento poco antes de la [[segunda guerra púnica]], al valorar las posibilidades que ofrecía su cima como asentamiento militar.<ref name="akrleuenci" /> Sin embargo, otros estudiosos posteriores niegan completamente estos argumentos.{{Sfn|Llobregat Conesa y otros|1990|pp=67-68}}{{Sfn|Pérez Oca|2014|p=19}}<ref>{{cita web|url=http://www.alicantevivo.org/2013/01/obras-son-amores-3-la-barca-del-akra.html|título=La barca del Akra Leuka|fecha=7 de enero de 2013|fechaacceso=12 de abril de 2023|sitio web=Asociación Cultural Alicante Vivo}}</ref>
+
+En el {{esd|201 a. C.}} los [[Antigua Roma|romanos]] capturan la ciudad íbera del Tossal de Manises conocida como ''Leukante'' o ''Leukanto'' —''Lucentum'' es una latinización del nombre original que solo existió en los mapas romanos— que contaba con un puerto marítimo-fluvial en la desembocadura del barranco de la Albufereta.{{Sfn|Figueras Pacheco|1955|pp=24-25}} Bajo la administración romana ''Lucentum'' llegó al rango de Municipio romano.{{Sfn|Llobregat Conesa y otros|1990|p=155}} Hacia la época del final del dominio romano, {{Siglo|III||s}}, la colmatación del torrente que desembocaba junto al poblado de ''Lucentum'' hizo que el lugar dejara de ser adecuado como puerto, quedando el asentamiento rodeado de marismas y pantanos palúdicos insalubres.{{Sfn|Figueras Pacheco|1955|pp=49-50}} Entonces, su población se fue desplazando progresivamente hacia las faldas del Benacantil, dando lugar al origen del actual casco urbano.{{Sfn|Llobregat Conesa y otros|1990|p=285}} Aun así, descubrimientos más recientes parecen indicar que la zona siguió utilizándose los siglos posteriores.{{Sfn|Llobregat Conesa y otros|1990|pp=187-188}}
+
+=== Edad Media ===
+[[Archivo:Barrio de Santa Cruz, Alicante.jpg|miniatura|Barrio de Santa Cruz desde las laderas del castillo de Santa Bárbara]]
+En el año 416 los [[Pueblo visigodo|visigodos]] entraron en la [[península ibérica]]. Llegaron desde el norte forzados por el empuje de los [[Pueblo franco|francos]]. En el [[III Concilio de Toledo]] se convirtieron al [[Iglesia católica|Catolicismo]] y pasaron a convivir con los [[Hispania romana|hispanorromanos]]. Muchos años después, en el 713, el conde godo [[Teodomiro (visigodo)|Teodomiro de Oriola]], que administraba las tierras alicantinas, negoció un [[Pacto de Teodomiro|acuerdo]] con los musulmanes recién llegados para no presentar batalla y que se respetaran las vidas y haciendas, a cambio de convertirse en tributario. Sin embargo, en el año 779, el [[emir]] [[Abderramán I]] derogó el pacto.{{Sfn|Adsuar|2022|p=27}}{{Sfn|Pérez Oca|2014|pp=33-34}}{{Sfn|Azuar Ruiz y otros|1990|pp=21-22}}
+
+==== Dominio islámico ====
+Entre el año 713 y el 4 de diciembre de 1248, o en algún momento del año 1249,{{Sfn|Azuar Ruiz y otros|1990|p=184}}{{Sfn|Azuar Ruiz y otros|1990|p=14}} la ciudad cayó bajo dominio islámico, pasando a llamarse ''[[Medina Laqant]]'' o ''Al-Laqant'' (obsérvese que el topónimo valenciano es ''Alacant'', así como la forma inicial en castellano de ''Alacante'' hasta el {{Siglo|XVIII||s}}).<ref>''[[Cantigas de Santa María]]'', de [[Alfonso X el Sabio]]. Códice de los músicos. Cántiga 339, 3.ª estrofa. Véase la [https://imagenes.patrimonionacional.es/iiif/2/ESC_B-I-2%2FB-I-2_304R.jpg/full/3744,/0/default.jpg copia digitalizada] de la Real Biblioteca del [[Monasterio de San Lorenzo del Escorial]]. Identificador RBMECat b-I-2, hoja 304R. {{Siglo|XIII||a}}, posterior a 1280. [https://rbdigital.realbiblioteca.es/s/rbme/item/11338#?c=&m=&s=&cv=618&xywh=-3673%2C-37%2C11089%2C6240 Enlace]. [Consulta: 08/12/2021]. Cita: «Este logar ''Alacante'' nom' há».</ref><ref>{{harvtxt|Pretel Marín|1981}}, citado en {{cita publicación|apellido=Peset |nombre=Mariano |año=1985 |título=Alfonso X y el fuero de Alicante |url=https://roderic.uv.es/bitstream/handle/10550/72630/Alfonso%20x.pdf?sequence=1 |formato=PDF |editorial=Diputación Provincial de Alicante |fechaacceso=8/12/2021 |publicación=Studia historica in honorem Vicente Martínez Morelló |edición=[[Universidad de Valencia]]}} Se transcribe parte del contenido de un privilegio del rey [[Carlos IV de España|Carlos IV]] para [[Almansa]] en 1790: «un cuaderno de diez y seis fojas de pargamino, escritas de amas partes con la que está signada del signo de Guillermo Arnalte, escrivano público de la villa de ''Alacante'' e sellado con un sello de cera de la dicha villa de ''Alacante'', colgado de una cinta de seda verde...».</ref> Los nuevos habitantes llegados del sur se instalaron en la [[Falda (monte)|falda]] del Benacantil. Allí también empezaron a trasladarse los autóctonos.{{Sfn|López Gómez y otros|1978|p=227}} En el {{Siglo|IX||s}} se levantó un [[castillo de Santa Bárbara|castillo]] en la cima del monte, al tiempo que se construyeron unas murallas que, bajando por las laderas, rodeaban y protegían la [[Medina (barrio)|medina]].{{Sfn|Azuar Ruiz y otros|1990|pp=128-129}} Actualmente, pueden observarse restos arqueológicos de la medina islámica junto al ayuntamiento de la ciudad.<ref>{{cita web|url=https://www.alicante.es/es/equipamientos/ciudad-descubierta|título=La ciudad descubierta|fecha=2 de abril de 2015|fechaacceso=2 de mayo de 2023|sitio web=Ayuntamiento deAlicante}}</ref>
+
+No hay mucha documentación de los cinco siglos que se prolongó la dominación islámica. Durante este periodo, la ciudad siguió los destinos de [[Al-Ándalus]] y, tras el desmembramiento del [[Califato de Córdoba]], sufrió las consecuencias de las luchas internas. En ese tiempo, perteneció a las Taifas de [[Taifa de Denia|Denia]], [[Taifa de Almería|Almería]] y [[Taifa de Murcia|Murcia]].{{Sfn|Azuar Ruiz y otros|1990|pp=30-31}}
+
+En el {{Siglo|IX||s}}, tras una reforma administrativa de al-Ándalus, ''Al-Lakant'' fue durante varias décadas cabeza de la gobernación sur del territorio valenciano, que se extendía desde [[Orihuela]] hasta [[Chinchilla de Montearagón|Chinchilla]].{{Sfn|Azuar Ruiz y otros|1990|p=25}} A partir de ese mismo siglo, el puerto de Alicante comenzó a desarrollarse. En aquel momento, era el único en funcionamiento entre la desembocadura del [[Ebro]] y [[Almería]], por lo que formaba parte de las grandes rutas comerciales hacia el sur y el este del Mediterráneo. Debido a ello, la medina también albergaba una abundante población marinera.{{Sfn|Azuar Ruiz y otros|1990|p=93}} En el {{Siglo|XII||s}} el reconocido cartógrafo, geógrafo y viajero [[Al-Idrisi]]<ref>{{cita web|url=https://dbe.rah.es/biografias/8899/al-idrisi|título=Al-Idrisi|fechaacceso=2 de mayo de 2023|sitio web=Real Academia de la Historia}}</ref> dijo de ''Medina Lakant'' que era una población reducida, con factoría de barcos y con dos mezquitas, un zoco y una alcazaba inexpugnable.{{Sfn|Azuar Ruiz y otros|1990|p=15}} Según cálculos posteriores, y en base al número de edificaciones levantadas, se estimó en un millar de personas la población residente en el recinto amurallado.{{Sfn|Azuar Ruiz y otros|1990|p=110}}
+
+==== Reconquista cristiana ====
+Si bien con el [[Tratado de Tudilén]] ya se establecía en 1151 que la extensión de la Corona de Aragón llegaría hasta el emirato de Murcia,{{Sfn|Adsuar|2022|p=32}} el acuerdo se revisó por el [[Tratado de Cazola]] ([[Soria]], 1179) entre [[Alfonso VIII de Castilla]] y [[Alfonso II de Aragón]], estableciendo de forma genérica el límite en la frontera entre los emiratos de Denia y de Murcia.{{Sfn|Adsuar|2022|p=33}} Sin embargo, debido a la volatilidad e indefinición de las fronteras internas de Al-Ándalus, que dio lugar a confusiones y conflictos entre los monarcas católicos, el acuerdo se volvió a revisar con más detalle en el [[Tratado de Almizra]] firmado en 1244 entre los reyes de Castilla y de Aragón. En dicho acuerdo, el monarca Jaime I «el Conquistador» concedió a Castilla el territorio entre Biar y Orihuela, que formaba parte del sur del extinto emirato de Denia, como dote en la negociación matrimonial durante el año 1240 de su hija, la infanta Violante de Aragón y de Hungría, con el infante Alfonso, futuro rey [[Alfonso X el Sabio]].{{Sfn|Adsuar|2022|p=34-36}} Por su parte, el soberano de Castilla concedía al soberano de Aragón el derecho de recuperar en cualquier momento dicho territorio del actual sur valenciano.<ref>{{cita publicación|apellido=Del Estal |nombre=Juan Manuel |año=1976 |título=Alicante en el contexto expansionista de Jaime el Conquistador |url=http://www.cervantesvirtual.com/obra/revista-instituto-de-estudios-alicantinos-epoca-ii-num-19-septiembre-diciembre-1976-934163/ |publicación=Revista del Instituto de Estudios Alicantinos (RIDEA) |número=19 |páginas=25-36 |lugar-publicación=Alicante |editorial=Diputación Provincial de Alicante |formato=PDF |fechaacceso=4/12/2021}} Cita: «El rey de Castilla asigna ciertos derechos a la corona de Aragón sobre las tierras norteñas del reino de Murcia, desde el Bajo Segura aproximadamente hasta Biar-Villajoyosa. Muntaner nos refiere en consonancia con ello que al desposar Jaime I a su hija D.ª Constanza con el infante castellano, D. Manuel, hermano de Alfonso el Sabio, le hizo entrega de aquel territorio en dote matrimonial, con la expresa condición de volverlo a su poder cuando él lo quisiere o sus descendientes».</ref> Los límites de la expansión de sus respectivos dominios se fijaron en la línea que une Biar, Castalla, Jijona y Vilajoyosa y, por lo tanto, Alicante pasaría a ser finalmente zona de expansión castellana, siempre y cuando entre los monarcas de Castilla y de Aragón hubieran buenas relaciones diplomáticas.{{Sfn|Adsuar|2022|p=34-36}}
+
+Además, anteriormente, en el año 1243, el gobernante musulmán del Emirato de Murcia, Muhamad ben Hud, había firmado el [[Tratado de Alcaraz (España)|Tratado de Alcaraz]] con el infante Don Alfonso, por el cual el reino musulmán de Murcia se ponía bajo protectorado castellano ''...con la ciudad de Murcia y todos sus castillos desde Alicante fasta Lorca y fasta Chinchilla...'' Concretamente, Alicante se integró dentro del [[Reino de Murcia (corona de Castilla)#El Tratado de Alcaraz, protectorado castellano, revuelta mudéjar y conquista aragonesa (1243-1266)|reino mudéjar de Murcia]] que se constituía como protectorado de la Corona de Castilla mediante vasallaje y según lo acordado con Jaime I en Almizra. Sin embargo, el gobernador de Alicante, el arráez [[Zayyan ibn Mardanish|Zaén ibn Mardanix]] (quien fuera el último emir de Valencia hasta 1238), había rechazado la legitimidad del pacto, opuso resistencia al vasallaje de la villa al rey de Castilla{{Sfn|Hinojosa Montalvo y otros|1990|pp=212-215}} y, con la ayuda del [[Ifriquía|califato de Ifriquía]] al norte de África, se independizó ''de facto'' de Murcia.<ref name="GarridoValls-1">{{Cita libro |editorial=Rafael Dalmau, editor|autor=Josep-David Garrido i Valls|título=Jaume I i el Regne de Múrcia|año=1997 |páginas=31-33}}</ref> Finalmente, el exilio de Zaén en 1248 de la medina Laqant facilitaría la toma de la villa por las fuerzas cristianas, que pasaría a formar parte del realengo de Alfonso X el Sabio.<ref>Juan Manuel del Estal, ''Historia de la provincia de Alicante'', tomo III, capítulo «Historia política», punto I.3.2. Ediciones Mediterráneo, 1985.</ref>
+
+Tras la imposición de las autoridades del protectorado vasallo de Murcia, se procedió a repoblar la ciudad de Alicante con cristianos procedentes en su gran mayoría de la Corona de Aragón, especialmente de Cataluña, pero también procedentes de los reinos de la Corona de Castilla aunque en bastante menor medida.<ref name="Hinojosa1991">{{cita publicación |apellidos=Hinojosa Montalvo |nombre=José Ramón |título=''Demografía y poblamiento en Alicante durante la Baja Edad Media: siglos {{Siglo|XIII}}-{{Siglo|XV}}'' |publicación=''Estudios de Historia Medieval. Homenaje a Luis Suárez'' |páginas=267-282 |ISBN=84-7762-220-5 |editor= Universidad de Valladolid, Servicio de Publicaciones |año=1991}}</ref> Los nuevos colonos podían beneficiarse de las exenciones tributarias y del repartimiento de tierras, a menudo expropiadas de los hispanos musulmanes{{Sfn|Azuar Ruiz y otros|1990|p=184}} que fueron expulsados de los núcleos de población de origen andalusí para ser ocupados por pobladores cristianos,{{Sfn|Azuar Ruiz y otros|1990|p=185}} aunque hay controversia con esta afirmación.{{Sfn|Hinojosa Montalvo y otros|1990|pp=219-220}} Empezaría así la expansión de la ciudad, la Villanueva, en la zona oeste del Benacantil.{{Sfn|Bermúdez Bermúdez y otras|1990|pp=283-284}} No obstante, la carencia de una diversidad de oficios especializados entre los colonos, que en su gran mayoría eran peones y ballesteros, provocó una ruptura demográfica que tuvo como consecuencia una crisis económica para Alicante, lo cual justificó la permanencia de la población andalusina como mano de obra necesaria.{{Sfn|Azuar Ruiz y otros|1990|p=185}}{{Sfn|Hinojosa Montalvo y otros|1990|p=220}}
+
+==== Corona de Castilla (1248-1296) ====
+[[Archivo:Alacant 165.jpg|miniatura|izquierda|Iglesia de Santa María]]
+Desde el principio, Alfonso X el Sabio intentó establecer en Alicante un grupo de cristianos numeroso dada la importancia militar y mercantil de la villa, pero el proceso colonizador fue lento y se prolongó a lo largo de todo el {{Siglo|XIII||s}}, aunque está poco documentado a causa de la desaparición de los Libros de Reparto.{{Sfn|Hinojosa Montalvo y otros|1990|pp=222-224}} Los primeros repobladores cristianos procedían principalmente de la Corona de Aragón,<ref name="Hinojosa1991" /> quienes recibieron una serie de privilegios y franquicias con el objetivo de facilitar su asentamiento. Con esta finalidad de asegurar mejor su creciente poblamiento e impulsar su promoción económica y comercial, en agosto de 1252 Alfonso X otorgó a la ciudad el Fuero Real, muy parecido al de [[Córdoba (España)|Córdoba]]. Dotó a la villa de un concejo fuerte, de numerosas exenciones fiscales y de un amplio término municipal, que abarcaba los municipios actuales de [[Agost]], [[Monforte del Cid]], [[Aspe]], [[Novelda]], [[Elda]], [[Petrel (Alicante)|Petrel]], [[Busot]], [[Aguas de Busot]], [[El Campello]], [[Muchamiel]], [[San Juan de Alicante|San Juan]] y [[San Vicente del Raspeig]].{{Sfn|Hinojosa Montalvo y otros|1990|pp=239-240}}{{Sfn|Hinojosa Montalvo y otros|1990|p=242}} Además, el rey castellano dispensó importantes medidas de favor al [[puerto de Alicante]], considerado de gran valor estratégico.{{Sfn|Hinojosa Montalvo y otros|1990|pp=244-245}} Sin embargo, todas estas medidas son más una expresión de los deseos del monarca castellano que una realidad, ya que con el nuevo patriciado urbano, compuesto por ''ricoshombres'' cristianos, Alicante había perdido la actividad económica comercial y marítima que la había caracterizado durante la época andalusí.
+
+Además, el proceso repoblador provocó en Alicante, entre 1264 y 1266, una rebelión [[mudéjar]] que se extendió por casi todo el [[Reino de Murcia (Corona de Castilla)|reino de Murcia]]. La reina consorte del rey castellano, Violante de Aragón, solicitó ayuda a su padre [[Jaime I de Aragón]] para sofocarla. En esos momentos, Alfonso el Sabio estaba empleado en el asedio de [[Niebla (Huelva)|Niebla]]. El rey de Aragón intervino rápidamente,{{Sfn|Hinojosa Montalvo y otros|1990|p=221}} con tropas exclusivamente de origen catalán,<ref name=GarridoValls-2>{{Cita libro |editorial=Rafael Dalmau, editor|autor=Josep-David Garrido i Valls|título=''Jaume I i el Regne de Múrcia''|año=1997 |páginas=28-41}}</ref> y redujo todas las ciudades sublevadas a la aceptación de la soberanía castellana. Esta intervención militar, que tomó Alicante como principal centro de operaciones militares, hizo que el proceso colonizador se acelerara con más de 10&nbsp;000 cristianos,{{Sfn|Hinojosa Montalvo y otros|1990|pp=222-224}} procedentes de la Corona de Aragón. Desde entonces, la preponderancia de la población cristiana en Alicante fue principalmente catalana<ref name="GarridoValls-2" /> y es el origen histórico del [[Valenciano alicantino|valenciano]] como lengua mayoritaria de la ciudad hasta el {{Siglo|XIX||s}}.<ref name="ECasanova">{{cita publicación |apellidos=Casanova |nombre= Emili |año=2001 |fecha= |título= La frontera lingüística castellano-catalana en el País Valenciano|url=https://revistas.ucm.es/index.php/RFRM/article/view/RFRM0101120213A/11061 |publicación=Revista de Filología Románica |volumen=18 |páginas=213-260 |lugar-publicación=Universidad Complutense de Madrid |editorial=Ediciones Complutense |fecha-publicación=2001 |idioma=Castellano |formato=PDF |issn=0212-999X |fechaacceso=16 de octubre de 2021}}</ref>
+
+==== Corona de Aragón (1296-1492) ====
+[[Archivo:Alicante.jpg|miniatura|Plaza Santísima Faz, situada en el casco antiguo]]
+Debido a una crisis dinástica por la sucesión de [[Sancho IV el Bravo]], el infante [[Alfonso de la Cerda]], un aspirante ilegítimo a la [[Corona de Castilla]], pidió ayuda a [[Jaime II de Aragón]] a cambio de donarle, en caso de conseguir la Corona, el [[Reino de Murcia (Corona de Castilla)|reino de Murcia]], según los acuerdos secretos de Calatayud (1289), Ariza (enero de 1296) y Serón (febrero de 1296). Aprovechando la situación, Jaime II procedió a la conquista del reino de Murcia.{{Sfn|Hinojosa Montalvo y otros|1990|pp=225-226}}
+
+Alicante fue conquistada el 22 de abril de 1296, a pesar de la resistencia del alcaide del castillo [[Nicolás Peris]],{{Sfn|Pérez Oca|2014|pp=53-55}} terminando con la soberanía castellana. La conquista fue, en parte, facilitada por los colonos cristianos de origen catalán y aragonés asentados en Alicante tras sofocar la [[Revuelta mudéjar de 1264-1266|rebelión morisca]], el año 1266, llevada a cabo por Jaime I de Aragón<ref>{{cita web|url=http://rua.ua.es/dspace/bitstream/10045/7184/1/HM_01_03.pdf |título=Carta Magna de Jaime II de Aragón a las Villas de Orihuela, Alicante Elche y Guardamar en su anexión al Reino de Valencia|autor= Juan Manuel del Estal|publicación= Universidad de Alicante (UA)}}</ref> (como, por ejemplo, la ayuda de la familia Torregrossa, en cuyo escudo se basa el actual blasón de la ciudad).<ref>{{cita web|url=http://www.alicantevivo.org/2007/04/el-escudo-de-la-familia-torregrossa.html|título=El escudo de la familia Torregrosa|fecha=28 de abril de 2007|fechaacceso=12 de abril de 2023|sitio web=Asociación Cultural Alicante Vivo}}</ref> Aun así, Jaime II respetó los privilegios e instituciones anteriores aunque adaptándolas a la nueva situación política, particularmente después de la incorporación de Alicante y el resto de comarcas limítrofes al [[reino de Valencia]], mediante la modificación de lo fijado en el [[Tratado de Almizra]] ([[Sentencia Arbitral de Torrellas]], 1304 y [[Tratado de Elche]], 1305).{{Sfn|Hinojosa Montalvo y otros|1990|pp=228-229}}{{Sfn|Adsuar|2022|p=39}} La repoblación cristiana se incrementó,{{Sfn|Hinojosa Montalvo y otros|1990|pp=230-232}} pero aun así, hasta la primera expulsión de los moriscos, la población nativa hispanoárabe era mayoritaria en comparación con los repobladores cristianos.
+[[Archivo:Real Provisión a mudéjares de la ciudad y huerta de Alicante (permiso para poblar) 01.jpg|miniatura|Real Provisión permitiendo a los mudéjares establecerse y poblar la ciudad y la huerta (1430)]]
+El crecimiento de principios del {{Siglo|XIV||s}} se vería truncado a partir de 1333, cuando ya el hambre se dejó sentir en Alicante, primera señal de la crisis que se acercaba: la [[Guerra de la Unión]] (1348), la [[Peste Negra]] (1348) y la [[Guerra de los Dos Pedros]] ([[Pedro I de Castilla]] y [[Pedro IV de Aragón]]) entre 1356 y 1366 que tuvo en Alicante uno de sus principales escenarios. La villa estuvo en manos castellanas y parte de la población emigró, murió o cayó cautiva. Como consecuencia de ello, la población se vio muy reducida, al igual que en otras ciudades del reino de Valencia.{{Sfn|Hinojosa Montalvo y otros|1990|pp=267-269}} Con la paz se inicia la reconstrucción social y económica aunque los mudéjares prácticamente desaparecieron y los [[judío]]s fueron una minoría.{{Sfn|Hinojosa Montalvo y otros|1990|p=256}} Pedro IV el Ceremonioso dictó numerosas medidas para reactivar la economía y la paz social,{{Sfn|Hinojosa Montalvo y otros|1990|p=257}} aunque esto no evitó el ataque contra [[Masacre antisemita de 1391|los judíos de 1391]] que acabó con la presencia de esta comunidad en la sociedad alicantina.{{Sfn|Hinojosa Montalvo y otros|1990|p=306}}
+
+Durante el {{Siglo|XV||s}} Alicante continuó creciendo y una próspera agricultura orientada hacia la exportación (vino, frutos secos, esparto) impulsó un notable desarrollo del puerto y una clase media que controlaba el gobierno municipal. El único conflicto bélico fue la guerra con Castilla de 1430 que no tuvo excesivas consecuencias.{{Sfn|Hinojosa Montalvo y otros|1990|pp=277-278}} La población continuó en aumento y este progreso sirvió de justificación a [[Fernando el Católico]] para otorgarle el título de ciudad el 26 de julio de 1490.{{Sfn|Pérez Oca|2014|p=72}}<ref>{{cita web|url=https://www.alicante.es/es/noticias/alicante-conmemora-529-aniversario-concesion-del-titulo-ciudad|título=Alicante conmemora el 529 aniversario de la concesión del título de ciudad|fecha=26 de septiembre de 2019|fechaacceso=12 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref> Por esas fechas, Alicante era la cuarta población por número de habitantes en el [[Reino de Valencia|reino]], después de Valencia, Orihuela y Játiva.{{Sfn|Giménez López y otros|1990|p=10}}
+
+=== Edad Moderna ===
+[[Archivo:Setge d'Alacant de 1708.jpg|miniatura|Plano de la ciudad hacia comienzos del {{Siglo|XVIII||s}}]]
+A lo largo del {{Siglo|XVI||s}} Alicante triplicó su población.{{Sfn|Giménez López y otros|1990|p=11}} Desde la obtención del título de ciudad el desarrollo institucional, económico y demográfico de Alicante fue palpable. El puerto se convirtió durante la Edad Moderna en el más importante del reino de Valencia{{Sfn|Giménez López y otros|1990|p=123}} y el tercero de los reinos de Castilla y Aragón, tras Sevilla y Cádiz que comerciaban con América. La actividad portuaria era, principalmente, de importación de productos foráneos,{{Sfn|Adsuar|2022|p=119}} lo que propició el asentamiento de colonias de comerciantes extranjeros que imprimieron un gran dinamismo al tráfico mercantil.{{Sfn|Giménez López y otros|1990|pp=98-99}} La construcción del [[embalse de Tibi]] a finales del {{Siglo|XVI||s}} permitió asegurar la producción de la huerta cercana a la ciudad, cuyo producto principal era la uva, y por consiguiente el vino, junto con la barrilla, el esparto y los frutos secos.{{Sfn|Giménez López y otros|1990|p=76}} El puerto además se convirtió en punto de salida de los productos de [[La Mancha]] y en un eficaz redistribuidor de algunos productos coloniales y de salazones llegados del norte de Europa. El desarrollo económico permitió a Alicante arrebatar a [[Orihuela]], en 1647, la capital de la Bailía meridional valenciana{{Sfn|Giménez López y otros|1990|p=157-158}} y posteriormente, en 1785, la creación de un [[Consulado del Mar]] independiente del ubicado en Valencia.{{Sfn|Giménez López y otros|1990|pp=161-162}}
+
+En el año 1519 se inició en Valencia la llamada rebelión de las [[Germanías]]. La protesta de los ciudadanos y campesinos contra el rey y los nobles se extendió por todo el reino. Pero dicho levantamiento, aunque con alguna víctima, no fue seguido en Alicante. En recompensa por su lealtad a la monarquía, el rey [[Carlos I de España|Carlos I]] le otorgó el uso del Toisón de Oro en 1524, toisón que aparece en el escudo de la ciudad.{{Sfn|Pérez Oca|2014|pp=75-76}}{{Sfn|Adsuar|2022|pp=77-78}}
+
+En el año 1609 el rey [[Felipe III de España|Felipe III]] decidió expulsar a todos los [[morisco]]s que vivían en el [[Monarquía Hispánica|reino]].{{Sfn|Muñoz Lorente|2010|pp=71-76}} Según los cálculos realizados, se supone que eran unas 320&nbsp;000 personas en total.{{Sfn|Muñoz Lorente|2010|p=8}} En las tierras valencianas había unos 120&nbsp;000 y representaban la tercera parte de la población.{{Sfn|Muñoz Lorente|2010|p=34}} En Alicante, el mayor número de moriscos vivían y trabajaban en las montañas de [[Marina Alta|La Marina]], en las tierras interiores del [[Valle del Vinalopó|Vinalopó]] y en la [[Vega Baja del Segura|Vega Baja]].{{Sfn|Muñoz Lorente|2010|p=9}} Dada la envergadura de la empresa, se necesitó coordinar una gran operación logística.{{Sfn|Muñoz Lorente|2010|p=82}} El puerto de Alicante fue uno de los puntos destacados.{{Sfn|Muñoz Lorente|2010|p=85}} Los exiliados fueron trasladados en barco hasta [[Orán]], que era plaza española en ese momento. La expedición se realizó en tres fases y múltiples viajes, entre el 30 de septiembre de 1609 y el 14 de enero de 1610. Según los datos de la época, desde el puerto de Alicante se fueron 30&nbsp;204 moriscos en total.{{Sfn|Muñoz Lorente|2010|p=105}}<ref>{{cita libro|apellido=de Epalza|nombre=Míkel|título=Los moriscos antes y después de la expulsión|año=2001|editorial=Biblioteca Virtual Miguel de Cervantes|idioma=Español|capítulo=La gran expulsión: instalaciones en Argelia|página=218}}</ref>
+
+A principios del {{Siglo|XVIII||s}}, Alicante se vio inmersa en los eventos de la [[guerra de sucesión española]] (1701-1714), un conflicto que enfrentó a los partidarios de [[Felipe V de España|Felipe V de Borbón]] y los defensores del [[Carlos VI del Sacro Imperio Romano Germánico|Archiduque Carlos de Austria]] por el trono de España. [[Sitio de Alicante (1708-1709)|La ciudad fue tomada]] por las fuerzas austracistas en 1706, con apoyo británico, como parte de la lucha por el control del Mediterráneo. Sin embargo, tras la decisiva victoria borbónica en la [[Batalla de Almansa]] en 1707, Alicante se convirtió en un objetivo estratégico prioritario para Felipe V. Entre 1708 y 1709, las tropas borbónicas, lideradas por el general francés [[Claude François Bidal d'Asfeld]], sitiaron la ciudad. El asedio culminó en la destrucción de parte del castillo de Santa Bárbara y la rendición de los defensores austracistas, consolidando el control borbónico sobre Alicante. Este hecho allanó el camino para la imposición de las reformas borbónicas en toda la región.<ref name=":0">{{Cita publicación|url=http://www.tiemposmodernos.org/tm3/index.php/tm/article/view/368|título=El sitio de Alicante y la mina que hicieron las tropas hispano-francesas bajo el castillo en 1708-1709: “une des plus fortes que jamais ait été faitte”|apellidos=Iribarren|nombre=Victor Echarri|fecha=2014-06-29|publicación=Revista electrónica de Historia Moderna|volumen=8|número=28|fechaacceso=2024-09-06|idioma=en|issn=1699-7778}}</ref><ref name=":1">{{Cita web|url=https://www.historytoday.com/archive/siege-alicante|título=The Siege of Alicante {{!}} History Today|fechaacceso=2024-09-06|sitioweb=www.historytoday.com}}</ref><ref name=":4">{{Cita publicación|url=http://rua.ua.es/dspace/handle/10045/4930|título=El expansionismo comercial británico en el País Valenciano: el proyecto de creación de puerto franco en Alacant en 1706|apellidos=Pérez Aparicio|nombre=Carmen|fecha=1992|fechaacceso=2024-09-06|issn=0212-5862|doi=10.14198/RHM1992.11.13}}</ref><ref name=":2">{{Cita libro|título=La Guerra de Sucesión de España (1700-1714)|url=https://dialnet.unirioja.es/servlet/libro?codigo=592681|fecha=2010|fechaacceso=2024-09-06|isbn=978-84-9892-060-4|nombre=Joaquim|apellidos=Albareda i Salvadó}}</ref>
+
+En 1707, como consecuencia de la victoria borbónica y la promulgación de los [[Decretos de Nueva Planta]], Felipe V abolió los fueros e instituciones de los antiguos reinos, incluida la [[Corona de Aragón]], y unificó los territorios bajo el modelo castellano. Desaparecía así el [[Reino de Valencia]].{{Sfn|Giménez López y otros|1990|pp=217-218}} Para Alicante, el cambio implicó una nueva organización y división del territorio, quedando la comarca sin una capital determinada.{{Sfn|Adsuar|2022|pp=157-158}}
+
+El rey [[Carlos III de España|Carlos III]], en el año 1768, decidió acoger a un grupo de personas de origen [[Ligures|ligur]] que padecían en la isla tunecina de [[Tabarka]] un estado de esclavitud. Llegaron en dos naves a [[Cartagena (España)|Cartagena]] y se decidió que ocuparan la Isla Plana situada frente a [[Santa Pola]], deshabitada hasta entonces y refugio habitual de los piratas berberiscos. En un principio, fueron 68 familias con 296 personas en total. En 1770 se instalaron en el nuevo recinto amurallado de la isla renombrada [[Isla de Tabarca|Nueva Tabarca]].{{Sfn|Pérez Oca|2014|pp=117-119}}
+
+Alicante fue objetivo militar en prácticamente todos los conflictos bélicos. De tal forma que fue casi destruida en 1691 por la escuadra francesa que dirigía el [[Victor-Marie d'Estrées|almirante d'Estrées]]{{Sfn|Giménez López y otros|1990|p=47}}{{Sfn|Pérez Oca|2014|pp=92-95}} y durante la [[Guerra de Sucesión Española|Guerra de Sucesión]] fue ocupada alternativamente por austracistas y borbónicos. La voladura parcial del [[castillo de Santa Bárbara (Alicante)|castillo de Santa Bárbara]], por parte del caballero D'Asfelt en 1709, determinó la salida de los aliados de la ciudad y el triunfo borbónico en esta parte del reino de Valencia.{{Sfn|Pérez Oca|2014|pp=108-111}}{{Sfn|Giménez López y otros|1990|pp=173, 217}} Posteriormente, la [[Guerra de Independencia Española|Guerra de Independencia]] dejó también sus secuelas como consecuencia de la crisis de subsistencia y de los gastos militares. Se construyeron nuevas [[Murallas de Alicante|murallas]] defensivas y el [[castillo de San Fernando (Alicante)|castillo de San Fernando]]. Sin embargo, pese a las amenazas, las tropas francesas no llegaron a ocupar la ciudad.{{Sfn|Giménez López y otros|1990|p=262}}
+
+=== Época Contemporánea ===
+
+==== {{Siglo|XIX||S}} ====
+[[Archivo:Alacant, gravat d'Alfred Guesdon (1808-1876), ca. 1832.jpg|miniatura|Alicante en una lámina de Alfred Guesdon hacia mediados del {{Siglo|XIX||s}}]]
+
+El talante liberal de los alicantinos se manifestó a lo largo del {{Siglo|XIX||s}}. Muestras de ello son el gozo popular por la [[Constitución española de 1812]] y la desaparición de la [[Inquisición Española|Inquisición]], las grandes dificultades para formar un batallón de voluntarios realistas en 1824 para reprimir a los liberales, la [[rebelión de Boné]] liderada por [[Pantaleón Boné]] en 1844, el apoyo a la [[Vicalvarada]] (1854) y al pronunciamiento de septiembre de 1868 que dio paso al [[Sexenio Revolucionario]]. El primer club republicano se abrió en Alicante alrededor de noviembre de 1868, y esta tendencia política triunfó en las elecciones municipales de 1870.
+
+En este contexto liberal, la [[Desamortización española|desamortización de 1820]] tuvo un gran impacto en la ciudad, resultando en la confiscación y demolición de varios conventos históricos, como los de los [[Convento de Santo Domingo (Alicante)|Dominicos]], [[Convento de San Agustín (Alicante)|Agustinos]] y [[Convento de Capuchinos (Alicante)|Capuchinos]]. Aunque se propuso reutilizar estos inmuebles para fines públicos, la mayoría de los proyectos no se concretaron.
+
+Debido a su condición de ciudad portuaria fueron frecuentes las epidemias. Una de las más recordadas fue la del cólera-morbo de 1854 (''véase'': [[Pandemias de cólera en España]]). En esta epidemia destacó por encima de todos el gobernador civil [[Trino González de Quijano]] que heroicamente entregó su vida defendiendo y ayudando, durante los 24 días de su mandato, a los enfermos de toda la provincia. Fallecería víctima de la epidemia el 15 de septiembre de 1854. En recuerdo se le levantó un mausoleo en el que descansan sus restos en el centro de la plaza de Santa Teresa.
+[[Archivo:1858-06-15, El Museo Universal, Inauguración del ferro-carril de Alicante.jpg|miniatura|izquierda|Inauguración del ferrocarril Madrid-Alicante en 1858]]
+La provincia de Alicante nació como tal en las Cortes liberales de 1822 y correspondía con la antigua Bailía meridional valenciana, si bien fue ampliada en 1833 con parte de la desaparecida provincia de Játiva y los municipios de [[Villena]] y [[Sax]]. En 1847 comienza la ampliación del puerto, y en 1858 finaliza la construcción del ferrocarril entre [[Madrid]] y Alicante con el enlace Alicante-[[Almansa]], para el cual se levantó la llamada [[Estación de Madrid (Alicante)|estación de Madrid]]. Entre 1854 y 1878 se derruyeron las [[Murallas de Alicante|murallas de la ciudad]]. Las infraestructuras ferroviarias se verían incrementadas con la inauguración de la [[línea Murcia-Alicante]], en 1884, y la inauguración de la [[Estación de Benalúa (Alicante)|estación de Benalúa]].
+
+[[Archivo:Joaquín Agrasot - Vista del puerto de Alicante (1875).jpg|miniatura|Vista del puerto de Alicante en 1875 del pintor Joaquín Agrasot]]
+
+El 1 de febrero de 1893 el Ayuntamiento adoptó la bandera naval de Alicante como bandera de la ciudad.
+
+==== {{Siglo|XX||S}} ====
+El 4 de octubre de 1912, la [[Estación de Alicante-Terminal|estación de tren de la compañía MZA]] sufrió un [[Accidente ferroviario de Alicante de 1912|trágico accidente ferroviario]]. Un tren de pasajeros no pudo frenar a tiempo y destruyó parcialmente la estación, provocando la pérdida de vidas humanas y dejando a numerosas personas heridas.<ref>{{Cita web|url=https://www.lasprovincias.es/v/20121004/alicante/siglo-primer-accidente-tren-20121004.html|título=Un siglo del primer accidente de tren registrado en la estación de Alicante|fechaacceso=2023-06-24|fecha=2012-10-04|sitioweb=Las Provincias|idioma=es-ES}}</ref>
+
+Durante el periodo 1920-1935 la economía alicantina se decantó por la industria mientras la agricultura se sumía en una segunda crisis. Alicante fue una de las ciudades donde los republicanos ganaron las elecciones municipales de 1931 y durante toda la [[Segunda República Española|II República]] los partidos de izquierdas mantuvieron una mayoría holgada, tanto en la ciudad como en la provincia. La proclamación de la República fue seguida por la quema y destrucción de las principales iglesias de la ciudad (Escuelas Salesianas, el colegio de las Carmelitas, la parroquia de Benalúa, el convento de San Francisco, la casa de ejercicios de la Compañía de Jesús, el convento de las Oblatas, la iglesia del Carmen, el [[convento de la Preciosísima Sangre de Cristo (Alicante)|convento de la Preciosísima Sangre de Cristo]], el convento de Capuchinos, el convento de Agustinos, el palacio Episcopal, el colegio de Jesús María, el colegio de la Compañía de María y el colegio de los Maristas), proporcionalmente la mayor quema en toda España, ante la que las nuevas autoridades no hicieron nada por evitarla, tan solo para proteger la [[Santa Faz]] ante la devoción popular que esta despertaba entre los alicantinos.
+
+[[Archivo:ETH-BIB-Alicante-Nordafrikaflug 1932-LBS MH02-13-0589.tif|miniatura|Vista aérea de 1932]]
+
+El primer alcalde de este periodo fue [[Lorenzo Carbonell|Lorenzo Carbonell Santacruz]], elegido en la candidatura republicano-socialista, que con un 81 % de votos realizó diversos proyectos urbanísticos de importancia y fomentó la construcción de escuelas públicas. En 1933, con la llegada del [[sufragio universal]], votaron por primera vez las mujeres alicantinas, ganando el PSOE y en las elecciones generales del 16 de febrero de 1936 triunfó el [[Frente Popular (España)|Frente Popular]] con un 80,72 % de votos.
+
+En el inicio de la [[guerra civil española]], el bando sublevado fracasó en un intento de poner sitio a la ciudad desde [[Orihuela]] y otras poblaciones de la [[Vega Baja del Segura|Vega Baja]]. Otro suceso importante fue el fusilamiento del dirigente falangista [[José Antonio Primo de Rivera]], que se encontraba preso en Alicante, el 20 de noviembre de 1936. Como represalia Alicante sufrió el famoso «[[bombardeo de las ocho horas]]» pocos días después de que fuese seguido por el asesinato de 49 civiles sospechosos de no ser de ideología izquierdista.
+
+La ciudad sufrió durante la guerra 71 bombardeos que causaron la muerte a 481 personas y el derrumbe de 705 edificios. El ataque que causó más víctimas fue el [[Bombardeo del 25 de mayo|bombardeo de la ciudad el 25 de mayo de 1938]] realizado por aviones italianos Savoia a las 11 horas, con noventa bombas que provocaron la muerte de 313 personas, en gran parte mujeres y niños que se encontraban en el [[Mercado Central de Alicante|Mercado Central]]. Hay historiadores actuales sobre la guerra civil española que coinciden en equipararlo con el [[bombardeo de Guernica]], que tuvo lugar el 26 de abril de 1937 por parte de la [[Legión Cóndor]], de la [[Alemania nazi]], a la ciudad vasca de [[Guernica y Luno|Guernica]], en manos del Gobierno de la [[Segunda República española|República]]. También, se ha comparado con el [[Bombardeo de Cabra|bombardeo]] por parte de la aviación republicana, el 7 de noviembre de 1938, de la ciudad de [[Cabra (Córdoba)|Cabra]], en [[Córdoba (España)|Córdoba]], en manos del bando rebelde. Sin embargo, hay controversia en las interpretaciones.<ref>{{Cita noticia|periódico=El Diario|título=El bombardeo republicano de Cabra: la 'Guernica del sur' que inventó el franquismo|url=https://www.eldiario.es/andalucia/cordoba/bombardeo-republicano-cabra-guernica-sur-invento-franquismo_1_6391010.html|fecha=10 de noviembre de 2020|fechaacceso=12 de abril de 2023}}</ref><ref>{{Cita noticia|periódico=ABC|título=El bombardeo de Cabra pone en evidencia una ley revisionista de buenos y malos|url=https://sevilla.abc.es/andalucia/cordoba/sevi-antonio-arrabal-ley-memoria-democratica-impone-vision-revisionista-historia-buenos-y-malos-202009221240_noticia.html|fecha=22 de septiembre de 2020|fechaacceso=12 de abril de 2023}}</ref>
+
+[[Archivo:Refugio Plaza Séneca 4.JPG|miniatura|Refugio de la plaza Séneca]]
+
+A pesar de los bombardeos, la ciudad permaneció fiel a la [[Segunda República Española|República]] hasta el final de la guerra y por ello fue objeto de técnicas de debilitamiento psicológico como por ejemplo el lanzamiento de pan blanco envuelto en lemas fascistas en época de hambre. Puesto que Alicante fue de las últimas ciudades en caer en manos de las tropas [[franquismo|franquistas]], en el puerto se vivieron escenas dramáticas entre los que esperaban buques para partir al exilio. Había orden de matar a toda persona que se encontrara en la zona intentando huir. Los buques extranjeros no aceptaban recoger a nadie debido a la amenaza existente sobre el hundimiento de cualquier barco que recogiera exiliados. Los únicos barcos que corrieron el riesgo por salvar a la población civil fueron los [[Argelia|argelinos]] y otros barcos como el ''[[Stanbrook]]'' que partió del puerto sobrecargado. Centenares de alicantinos partieron hacia [[Orán (Argelia)|Orán]], creando una colonia estable y un hermanamiento entre las dos ciudades que todavía hoy persiste.
+
+En la tarde-noche del 30 de marzo de 1939 entraban en la ciudad las unidades de la ''[[División Littorio]]'', comandada por el general [[Gastone Gambara|Gambara]], con un ostentoso desfile delante del ayuntamiento y en las principales calles de la ciudad. La represión posterior fue considerable al juzgarse la ciudad y la provincia como «rojas». Los últimos detenidos republicanos en la guerra lo fueron en el [[puerto de Alicante]], y la mayoría sufrieron la estancia en el [[campo de concentración de Los Almendros]]. Al terminar la guerra, el alcalde Luciáñez propuso que la ciudad pasara a llamarse ''Alicante de José Antonio''. Pese a aprobarse, nunca llegó a producirse el cambio.
+
+La década de 1960 trajo el desarrollo económico y social en el llamado ''[[milagro económico español]]'' (1959-1973), con un importante crecimiento demográfico que continuó en las décadas siguientes. La economía evolucionó hacia el sector servicios, especialmente hacia el [[turismo]], y se produjo el mayor desarrollo urbanístico de la ciudad, con el nacimiento de nuevos barrios en el extrarradio.
+[[Archivo:Alicante 1978 02.jpg|miniatura|La Sierra Grossa en 1978]]
+
+Con la llegada de la democracia, la ciudad pasaría a estar gobernada por el [[PSPV-PSOE]] desde 1979 hasta 1995. Después, el gobierno pasó a manos del [[PP]] desde 1995 hasta 2015, cuando tras veinte años hubo un nuevo alcalde del [[PSPV-PSOE]]. En la década de los ochenta se trató de solucionar el caos urbanístico mediante la creación de nuevas vías de comunicación ([[Gran Vía (Alicante)|Gran Vía]], [[Vía Parque (Alicante)|vía Parque]]) y la dotación a la ciudad de centros de salud, colegios públicos, institutos, centros sociales y demás servicios municipales, en especial en algunos barrios que nacieron en la etapa desarrollista. Algunos de estos proyectos no llegaron a terminarse hasta los años noventa o ya incluso en el {{Siglo|XXI||s}}.
+
+[[Archivo:Alicante(30-09-1997).JPG|miniatura|izquierda|Calle Arquitecto Morell durante las inundaciones de 1997]]
+
+Un problema durante la fase de urbanismo, debido a no tener en consideración las características del [[clima mediterráneo]], fueron las [[inundación|inundaciones]]. Los agentes urbanizadores desarrollaban los terrenos de los que eran titulares, en muchos casos siendo barrios aislados con espacios entre ellos que se fueron rellenando con los años. Esta ausencia de planificación y regulación urbanística, así como no evaluar los riesgos del clima mediterráneo, con ocasionales precipitaciones de fuerte intensidad, han causado alteraciones esporádicas en la ciudad. Principalmente, en otoño cuando se dan los máximos pluviométricos y en primavera. De hecho el 19 de octubre de 1982 cayeron 220&nbsp;mm en la ciudad, un nuevo récord de lluvia en menos de 24 horas que causó numerosas pérdidas materiales. La [[Rambla de las Ovejas]] llegaría a 400&nbsp;m³/s, su máximo histórico, y sembraría el caos en el barrio de San Gabriel, con dos muertos, lo que motivó que tras la riada fuese canalizado el tramo final de la rambla.
+
+El 30 de septiembre de 1997 se volvió a batir el récord de lluvia con 270&nbsp;mm y la ciudad sufrió [[Riada de Alicante de 1997|las peores inundaciones de su historia]], con cuatro muertos y una altura de las aguas que en algunos barrios como [[Playa de San Juan (Alicante)|playa de San Juan]] o [[San Agustín (Alicante)|San Agustín]] superaron el metro. Las autoridades decretaron un día de luto oficial y los servicios de emergencia tuvieron que drenar las aguas que anegaban barrios enteros. Las pérdidas económicas fueron cuantiosas, sobre todo en el centro de la ciudad y las playas, lo que motivó un gran plan de defensa contra las riadas para prevenir una futura situación similar.
+
+==== {{Siglo|XXI||S}} ====
+[[Archivo:VOR2008 Telefonica Blue.jpg|miniatura|Salida desde Alicante de la Volvo Ocean Race 2008/09]]
+Con el nuevo siglo, Alicante ha conocido un crecimiento demográfico excepcional fruto de la llegada de [[inmigración en España|inmigrantes]]. Esto ha causado un nuevo auge urbanístico que conlleva una fuerte expansión urbana.
+
+Un elemento fundamental de las comunicaciones es el [[TRAM Metropolitano de Alicante]], una combinación de [[tranvía]] y [[metro ligero]] que es subterráneo en algunos tramos. Conecta el centro de la ciudad de Alicante con [[Benidorm]] y [[San Vicente del Raspeig]], y se prolonga hasta las localidades del norte de la provincia, con parada final en [[Denia]].
+
+La entrada norte de la ciudad, la [[avenida de Denia]], fue totalmente remodelada en la primera década del siglo, incorporando elementos arquitectónicos y glorietas. La entrada sur, la [[avenida de Elche]], lo ha sido en la segunda. Por otro lado, en la zona sur de la ciudad se construyeron los estudios de cine [[Ciudad de la Luz]], donde entre 2006 y 2012 se rodaron películas y series de ámbito nacional e internacional. Finalmente, los estudios entraron en desuso por falta de proyectos que rentabilizaran la inversión realizada y por la decisión de la Unión Europea, que consideró que el apoyo público a los mismos contravenía la legislación. Pasado el tiempo, a principios de 2023, los estudios vuelven a estar en funcionamiento.<ref>{{Cita noticia|periódico=Diario de Alicante|título=La Ciudad de la Luz ve el final del túnel|url=https://diariodealicante.net/ciudad-de-la-luz/|fecha=17 de febrero de 2023|fechaacceso=13 de abril de 2023}}</ref>
+
+Otros proyectos que se están llevando a cabo son la expansión de la [[Universidad de Alicante]] dentro del término municipal, o la organización de eventos deportivos como la [[Volvo Ocean Race]].
+
+== Demografía ==
+{{AP|Anexo:Demografía de Alicante (España)|l1=Demografía de Alicante}}
+
+Alicante cuenta con una población de {{población-es wd}}.
+
+{{Gráfica de evolución|color_2=OceanBlue|color_3=OceanBlue|tipo=demográfica|posición=center|nombre=Alicante<ref name = Evo>{{cita web|url=https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=03&codigoMunicipio=014&btnBuscarCod=Consultar+selecci%C3%B3n|título=Alteraciones de los municipios en los Censos de Población desde 1842|autor=Instituto Nacional de Estadística (España)|fechaacceso= 1 de abril de 2025}}</ref>|1842|19021|1857|27550|1860|31162|1877|35551|1887|40916|1897|48952|1900|50495|1910|55116|1920|63382|1930|71271|1940|89198|1950|101791|1960|121832|1970|181550|1981|245963|1991|265473|2001|284580|2011|329325|2021|338768|notas=
+{{leyenda|#99B2FF|[[Población de derecho]] según los [[censo de población|censos de población]] del [[Instituto Nacional de Estadística (España)|INE]]}}{{leyenda|#007fcc|[[Población de hecho]] según los censos de población del INE}}<span style="font-size:90%;">Entre 1842 y 1857 disminuye el término del municipio porque independiza a Aguas de Busot<br>Entre 1900 y 1910 disminuye el término del municipio porque independiza a Campello<br>Entre 1930 y 1940 crece el término del municipio porque incorpora a Villafranqueza</span><ref name = Variaciones>{{cita libro |apellidos1=Secretaría General Técnica |nombre1=Ministerio de Administraciones Públicas |título=Variaciones de los Municipios de España desde 1842 |fecha=2008 |editorial=Gobierno de España |ubicación=Madrid |edición=1.ª |url=https://www.hacienda.gob.es/Documentacion/Publico/SGT/CATALOGO_SEFP/100_Variaciones-INTERNET.pdf |fechaacceso= 1 de abril de 2025}}</ref>}}<!-- El consenso sobre esta gráfica de censos no permite añadir datos del padrón a la gráfica, por lo que el dato siguiente al censo de 2021 será el censo de 2031. -->
+[[Archivo:Alicante 1978 01.jpg|miniatura|Personas en la playa]]
+[[Archivo:Port of Alicante 7.jpg|miniatura|izquierda|El puerto, desde el mirador del castillo de Santa Bárbara]]
+En 1900 Alicante contaba con 50&nbsp;495 habitantes que fueron aumentando lentamente hasta 1950, con 101&nbsp;791. A partir de ese momento el desarrollo urbanístico fue espectacular superando los 250&nbsp;000 en 1981. Con la democracia el crecimiento fue más lento llegándose a 272&nbsp;432 en 1998. Con la llegada de la inmigración a España, Alicante tuvo un importante aumento demográfico de más de 50&nbsp;000 habitantes en una década, tras la cual la población se ha mantenido estable en torno a los 330&nbsp;000 habitantes, aunque tras la pandemia ha vuelto a crecer.
+
+Cuenta con una población de {{población-es wd}}, siendo la segunda ciudad [[Comunidad Valenciana|valenciana]] y la 10.ª de España en población. Según los datos del Ayuntamiento de Alicante a 1 de enero de 2023<ref name="Pob">{{cita web|url=https://www.alicante.es/es/documentos/estadisticas-poblacion-alicante|título=Población de Alicante|fecha=26 de enero de 2023|fechaacceso=5 de marzo de 2023|sitio web=Ayuntamiento de Alicante}}</ref> la población de la ciudad era de 362&nbsp;029 habitantes, de los cuales vivían en el núcleo urbano 354&nbsp;311 y 7718 en las partidas rurales, siendo los [[Organización político-administrativa de Alicante|barrios]] más populosos [[Playa de San Juan (Alicante)|playa de San Juan]], con 28&nbsp;186 habitantes y [[Carolinas Altas]] con 19&nbsp;689 habitantes.
+
+La [[conurbación]] que forma con los municipios limítrofes ([[San Vicente del Raspeig]], [[San Juan de Alicante]], [[Muchamiel]] y [[Campello]]) sobrepasa los 500&nbsp;000 habitantes (en 2024) y cuenta cada vez con más servicios conjuntos. El [[área metropolitana de Alicante-Elche]] cuenta con {{Formatnum|849053}} habitantes y es la séptima de España.
+
+== Economía ==
+[[Archivo:Playa del Postiguet, Alicante, España, 2014-07-04, DD 47.JPG|miniatura|La playa del Postiguet. El turismo desempeña un papel importante en el desarrollo de la ciudad]]
+La economía de la ciudad de Alicante está fundamentada principalmente en el sector servicios,<ref>{{cita web|url=https://es.statista.com/estadisticas/825634/numero-de-empresas-segun-sector-en-alicante/|título=Número de empresas en la ciudad de Alicante por sector (2022)|fechaacceso=21 de abril de 2023|sitio web=Statista}}</ref><ref>{{Cita noticia|periódico=Alicante Plaza|título=Alicante se 'terciariza'|url=https://alicanteplaza.es/alicante-se-terciariza-el-sector-servicios-pesa-mas-que-en-el-resto-de-espana-y-crece-mas-rapido|fecha=26 de septiembre de 2019|fechaacceso=21 de abril de 2023}}</ref> que empleaba al 75,44 % de la población activa en 2021.<ref>{{Obra citada|apellidos= |nombre= |título=Informe Mercado de Trabajo de Alicante|editor=SEPE|ubicación=Madrid|formato=PDF|fechaacceso=21 de abril de 2023|año=2021|página=23}}</ref>
+[[Archivo:El Corte Inglés Alicante.JPG|miniatura|El sector servicios domina la economía alicantina]]
+
+Entre las actividades económicas desarrolladas en la ciudad, destaca de manera sobresaliente el comercio, que históricamente tuvo como punto de apoyo el [[puerto de Alicante]].<ref>{{Cita noticia|periódico=Diario del Puerto|título=Contenedores y granel sólido disparan los tráficos del Puerto de Alicante hasta octubre|url=https://www.diariodelpuerto.com/maritimo/contenedores-y-granel-solido-disparan-los-traficos-del-puerto-de-alicante-hasta-octubre-HJ13291464|fecha=15 de diciembre de 2022|fechaacceso=21 de abril de 2023}}</ref> Las actividades comerciales de la ciudad tienen gran poder de atracción para la mayor parte de la provincia. Actualmente, la ciudad de Alicante ocupa el quinto puesto a nivel nacional en importancia en cuanto a comercio se refiere, tan solo superada por ciudades como Madrid, Barcelona, Valencia o Sevilla.{{cr}}
+
+Según la prensa económica, la tasa de desempleo en la ciudad de Alicante se situó en el 19,19 % a finales del 2022.<ref>{{cita web|url=https://datosmacro.expansion.com/paro/espana/municipios/valencia/alicante/alacant-alicante|título=Paro por municipios|fechaacceso=21 de abril de 2023|sitio web=Expansión}}</ref>
+
+=== Turismo ===
+El turismo, ya presente a mediados del {{Siglo|XIX||s}}, pero principalmente desarrollado desde los años 1950, es igualmente otra actividad importante en la ciudad,<ref>{{Cita noticia|periódico=Hoja del Lunes|título=Inicios del turismo en la ciudad de Alicante|url=https://www.hojadellunes.com/inicios-del-turismo-en-la-ciudad-de-alicante/|fecha=26 de octubre de 2020|fechaacceso=21 de abril de 2023}}</ref><ref>{{Cita noticia|periódico=El Español|título=Historia hotelera de Alicante|url=https://www.elespanol.com/alicante/cultura/20220119/historia-hotelera-alicante-isabel-ii-palabra-turista/643436119_0.html|fecha=19 de enero de 2022|fechaacceso=21 de abril de 2023}}</ref> apoyado por la benignidad del clima, las playas, el patrimonio histórico ([[castillo de Santa Bárbara (Alicante)|castillo de Santa Bárbara]], [[Casa consistorial de Alicante|casa consistorial]], [[basílica de Santa María (Alicante)|basílica de Santa María]], [[concatedral de San Nicolás de Bari]], [[Casco Antiguo-Santa Cruz|casco antiguo]], [[Torres de defensa (Huerta de Alicante)|torres de la Huerta]], etc.) y su oferta de ocio, que incluye [[Ocio nocturno en Alicante|una vibrante vida nocturna]] en zonas como el casco antiguo, el puerto deportivo y la playa de San Juan, así como diversas opciones culturales y recreativas.
+
+=== Sector inmobiliario ===
+La actividad inmobiliaria también forma parte importante de la actividad económica de Alicante.<ref>{{cita web|url=https://www.indomio.es/mercado-inmobiliario/comunitat-valenciana/alicante-alacant/|título=Análisis del mercado inmobiliario en Alicante|fecha=1 de febrero de 2023|fechaacceso=21 de abril de 2023|sitio web=Indomio}}</ref> El mercado inmobiliario es un sector que se comporta como un motor auxiliar de la industria turística, no solo por su valor económico, sino también por su valor social como generador de empleo. Según los datos conocidos en 2022, los visados de obra nueva recuperaron los niveles anteriores a la [[Pandemia de COVID-19|pandemia]], aunque estaban un 21 % por debajo de años de bonanza como el 2019.<ref>{{Cita noticia|periódico=El Economista|título=La obra nueva de vivienda en Alicante retoma los niveles pre-covid en la parte final de 2021|url=https://www.eleconomista.es/valenciana/noticias/11577202/01/22/La-obra-nueva-de-vivienda-en-Alicante-retoma-los-niveles-precovid-en-la-parte-final-de-2021.html|fecha=21 de enero de 2022|fechaacceso=21 de abril de 2023}}</ref> Alicante es la tercera provincia en número de transacciones inmobiliarias por detrás de Madrid y Barcelona,<ref>{{Cita noticia|periódico=Bolsamanía|título=Actualidad del mercado inmobiliario en Alicante|url=https://www.bolsamania.com/promocionado/economia/actualidad-del-mercado-inmobiliario-en-alicante.html|fechaacceso=21 de abril de 2023}}</ref> y la primera en el número de ventas de inmuebles a ciudadanos extranjeros, en su mayoría residentes por temporadas en la provincia.<ref>{{Cita noticia|periódico=Es Diario|título=Alicante ocupa el primer puesto de compra de viviendas por extranjeros|url=https://www.esdiario.com/alicante/419611854/alicante-es-la-primera-en-compra-de-vivienda-por-extranjeros.html|fecha=7 de marzo de 2023|fechaacceso=21 de abril de 2023}}</ref>
+
+=== Industria ===
+[[Archivo:EUIPO building garden.jpg|miniatura|Oficina de Propiedad Intelectual de la Unión Europea (EUIPO)]]
+
+La infraestructura industrial de Alicante cuenta con más de {{Formatnum|5000000}} m² de suelo industrial, distribuidos en diez áreas distintas dentro del término municipal. Estas áreas son: [[Las Atalayas]], [[Pla de la Vallonga]], [[Polígono industrial de Agua Amarga|Agua Amarga]], Área de influencia de [[Mercalicante]], [[Florida-Babel]], [[Llano del Espartal]], [[Puerto de Alicante]], [[Parque Científico de Alicante]], Rabasa-Clesa, y Garachico. Cada una de estas zonas alberga una amplia gama de empresas, desde sedes logísticas de grandes compañías nacionales e internacionales hasta pequeños talleres.<ref>{{Cita web|url=https://www.elespanol.com/alicante/alicante-ciudad/20221214/ayuntamiento-alicante-moderniza-poligonos-convertirlos-industriales-avanzadas/725677520_0.html|título=El Ayuntamiento de Alicante moderniza sus 10 polígonos para convertirlos en áreas industriales avanzadas|fechaacceso=2023-06-28|fecha=2022-12-14|sitioweb=El Español|idioma=es}}</ref> La industria ocupa al 5,7 % de la población activa del municipio.{{cr}} Destacan las fábricas de aluminio, de maquinaria, de materiales de construcción y de productos alimenticios. Dentro del [[Área metropolitana de Alicante-Elche|área metropolitana]], las actividades fabriles tienen gran importancia en el municipio de [[San Vicente del Raspeig]] (lugar que ha servido de área de expansión y descongestión fabril para la capital),<ref>{{cita web|url=https://www.raspeig.es/pagina/industria/|título=Industria|fechaacceso=21 de abril de 2023|sitio web=Ajuntament de Sant Vicent del Raspeig}}</ref> donde se encuentra una fábrica de producción de mortero de la multinacional [[Cemex]].<ref>{{Cita noticia|periódico=Alicante Plaza|título=Cemex renueva su planta de San Vicente para incrementar la producción de morteros|url=https://alicanteplaza.es/cemex-renueva-su-planta-de-san-vicente-para-incrementar-la-produccion-de-morteros|fecha=19 de enero de 2021|fechaacceso=21 de abril de 2023}}</ref>
+
+En Alicante son también importantes las [[Procedimiento administrativo|actividades administrativas]], favorecida por su posición de capital de la 4.ª provincia española de mayor producción económica. Así, Alicante es la sede de la [[Oficina de Propiedad Intelectual de la Unión Europea]] (EUIPO), agencia europea para el registro de las marcas, dibujos y modelos comunitarios.<ref>{{cita web|url=https://spain.representation.ec.europa.eu/contacto/euipo_es|título=EUIPO|fechaacceso=21 de abril de 2023|sitio web=Comisión Europea - Representación en España}}</ref>
+
+=== Puerto ===
+El [[puerto de Alicante]] es una infraestructura vital en la economía alicantina. Se encuentra en fase de expansión, con el objetivo de situarse y mantenerse entre los diez más importantes en cuanto a transporte de mercancías se refiere.<ref>{{cita web|url=https://www.puertoalicante.com/autoridad-portuaria/plan-estrategico/|título=Plan estratégico 2018-2022|fechaacceso=21 de abril de 2023|sitio web=Alicante Port}}</ref> Actualmente, unas 15&nbsp;000 personas trabajan directa o indirectamente en estas instalaciones.{{cr}} Históricamente, el puerto de Alicante ha estado íntimamente ligado al destino de la ciudad. De hecho, gran parte del comercio de Alicante ha tenido como punto de partida o de llegada su puerto. El auge del puerto se inició en el {{Siglo|XVII||s}}, cuando se empezó a comerciar con América, llegando a convertirse en el tercero de España en importancia.<ref>{{cita web|url=https://www.puertoalicante.com/puerto-ciudad/historia/|título=Historia breve|fechaacceso=21 de abril de 2023|sitio web=Alicante Port}}</ref><ref>{{cita web|url=http://www.alicantevivo.org/2007/02/alicante-en-el-recuerdo-47-el-puerto.html|título=El Puerto de Alicante|fecha=24 de febrero de 2007|fechaacceso=21 de abril de 2023|sitio web=Asociación Cultural Alicante Vivo}}</ref>
+
+=== Comercio ===
+En el centro urbano de Alicante se ubica la zona de compras tradicional, más concretamente en el área que delimitan las calles [[rambla de Méndez Núñez]], [[avenida de Óscar Esplá]], [[avenida de Alfonso el Sabio]] y [[avenida de Maisonnave]]. En esta zona y sus inmediaciones se pueden encontrar tanto pequeños comercios tradicionales como grandes cadenas de franquicias nacionales e internacionales.<ref>{{Cita noticia|periódico=El Español|título=¿ Cuál es la verdadera 'Milla de Oro' de Alicante ?|url=https://www.elespanol.com/alicante/alicante-ciudad/20221108/verdadera-milla-oro-alicante/716678514_0.html|fecha=8 de noviembre de 2022|fechaacceso=21 de abril de 2023}}</ref><ref>{{cita web|url=https://areacomercialmaisonnave.com/|título=Área comercial de Maisonnave|fechaacceso=21 de abril de 2023|sitio web=Área Comercial}}</ref> En la ciudad existen también seis centros comerciales: [[Plaza Mar 2]], [[Centro Comercial Gran Vía de Alicante|Gran Vía]], [[Centro Comercial Vistahermosa|Vistahermosa]], [[Centro Comercial Puerta de Alicante|Puerta de Alicante]], [[Centro Comercial Isla de Corfú|Isla de Corfú]] y [[Centro Comercial Panoramis|Panoramis]].<ref>{{cita web|url=https://www.centro-comercial.org/centros-comerciales-de-alicante/|título=Centros Comerciales Alicante|fechaacceso=21 de abril de 2023|sitio web=Centro Comercial}}</ref>
+
+== Administración y política ==
+
+=== Instituciones supramunicipales ===
+En la [[plaza de la Montañeta]] se encuentran las principales sedes administrativas del Estado, entre las que se puede encontrar la subsede provincial de la [[Delegado del Gobierno|Delegación del Gobierno]] español en la [[Comunidad Valenciana]], así como la sede provincial de la Agencia Tributaria, o la Subsecretaría provincial del Ministerio de Justicia.
+
+En cuanto a sedes autonómicas, destaca la nueva delegación provincial del ''Consejo de la Generalidad'' (Gobierno Valenciano) ubicada en el antiguo edificio de Correos, situado en la [[Plaza de Gabriel Miró (Alicante)|plaza Gabriel Miró]].<ref>{{Cita noticia|periódico=El País|título=La Generalitat compra el edificio de Correos de Alicante por 4,9 millones|url=https://elpais.com/espana/comunidad-valenciana/2023-02-10/la-generalitat-compra-el-edificio-de-correos-de-alicante-por-49-millones.html|fecha=10 de febrero de 2023|fechaacceso=12 de abril de 2023}}</ref><ref>{{cita web|url=https://comunica.gva.es/es/detalle?id=370645948&site=174326079|título=Edificio de Correos|fecha=20 de marzo de 2023| fechaacceso=12 de abril de 2023|sitio web=Generalitat - Gabinete de Comunicación}}</ref> También, su edificio de oficinas en la [[Torre Provincial (Alicante)|Torre Provincial]] que se encuentra presidiendo la [[Rambla de Méndez Núñez]], con su popular reloj digital. Asimismo, existen direcciones territoriales de todas las ''consellerías'', destacando por la singularidad de los edificios la [[Casa de las Brujas (Alicante)|Casa de las Brujas]], donde se sitúan la Dirección Territorial de Presidencia y la Consejería de Bienestar Social, el [[Teatro Arniches (Alicante)|Teatro Arniches]] con la de Infraestructuras y Transportes, o el edificio de la Consejería de Cultura, Educación y Deporte que se encuentra en la calle Carratalá, en el barrio de [[Benalúa (Alicante)|Benalúa]] y contigua a los Juzgados.
+
+=== Gobierno municipal ===
+{{AP|Ayuntamiento de Alicante|Anexo:Elecciones municipales de Alicante|l2=Elecciones municipales de Alicante|Casa consistorial de Alicante|Alcaldes de Alicante}}
+
+Las formaciones políticas más relevantes en el ámbito local desde las primeras elecciones democráticas fueron el PP ([[Partido Popular (España)|Partido Popular]]) y el PSPV-PSOE ([[Partit Socialista del País Valencià]]). Junto a estos, también tienen representación en el Ayuntamiento [[Vox (partido político)|Vox]], [[Compromís:Acord per Guanyar|Compromís]] y [[Unidas Podemos]]. Desde abril de 2018 el [[alcalde]] es [[Luis Barcala|Luis Barcala Sierra]] del PP, como cabeza de la lista más votada en las elecciones municipales de 2015. En las siguientes elecciones, en mayo de 2019, renovó su mandato.
+
+[[Archivo:City hall, Alicante.jpg|miniatura|La casa consistorial, sede del [[Ayuntamiento de Alicante]]]]
+[[Archivo:Salón de Plenos del Ayuntamiento de Alicante.JPG|miniatura|Salón de plenos del Ayuntamiento]]
+
+Entre junio de 2015 y abril de 2018 el alcalde fue [[Gabriel Echávarri]] del PSOE, al ser apoyado por grupos municipales de izquierda y nacionalistas valencianos. Así, tras un pacto entre PSPV-PSOE, Guanyar Alacant y Compromís, formando un tripartito, Echávarri fue proclamado alcalde de la ciudad el 13 de junio de 2015. En abril de 2018, y tras la salida a la luz de varios escándalos de corrupción que afectaban al alcalde, este dimitió. Echávarri había sucedido a [[Miguel Valor Peidró|Miguel Valor]] del PP, quien alcanzó la alcaldía en enero del mismo año al reemplazar a la también dimisionaria [[Sonia Castedo Ramos|Sonia Castedo]], elegida alcaldesa tras las elecciones de 2011. Entre ambos, interinamente, ejerció de alcalde unas semanas Andrés Llorens Fuster.
+
+Entre 1979 y 1995, la ciudad estuvo gobernada por alcaldes pertenecientes al PSPV-PSOE. Después, desde 1995 hasta 2015 los alcaldes pertenecieron al PP.
+
+La corporación municipal está formada por 29 [[concejal]]es, incluido el alcalde. En las [[Elecciones municipales de España de 2019|elecciones municipales de 2019]] el reparto final de concejales fue: Partido Popular 9, PSPV-PSOE 9, Ciudadanos 5, Unidas Podemos 2, Compromís 2 y Vox 2. Finalmente, el gobierno se constituyó mediante un acuerdo bipartito entre PP y Ciudadanos.<ref>{{Cita noticia|periódico=Alicante Plaza|título=Así queda el bipartito|url=https://valenciaplaza.com/AsquedaelbipartitoVillartomaLimpiezayLpezHaciendaySantosUrbanismo|fecha=17 de junio de 2019|fechaacceso=12 de abril de 2023}}</ref>
+
+{{Alcaldes de España
+| Periodo_1 = 1979-1991
+| Alcalde_1 = [[José Luis Lassaletta Cano]]
+| Color_1 = PSOE
+| Partido_1 = [[Partit Socialista del País Valencià (PSPV-PSOE)]]
+| Periodo_2 = 1991-1995
+| Alcalde_2 = [[Ángel Luna González]]
+| Color_2 = PSOE
+| Partido_2 = [[Partit Socialista del País Valencià (PSPV-PSOE)]]
+| Periodo_3 = 1995-2008
+| Alcalde_3 = [[Luis Díaz Alperi]]
+| Color_3 = PP
+| Partido_3 = [[Partido Popular de la Comunidad Valenciana (PP)]]
+| Periodo_4 = 2008-2014
+| Alcalde_4 = [[Sonia Castedo Ramos]]
+| Color_4 = PP
+| Partido_4 = [[Partido Popular de la Comunidad Valenciana (PP)]]
+| Periodo_5 = 2014-2015
+| Alcalde_5 = Andrés Llorens
+| Color_5 = PP
+| Partido_5 = [[Partido Popular de la Comunidad Valenciana (PP)]]
+| Periodo_6 = 2015-2015
+| Alcalde_6 = [[Miguel Valor Peidró]]
+| Color_6 = PP
+| Partido_6 = [[Partido Popular de la Comunidad Valenciana (PP)]]
+| Periodo_7 = 2015-2018
+| Alcalde_7 = [[Gabriel Echávarri Fernández]]
+| Color_7 = PSOE
+| Partido_7 = [[Partit Socialista del País Valencià (PSPV-PSOE)]] 
+| Periodo_8 = 2018-act.
+| Alcalde_8 = [[Luis José Barcala Sierra]]
+| Color_8 = PP
+| Partido_8 = [[Partido Popular de la Comunidad Valenciana (PP)]]
+}}
+
+<div style="overflow:auto; overflow-y:hidden; overflow-x:auto; white-space: nowrap; width:auto; padding: 0;">
+{| class="wikitable" style="font-size: 90%; text-align:center;" align="center"
+|+ style="font-weight:bold; font-size:1.1em; text-align:left;" | Resultados de las elecciones municipales en Alicante<ref>{{Cita web |url=https://elecciones.eldiario.es/municipales/28-mayo-2023/comunitat-valenciana/alicante/alicante|título=Resultados de las elecciones municipales en Alicante|publicación=Eldiario.es|año=2023}}</ref>
+|- style="background:#eee"
+!rowspan="2"|Partido político
+|colspan="3"|[[Elecciones municipales de España de 2023|2023]]
+|colspan="3"|[[Elecciones municipales de España de 2019|2019]]
+|colspan="3"|[[Elecciones municipales de España de 2015|2015]]
+|colspan="3"|[[Elecciones municipales españolas de 2011|2011]]
+|colspan="3"|[[Elecciones municipales de España de 2007|2007]]
+|-style="background:#eee"
+||%||Votos||Concejales||%||Votos||Concejales||%||Votos||Concejales||%||Votos||Concejales||%||Votos||Concejales
+|-
+|align="left"|[[Partido Popular de la Comunidad Valenciana (PP)]]
+| style="background:#D3D3D3"|40,73 || style="background:#D3D3D3"|{{Formatnum|59896}} || style="background:#D3D3D3"|14
+| style="background:#D3D3D3"|29,34 || style="background:#D3D3D3"|{{Formatnum|39447}} || style="background:#D3D3D3"|9
+| style="background:#D3D3D3"|25,58 || style="background:#D3D3D3"|{{Formatnum|38490}} || style="background:#D3D3D3"|8
+| style="background:#D3D3D3"|52,14 || style="background:#D3D3D3"|{{Formatnum|75434}} || style="background:#D3D3D3"|18
+| style="background:#D3D3D3"|44,15 || style="background:#D3D3D3"|{{Formatnum|63695}} || style="background:#D3D3D3"|15
+|-
+|align="left"|[[Partit Socialista del País Valencià (PSPV-PSOE)]]
+| 25,94 || {{Formatnum|38154}} || 8
+| 27,53 || {{Formatnum|37174}} || 9
+| 20,29 || {{Formatnum|30526}} || 6
+| 25,06 || {{Formatnum|36255}} || 8
+| 41,33 || {{Formatnum|59625}} || 14
+|-
+|align="left"|[[Vox (partido político)|Vox]]
+| 14,33 || 21&nbsp;083 || 4
+| 6,38 || 8578 || 2
+| 0,57 || 861 || 0
+| — || — || —
+| — || — || —
+|-
+|align="left"|[[Compromís:Acord per Guanyar|Compromís]]
+| 7,37 || {{Formatnum|10838}} || 2
+| 6,72 || {{esd|9 042}} || 2
+| 9,03 || {{Formatnum|13582}} || 3
+| — || — || —
+| — || — || —
+|-
+| align="left" |[[Podemos]]-[[Esquerra Unida del País Valencià (EUPV)]]
+| 5,02 || {{esd|7388}} || 1
+| 9,09 || {{Formatnum|12224}} || 2
+| 18,71 || {{Formatnum|28156}} || 6
+| 7,61 || {{Formatnum|11008}} || 2
+| 4,86 || 7014 || 0
+|-
+| align="left" |[[Ciudadanos (CS)]]
+| 3,20 || {{esd|4713}} || 0
+| 16,54 || {{Formatnum|22254}} || 5
+| 18,70 || {{Formatnum|11005}} || 6
+| — || — || —
+| — || — || —
+|-
+| align="left" |[[Unión Progreso y Democracia (UPyD)]]
+| — || — || —
+| — || — || —
+| 2,70 || 4065 || 0
+| 5,05 || 7306 || 1
+| — || — || —
+|}
+</div>
+
+=== Organización territorial y urbanismo ===
+
+==== Barrios y distritos ====
+{{AP|Organización político-administrativa de Alicante}}
+El municipio de Alicante se divide oficialmente en 12 entidades de población. La entidad de Alicante está dividida a su vez en 45 barrios, más el [[puerto de Alicante]] que depende de la [[Autoridad portuaria (España)|autoridad portuaria]]. Las 11 entidades restantes son las partidas rurales que a efectos estadísticos son un barrio adicional. Asimismo, la ciudad de Alicante se divide en 5 distritos, zonas que facilitan la participación ciudadana.<ref>{{cita web|url=https://www.alicante.es/es/contenidos/distritos-municipales|título=Distritos Municipales|fecha=11 de abril de 2023|fechaacceso=12 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+
+==== Parques y zonas de esparcimiento ====
+[[Archivo:Explanada de España Alicante 1.jpg|miniatura|Explanada de España]]
+* [[Paseo de la Explanada]]. Se construyó sobre el antiguo [[Rompeolas|malecón]] y se inauguró en el año 1959. El suelo del paseo está compuesto por más de 6 millones de [[Teselado|teselas]] de mármol, que dibujan un [[mosaico]] ondulado de colores rojo, negro y blanco. Es una evocación de las olas del [[Mar Mediterráneo|Mediterráneo]]. Además, cuenta con cuatro hileras de palmeras que recorren los más de 500&nbsp;m de longitud del paseo. Se trata de una seña de identidad para los alicantinos, y todo un símbolo para el turismo de la ciudad. Fue renovado y restaurado en los años 1990 y sigue considerándose uno de los grandes hitos de la ciudad. Desde 1854 hasta 1940, esta zona de recreo recibía el nombre de paseo [[Rebelión de Boné|de los Mártires]]. Ha conocido cuatro reformas de importancia. La primera, a finales del {{Siglo|XIX||s}}, eliminó los parterres y lo transformó en un paseo. Siendo alcalde [[Agatángelo Soler|Agatángelo Soler Llorca]] se pavimentó con las teselas de colores, a imitación de la [[Plaza Pedro IV|plaza del Rossio]] de [[Lisboa]], ciudad que había visitado con anterioridad y donde tuvo la idea. En los años 1990 fue reformado por completo manteniendo el diseño original. Posteriormente, se han realizado nuevas mejoras, para continuar siendo la imagen icónica de la ciudad.<ref>{{Cita noticia|periódico=Hoja del lunes|título=Don Agatángelo, las teselas y la triste realidad|url=https://www.hojadellunes.com/don-agatangelo-las-teselas-y-la-triste-realidad/|fecha=29 de junio de 2017|fechaacceso=21 de abril de 2023}}</ref><ref>{{cita web|url=https://marmoldealicante.com/marmol-de-alicante-en-la-explanada-de-espana/|título=La Explanada de Alicante|fechaacceso=21 de abril de 2023|sitio web=Mármol de Alicante}}</ref><ref>{{Cita noticia|periódico=Información|título=Arrancan las obras de la última fase de reurbanización de la Explanada|url=https://www.informacion.es/alicante/2023/01/10/arrancan-obras-ultima-fase-reurbanizacion-explanada-alicante-80985361.html|fecha=10 de enero de 2023|fechaacceso=21 de abril de 2023}}</ref>
+[[Archivo:Alacant 018.jpg|miniatura|Auditorio de la Concha]]
+* [[Parque de Canalejas]]. Se encuentra a continuación del paseo de la Explanada. El nombre del parque es un homenaje al político liberal [[José Canalejas]]. Se caracteriza por albergar una serie de árboles centenarios de grandes dimensiones (''[[Ficus macrophylla]]''), que ofrecen sombra durante casi todo el recorrido. En sus extremos, se pueden encontrar dos fuentes decorativas, una de ellas conocida como «El Niño Flautista», y cuatro esculturas de mármol de [[Carrara]] representando a dos leones y dos perros, que custodian las entradas al parque. Dichas esculturas proceden del [[Mansión|palacete]] de la familia Prytz, situado en [[San Juan de Alicante|San Juan]], donado en 1932 al Ayuntamiento de Alicante. Otro elemento de interés es el monumento al dramaturgo alicantino [[Carlos Arniches]].<ref>{{cita web|url=http://www.alicantevivo.org/2008/01/canalejas-un-paseo-por-su-pasado-y-su.html|título=Canalejas: Un paseo por su pasado y su presente|fecha=28 de enero de 2008|fechaacceso=21 de abril de 2023|sitio web=Asociación Cultural Alicante Vivo}}</ref><ref>{{Cita noticia|periódico=Alicante Plaza|título=Los leones de Canalejas|url=https://alicanteplaza.es/los-leones-de-canalejas|fecha=27 de enero de 2020|fechaacceso=21 de abril de 2023}}</ref>
+* [[El Palmeral|Parque de El Palmeral]]. Este parque se encuentra en la entrada sur de Alicante. Perteneció a la antigua [[finca]] El Carmen. Cuenta con cientos de palmeras y abundante vegetación autóctona, además de cascadas de agua y un lago que puede ser recorrido en pequeñas barcas disponibles para alquilar.<ref>{{cita web|url=https://www.alicanteturismo.com/parque-el-palmeral/|título=Parque El Palmeral|fechaacceso=21 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref><ref>{{Cita noticia|periódico=Alicante Extra|título=Las barcas volverán al parque de El Palmeral|url=https://alicantextra.com/es/alicante/barcas-parque-el-palmeral-alicante/|fecha=22 de febrero de 2023|fechaacceso=21 de abril de 2023}}</ref>
+* [[Parque Lo Morant]]. Es uno de los parques más extensos de la ciudad. Se encuentra ubicado en la zona norte. Inaugurado en el año 1987, sobre los terrenos de una finca anterior de la que heredó su nombre. Se pueden encontrar zonas de recreo, con pinar, merendero, un anfiteatro, un estanque, así como una zona deportiva.<ref>{{cita web|url=https://www.alicante.es/es/documentos/itinerario-ambiental-parque-lo-morant|título=Itinerario ambiental Parque Lo Morant|fechaacceso=21 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref><ref>{{Cita noticia|periódico=Alicante Plaza|título=Alicante aborda la renovación del parque Lo Morant|url=https://alicanteplaza.es/alicante-aborda-la-renovacion-del-parque-lo-morant-con-una-inversion-de-medio-millon-de-euros|fecha=7 de diciembre de 2021|fechaacceso=21 de abril de 2023}}</ref>
+* Parque de la Ereta. Se ubica en las faldas del monte [[Benacantil]], ofreciendo algunas de las vistas más espectaculares de la ciudad y su entorno. Desde este parque pueden ser divisados el barrio de [[Casco Antiguo-Santa Cruz|Santa Cruz]], la catedral de San Nicolás, el puerto y el mar Mediterráneo. Otro de los atractivos de esta zona, es que se puede recorrer la muralla que accede al castillo. Se construyó a principios del {{Siglo|XXI||s}}, según el proyecto de dos arquitectos franceses que habían ganado el concurso de ideas.<ref>{{cita web|url=https://www.alicante.es/sites/default/files/documentos/documentos/itinerario-ambiental-ereta/senderos-ereta.pdf|título=Parque de La Ereta|fechaacceso=21 de abril de 2023|sitio web=Red de senderos urbanos}}</ref><ref>{{cita web|url=https://www.via-arquitectura.net/14/14-113.htm|título=Parque de la Ereta|fechaacceso=21 de abril de 2023|sitio web=Vía Arquitectura}}</ref><ref>{{cita web|url=https://www.europan-europe.eu/en/project-and-processes/inhabited-landscape|título=Inhabited landscape|fechaacceso=21 de abril de 2023|sitio web=Europan|idioma=en}}</ref>
+* Parque Juan Pablo II. Es el tercer parque en extensión de Alicante. Inaugurado en el año 2006 con una superficie de 60 mil metros cuadrados. Se encuentra en el barrio del [[Juan Pablo II (Alicante)|mismo nombre]] y tiene forma ovalada. Dispone de zona infantil, césped y un buen número de palmeras.<ref>{{Cita noticia|periódico=20 Minutos|título=Plaza en honor al Papa Juan Pablo II|url=https://www.20minutos.es/noticia/120509/0/Papa/Juan/Pablo/|fecha=18 de mayo de 2006|fechaacceso=21 de abril de 2023}}</ref><ref>{{Cita noticia|periódico=Información|título=El PAU de Joan Pau|url=https://www.informacion.es/barrios-de-alicante/2021/08/02/pau-joan-pau-55796239.html|fecha=2 de agosto de 2021|fechaacceso=21 de abril de 2023}}</ref>
+* Parque La Marjal. Construido en 2013 y ubicado en la zona de la playa de San Juan, tiene como elemento característico su diseño para quedar inundado en caso de fuertes lluvias, con una capacidad de 45&nbsp;000&nbsp;m³. De esta forma se evita el desbordamiento e inundación de zonas habitadas o calles del barrio. Con el tiempo, este parque se ha convertido en un ejemplo de urbanismo, capaz de compaginar el uso por la población de un espacio verde con la contención ante efectos meteorológicos adversos.<ref>{{cita web|url=https://www.alicante.es/es/equipamientos/parque-marjal|título=Parque La Marjal|fecha=26 de octubre de 2021|fechaacceso=21 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref><ref>{{cita web|url=https://www.fundacionaquae.org/parque-inundable-la-marjal/|título=El Parque La Marjal: una infraestructura pionera en España|fecha=19 de abril de 2022|fechaacceso=21 de abril de 2023|sitio web=Aquae Fundación}}</ref>
+
+Además de los grandes parques, también se pueden destacar como espacios de ocio algunas plazas. Por ejemplo, las céntricas [[Plaza de Gabriel Miró (Alicante)|plaza de Gabriel Miró]] y [[plaza de Calvo Sotelo]] o las más alejadas de plaza de la Paz y [[plaza de Florida-La Viña]].
+{{VT|Plaza de los Luceros}}
+
+== Servicios ==
+[[Archivo:Hospital General Universitario, Alicante, España, 2014-07-04, DD 24.JPG|miniatura|Hospital General Universitario]]
+
+=== Educación ===
+En la ciudad de Alicante hay 48 colegios públicos de educación infantil y primaria, 28 colegios privados-concertados y 3 centros de educación especial.<ref name="Cen">{{cita web|url=https://www.alicante.es/es/documentos/centros-escolares|título=Centros escolares|fecha=21 de febrero de 2023|fechaacceso=21 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+
+En cuanto a la educación secundaria, Alicante tiene 18 centros de carácter público que ofertan los estudios de [[Educación Secundaria Obligatoria|ESO]], [[Bachillerato en España|Bachillerato]] y ciclos de [[Formación profesional en España|Formación Profesional]] de Grado Medio y Superior.<ref name="Cen" /> Existe una variedad de cursos de Formación Profesional de diferente índole en sectores como la informática, la electrónica, el turismo, las comunicaciones, el deporte, la sanidad, el marketing y la publicidad, etc.<ref>{{cita web|url=https://fpformacionprofesional.com/city-ALICANTE/ALACANT/|título=Todos los cursos de FP en Alicante|fechaacceso=21 de abril de 2023|sitio web=FPFormación Profesional}}</ref><ref>{{cita web|url=https://ceice.gva.es/es/web/formacion-profesional/oferta1|título=Oferta ciclos formativos en la Comunitat Valenciana|fechaacceso=21 de abril de 2023|sitio web=Generalitat Valenciana}}</ref>
+[[Archivo:UA-Aulario2.jpg|miniatura|La Universidad de Alicante tiene su sede central en el término municipal de San Vicente del Raspeig. No obstante, Alicante alberga una sede de la misma]]
+Por su parte, el Ayuntamiento de Alicante, a través de su Servicio de Educación, colabora con el resto de administraciones en el cumplimiento de leyes y normas. En especial, las referidas a la escolarización obligatoria, el absentismo o la vigilancia de los centros. Además, se encarga de la provisión de suelo para la edificación de nuevos centros, así como de realizar otras actividades complementarias.<ref>{{cita web|url=https://www.alicante.es/es/directorio/servicio-de-educaci%C3%B3n|título=Servicio de Eduación|fechaacceso=21 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+
+Finalmente, Alicante cuenta con una amplia oferta de formación universitaria. La [[Universidad de Alicante]], fundada en 1979 y situada entre las poblaciones de San Vicente del Raspeig y Alicante, y en proceso de ampliación, posee un extenso [[campus]] y una oferta compuesta por más de 50 titulaciones, con más de 70 departamentos universitarios. Asimismo, supera los 30&nbsp;000 estudiantes de [[Título de grado|grado]] y [[posgrado]] y atrae a un número importante de estudiantes extranjeros.<ref>{{cita web|url=https://uniscopio.com/universidad/universidad-de-alicante/|título=Universidad de Alicante - UA|fechaacceso=21 de abril de 2023|sitio web=Uniscopio}}</ref> Por su parte, la [[Universidad Miguel Hernández]], con más de 25&nbsp;000 alumnos y cuya sede está en la vecina [[Elche]], tiene en el municipio de San Juan de Alicante, integrante de la conurbación de Alicante, su campus de ciencias de la salud.<ref>{{cita web|url=https://uniscopio.com/universidad/universidad-miguel-hernandez-de-elche/|título=Universidad Miguel Hernández de Elche - UMH|fechaacceso=21 de abril de 2023|sitio web=Uniscopio}}</ref>
+
+=== Transporte y comunicaciones ===
+
+==== Carreteras ====
+Las carreteras más importantes que pasan por el municipio o sus inmediaciones son:
+{| class="wikitable"
+! Identificador !! Itinerario !! Nota
+|-
+| align="center" |[[Archivo:ESP A-31.svg|60px|link=Autovía de Alicante]] || [[Autovía de Alicante]] || [[Atalaya del Cañavate]] – [[La Roda (Albacete)|La Roda]] - [[Albacete]] – [[Almansa]] – Alicante
+|-
+| align="center" |[[Archivo:ESP A-38.svg|66px|link=Autovía A-38]] || [[Autovía Valencia-Pilar de la Horadada]] || {{Identificador carretera española|tipo=autovía|id=AP-7|link=Autopista del Mediterráneo}} - [[Sollana]] - [[Sueca]] - [[Cullera]] - [[Favareta|Favara]] - [[Jaraco]] - [[Jeresa]] - [[Gandía]] - [[Benisa]] - Alicante - [[Santa Pola]] - [[Pilar de la Horadada]]
+|-
+|align="center" |[[Archivo:ESP A-70.svg|66px|link=Autovía de Circunvalación de Alicante]] || Circunvalación de Alicante || {{Identificador carretera española|tipo=autovía|id=AP-7|link=Autopista del Mediterráneo}} [[Campello]] – {{Identificador carretera española|tipo=autovía|id=A-7|link=A-7}} [[Elche]]
+|-
+|align="center" |[[Archivo:ESP A-77.svg|66px|link=Autovía A-77]] || Acceso noroeste a Alicante || {{Identificador carretera española|tipo=autovía|id=A-70|link=A-70}} [[San Vicente del Raspeig]] – {{Identificador carretera española|tipo=autovía|id=AP-7|link=Autopista de Circunvalación de Alicante}} [[Segunda Circunvalación de Alicante]]
+|-
+|align="center" |[[Archivo:ESP N-330.svg|78px|link=N-330]] || Carretera Alicante-Francia
+| Alicante – [[Almansa]] – [[Requena (España)|Requena]] – [[Utiel]] – [[Teruel]] – [[Zaragoza]] – [[Huesca]] – [[Jaca]] – [[Francia]]
+|-
+|align="center" |[[Archivo:ESP N-332.svg|78px|link=N-332]] || Carretera Cartagena-Valencia
+| [[Vera (Almería)|Vera]] – [[Cartagena (España)|Cartagena]] – Alicante – [[Valencia (ciudad)|Valencia]]
+|-
+|align="center" |[[Archivo:ESP N-340.svg|78px|link=N-340]] || Carretera del Mediterráneo
+| [[Cádiz]] – [[Algeciras]] – [[Málaga]] – [[Motril]] – [[Almería]] – [[Murcia]] – [[Orihuela]]– [[Elche]] – Alicante – [[San Juan de Alicante]] – [[Valencia]] – [[Castellón de la Plana]] – [[Tarragona]] – [[Barcelona]]
+|-
+|align="center" | {{Identificador carretera española|tipo=autonómica|id=CV-86|link=CV-86}} || Vía Parque Alicante-Elche y Ronda Norte || {{Identificador carretera española|tipo=autovía|id=A-31|link=A-31}} – {{Identificador carretera española|tipo=autovía|id=EL-20|link=EL-20}}
+|}
+
+==== TRAM-Metropolitano de Alicante ====
+{{AP|TRAM Metropolitano de Alicante}}
+[[Archivo:Alicante Tram 4.jpg|miniatura|TRAM Metropolitano de Alicante]]
+
+Los trenes y tranvías del TRAM comunican el centro de la ciudad con las playas de Alicante, la localidad de San Vicente del Raspeig y otras localidades más alejadas como Benidorm, Altea o Denia. Dentro del término municipal están ubicadas 31 estaciones o paradas.
+
+Líneas actualmente en servicio:
+* [[Línea 1 (TRAM Metropolitano de Alicante)|L1 Plaza Luceros-Benidorm]] (servicio de cercanías con tren-tram)
+* [[Línea 2 (TRAM Metropolitano de Alicante)|L2 Plaza Luceros-Sant Vicent del Raspeig]] (servicio metropolitano)
+* [[Línea 3 (TRAM Metropolitano de Alicante)|L3 Plaza Luceros-Campello]] (servicio metropolitano)
+* [[Línea 4 (TRAM Metropolitano de Alicante)|L4 Plaza Luceros-Pl. de La Coruña]] (playa de San Juan) (servicio metropolitano)
+* [[Línea 5 (TRAM Metropolitano de Alicante)|L5 Puerta del Mar-Pl. de La Coruña]] (playa de San Juan) (servicio metropolitano)
+* [[Línea 9 (TRAM Metropolitano de Alicante)|L9 Benidorm-Denia]] (servicio de cercanías trenes diésel serie 2500 y tren-tram serie 5000).
+
+==== Autobuses urbanos y taxis ====
+{{AP|Transporte Alicante Metropolitano|Estación de autobuses de Alicante}}
+
+La ciudad cuenta con una extensa red de autobuses urbanos y metropolitanos con 18 líneas urbanas fijas, más las interurbanas, nocturnas y especiales.<ref>{{cita web|url=https://alicante.vectalia.es/|título=Líneas y horarios|fechaacceso=22 de abril de 2023|sitio web=Vectalia Alicante}}</ref> Los autobuses tienen todas sus tarifas y títulos de viaje integrados entre sí e incluso con el TRAM, a través de la tarjeta sin contacto Móbilis que puede usarse indistintamente para el transporte dentro del área metropolitana de Alicante.<ref>{{cita web|url=https://www.alicante.es/es/contenidos/transporte-alicante-metropolitano-tam|título=Transporte Alicante Metropolitano (TAM)|fecha=4 de julio de 2022|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref> En el año 2022, el autobús continuó siendo el medio de transporte público más utilizado por los alicantinos gracias a su grado de cobertura del territorio urbano.<ref>{{cita web|url=https://alicante.vectalia.es/58610/|título=El autobús urbano de Alicante supera los 15 millones de viajeros en 2022|fecha=26 de enero de 2023|fechaacceso=22 de abril de 2023|sitio web=Vectalia Alicante}}</ref>
+
+El área metropolitana cuenta con una flota de 537 taxis, aunque 106 deben restarse por descanso laboral diario.<ref>{{Cita noticia|periódico=Información|título=La odisea de coger un taxi en Alicante|url=
+https://elpais.com/cultura/2014/06/26/actualidad/1403783224_531258.html|fecha=19 de septiembre de 2022|fechaacceso=22 de abril de 2023}}</ref> En la actualidad, también existe la alternativa de transporte privado [[Vehículo de transporte con conductor|VTC]] [[Cabify]].<ref>{{Cita noticia|periódico=Alicante Plaza|título=Cabify también se abre a captar taxis para sus servicios en Alicante con tarifas a precio cerrado|url=https://alicanteplaza.es/cabify-tambien-se-abre-a-captar-taxis-para-sus-servicios-en-alicante-con-tarifas-a-precio-cerrado|fecha=7 de junio de 2022|fechaacceso=22 de abril de 2023}}</ref>
+
+==== Aeropuerto ====
+{{AP|Aeropuerto de Alicante-Elche Miguel Hernández}}
+[[Archivo:Alicante entrada.jpg|miniatura|Aeropuerto de Alicante-Elche]]
+El aeropuerto se encuentra a 9&nbsp;km, en la pedanía de [[El Alted|El Altet]], en el término municipal de Elche. Se trata de un aeropuerto internacional, que se sitúa en quinto lugar de España en cuanto a número de pasajeros transportados, con un total de 13,2 millones durante el año 2022, siendo uno de los más rentables de España.<ref>{{cita web|url=https://es.statista.com/estadisticas/534629/ranking-de-aeropuertos-por-numero-de-pasajeros-en-espana/|título=Ranking de los 10 aeropuertos españoles con mayor afluencia de pasajeros en 2022|fecha=21 de marzo de 2023|fechaacceso=22 de abril de 2023|sitio web=Statista}}</ref>
+
+En el año 2008 se acometió su ampliación, con una nueva y moderna terminal que permitió al aeropuerto aumentar su capacidad para más de 20 millones de viajeros al año. Se inauguró el 23 de marzo de 2011. Por otra parte, sigue sin fecha concreta la conexión por tren del aeropuerto con Alicante y Elche.<ref>{{Cita noticia|periódico=Información|título=El Gobierno electrificará el tren entre Alicante-Elche mientras realiza la conexión con el aeropuerto|url=https://www.informacion.es/alicante/2023/01/11/gobierno-desbloquea-conexion-aeropuerto-tren-81027539.html|fecha=11 de enero de 2023|fechaacceso=22 de abril de 2023}}</ref><ref>{{Cita noticia|periódico=Información|título=El proyecto para la conexión ferroviaria con el aeropuerto de Alicante-Elche no estará listo hasta 2026|url=https://www.informacion.es/alicante/2023/02/23/proyecto-conexion-ferroviaria-aeropuerto-alicante-83511122.html|fecha=23 de febrero de 2023|fechaacceso=22 de abril de 2023}}</ref>
+
+En el año 2009, fue el aeropuerto más rentable de España según el informe presentado en el [[Congreso de los Diputados|Congreso]] por quien era ministro de Fomento, [[José Blanco López|José Blanco]].<ref>{{Cita noticia|periódico=La Verdad|título=El Altet es ya el aeropuerto más rentable de España|url=https://www.laverdad.es/murcia/20100113/economia/altet-aeropuerto-rentable-espana-20100113.html|fecha=13 de enero de 2010|fechaacceso=22 de abril de 2023}}</ref> Posteriormente, en la segunda década del siglo, el aeropuerto de Alicante se ha ido consolidando como uno de los más utilizados en España por las aerolíneas de bajo coste.<ref>{{Cita web |url=http://www.alicantenoticias.es/alicante-cuarto-aeropuerto-vuelos-lowcost/125731 |título=El aeropuerto de Alicante es el 4.º del país en pasajeros Low Cost|autor=Alicante Noticias|fecha=16 de mayo de 2016|fechaacceso=11 de junio de 2016|urlarchivo=https://web.archive.org/web/20141108085224/http://www.alicantenoticias.es/alicante-cuarto-aeropuerto-vuelos-lowcost/125731|fechaarchivo=8 de noviembre de 2014}}</ref><ref>{{Cita noticia|periódico=El Español|título=El 'low cost', el gran negocio en los aeropuertos internacionales|url=https://cronicaglobal.elespanol.com/business/low-cost-gran-negocio-en-aeropuertos-internacionales_762704_102.html|fecha=17 de enero de 2023|fechaacceso=22 de abril de 2023}}</ref> No existen datos más actuales y detallados, ya que [[Aena|AENA]], concesionaria del aeropuerto, no proporciona información desagregada regularmente.
+
+==== Ferrocarril ====
+{{AP|Cercanías Murcia/Alicante|Estación de Alicante-Terminal}}
+[[Archivo:Estacion-Alicante-Terminal-ADIF.jpg|miniatura|Estación de Alicante-Terminal]]
+En el año 2023, hay tres líneas en funcionamiento que conectan la ciudad con sus alrededores y poblaciones cercanas. Estas líneas de cercanías están gestionadas por dos operadores diferentes. Uno es [[Ferrocarriles de la Generalidad Valenciana|FGV]] que, a través de su marca comercial TRAM de Alicante, conecta la capital con Denia, pasando por Benidorm y otras poblaciones costeras. El otro operador es [[Renfe]], entidad pública empresarial dependiente del Ministerio de Transportes, Movilidad y Agenda Urbana, que pone a disposición de los usuarios trenes de cercanías en la mayoría de grandes ciudades españolas, dando servicio con dos líneas y contando con tres estaciones en el término municipal de Alicante: [[estación de Alicante-Terminal]] (C1 y C3), [[estación de San Gabriel]] (C1) y [[estación de Universidad de Alicante]] (C3).
+
+* Alicante – Benidorm (Transbordo) - Denia (operado por FGV).<ref>{{cita web|url=https://www.tramalacant.es/wp-content/uploadsTram/2023/01/Plano-zonal-tarifario-TRAM-Alacant.pdf|título=Plano zonal|fechaacceso=22 de abril de 2023|sitio web=TRAM}}</ref>
+* Alicante - Murcia (línea C-1 Renfe).<ref name="Map">{{cita web|url=https://www.renfe.com/es/es/cercanias/cercanias-murcia-alicante/mapas|título=Mapa de líneas|fechaacceso=22 de abril de 2023|sitio web=Renfe}}</ref>
+* Alicante – Universidad - San Vicente del Raspeig (línea C-3 Renfe).<ref name="Map" />
+
+Además de las líneas de cercanías, Alicante también cuenta con varias líneas de larga distancia:
+* [[Alta Velocidad Española|AVE]]: Alicante – Villena/Albacete/Cuenca - Madrid.<ref>{{cita web|url=https://www.renfe.com/es/es/experiencias/rutas/alicante-madrid|título=Tren Alicante-Madrid|fechaacceso=22 de abril de 2023|sitio web=Renfe}}</ref>
+* Tren [[Alvia]]: Alicante – Galicia/Asturias/Cantabria.<ref>{{cita web|url=https://www.renfe.com/es/es/experiencias/rutas/alicante-leon|título=Tren Alicante-León|fechaacceso=22 de abril de 2023|sitio web=Renfe}}</ref>
+* Tren [[Euromed]]: Alicante – Valencia/Castellón/Tarragona - Barcelona.<ref>{{cita web|url=https://www.renfe.com/es/es/experiencias/rutas/alicante-barcelona|título=Euromed Alicante-Barcelona|fechaacceso=22 de abril de 2023|sitio web=Renfe}}</ref>
+* Tren [[Talgo (Renfe)|Talgo]]: Murcia – Orihuela/Elche - Alicante – Elda y Petrel/Villena/Játiva/Valencia/Sagunto/Castellón/Benicásim/Oropesa/Benicarló y Peñíscola/Vinaroz/La Aldea, Amposta y Tortosa/Cambrills/Tarragona - Barcelona.<ref>{{cita web|url=https://www.renfe.com/es/es/viajar/informacion-util/mapas-y-lineas/ave-y-larga-distancia|título=Mapa de líneas AVE y Larga Distancia|fechaacceso=22 de abril de 2023|sitio web=Renfe}}</ref>
+
+Finalmente, en 2023 está en marcha la incorporación paulatina a la ruta Madrid-Alicante de los nuevos trenes rápidos 'low cost'. El 27 de marzo de 2023 se inauguró el primer servicio de este tipo con la marca [[Renfe Avlo|Avlo]], a la que seguirán otros operadores.<ref>{{Cita noticia|periódico=La Vanguardia|título=Llega el primer 'low cost' a Alicante, que conecta Madrid y el Mediterráneo|url=https://www.lavanguardia.com/vida/20230327/8855782/llega-primer-low-cost-alicante-conecta-madrid-mediterraneo.html|fecha=27 de marzo de 2023|fechaacceso=22 de abril de 2023}}</ref>
+
+=== Aguas ===
+El [[Ayuntamiento de Alicante]] tiene responsabilidades en dos áreas cruciales: el suministro de [[agua potable]] y el [[tratamiento de aguas residuales]], ambas gestionadas por [[Aguas de Alicante]], una empresa municipal. El ayuntamiento supervisa la [[Red de saneamiento|red de alcantarillado]] y determina las tarifas asociadas al servicio.<ref>{{Cita web|url=https://www.miteco.gob.es/es/agua/temas/saneamiento-depuracion/marco-competencial/administracion-local.html|título=Competencias de saneamiento de los Municipios|fechaacceso=2023-10-13|sitioweb=www.miteco.gob.es|idioma=es}}</ref><ref>{{Cita web|url=https://www.aguasdealicante.es/|título=Inicio - Aguas de Alicante|fechaacceso=2023-10-13|sitioweb=www.aguasdealicante.es}}</ref>
+
+== Cultura ==
+[[Archivo:Fachada principal del Museo Arquológico Provincial de Alicante.jpg|miniatura|[[Museo Arqueológico de Alicante]] ]]
+
+=== Patrimonio ===
+{{AP|Museos de Alicante}}
+[[Archivo:Mercado de Alicante.jpg|miniatura|Mercado Central de Abastos]]
+* [[Basílica de Santa María (Alicante)|Basílica de Santa María]] (siglos {{Siglo|XIV}}-{{Siglo|XVI}}). Construida en estilo [[arquitectura gótica|gótico]], fue levantada sobre el solar de la antigua mezquita mayor y se trata del templo más antiguo de la ciudad. Destacan su altar mayor, de estilo [[rococó]], y su portada, de estilo [[Arquitectura barroca|barroco]], ambas del {{Siglo|XVIII||s}}.<ref>{{cita web|url=https://www.alicante.es/es/patrimonio-cultural/iglesia-santa-maria|título=Iglesia de Santa María|fecha=27 de octubre de 2014|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+* [[Casa consistorial de Alicante]] ({{Siglo|XVIII||s}}). Edificio que alberga la sede del Ayuntamiento de Alicante. Se trata de un edificio de estilo [[arquitectura barroca|barroco]], punto de referencia para la medición de la [[altitud]] sobre el nivel del mar de cualquier lugar de España.<ref>{{cita web|url=https://www.alicante.es/es/patrimonio-cultural/ayuntamiento-alicante|título=Ayuntamiento de Alicante|fecha=27 de octubre de 2014|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+* [[Museo de Arte Contemporáneo de Alicante|Casa de La Asegurada]] ({{Siglo|XVII||s}}). Construcción civil más antigua de la ciudad, fue edificada en 1685 en estilo [[arquitectura barroca|barroco]]. Se encuentra en la misma plaza que la Basílica de Santa María y actualmente alberga el Museo de Arte Contemporáneo de Alicante.<ref>{{cita web|url=https://www.alicante.es/es/patrimonio-cultural/casa-asegurada|título=Casa de La Asegurada|fecha=6 de noviembre de 2014|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+* [[Castillo de San Fernando (Alicante)|Castillo de San Fernando]] ({{Siglo|XIX||s}}). Fue construido en 1813 para defender la ciudad de la invasión [[Guerra de Independencia española|napoleónica]]. En la actualidad está pendiente de rehabilitación.<ref>{{cita web|url=https://www.alicante.es/es/patrimonio-cultural/castillo-san-fernando|título=Castillo de San Fernando|fecha=6 de noviembre de 2014|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+* [[Castillo de Santa Bárbara]] (siglos {{Siglo|XIV}}-{{Siglo|XVIII}}). Situado en la parte más alta del monte [[Benacantil]], domina toda la [[Huerta de Alicante]] y desde él se divisa la [[isla de Tabarca]]. Antiguo castillo árabe, fue reconstruido por los cristianos y consta de tres recintos de los siglos {{Siglo|XIV}}, {{Siglo|XVI}} y {{Siglo|XVIII}}.<ref>{{cita web|url=https://www.alicante.es/es/patrimonio-cultural/castillo-santa-barbara|título=Castillo de Santa Bárbara|fecha=30 de noviembre de 2022|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+[[Archivo:Palau de la Diputació d'Alacant.JPG|miniatura|Palacio provincial, sede de la Diputación de Alicante]]
+* [[Concatedral de San Nicolás de Bari]] (siglos {{Siglo|XV}}-{{Siglo|XVII}}). Edificada también sobre los restos de otra mezquita, es de estilo [[arquitectura del Renacimiento|renacentista]] [[herreriano]]. Sobria en su aspecto exterior, su construcción se realizó entre 1616 y 1662, aunque su claustro, más antiguo, data del {{Siglo|XV||s}}. Fue elevada como [[concatedral]] en 1959, aunque la sede catedralicia es la santa iglesia catedral del Salvador de [[Orihuela]].<ref>{{cita web|url=https://www.alicante.es/es/patrimonio-cultural/concatedral-san-nicolas|título=Concatedral de San Nicolás|fecha=27 de octubre de 2014|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+* [[Convento de la Preciosísima Sangre de Cristo (Alicante)|Convento de la Preciosísima Sangre]] ({{Siglo|XVIII||s}}). Comenzado en 1732, sus obras se prolongaron hasta comienzos del {{Siglo|XIX||s}}. En este convento se custodia la virgen procesional más antigua de la ciudad, «La Marinera» (la primera representación mariana de la ciudad la podemos encontrar en la Basílica de Santa María), una talla en piedra del {{Siglo|XIV||s}}.<ref>{{cita web|url=https://www.comunitatvalenciana.com/es/alacant-alicante/alacant-alicante/monumentos/monasterio-de-la-preciosisima-sangre-de-cristo|título=Monasterio de la preciosísima sangre de Cristo|fechaacceso=22 de abril de 2023|sitio web=Comunitat Valenciana}}</ref><ref>{{Cita noticia|periódico=Alicante Plaza|título=Compromís critica que todavía no haya proyecto para el Convento de las Monjas de la Sangre|url=https://alicanteplaza.es/compromis-critica-que-todavia-no-haya-proyecto-para-el-convento-de-las-monjas-de-la-sangre|fecha=26 de febrero de 2022|fechaacceso=22 de abril de 2023}}</ref>
+* [[Palacio Provincial de Alicante|Edificio de la Diputación Provincial de Alicante]] ({{Siglo|XX||s}}). Palacio de corte [[Arquitectura neoclásica|neoclásico]], fue abierto en 1931 e inaugurado por el presidente de la República [[Niceto Alcalá Zamora]] en 1932.<ref>{{cita web|url=https://www.alicante.es/es/patrimonio-cultural/diputacion-provincial-alicante|título=Diputación Provincial de Alicante|fecha=27 de octubre de 2014|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+* [[Isla de Tabarca]], declarada conjunto histórico-artístico en 1964. Destacan la muralla con sus tres puertas, la iglesia de San Pedro y San Pablo, la Casa del Gobernador, la torre de San José y el faro.<ref>{{cita web|url=https://www.alicante.es/es/contenidos/reserva-marina-tabarca|título=Reserva Marina de Tabarca|fecha=15 de noviembre de 2016|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+* [[Lonja del Pescado (Alicante)|Lonja del Pescado]] ({{Siglo|XX||s}}). De principios del {{Siglo|XX||s}}, es un edificio de carácter industrial de estilo [[Arquitectura historicista|historicista]], que integra detalles ornamentales neo-árabes. Sirve desde 1992 como sala de exposiciones.<ref>{{cita web|url=https://www.alicante.es/es/patrimonio-cultural/lonja-del-pescado|título=Lonja del Pescado|fecha=29 de febrero de 2016|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+[[Archivo:Plaza de Toros Alicante.jpg|miniatura|Puerta grande de la plaza de toros]]
+* Lucentum, solar en la [[Albufereta]] donde se encuentran los restos arqueológicos de la ciudad [[ibero]]-[[Imperio romano|romana]] de [[Lucentum]], que data de los siglos {{Siglo|IV|a}} al {{Siglo|III|d}} Declarada Monumento Histórico-Artístico en el año 1961.<ref>{{cita web|url=https://www.marqalicante.com/Paginas/es/Tossal-de-Manises-P20-M10.html|título=Tossal de Manises|fechaacceso=22 de abril de 2023|sitio web=MARQ Museo Arqueológico de Alicante}}</ref>
+* [[Mercado Central de Alicante]] ({{Siglo|XX||s}}). De estilo [[regionalismo|regionalista]], fue construido entre 1911 y 1921 sobre la antigua plaza de [[Balmes]].<ref>{{cita web|url=https://www.alicante.es/es/patrimonio-cultural/mercado-central|título=Mercado Central|fecha=27 de octubre de 2014|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+* [[Monasterio de la Santa Faz (Alicante)|Monasterio de la Santa Faz]] ({{Siglo|XV||s}}). Situado 5&nbsp;km al norte del casco urbano, es de estilo [[arquitectura barroca|barroco]]. Cada año, el segundo jueves después de [[Semana Santa]] se produce una multitudinaria peregrinación que parte desde San Nicolás hasta este monasterio.<ref>{{cita web|url=https://www.alicante.es/es/patrimonio-cultural/monasterio-santa-faz|título=Monasterio de la Santa Faz|fecha=18 de noviembre de 2014|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+* Palacio del Portalet ({{Siglo|XVIII||s}}). Alberga un centro de interpretación del propio edificio, la Colección de Guitarras Españolas Romanillos-Harris, y la exposición permanente ''Alicante Monumental, de la Vila Nova a la Vila Vella'' que recorre el casco antiguo, a través de siete edificios históricos.<ref>{{cita web|url=https://www.alicante.es/es/patrimonio-cultural/palacio-del-portalet-lab15|título=Palacio del Portalet|fecha=27 de enero de 2022|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+* [[Museo de Bellas Artes Gravina|Palacio Gravina]] ({{Siglo|XVIII||s}}). Construido entre 1748 y 1808 como palacio del conde de Lumiares, actualmente alberga el [[Museo de Bellas Artes Gravina]], dedicado a la pintura y escultura regionales de los siglos {{Siglo|XVI}} a principios del {{Siglo|XX}}.<ref>{{cita web|url=https://www.alicante.es/es/patrimonio-cultural/palacio-gravina|título=Palacio Gravina|fecha=27 de octubre de 2014|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+* Palacio Maisonnave-Archivo municipal ({{Siglo|XVIII||s}}). Casa palaciega situada en el casco antiguo, en la planta baja se han encontrado restos de una necrópolis tardorromana.<ref>{{cita web|url=https://www.alicante.es/es/patrimonio-cultural/palacio-maisonnave-archivo-municipal|título=Palacio Maisonnave. Archivo Municipal|fecha=5 de diciembre de 2017|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+* [[Plaza de toros de Alicante]] ({{Siglo|XIX||s}}). Fue construida en 1848, siendo reformada en 1888, cuando adquirió su aspecto actual.<ref>{{cita web|url=https://www.alicanteturismo.com/plaza-de-toros/|título=Plaza de Toros de Alicante|fechaacceso=22 de abril de 2023|sitio web=Turismo-Ayuntamiento de Alicante}}</ref>
+* [[Teatro Principal (Alicante)|Teatro Principal de Alicante]] ({{Siglo|XIX||s}}). Edificio de estilo [[Arquitectura neoclásica|neoclásico]], fue inaugurado en 1847.<ref>{{cita web|url=https://www.alicante.es/es/patrimonio-cultural/teatro-principal|título=Teatro Principal|fecha=20 de marzo de 2015|fechaacceso=22 de abril de 2023|sitio web=Ayuntamiento de Alicante}}</ref>
+* [[Torres de defensa (Huerta de Alicante)|Torres de Defensa de la Huerta de Alicante]] (siglos {{Siglo|XV}}-{{Siglo|XVII}}). Baluartes defensivos levantados en la Huerta de Alicante para defenderse de los ataques de los piratas berberiscos. En la actualidad se conservan poco más de 20 torres. Algunas de ellas son de gran belleza, como la de la Verónica, la de Reixes o la de Bonanza. Están declaradas [[bien de interés cultural (España)|bien de interés cultural]] con la categoría de monumento, lo que no ha impedido que algunas estén en ruinas.<ref>{{cita web|url=https://www.alicanteturismo.com/torres-de-la-huerta-alicante/|título=Un paseo por las Torres de la Huerta|fechaacceso=22 de abril de 2023|sitio web=Turismo-Ayuntamiento de Alicante}}</ref>
+
+=== Museos, archivos y bibliotecas ===
+{{AP|Museos de Alicante}}
+{{Lista de columnas|2|
+* [[Museo Arqueológico de Alicante]]<ref>{{Cita web|url=http://www.marqalicante.com |título=Museo Arqueológico de Alicante}}</ref>
+* [[Museo de Arte Contemporáneo de Alicante]]
+* [[Museo de Bellas Artes Gravina]]
+* [[Museo Volvo Ocean Race]]
+* [[Museo de arte bizantino del monasterio de la Trinidad]]
+* [[Museo Nueva Tabarca]]
+}}
+
+=== Teatros y auditorios ===
+[[Archivo:Alicante - Teatro Principal 4.jpg|miniatura|[[Teatro Principal de Alicante]] ]]
+{{Lista de columnas|2|
+* [[Teatro Principal de Alicante|Teatro Principal]]
+* [[Auditorio de la Diputación de Alicante]]
+* [[Teatro Arniches (Alicante)|Teatro Arniches]]
+* Auditorio de la Concha de la Explanada
+* Auditorio de la Casa de la Música, en el centro cultural Las Cigarreras
+* Centro cultural Imaginalia<ref>{{Cita web|url=http://www.centroimaginalia.org/ |título=Centro Imaginalia|fechaacceso= 16 de junio de 2015}}</ref>
+}}
+
+=== Eventos culturales ===
+{{Lista de columnas|2|
+* Festival de música Marearock
+* [[Festival de Cine de Alicante]]
+* [[Festival de Música Contemporánea de Alicante]]
+* Salón del Manga de Alicante
+* Muestra de Teatro de Autores Contemporáneos, en noviembre
+* Alicante a Escena, en septiembre
+* Festival Internacional de Títeres Festitíteres, en diciembre
+* Festival de Música de Alicante
+* Veladas Musicales en la Casa de la Música
+* Festival de Verano Músicas del Mundo
+* Festival Alacant Rock, en julio y agosto
+* Festival Folclórico Internacional
+* Alicante Medieval, en junio
+}}
+
+=== Fiestas y tradiciones ===
+[[Archivo:Hoguera carolinas altas 2006 alicante.jpg|miniatura|Fiestas de 2006]]
+Las [[Hogueras de Alicante|hogueras de San Juan]] son las fiestas mayores y oficiales de Alicante, declaradas de Interés Turístico Internacional desde 1984, siendo sus orígenes muy remotos ya que la costumbre de quemar objetos, bailando en torno a una hoguera con la llegada del [[solsticio de verano]], se pierde en la noche de los tiempos.
+
+Como tales fiestas organizadas con las peculiaridades actuales datan de 1928, siendo su impulsor José María Py y Ramírez de Cartagena. Con el pregón se dan por iniciados estos festejos, plantándose las hogueras, monumentos artísticos policromados de cartón piedra y madera de profunda carga satírica, en la noche del 20 de junio, quemándose cuatro días después tras lanzarse desde lo alto del monte Benacantil, donde se encuentra el [[castillo de Santa Bárbara (Alicante)|castillo de Santa Bárbara]], una monumental palmera de fuegos artificiales que es visible desde gran parte de la ciudad.
+
+A lo largo de los días de fiesta hay una extensísima programación de actos tales como [[pasacalles]], cabalgatas, ofrendas, corridas de toros, actuaciones musicales, campeonatos deportivos y un largo etcétera, viviéndose la fiesta en la calle donde la gente puede comer, cenar y bailar en las ''barracas'' y ''racós'', degustando la típica [[coca amb tonyina|coca de atún]] y las [[breva]]s. La fiesta cuenta con sus máximas representantes, la ''[[Bellea del Foc]]'', y sus seis damas de honor elegidas entre las que fueron «bellezas» de cada uno de los distritos y son la representación viva de la fiesta. En los días posteriores a la [[cremá]] de las hogueras (hasta el 29 de junio, día de los santos Pedro y Pablo) tiene lugar un concurso de fuegos artificiales y tracas luminosas que se disparan desde la [[playa del Postiguet]].
+
+* [[Semana Santa Alicantina]]. Cuenta con más de treinta cofradías que realizan sus procesiones desde el Domingo de Ramos hasta el de Resurrección. Destacan algunas tallas como la Virgen de las Angustias (Mare de Déu de la Penya) de [[Salzillo]] y la Virgen de la Soledad «La Marinera», que es la más antigua de la ciudad. Las procesiones más conocidas son la del [[Domingo de Ramos]] (''La burrita'') en la que participan muchos ciudadanos, la de Santa Cruz, en miércoles, con más de mil cofrades y cuatro pasos, siendo el más valioso el del Descendimiento. Cabe destacar las tallas del Ecce-Homo y la Virgen de la Amargura. La primera es la presentación al pueblo, y está compuesto de cristo, un centurión romano, un sayón y Pilatos. La escena es idéntica a la de Sevilla pero con menos figuras, ya que son del mismo autor, Don Antonio Castillo Lastrucci. El paso es llevado a costal, el estilo sevillano. La imagen de la virgen también es obra del citado autor y es de estilo sevillano. Otras tallas de esete mismo autor son el Cristo del Gran Poder y la Virgen de la Esperanza que también son llevados a costal y realizan su estación de penitencia el miércoles santo.
+* [[Romería de Santa Faz|Romería de la Santa Faz]]. Es una [[romería]] de ocho kilómetros, con cinco siglos de antigüedad, que comienza en la concatedral de San Nicolás (la religiosa) o la casa consistorial (cívica) y termina en el [[Monasterio de la Santa Faz (Alicante)|Monasterio de la Santa Faz]], donde se venera un relicario que contiene un trozo de tela con las marcas de la faz de Cristo. Esta reliquia fue traída por el sacerdote de [[San Juan de Alicante]], [[Mosén Pedro Mena]] en el {{Siglo|XV||s}}. Se celebra el segundo jueves después de [[Semana Santa]], y suelen participar más de 300&nbsp;000 personas, siendo la segunda romería más importante de España, por detrás de la del Rocío.
+* [[Moros y Cristianos de Alicante]]. Las fiestas de [[Moros y Cristianos]] de la ciudad de Alicante, a diferencia de las que se celebran en otras localidades de la provincia donde se vuelca toda la población, solo se celebran en cinco barrios: [[Villafranqueza]], del 12 al 19 de marzo; [[San Blas (Alicante)|San Blas]], del 19 al 22 de julio; [[El Rebolledo|Rebolledo]], del 29 de junio al 2 de julio; [[Altozano-Conde Lumiares|Altozano]], del 12 al 16 de agosto y [[Benalúa (Alicante)|barrio Miguel Hernández]],<ref>{{Cita noticia|apellidos=Martín |nombre=Sonia |título=La Plaza de la División Azul pasará a llamarse de la Igualdad |url=http://cadenaser.com/emisora/2016/11/03/radio_alicante/1478175779_454015.html |fecha=3 de noviembre de 2016 |fechaacceso=13 de diciembre de 2016|periódico=Cadena SER}}</ref> del 24 al 28 de agosto. Las fiestas suelen comenzar con el ''Aviso de fiesta'', un desfile con trajes de gala, que da paso a la ''Noche de la Olla'', en la que se realiza un pregón. Los actos (como las ''Dianas'' y las ''Despertàs'') y los desfiles (las ''Entradas'') conducen a la ''[[embajada (Moros y Cristianos)|Embajada]]'' y el ''Alardo'', representaciones en las que bando cristiano «vence» simbólicamente al moro. El punto final lo pone la ''Retreta'', un desfile en tono humorístico. Desde 1993 existe la Federación Alicantina de Moros y Cristianos. Su objetivo es conseguir metas conjuntas a partir de los esfuerzos de los cinco barrios que celebran las fiestas.
+* [[Porrate de San Antón]]. Cabe también destacar la fiesta que se celebra todos los años en el barrio de San Antón del 13 al 20 de enero en honor de san Antonio (Sant Antoni del Porquet), su patrón, el Porrate de San Antón. Esta tradición cumple el año 2010 su V centenario, ya que allá por el 1510, cuando Alicante eran dos barrios a las faldas del castillo, el Raval Roig y San Antón, los padres dominicos llamaban porrate al trueque de los cerdos que ellos criaban por otros animales. Ese año comenzó una tradición que hoy, casi 500 años después, se mantiene más viva que nunca. Y todo gracias a los vecinos del barrio, que hacen posible que la celebración más antigua de la ciudad siga vigente centenario tras centenario.
+* San Nicolás y la Navidad. Alicante prepara la celebración de san Nicolás de Barí, patrón de la ciudad, el domingo anterior a su festividad con la bendición y presentación de los niños ante su imagen en la iglesia concatedral de su mismo nombre,<ref>{{cita web|url=https://concatedralalicante.com/|título=Concatedral de Alicante}}</ref> situada en la plaza del Abad Penalva.<ref>{{cita web|url=http://www.alicanteblog.es/2007/01/catedral-de-san-nicols.html|título=Catedral de San Nicolás|año=2007}}</ref> Se celebra una misa solemne la mañana del día 6 de diciembre, seguida de la tradicional procesión cívico-religiosa con la imagen de [[Nicolás de Bari|San Nicolás]], custodiada por escolta de gala, estando encabezada por los [[gigantes y cabezudos]] acompañados por una [[Colla (música)|colla]], seguidos de los [[Silbato|xiuleters]], una representación de san Nicolás a caballo que reparte juguetes y caramelos entre los pequeños, la Junta Mayor de hermandades y cofradías de [[Semana Santa]] y demás autoridades, cerrando la misma la banda de música municipal.<ref>{{cita web|url=http://www.youtube.com/watch?v=MnsEQEiGT6U|título=Procesión de San Nicolás. Alicante 2009|publicación=Actualidad Fallera}}</ref><ref>{{Enlace roto|1=http://www.comunitatvalenciana.com/ag/alacant/alicante/fiestas-de-san-nicolas-de-bari-en-alicante-2011-0 |2=http://www.comunitatvalenciana.com/ag/alacant/alicante/fiestas-de-san-nicolas-de-bari-en-alicante-2011-0 |bot=InternetArchiveBot }}</ref> Durante las festividades navideñas destaca además la actividad que desarrolla desde 1959 la Asociación de Belenistas de Alicante, instalando belenes monumentales en la casa consistorial, la plaza de La Montañeta, Caja Mediterráneo y una gran exposición belenista en el palacio de la [[Diputación Provincial de Alicante]]. También organiza concursos de belenes en la capital y la provincia, concurso escolar de cartas a los [[Reyes Magos]], el Pregón de Navidad, conciertos navideños, etc. Por esta labor, clamorosamente acogida por alicantinos y forasteros, la Asociación de Belenistas de Alicante ha sido la primera asociación belenista declarada de «utilidad pública» por el Ministerio del Interior en 1977.
+* Procesión cívica en honor a los Mártires de la Libertad. Cada mes de febrero en el barrio de [[Villafranqueza]], se celebra la tradicional procesión cívica en honor a los Mártires de la Libertad, militares liberales capitaneados por [[Pantaleón Boné]], que fueron fusilados el 14 de febrero de 1844 en la tapia del Panteón de los Guijarro. Trágicos y heroicos hechos históricos en defensa de las libertades que el catedrático y compositor alicantino [[Miguel Brotóns]] recreó musicalmente en su oda y poema sinfónico con título ''Mártires de la Libertad''.<ref>{{Cita web|url=https://www.lasprovincias.es/v/20100221/alicante/libertad-como-estandarte-20100221.html|título=La libertad como estandarte|fechaacceso=2022-08-10|fecha=2010-02-21|sitioweb=Las Provincias|idioma=es-ES}}</ref><ref>{{Cita web|url=https://www.informacion.es/alicante/2010/02/20/procesion-civica-villafranqueza-recordar-martires-7207528.html|título=Procesión cívica en Villafranqueza para recordar a los Mártires de la Libertad|fechaacceso=2022-08-10|fecha=2010-02-20|sitioweb=Información|idioma=es}}</ref><ref>{{Cita web|url=https://datos.bne.es/obra/XX5564708.html|título=Mártires da liberdade|fechaacceso=2022-08-10|sitioweb=datos.bne.es|idioma=es}}</ref>
+* [[Carnaval de Alicante]]. Es denominado popularmente «Carnaval Ramblero» debido a la alta concentración de gente que se produce en la Rambla; además de distintas fiestas de verano en diferentes barrios.
+
+=== Dialecto valenciano alicantino ===
+{{AP|Idioma valenciano}}
+[[Archivo:Alacantí.svg|miniatura|Distribución geográfica del dialecto valenciano alicantino]]
+El valenciano alicantino<ref>Carles Segura Llopes, ''Variació dialectal i estandardització al Baix Vinalopó'', Universitat de València, Biblioteca Sanchís Guarner, València, 2003. ISBN 84-8415-555-2.</ref><ref>[http://reocities.com/SoHo/cafe/9308/dialacant.html El valencià alacantí] {{Wayback|url=http://reocities.com/SoHo/cafe/9308/dialacant.html |date=20140517132725 }} dins de l'[http://reocities.com/SoHo/cafe/9308/alvintr.html Atlas lingüístic del valencià] {{Wayback|url=http://reocities.com/SoHo/cafe/9308/alvintr.html |date=20130730100404 }}</ref> es el subdialecto del extremo sur, en la comarca del [[Campo de Alicante]] y alrededores. Sus características son:
+* Se enmudece la /i/ delante de palatal fricativa sorda de modo que ''caixa'' («caja») y ''peix'' se articulan ['kaʃa] y ['peʃ] con el sonido /ʃ/ con que los rioplatenses pronuncian actualmente la <ll>.
+* La /r/ final es inestable en toda la zona y suele enmudecerse en la zona interior, igual que en valenciano septentrional y en catalán general.
+* La tendencia a elidir la /d/ intervocálica es muy acusada: ''roda'' («rueda») > ''roa'', ''la dona'' («la mujer») > ''la ona'', ''cada > ca'', ''cadira'' (silla) > ''caira'', ''vida > via'', ''grenyuda > grenyua'', etc.
+* La tendencia a elidir otras consonantes intervocálicas como /r/ o /s/: ''arbre'' («árbol») > ''abre'', ''vellesa'' («vejez») > ''vellea''.
+* Los artículos ''les'' y ''els'' suenan ambos ''es'': ''es vaques'' por ''les vaques'' («las vacas»).
+* El adverbio de lugar ''ací'' (valenciano general) se dice ''aquí'' y el pronombre demostrativo ''açò'' se dice ''astò''.
+* Contiene gran cantidad de castellanismos como: ''assul'' (por ''blau''), ''mueble'' (por ''moble''), ''llimpiar'' (por ''netejar''), ''gafes'' (por ''ulleres''), ''ha hi'' (por ''hi ha'').
+* Mantiene muchos arcaísmos desaparecidos en otros lugares: ''denans/ans'' (por ''abans'', sustituido en el resto del valenciano por el castellanismo «antes»), ''devers'' (por ''cap a''), ''dintre'' (por ''dins''), ''maití'' (por ''matí'').
+
+=== Medios de comunicación ===
+
+==== Publicaciones ====
+{{Lista de columnas|2|
+* ''Alicante Plaza'' (edición local y provincial)
+* ''Alicante Press'' (edición local)
+* ''[[Diario Información]]'' (edición local)
+* ''Más Alicante''
+* ''[[Superdeporte]]''{{Cita requerida}}
+* ''[[ABC (periódico)|ABC]]'' (edición provincial)
+* ''[[El Mundo (España)|El Mundo]]'' (edición provincial)
+* ''Alicante Actualidad'' (edición local y provincial)
+* ''La Crónica Virtual'' (edición local y provincial)
+* ''Mundo Alicante'' (edición provincial)
+* ''Costa Blanca News'' (en inglés)
+* ''Costa Blanca Nachtritten'' (en alemán)
+* ''Som de Foc'' (edición provincial)
+}}
+
+==== Radio ====
+{{Lista de columnas|2|
+* [[esRadio]] Alicante (107.4 FM)
+* [[À. ràdio|À Punt Radio]] Alicante (96.5 FM)
+* [[SER]] Alicante (91.7 FM/1008 OM)
+* [[Radio Marca]] Alicante (96.8 FM)
+* [[Onda Cero (España)|Onda Cero]] Alicante (106.5 FM)
+* [[Europa FM]] Alicante (94.0 FM)
+* Esencia FM Alicante (90.7 FM)
+* [[COPE]] Alicante (89.6 FM/882 OM)
+* [[Cadena 100]] Alicante (95.6 FM)
+* [[Rock FM]] Alicante (98.1 FM)
+* Rus Radio Alicante (90.4 FM)
+* [[Kiss FM (España)|Kiss FM]] Alicante (89.2 FM)
+* [[Los 40 (España)|LOS40]] Alicante (91.0 FM)
+* [[Cadena Dial]] Alicante (93.2 FM)
+* [[SER]]+ Alicante (90.0 FM)
+* [[ABC Punto Radio]] Alicante (107.0 FM)
+* Emisora a otorgar por la GVA (102.7 FM)
+* [[RNE1]] Alicante (105.2 FM/729 OM)
+* [[Radio Clásica]] Alicante (99.4 FM)
+* [[RNE3]] Alicante (97.1 FM)
+* [[RNE5]] Alicante (103.6 FM/936 OM)
+* laFLAMENCA Alicante (104.0 FM)
+* Motiva Alicante (105.0 FM/94.5 FM)
+* Activa FM Alicante (105.5 FM)
+* MuyBuena Alicante (105.8 FM)
+* Bikini FM Alicante (106.8 FM)
+* [[Loca FM (España)]] Alicante (103.2 FM)
+}}
+
+==== Televisión ====
+En Alicante se reciben todos los canales de ámbito nacional, tales como los del grupo [[RTVE]] ([[La 1]], [[La 2]], [[Teledeporte]]), las del grupo [[Atresmedia]] ([[Antena 3]] entre otras) y el grupo [[Mediaset España]] (con [[Telecinco]] como canal enseña).
+
+Además también existen algunos canales de ámbito provincial, comarcal y autonómico, que son los siguientes:
+{{Lista de columnas|2|
+* [[À Punt]] (cadena autonómica pública valenciana)
+* Información TV (cadena provincial)
+* Alacantí TV (cadena comarcal)
+* [[Popular TV|La 8 Mediterráneo]] (cadena autonómica privada)
+* Intercomarcal TV (cadena comarcal)
+* 12TV (cadena provincial)
+* La 8 (cadena provincial)
+}}
+
+== Deporte ==
+A pesar de ser el [[fútbol]] el deporte predominante, los mayores éxitos deportivos de la ciudad provienen de otros deportes o deportistas. Así, se han obtenido éxitos nacionales e internacionales en deportes como el [[balonmano]] o el [[baloncesto]]; sin embargo, en deportes individuales se han alcanzado mejores resultados. Así, Alicante ha sido lugar de nacimiento o de residencia de una veintena de deportistas que han participado en los [[Juegos Olímpicos]]. El ayuntamiento organiza anualmente el [[Trofeo Ayuntamiento de Alicante]] para premiar a los deportistas de la ciudad más destacados. En el año 2004 la ciudad de Alicante fue la [[Capital Europea del Deporte]].
+
+==== Alicantinos olímpicos ====
+[[Archivo:Miriam Blasco (mural en Valladolid).jpg|miniatura|[[Miriam Blasco]], alicantina de adopción, fue la primera medallista olímpica española]]
+
+Es quizá [[José Antonio Chicoy]], que disputó la final de 4x100 estilos de [[natación]] de los [[Juegos Olímpicos de México 1968|Juegos de México]] en 1968 el que inició la relevante participación de alicantinos en los Juegos Olímpicos. Pero no fue hasta los [[Juegos Olímpicos de Moscú 1980|Juegos de Moscú]] en 1980 y [[Juegos Olímpicos de Los Ángeles 1984|Los Ángeles]] 1984 cuando [[Domingo Ramón]] consiguió un cuarto y un sexto puesto respectivamente en [[atletismo]] ([[3000&nbsp;m obstáculos]]).
+
+En los [[Juegos Olímpicos de Barcelona 1992]], fueron cuatro los deportistas alicantinos participantes y, además, obtuvieron medalla por primera vez: [[Miriam Blasco]], medalla de oro en [[judo]] y primera medallista olímpica española; [[Francisco Sánchez Luna|Francisco «Kiko» Sánchez]], medalla de oro en [[vela (deporte)|vela]], 470 masculino; [[Carolina Pascual]], medalla de plata en [[gimnasia rítmica]]; y [[Francisco Nicolás Veza Fragoso|Francisco Veza «Paqui»]], medalla de oro en [[fútbol]]. Además, [[Rosabel Espinosa]] formó parte como suplente del equipo nacional de gimnasia rítmica.<ref>{{cita web|url=https://web.archive.org/web/20091211013851/http://clubeca.es/tecnicos.html |título=Equipo Técnico|publicación=Escuela de Competición de Alicante}}</ref>
+
+En los [[Juegos Olímpicos de Atlanta 1996|Juegos de Atlanta]] de 1996, las gimnastas [[Marta Baldó]], nacida en Villajoyosa, y [[Estela Giménez]], alicantina de adopción (ambas del [[Club Atlético Montemar]]), lograron la medalla de oro en la competición de [[gimnasia rítmica]] por conjuntos; [[Juan Escarré]] obtuvo medalla de plata en [[hockey sobre hierba]] y la torrellanera [[Isabel Fernández Gutiérrez|Isabel Fernández]] obtuvo medalla de bronce en judo. En los siguientes Juegos Olímpicos, [[Juegos Olímpicos de Sídney 2000|Sídney]] 2000, Isabel volvió a obtener una medalla, esta vez de oro. En los [[Juegos Olímpicos de Atenas 2004]], Fernández fue abanderada del equipo español y obtuvo un quinto puesto, lo que le otorgó el diploma olímpico. En los [[Juegos Olímpicos de Río de Janeiro 2016|Juegos Olímpicos de Río 2016]], la gimnasta rítmica [[Alejandra Quereda]] logró la medalla de plata en la competición por conjuntos.
+
+==== Equipos deportivos ====
+
+===== Balonmano =====
+El balonmano es el deporte en el que más éxitos se ha conseguido en la ciudad de Alicante. El equipo histórico y ya desaparecido fue el [[Club Balonmano Calpisa]]. Entre 1975 y 1980 obtuvo cuatro títulos de Liga consecutivos (1975, 1976, 1977 y 1978), cuatro títulos de Copa (1975, 1976, 1977 y 1980) y una Recopa de Europa (1980). Posteriormente, el club cambió de patrocinador y de denominación en varias ocasiones, pasando a llamarse Tecnisa, Tecnisán (con la que obtuvo otra Copa del Rey en 1986) y Helados Alacant. En 1993 se marcharía el equipo a Benidorm desapareciendo la élite del balonmano en Alicante. Posteriormente surgieron diversos equipos como el Puerto de Alicante o el C.B. Estudiantes que acabaría desapareciendo bajo la denominación de Alicante-Costablanca. Disputaba sus partidos en el pabellón que ahora lleva el nombre del que fuera jugador y entrenador [[Pitiu Rochel]].
+
+A día de hoy, el equipo más representativo en este deporte es el [[Mar Alicante]], equipo que cerca estuvo de convertirse en campeón de la Recopa de Europa. Sigue compitiendo a día de hoy al máximo nivel, si bien en balonmano femenino, que es con la finalidad con la que nace este club. Tiene, de forma indirecta, equipo masculino merced un convenio con el [[Club Deportivo Agustinos Alicante|CD Agustinos Alicante]], equipo ''a priori'' escolar, pero su equipo sénior se encuentra en segunda división nacional y es el equipo más poderoso en este deporte en la ciudad. Además, en su pabellón se disputaron muchos encuentros del antiguo [[Club Balonmano Calpisa]]. En este deporte, también destaca el Sporting Salesianos, si bien a un inferior nivel.
+
+===== Baloncesto =====
+El equipo más destacado en este deporte es el [[Club Baloncesto Lucentum Alicante|Lucentum Alicante]] (denominado actualmente por motivos económicos Fundación Lucentum Baloncesto Alicante), que ha sido el equipo deportivo de mayor éxito desde finales del {{Siglo|XX||s}}. El CB Lucentum Alicante se ha situado en dos ocasiones (temporadas 2002–2003 y 2004–2005) entre los ocho mejores equipos de la liga española. Recientemente, Alicante fue subsede del [[Campeonato Europeo de Baloncesto Masculino de 2007|Eurobasket 2007]] de [[Madrid]], recibiendo a las selecciones de Francia, Italia, Eslovenia y Polonia en la fase inicial del torneo. En la temporada 2011-2012 terminó octavo, disputando incluso la Copa del Rey. Pero por motivos económicos en la actualidad se encuentra en la LEB ORO, segunda división española de baloncesto.
+
+En este deporte, aunque más en su labor de deporte base, destaca también la SCD Carolinas y el CD Santa Teresa. Además del [[Club Atlético Montemar]], decano de este deporte en la ciudad y que llegó a estar en la 2.ª División Nacional.
+
+===== Fútbol =====
+En fútbol, el equipo decano de la ciudad de Alicante era el [[Alicante Club de Fútbol|Alicante CF]], fundado en 1918, desaparecido en junio de 2014 y refundado ese mismo año con el nombre de [[CFI Alicante]]. El otro club de la ciudad es el [[Hércules de Alicante Club de Fútbol|Hércules CF]]. Este último comenzó su andadura en 1922. Ambos equipos compartieron el estadio [[Estadio José Rico Pérez|Rico Pérez]] durante ciertos años. En la presente temporada (2024/25) lo utiliza el Hércules CF, que actualmente milita en la Primera RFEF de España, tercera categoría del fútbol español.
+
+El Hércules y el Alicante compartieron categoría durante varias temporadas. El conjunto blanquiazul se encuentra en un momento de regeneración, mientras que los celestes vivieron una grave crisis institucional que les condujo a su reciente desaparición y posterior refundación como CFI Alicante. El primero destaca por sus años en [[Primera División de España|primera división]], mientras que el segundo destacó por su potente fútbol base a nivel nacional, así como por ser el equipo deportivo más antiguo de la provincia. En la temporada 2017/18 el CFI Alicante ascendió a Regional Preferente y en la 2013/14 el Hércules CF descendió a segunda división B.
+
+==== Eventos deportivos ====
+El fútbol siempre ha sido el deporte que ha levantado más pasiones en la ciudad, a pesar de no ser el que más éxitos ha obtenido. Alicante fue sede del Campeonato Mundial de Fútbol de 1982, donde tuvieron lugar los partidos del Grupo C (Argentina, Bélgica, El Salvador y Hungría). Por otro lado, la [[Copa San Pedro]] es un torneo histórico en la ciudad, en el cual su participación se extiende a los barrios que concurren directamente a través de sus asociaciones deportivas y culturales.
+
+===== Volvo Ocean Race =====
+En consonancia con sus condiciones marítimas, la ciudad ha sido puerto de salida de la [[Volvo Ocean Race]] en 4 ediciones. Esta [[regata]] consiste en dar la Vuelta al Mundo a Vela y tiene una gran repercusión mediática por todo el mundo, ya que participan equipos de varios países, regatistas de muchas nacionalidades distintas y tiene diversas escalas alrededor del mundo.<ref>{{cita web|url=http://www.alicantepuertodesalida.com/|título=Alicante Puerto de Salida}}</ref>
+
+* [[Volvo Ocean Race 2008-09|VOR 2008-09]], la salida de la décima edición de la Volvo Ocean Race se dio el 11 de octubre de 2008.<ref>{{cita web |url=http://www.elmundo.es/elmundo/2008/09/17/valencia/1221630901.html |título=Alicante repetirá como puerto de salida de la Volvo Ocean Race en 2011 |publicación=El Mundo}}</ref>
+* [[Volvo Ocean Race 2011–12|VOR 2011-12]], la salida de la undécima edición de la Volvo Ocean Race se dio el 5 de noviembre de 2011.<ref>{{cita web |url=http://nauta360.expansion.com/2011/11/04/volvo_ocean_race/1320423790.html |título=De Alicante al mundo |publicación=Nauta 360}}</ref>
+* [[Volvo Ocean Race 2014–15|VOR 2014-15]], la salida de la duodécima edición de la Volvo Ocean Race se dio el 11 de octubre de 2014.<ref>{{cita web |url=http://www.diarioinformacion.com/alicante/2014/10/11/volvo-parte-ciudad-cabo/1554751.html |título=La Volvo parte hacia Ciudad del Cabo |publicación=Diario Información}}</ref>
+* [[Volvo Ocean Race 2017-18|VOR 2017-2018]], la salida de la decimotercera edición de la Volvo Ocean Race se dio el 14 de octubre de 2017.
+
+==== Instalaciones deportivas ====
+[[Archivo:Estadio José Rico Pérez en obras.jpg|miniatura|[[Estadio José Rico Pérez]] ]]
+Entre los principales equipamientos deportivos de la ciudad se encuentran:
+* [[Estadio José Rico Pérez]]: es la instalación deportiva más importante de la ciudad. Construido en 1974 por el [[Hércules CF]], posee el nombre de su entonces presidente. Tras pasar en 1994 a manos municipales, en 2001, el [[Alicante CF]] tras su ascenso a [[Segunda División B de España|Segunda B]] se instaló en el estadio tras concedérselo el Ayuntamiento. En 2007 el máximo accionista del Hércules, Enrique Ortiz, compró el estadio al ayuntamiento, y se firmó un acuerdo por el que se le permitirá al [[Alicante CF]] jugar en el estadio Ortiz hasta el año 2012.
+* [[Centro de Tecnificación de Alicante|Centro de Tecnificación]]: Es el pabellón deportivo de mayor capacidad de la ciudad, y su titularidad es de la [[Generalidad Valenciana]]. Sus mayores usos son para el bádminton y el baloncesto. El [[Club Baloncesto Lucentum Alicante|CB Lucentum]] disputa sus encuentros como local en este pabellón con capacidad para 5425 espectadores. Cabe destacar que la cancha fue subsede del [[Eurobasket 2007]].
+* Estadio de Atletismo: es una instalación funcional, principalmente dedicada al atletismo, aunque también es utilizada por el [[Hércules CF]] para sus entrenamientos y por el [[Hércules Femenino]] que disputa sus encuentros oficiales sin pagar alquiler alguno.
+* [[Estadio Alicante CF|Ciudad deportiva de Villafranqueza]]: instalación construida en 1979, albergaba los partidos del [[Alicante CF]]. Posee tres campos, de fútbol 7, de fútbol 11 y el [[Estadio Alicante CF|campo principal]] con capacidad de 4000 espectadores. Estas instalaciones, albergan en la actualidad los partidos del CFI Alicante.
+* [[Club Atlético Montemar]]: instalaciones inauguradas el 4 de octubre de 1975 y situadas muy cerca de la playa de la Albufereta, junto a la avenida de Miriam Blasco, accesos al club desde la calle Virgilio y la vía Parque, con una superficie de 60&nbsp;000&nbsp;m cuadrados.
+Por otro lado, a nivel de barrios, existen equipadas instalaciones municipales como: el polideportivo El Tossal, campo de fútbol de San Blas Alto, ciudad deportiva de Alicante, polideportivo Pla-Garbinet, campo de fútbol El Cabo, polideportivo Ciudad de Asís, campo de fútbol de la [[Albufereta]], campo de fútbol de La Cigüeña, campo de fútbol de Divina Pastora, polideportivo Tómbola, campo de fútbol Virgen del Remedio, polideportivo San Blas y campo de fútbol Florida-Babel.
+
+== Ciudades hermanadas ==
+{{Lista de columnas|2|
+* {{bandera|Italia}} [[Carloforte]] (1975)
+* {{bandera|Israel}} [[Herzliya]] (1990)
+* {{bandera|Nicaragua}} [[León (Nicaragua)|León]] (1990)
+* {{bandera|Cuba}} [[Matanzas]] (1996)
+* {{bandera|Francia}} [[Niza]] (1968)
+* {{bandera|Japón}} [[Toyooka]] (1996)
+* {{bandera|Argelia}} [[Orán (Argelia)|Orán]] (1985)
+* {{bandera|Letonia}} [[Riga]] (1990)
+* {{bandera|Egipto}} [[Alejandría]] (1981)
+* {{bandera|Chequia}} [[Pilsen]] (1992)
+}}
+
+== Referencias ==
+{{listaref|2}}
+
+== Bibliografía ==
+* {{Cita libro|apellido={{versalita|Adsuar}}|nombre=Antonio|título=Alicante total|ubicación=Valencia|año=2022|editorial=Sargantana|isbn=9788418552823}}
+* {{Cita libro|apellido={{versalita|Azuar Ruiz y otros}}|nombre=Rafael|título=Historia de la ciudad de Alicante (Edad Media Islámica)|ubicación=Alicante|año=1990|editorial=Ayuntamiento de Alicante|isbn=8440484038}}
+* {{Cita libro|apellido={{versalita|Bermúdez Bermúdez y otras}}|nombre=Enriqueta|título=Geografía de la provincia de Alicante|ubicación=Alicante|año=1990|editorial=Librería Compas|isbn=8486776104}}
+* {{Cita libro|apellido={{versalita|Figueras Pacheco}}|nombre=Francisco|título=El antiguo puerto interior de la Albufereta de Alicante|ubicación=Alicante|año=1955|editorial=Gráficas Moscat}}
+* {{Cita libro|apellido={{versalita|Giménez López y otros}}|nombre=Enrique|título=Historia de la ciudad de Alicante (Edad Moderna)|ubicación=Alicante|año=1990|editorial=Ayuntamiento de Alicante|isbn=8440484062}}
+* {{Cita libro|apellido={{versalita|Hinojosa Montalvo y otros}}|nombre=José|título=Historia de la ciudad de Alicante (Edad Media Cristiana)|ubicación=Alicante|año=1990|editorial=Ayuntamiento de Alicante|isbn=8440484038}}
+* {{Cita libro|apellido={{versalita|López Gómez y otros}}|nombre=Antonio|título=Geografía de la provincia de Alicante|ubicación=Alicante|año=1978|editorial=Diputación Provincial de Alicante|isbn=8450026377}}
+* {{Cita libro|apellido={{versalita|Llobregat Conesa y otros}}|nombre=Enrique|título=Historia de la ciudad de Alicante (Edad Antigua)|ubicación=Alicante|año=1990|editorial=Ayuntamiento de Alicante|isbn=8440484046}}
+* {{Cita libro|apellido={{versalita|Muñoz Lorente}}|nombre=Gerardo|título=La expulsión de los moriscos en la provincia de Alicante|ubicación=Alicante|año=2010|editorial=Club Universitario|isbn=9788499483269}}
+* {{Cita libro|apellido={{versalita|Pérez Oca}}|nombre=Miguel Ángel|título=Alicante, biografía de una ciudad|ubicación=Madrid|año=2014|editorial=Temporae|isbn=9788415801245}}
+
+== Enlaces externos ==
+{{Commons|Alicante}}
+{{Wikiviajes|Alicante}}
+* [https://www.alicante.es/ Sitio web del Ayuntamiento de Alicante]
+
+{{Control de autoridades}}
+
+[[Categoría:Alicante| ]]

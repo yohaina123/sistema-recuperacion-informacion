@@ -1,0 +1,67 @@
+{{museo}}
+{{Contenido|derecha}}
+
+Esta es la página de '''anuncios''' sobre el proyecto Wikipedia en general. Para anuncios más recientes ver [[m:Wikimedia News|Wikimedia News]] (en inglés). Si encuentras un anuncio que pienses que debe ser mencionado aquí, por favor añádelo.
+
+Para el estado de los servidores ver [[Wikipedia:Servidores]]. Para anuncios sobre los acontecimientos diarios de Wikipedia en español ver [[Wikipedia:Cartelera de acontecimientos]].
+
+== 4 de junio de 2008 ==
+=== Archivo 2007 ===
+Se archiva el contenido de esta página. Agregar nuevos anuncios arriba.
+
+{| style="background: #FFFFF6 none; border: 1px solid black; width: 100%;"
+|
+
+== Archivo de anuncios anteriores ==
+* [[Wikipedia:Anuncios/Archivo 2007]]
+* [[Wikipedia:Anuncios/Archivo 2006]]
+* [[Wikipedia:Anuncios/Archivo 2005]]
+* [[Wikipedia:Anuncios/Archivo 2004]]
+* [[Wikipedia:Anuncios/Archivo 2003]]
+* [[Wikipedia:Anuncios/Archivo 2002]]
+
+|}
+
+'''Véase también:'''
+* [[Wikipedia:Anuario 2003 de Wikipedia en español]]
+
+[[als:Wikipedia:Aktuelle Meldungen]]
+[[ar:ويكيبيديا:أخبار ويكيبيديا]]
+[[az:Vikipediya:Elanlar]]
+[[br:Wikipedia:Kemennoù]]
+[[bs:Wikipedia:Novosti]]
+[[ca:Viquipèdia:Anuncis de la Viquipèdia]]
+[[cs:Wikipedie:Pod lípou (oznámení)]]
+[[da:Wikipedia:Bekendtgørelser]]
+[[de:Wikipedia:Nachrichten]]
+[[en:Wikipedia:Announcements]]
+[[fa:ویکی‌پدیا:آگهی‌ها]]
+[[fi:Wikipedia:Ilmoituksia]]
+[[fr:Wikipédia:Annonces]]
+[[hi:विकिपीडिया:घोषणाएं]]
+[[hr:Wikipedija:Novosti]]
+[[hu:Wikipédia:Friss események]]
+[[id:Wikipedia:Pengumuman]]
+[[is:Wikipedia:Merkisáfangar]]
+[[it:Wikipedia:Ultime notizie]]
+[[ja:Wikipedia:発表]]
+[[jv:Wikipedia:Wara-wara]]
+[[ko:위키백과:위키백과 소식]]
+[[ms:Wikipedia:Pengumuman]]
+[[nl:Wikipedia:Mededelingen]]
+[[no:Wikipedia:Portal/Oppslagstavle]]
+[[oc:Wikipèdia:Anoncis]]
+[[pl:Wikipedia:Tablica ogłoszeń]]
+[[pt:Wikipedia:Notícias]]
+[[ru:Википедия:Викивестник]]
+[[simple:Wikipedia:Announcements]]
+[[sl:Wikipedija:Obvestila]]
+[[su:Wikipedia:Béwara]]
+[[sv:Wikipedia:Tillkännagivanden]]
+[[th:วิกิพีเดีย:ประกาศ]]
+[[tr:Vikipedi:Duyurular]]
+[[vi:Wikipedia:Tin tức]]
+[[wuu:Wikipedia:新闻发布]]
+[[zh:Wikipedia:宣告]]
+[[zh-classical:維基大典:公告]]
+[[zh-yue:Wikipedia:宣佈]]

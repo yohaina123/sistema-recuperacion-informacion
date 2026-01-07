@@ -1,0 +1,47 @@
+{{Ficha de taxón
+|name = Arthoniaceae
+|image = Cryptothecia rubrocincta-3.jpg
+|image_width = 220px
+| image_caption = ''[[Cryptothecia rubrocincta]]'', miembro de Arthoniaceae.
+|regnum = [[Fungi]]
+|divisio = [[Ascomycota]]
+|subphylum = [[Pezizomycotina]]
+|classis = [[Arthoniomycetes]]
+|ordo = [[Arthoniales]]
+|familia = '''Arthoniaceae'''
+|familia_authority = Rchb. (1941)
+
+|type_species = ''Arthonia''
+
+|type_species_authority = Ach.
+|subdivision_ranks = Géneros
+|subdivision = 
+
+}}
+'''Arthoniaceae''' es una familia de [[Fungi|hongos]] [[líquen]]izados en el orden [[Arthoniales]].<ref name=":0">[http://eol.org/pages/5584/overview Encyclopedia of Life, consulted at september the seventeenth 2013]</ref> Están formados por la asociación de un  [[Fungi|hongo]] [[Ascomycetes|ascomiceto]] con un [[fitobionte]]. Presentan [[apotecio]]s lirelinos, sin borde talino o [[anfitecio]] y sin borde propio o [[partatecio]], talo sin [[córtex (Botánica)|córtex]].
+
+Arthoniaceae es la familia más grande de [[Arthoniales]], con unas 800 especies.<ref>{{Cite journal|last=Sundin|first=Rikard|last2=Thor|first2=Göran|last3=Frisch|first3=Andreas|date=1 de enero de 2012|title=A literature review of Arthonia s. lat|url=https://www.researchgate.net/publication/309121249|journal=Biblioth. Lichenol.|volume=108|pages=257–290}}</ref> La mayoría de las especies en Arthoniaceae se encuentran en ''[[Arthonia]]'' que es el género más grande con 500 especies.<ref>{{Cite journal|last=Grube|first=M|date=|title=A taxonomic survey of arthonioid fungi with reddish K+ reactive pigments.|url=|journal=Doctoral Dissertation, Karl-Franzens-Universität, Graz|volume=|pages=|via=}}</ref> El segundo y tercer género son ''[[Arthothelium]]'' con 80 especies, y ''[[Cryptothecia]]'' con 60 especies.<ref name=":1">{{Cite web|url=https://www.nhbs.com/the-lichens-of-great-britain-and-ireland-book|title=The Lichens of Great Britain and Ireland|website=www.nhbs.com|language=en-US|access-date=14 de marzo de 2018}}</ref>
+
+==Géneros==
+*''[[Arthonia]]''
+* ''[[Amazonomyces]]''
+* ''[[Arthonia]]''
+* ''[[Arthothelium]]''
+* ''[[Coniarthonia]]''
+* ''[[Cryptothecia]]''
+* ''[[Eremothecella]]''
+* ''[[Gymnographoidea]]''
+* ''[[Paradoxomyces]]''
+* ''[[Sagenidiopsis]]''
+* ''[[Sporostigma]]''
+* ''[[Stirtonia]]''
+
+==Referencias==
+{{Listaref}}
+
+
+
+{{Control de autoridades}}
+
+[[Categoría:Familias de Arthoniales]]
+[[Categoría:Líquenes]]

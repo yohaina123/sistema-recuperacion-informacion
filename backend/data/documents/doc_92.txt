@@ -1,0 +1,53 @@
+{{Ficha de taxón
+| name = ''Aegopogon''
+| image = Aegopogon tenellus drawing.png 
+| image_caption = ''A. tenellus''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| ordo =  [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia =  [[Chloridoideae]]
+| tribus = [[Cynodonteae]]
+| subtribus = 
+| alliance = 
+| genus = '''Aegopogon'''
+| genus_authority = [[Humb]] & [[Bonpl]] ex [[Willd]]
+| subdivision_ranks = [[Especie]]s
+| subdivision = <center>Ver texto.</center>
+| synonyms =
+* ''Atherophora'' [[Steud.]]
+* ''Hymenothecium'' [[Lag.]]
+* ''Schellingia'' Steud. 
+}}
+'''''Aegopogon''''' es un [[genus|género]] de plantas de la [[familia (botánica)|familia]] de las [[Poaceae|Poáceas]], es originaria de las regiones [[zona intertropical|tropicales]] de [[Asia]] y [[Norteamérica]] y [[Sudamérica]]. Comprende 35 [[especies]] descritas y de estas, solo 4 aceptadas.<ref>{{cita web |url= http://www.theplantlist.org/tpl1.1/search?q=Aegopogon |título= ''Aegopogon''|formato= |obra= [[The Plant List]] |fechaacceso=10 de mayo de 2015}}</ref>
+
+== Taxonomía ==
+El género fue descrito por [[Humb]] & [[Bonpl]] ex [[Willd]] y publicado en ''[[Species Plantarum. Editio quarta]]'' 4(2): 899. 1805[1806].<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40033295 |título= ''Aegopogon''|fechaacceso=1 de mayo de 2015 |formato= |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> La [[especie tipo]] es: ''[[Aegopogon cenchroides]]'' Humb. & Bonpl. ex Willd. 
+;[[Etimología]]:
+'''''Aegopogon''''': nombre genérico que deriva de las palabras [[idioma griego|griegas]]: " ''aix'' (cabra) y ''pogon'' (barba), refiriéndose a los fascículos de aristas.<ref>{{cita web |url=http://delta-intkey.com/grass/www/aegopogo.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World |fechaarchivo=4 de julio de 2008 |urlarchivo=https://web.archive.org/web/20080704215319/http://www.delta-intkey.com/grass/www/aegopogo.htm |deadurl=yes }}</ref>
+== Especies aceptadas ==
+A continuación se brinda un listado de las [[especie]]s del género ''Aegopogon'' aceptadas hasta abril de 2015, ordenadas alfabéticamente. Para cada una se indica el [[nombre binomial]] seguido del [[autor de nombre científico|autor]], abreviado según las convenciones y usos.	 
+* ''[[Aegopogon bryophilus]]'' Döll
+* ''[[Aegopogon cenchroides]]'' Humb. & Bonpl. ex Willd. 
+* ''[[Aegopogon solisii]]'' G.A. Levin 
+* ''[[Aegopogon tenellus]]'' (DC.) [[Carl Bernhard von Trinius|Trin.]] 
+
+==Referencias==
+{{listaref}}
+==Bibliografía==
+# Barkworth, M.E., K.M. Capels, S. Long & M.B. Piep. 2003. Magnoliophyta: Commelinidae (in part): Poaceae, part 2. Fl. N. Amer. 25: i–xxv, 1–783.
+# Davidse, G., M. Sousa Sánchez & A.O. Chater. 1994. Alismataceae a Cyperaceae. 6: i–xvi, 1–543. In G. Davidse, M. Sousa Sánchez & A.O. Chater (eds.) Fl. Mesoamer.. Universidad Nacional Autónoma de México, México, D. F.
+# Idárraga-Piedrahíta, A., R. D. C. Ortiz, R. Callejas Posada & M. Merello. (eds.) 2011. Fl. Antioquia: Cat. 2: 9–939. Universidad de Antioquia, Medellín.
+# Laegaard, S. & P. M. Peterson. 2001. 214(2). Gramineae (part 2) Subfam. Chloridoideae. 68: 1–131. In G. W. Harling & B. B. Sparre (eds.) Fl. Ecuador. University of Göteborg & Swedish Museum of Natural History, Göteborg & Stockholm.
+# López-Ferrari, A. R., A. Espejo-Serna & D. Frame. 2000. Melanthiaceae. Fl. Veracruz 114: 1–16.
+# Luteyn, J. L. 1999. Páramos, a checklist of plant diversity, geographical distribution, and botanical literature. Mem. New York Bot. Gard. 84: viii–xv, 1–278.
+# Missouri Botanical Garden. MO Generic Names in Use
+
+==Enlaces externos==
+
+* [https://web.archive.org/web/20130515094842/http://images.google.co.uk/images?q=Aegopogon&safe=active Imágenes en Google]
+* [http://www.kew.org/data/grasses-db/www/gen00008.htm Grassbase - The World Online Grass Flora]
+
+{{Control de autoridades}}
+[[Categoría:Aegopogon| ]]

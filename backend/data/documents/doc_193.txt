@@ -1,0 +1,262 @@
+{{Ficha de localidad de España
+| nombre = Almedina
+| escudo = Escudo de Almedina (Ciudad Real).svg
+| bandera = Almedina Spain.svg
+| imagen = Almedina a.jpg
+| pie_de_imagen = Vists general
+| mapa_loc = España
+| mapa_loc_1 = Ciudad Real
+| mapa = {{Mapa interactivo término municipal}}
+| cod_provincia = 13
+| cod_municipio = 014
+| comarca = [[Campo de Montiel (histórico)|Campo de Montiel]]
+|partido=[[Partido judicial de Villanueva de los Infantes|Villanueva de los Infantes]]<ref name=mj>{{Cita web|url=https://www.mjusticia.gob.es/es/JusticiaEspana/OrganizacionJusticia/InstLibraryCartographyJudProv/Ciudad%20Real/Villanueva%20de%20los%20Infantes.pdf|título=Ministerio de Justicia.Municipios del partido judicial de Villanueva de los Infantes|fechaacceso=1 de mayo de 2024}}</ref>
+| mancomunidad = [[Manserja]]
+| cp = 13328
+| superficie = 55.90
+| altitud = 901
+| gentilicio = almedinense
+| alcalde = José Antonio Talavera Sánchez ([[Partido Socialista Obrero Español|PSOE]])
+| alcalde_año = 2019-2023
+| web = [https://almedina.es/ almedina.es]
+}}
+'''Almedina''' es un [[Municipio (España)|municipio]] [[España|español]] situado al sureste de la [[provincia de Ciudad Real]], en la comunidad autónoma de [[Castilla-La Mancha]] y perteneciente a la comarca del [[Campo de Montiel (histórico)|Campo de Montiel]], lindando con las estribaciones de [[Sierra Morena]] al sur y al este con la [[provincia de Albacete]].
+
+== Historia ==
+Por el nombre (significa la fortaleza) se podía considerar que es de origen musulmán, cuando los indicios arqueológicos encontrados apuntan a un asentamiento [[Iberos|íbero]] y anterior. Recientemente, Carlos J. Rubio fundamenta la teoría de que el nombre de esta población proceda en realidad del municipium romano de Mariana, que tras la conquista musulmana varió su nombre por al-Mariana > al-Madinat.<ref>Carlos J. Rubio (2017):''El Campo de Montiel en la Edad Media''. Biblioteca de Autores Manchegos. pág. 22 y 23</ref>
+
+Por ser puerta de entrada a [[Sierra Morena]], tuvo gran importancia durante los siglos de [[Al-Ándalus|ocupación musulmana]], pues no en vano, [[Inocente Hervás y Buendía]] coloca a Almedina como una de las tres ciudades más importantes de La Mancha musulmana, junto a Almodóvar y Calatrava la Vieja, junto a la alternancia cristiana, siendo lugar estratégico tanto por su situación geográfica, como por su ubicación en lo alto de un cerro.
+
+== Geografía ==
+Por su término municipal transcurren diversos afluentes que desembocan en el [[jabalón|río Jabalón]] a 6&nbsp;km de Almedina.
+
+También nace el río Guadalén, subafluente del [[Guadalquivir]].
+
+== Demografía ==
+Almedina cuenta con una población de {{población-es wd}}.
+
+{{Gráfica de evolución|color_2=OceanBlue|color_3=OceanBlue|tipo=demográfica|posición=center|nombre=Almedina<ref name = Evo>{{cita web|url=https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=13&codigoMunicipio=014&btnBuscarCod=Consultar+selecci%C3%B3n|título=Alteraciones de los municipios en los Censos de Población desde 1842|autor=Instituto Nacional de Estadística (España)|fechaacceso=27 de mayo de 2025}}</ref>|1842|368|1857|647|1860|580|1877|732|1887|936|1897|959|1900|995|1910|1391|1920|1510|1930|1575|1940|1493|1950|1748|1960|1549|1970|1200|1981|1010|1991|893|2001|737|2011|652|2021|494|notas={{leyenda|#99B2FF|[[Población de derecho]] según los [[censo de población|censos de población]] del [[Instituto Nacional de Estadística (España)|INE]]}}{{leyenda|#007fcc|[[Población de hecho]] según los censos de población del INE}}}}<!-- El consenso sobre esta gráfica de censos no permite añadir datos del padrón a la gráfica, por lo que el dato siguiente al censo de 2021 en esta gráfica será el censo de 2031. -->
+
+== Símbolos ==
+Su escudo lo forma un castillo ubicado sobre un cerro y a ambos lados ondean las banderas musulmana y de la [[Orden de Santiago]] respectivamente.
+
+Su bandera es verde y blanca formando triángulos hacia sus extremos.
+== Administración y política ==
+{|class="wikitable" style="font-size: 90%; text-align: center;"
+|-
+!Nombre 
+!Lista 
+!Fecha de posesión 
+!Fecha de baja 
+|-
+|Evelio Díaz Díaz<ref>{{Cita publicación|url=http://www.juntaelectoralcentral.es/cs/jec/documentos/CIUDAD%20REAL_1979_Candidaturas1.pdf|título=Juntas Electorales de Zona de Villanueva de los Infantes. Candidaturas presentadas (BOP Ciudad Real núm. 23, de 21 de febrero de 1979).|fecha=21 de febrero de 1979|publicación=Boletín Oficial de la Provincia de Ciudad Real|fechaacceso=26 de abril de 2023}}</ref><ref>{{Cita publicación|url=http://www.juntaelectoralcentral.es/cs/jec/documentos/Candidaturas_1983_CiudadReal1.pdf|título=Juntas Electorales de Zona de Alcázar de San Juan, de Ciudad Real, de Daimiel, de Manzanares, de Puertollano, de Valdepeñas y de Villanueva de los Infantes. Candidaturas proclamadas (BOP Ciudad Real núm. 43, de 11 de abril de 1983).|fecha=11 de abril de 1983|publicación=Boletín Oficial de la Provincia de Ciudad Real|fechaacceso=26 de abril de 2023}}</ref><ref>{{Cita publicación|url=http://www.juntaelectoralcentral.es/cs/jec/documentos/CIUDAD%20REAL_Locales_1987_Candidaturas1.pdf|título=Juntas Electorales de Zona de Alcázar de San Juan, de Ciudad Real, de Daimiel, de Manzanares, de Puertollano, de Valdepeñas y de Villanueva de los Infantes. Candidaturas proclamadas (BOP Ciudad Real núm. 56 extraordinario, de 12 de mayo de 1987).|fecha=12 de mayo de 1987|publicación=Boletín Oficial de la Provincia de Ciudad Real|fechaacceso=26 de abril de 2023}}</ref><ref>{{Cita web|url=https://ceclmdigital.uclm.es/viewer.vm?id=0001268042&page=1|título=Boletín Oficial de la Provincia de Ciudad Real. 30/4/1991.|fechaacceso=2023-04-26|sitioweb=Boletín Oficial de la Provincia de Ciudad Real|página=101}}</ref>
+| rowspan="2" |[[Unión de Centro Democrático|UCD]]
+| colspan="2" |19 de abril de 1979<ref>{{Cita publicación|url=https://mpt.gob.es/dam/es/portal/politica-territorial/local/sistema_de_informacion_local_-SIL-/alcaldes_y_concejales/Alcaldes_Mandato_1979_1983.xlsx|título=Alcaldes y concejales, mandato 1979-1983|publicación=Ministerio de Política Territorial y Función Pública, Gobierno de España|fechaacceso=27 de abril de 2023|formato=XLSX}}</ref>
+|-
+|Porfirio Peláez Peláez
+|19 de abril de 1979
+|23 de mayo de 1983
+|-
+| rowspan="2" |Antonio Serrano Estacio
+|[[Alianza Popular|AP]]/[[Partido Demócrata Popular|PDP]]/[[Unión Liberal (España, 1983)|UL]]
+|23 de mayo de 1983<ref>{{Cita publicación|url=https://mpt.gob.es/dam/es/portal/politica-territorial/local/sistema_de_informacion_local_-SIL-/alcaldes_y_concejales/Alcaldes_Mandato_1983_1987.xlsx|título=Alcaldes y concejales, mandato 1983-1987|publicación=Ministerio de Política Territorial y Función Pública, Gobierno de España.|fechaacceso=27 de abril de 2023|formato=XLSX}}</ref>
+|30 de junio de 1987
+|-
+|AP
+|30 de junio de 1987<ref>{{Cita publicación|url=https://mpt.gob.es/dam/es/portal/politica-territorial/local/sistema_de_informacion_local_-SIL-/alcaldes_y_concejales/Alcaldes_Mandato_1987_1991.xlsx|título=Alcaldes y concejales, mandato 1987-1991|publicación=Ministerio de Política Territorial y Función Pública, Gobierno de España|fechaacceso=27 de abril de 2023|formato=XLSX}}</ref>
+|15 de junio de 1991
+|-
+|Miguel Moreno Briones 
+| rowspan="8" |[[Partido Socialista de Castilla-La Mancha|PSCM-PSOE]] 
+|15 de junio de 1991<ref>{{Cita publicación|url=https://mpt.gob.es/dam/es/portal/politica-territorial/local/sistema_de_informacion_local_-SIL-/alcaldes_y_concejales/Alcaldes_Mandato_1991_1995.xlsx|título=Alcaldes y concejales, mandato 1991-1995|publicación=Ministerio de Política Territorial y Función Pública, Gobierno de España|fechaacceso=28 de abril de 2023|formato=XLSX}}</ref>
+|17 de junio de 1995
+|-
+| rowspan="2" |Isidoro Rivera Lomas
+|17 de junio de 1995<ref>{{Cita publicación|url=https://mpt.gob.es/dam/es/portal/politica-territorial/local/sistema_de_informacion_local_-SIL-/alcaldes_y_concejales/Alcaldes_Mandato_1995_1999.xlsx|título=Alcaldes y concejales, mandato 1995-1999|publicación=Ministerio de Política Territorial y Función Pública, Gobierno de España|fechaacceso=28 de abril de 2023|formato=XLSX}}</ref>
+|3 de julio de 1999
+|-
+|3 de julio de 1999<ref>{{Cita publicación|url=https://mpt.gob.es/dam/es/portal/politica-territorial/local/sistema_de_informacion_local_-SIL-/alcaldes_y_concejales/Alcaldes_Mandato_1999_2003.xlsx|título=Alcaldes y concejales, mandato 1999-2003|publicación=Ministerio de Política Territorial y Función Pública, Gobierno de España|fechaacceso=28 de abril de 2023|formato=XLSX}}</ref>
+|14 de junio de 2003
+|-
+|Antonio Alfonsea Patón
+|14 de junio de 2003<ref>{{Cita publicación|url=https://mpt.gob.es/dam/es/portal/politica-territorial/local/sistema_de_informacion_local_-SIL-/alcaldes_y_concejales/Alcaldes_Mandato_2003_2007.xlsx|título=Alcaldes y concejales, mandato 2003-2007|publicación=Ministerio de Política Territorial y Función Pública, Gobierno de España|fechaacceso=28 de abril de 2023|formato=XLSX}}</ref>
+|16 de junio de 2007
+|-
+| rowspan="4" |José Antonio Talavera Sánchez 
+|16 de junio de 2007<ref>{{Cita publicación|url=https://mpt.gob.es/dam/es/portal/politica-territorial/local/sistema_de_informacion_local_-SIL-/alcaldes_y_concejales/Alcaldes_Mandato_2007_2011.xlsx|título=Alcaldes y concejales, mandato 2007-2011|publicación=Ministerio de Política Territorial y Función Pública, Gobierno de España|fechaacceso=28 de abril de 2023|formato=XLSX}}</ref>
+|11 de junio de 2011
+|-
+|11 de junio de 2011<ref>{{Cita publicación|url=https://mpt.gob.es/dam/es/portal/politica-territorial/local/sistema_de_informacion_local_-SIL-/alcaldes_y_concejales/Alcaldes_Mandato_2011_2015.xlsx|título=Alcaldes y concejales, mandato 2011-2015|publicación=Ministerio de Política Territorial y Función Pública, Gobierno de España|fechaacceso=28 de abril de 2023|formato=XLSX}}</ref>
+|13 de junio de 2015
+|-
+|13 de junio de 2015<ref>{{Cita publicación|url=https://mpt.gob.es/dam/es/portal/politica-territorial/local/sistema_de_informacion_local_-SIL-/alcaldes_y_concejales/Alcaldes_Mandato_2015_2019.xlsx0|título=Alcaldes y concejales, mandato 2015-2019|publicación=Ministerio de Política Territorial y Función Pública, Gobierno de España|fechaacceso=28 de abril de 2023|formato=XLSX}}</ref>
+|15 de junio de 2019
+|-
+|15 de junio de 2019<ref>{{Cita web|url=https://concejales.redsara.es/consulta/|título=Portal Entidades Locales|fechaacceso=2023-04-27|sitioweb=concejales.redsara.es}}</ref>
+|17 de junio de 2023
+|}
+
+<div style="overflow:auto; overflow-y:hidden; overflow-x:auto; white-space: nowrap; width:auto; padding: 0;">
+{| class="wikitable" style="font-size: 90%; text-align:center;" align="center"
+|+ style="font-weight: bold; font-size: 1.1em;" | Distribución histórica del Pleno del Ayuntamiento<ref name="histórico">{{Cita web |url=https://elecciones.eldiario.es/municipales/28-mayo-2023/castilla-la-mancha/ciudad-real/almedina |título=Resultados de las elecciones municipales en Almedina |publicación=Eldiario.es}}</ref>
+|- style="background:#eee"
+!rowspan="2" colspan="2"|Partido político
+|[[Elecciones municipales de España de 1979|1979]]
+|[[Elecciones municipales de España de 1983|1983]]
+|[[Elecciones municipales de España de 1987|1987]]
+|[[Elecciones municipales de España de 1991|1991]]
+|[[Elecciones municipales de España de 1995|1995]]
+|[[Elecciones municipales de España de 1999|1999]]
+|[[Elecciones municipales de España de 2003|2003]]
+|[[Elecciones municipales de España de 2007|2007]]
+|[[Elecciones municipales de España de 2011|2011]]
+|[[Elecciones municipales de España de 2015|2015]]
+|[[Elecciones municipales de España de 2019|2019]]
+|- style="background:#eee"
+|Ediles
+|Ediles
+|Ediles
+|Ediles
+|Ediles
+|Ediles
+|Ediles
+|Ediles
+|Ediles
+|Ediles
+|Ediles
+|-
+| bgcolor="{{Color político|PSOE}}" |
+|align="left"|[[Partido Socialista Obrero Español (PSOE)]]
+| 1
+| 3
+| 3
+| 4
+| 4
+| 4
+| 4
+| 4
+| 4
+| 5
+| 5
+|-
+| bgcolor="{{Color político|PP}}" |
+|align="left"|[[Alianza Popular (AP)]]-[[Partido Popular (PP)]]
+| —
+| 6
+| 6
+| 3
+| 3
+| 3
+| 3
+| 3
+| 3
+| 2
+| 2
+|-
+| bgcolor="{{Color político|UCD}}" |
+|align="left"|[[Unión de Centro Democrático (UCD)]]
+| 7
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+|-
+| bgcolor="{{Color político|PCE}}" |
+|align="left"|[[Partido Comunista de España (PCE)]]
+| 1
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+|-
+! colspan="2"| Total de concejales
+!9
+!9
+!9
+!7
+!7
+!7
+!7
+!7
+!7
+!7
+!7
+|}
+</div>
+
+== Economía ==
+Básicamente agricultura ([[olea europaea|olivos]], [[vitis|vid]], hortofrutícola y [[cereal]]es), construcción y confección textil.
+
+== Cultura ==
+=== Patrimonio ===
+{{lista de columnas|2|
+* Fuente pública
+* Puente romano
+* Iglesia parroquial de Santa María
+* Ermita de la Virgen de los Remedios
+* Edificio del Ayuntamiento de Almedina
+* Ermita de San Cristóbal
+* Paraje de los Barrancos
+* Vistas del Campo de Montiel
+}}
+=== Folclore y costumbres ===
+'''Baile de Ánimas''', se celebra el 28 de diciembre, con orígenes del {{Siglo|XIV||s}}, donde los hombres pujan por bailar con las mujeres, llegando a pagar sumas importantes de dinero.
+
+=== Fiestas ===
+{{lista de columnas|2|
+* 5 de enero. Cabalgata de los [[Reyes Magos]]
+* 17 de enero. Luminarias de [[Antonio Abad|San Antón]] (la víspera)
+* 2 de febrero. Luminarías de la [[Fiesta de la Candelaria|Candelaria]] (la víspera)
+* 3 de febrero. Luminarias de [[Blas de Sebaste|San Blas]] (la víspera)
+* [[Carnaval]]es
+* [[Miércoles de Ceniza]]: el entierro de la sardina
+* 25 de abril. [[Romería]] de [[Marcos el Evangelista|San Marcos]]
+* 30 de abril y 1 de mayo. Las cruces y los [[Festividad de los Mayos|mayos]]
+* 9 de mayo día de [[Gregorio Ostiense|San Gregorio]] (patrón de Almedina)
+* 15 de mayo. Romería de [[Isidro Labrador|San Isidro]]
+* 10 de julio. Romería de [[Cristóbal de Licia|San Cristóbal]]
+* 5 de agosto: Almedina Mora
+* 15 de agosto, la [[Asunción de María|Virgen de Agosto]], Día del emigrante
+* 7 de octubre, fiestas patronales en honor de la [[Virgen del Rosario]], tradicional Rosario de la Aurora
+* 13 de diciembre. Luminarias de [[Lucía de Siracusa|Santa Lucía]]
+* 24 de diciembre. Los Maitines
+* 28 de diciembre. Día de las Ánimas, tradicional baile de noche desde el {{Siglo|XIV||s}}
+}}
+=== Gastronomía ===
+{{lista de columnas|2|
+* [[Gachas manchegas|Gachas]]
+* [[Migas]]
+* [[Gazpachos manchegos|Galianos]]
+* [[Pisto manchego]]
+* [[Cocido]]
+* Chuletas de cordero a la brasa
+}}
+== Personas notables ==
+{{AP|Categoría:Nacidos en Almedina}}
+
+== Referencias ==
+{{listaref|2}}
+== Bibliografía ==
+* Rubio Martínez, Carlos Javier (2017): ''El Campo de Montiel en la Edad Media''. Ciudad Real. Biblioteca de Autores Manchegos.[https://www.academia.edu/31680342/_2017_El_Campo_de_Montiel_en_la_Edad_Media]
+
+== Enlaces externos ==
+{{Commonscat}}
+* [https://almedina.es/ Sitio web del Ayuntamiento de Almedina]
+* [https://www.turismociudadreal.com/pueblos/22/almedina Portal de turismo de la provincia de Ciudad Real]
+
+{{Control de autoridades}}
+[[Categoría:Almedina| ]]
+[[Categoría:Municipios de la provincia de Ciudad Real]]
+[[Categoría:Localidades de la provincia de Ciudad Real]]

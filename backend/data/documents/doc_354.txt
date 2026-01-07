@@ -1,0 +1,63 @@
+{{Ficha de taxón
+| name = Cryptophyta
+| image = Rhodomonas_salina_CCMP_322.jpg
+| image_caption =  ''Rhodomonas salina''
+| domain = [[Eukarya]]
+| regnum = [[Protista]]
+| unranked_phylum = [[Diaphoretickes]]<br>[[Hacrobia]] (?)
+| phylum = [[Cryptista]]<ref>[http://taxonomicon.taxonomy.nl/TaxonTree.aspx?src=0&id=199443 Cryptista taxonomy.]. The Taxonomicon.</ref>
+| subphylum = '''Cryptophyta'''<br/>West ''in'' West & Fritsch, 1927<br/>o '''Rollomonadia'''<br/>Cavalier-Smith 2013
+| subdivision_ranks = Clases<ref name="ruggiero2015">{{cita publicación|apellidos1=Ruggiero|nombre1=Michael A.|apellidos2=Gordon|nombre2=Dennis P.|apellidos3=Orrell|nombre3=Thomas M.|apellidos4=Bailly|nombre4=Nicolas|apellidos5=Bourgoin|nombre5=Thierry|apellidos6=Brusca|nombre6=Richard C.|apellidos7=Cavalier-Smith|nombre7=Thomas|apellidos8=Guiry|nombre8=Michael D.|apellidos9=Kirk|nombre9=Paul M.|título=Correction: A Higher Level Classification of All Living Organisms|publicación=PLOS ONE|fecha=11 de junio de 2015|volumen=10|número=6|páginas=e0130114|doi=10.1371/journal.pone.0130114}}</ref>
+| subdivision = 
+* [[Cryptophyceae]] ([[mixótrofo]]s)
+* [[Goniomonadea]] (bacterívoros)
+* [[Kathablepharida|Kathablepharidea]] (eucarívoros)
+}}
+
+'''Cryptophyta''', '''Cryptomonada''' o '''criptofitas''' es un grupo pequeño de algas unicelulares con unas 200 especies que viven en aguas marinas y continentales.<ref name="Adl et al 2012">Adl, S.M. et al. 2012. [http://onlinelibrary.wiley.com/doi/10.1111/j.1550-7408.2012.00644.x/pdf The revised classification of eukaryotes]. Journal of Eukaryotic Microbiology, 59(5), 429-514</ref> Son miembros importantes del [[fitoplancton]] y se pueden encontrar en aguas estancadas, soportando moderados niveles de contaminación. Son especialmente abundantes en aguas frías tales como los lagos de alta montaña y en aguas [[océano Ártico|árticas]] y [[Antártida|antárticas]]. En general, las criptofitas son [[mixotrofo|mixótrofas]], es decir, capaces tanto de la [[fotosíntesis]] como de la [[fagotrofia]]. Presentan una cubierta rígida, una invaginación ventral (de ahí el nombre de '' crypto'', que significa ''oculto'') de la que salen dos [[Flagelo eucariota|flagelos]] y varias filas de  [[eyectosoma]]s, de función defensiva. Algunas especies forman [[zooxantela]]s, es decir, viven como [[simbiosis|simbióticas]] de animales.
+
+== Ecología ==
+Las criptofitas se pueden encontrar en todos los mares, en agua dulce y en aguas estancadas, incluyendo las charcas intersticiales de las playas de arena. Aproximadamente la mitad de las especies son de agua dulce y la otra mitad marinas. Son especialmente abundantes en aguas frías y parecen ser muy sensibles a la cantidad de luz que reciben, a menudo viviendo en las zonas más profundas de los claros lagos oligotróficos más septentrionales y de alta montaña.
+
+Son capaces de sobrevivir durante el invierno en las aguas cubiertas de nieve o hielo, en este caso, desplazándose a la zona más superficial con el objeto de recibir la suficiente cantidad de luz. La supervivencia en estas condiciones de escasez de luz requiere tanto de un sistema fotosintético altamente eficiente como unas reducidas tasas de respiración celular en las bajas temperaturas. Cuando el hielo se funde y la cantidad de luz aumenta considerablemente, las criptofitas se desplazan a las aguas más profundas para evitar el exceso de luz. Son también las especies dominantes en los lagos de agua dulce de la [[Antártida]].<ref>Lee, R. E. (2008). Phycology. [[Cambridge University Press]].</ref>
+
+Las criptofitas son organismos principalmente [[mixotrofo]]s, capaces de realizar la [[fotosíntesis]], si bien algunos miembros son totalmente [[heterótrofo]]s. La ingestión [[fagotrofia|fagotrófica]] de bacterias les proporciona la fuente de fósforo y nitrógeno que necesitan en condiciones de escasez de nutrientes.
+
+== Características ==
+[[Archivo:CSIRO ScienceImage 6743 SEM Cryptophyte.jpg|thumb|Las criptofitas presentan una cubierta rígida y dos flagelos que salen de una invaginación ventral.]]
+
+[[Archivo:Cryptophyta cell scheme.svg|thumb|Célula de una criptofita: 1-[[vacuola]] contráctil, 2-[[cloroplasto]], 3-[[tilacoide]], 4-[[mancha ocular]], 5-[[nucleomorfo]], 6-gránulo de [[almidón]]. 7-[[ribosoma]]s 70S,
+8-[[núcleo celular|núcleo]], 9-[[ribosoma]]s 80S, 10-[[flagelo eucariota|flagelos]], 11-invaginación, 12-glóbulo de lípidos, 13-[[eyectosoma]], 14-[[mitocondria]], 15-[[pirenoide]], 16-[[aparato de Golgi]], 17-[[retículo endoplasmático]], 18-retículo endoplasmático cloroplástico.]]
+
+Las criptofitas son unicelulares y biflageladas, con células ovales y aplanadas y con un tamaño de alrededor de 10-50 μm. Algunas se presentan en formas [[Alga#Biotipos|cocoide]]s o [[Alga#Biotipos|palmeloides]] (grupos de células rodeadas de una cubierta de mucílago) y existe un género filamentoso. Por ejemplo, ''[[Cryptomonas]]'' puede presentar un estado [[Alga#Biotipos|palmeloide]] del que puede liberarse fácilmente para volver a ser una forma móvil. También pueden formar [[quiste (biología)|quistes]], rodeados de una [[pared celular]] y en animación suspendida, que les permiten sobrevivir en condiciones desfavorables.
+
+El cuerpo celular de las criptofitas es asimétrico, organizado dorsiventralmente. Las células tienen una invaginación ventral de la que salen dos flagelos anteriores casi iguales. Los flagelos presentan fibrillas o [[mastigonema]]s, que en el más corto están organizadas en una fila, pero en el más largo lo están en dos hileras opuestas. Los flagelos se insertan de forma asimétrica en el lado derecho de la invaginación, lo que provoca una rotación alrededor del eje longitudinal cuando nadan.
+
+Las criptofitas no presentan una verdadera [[pared celular]]. La cubierta específica que rodea a la criptofita es un [[periplasto]] de dos capas, una interna y otra externa a la [[membrana plasmática]]. La capa externa es fibrosa, mientras que la interna presenta placas proteináceas. Adicionalmente pueden presentar pequeñas placas poligonales externas tanto sobre la superficie celular como sobre los flagelos.<ref name="MorrallGreenwood">{{cita publicación |apellido=Morrall |nombre=S. |last2=Greenwood |first2=A. D. |año=1980 |título=A comparison of the periodic sub-structures of the trichocysts of the Cryptophyceae and Prasinophyceae |publicación=BioSystems |volumen=12 |número= |páginas=71–83 |doi= 10.1016/0303-2647(80)90039-8}}</ref><ref name="GrimStaehelin">{{cita publicación |apellido=Grim |nombre=J. N. |last2=Staehelin |first2=L. A. |año=1984 |título=The ejectisomes of the flagellate ''Chilomonas paramecium'' - Visualization by freeze-fracture and isolation techniques |publicación=Journal of Protozoology |volumen=31 |número=2 |páginas=259–267 |doi=10.1111/j.1550-7408.1984.tb02957.x }}</ref>
+
+Presentan [[eyectosoma]]s que emplean para la defensa, pues pueden ser disparados al exterior. Consisten en dos filamentos espirales mantenidos bajo tensión.<ref name="Graham">{{cita libro |apellido=Graham |nombre=L. E. |last2=Graham |first2=J. M. |last3=Wilcox |first3=L. W. |año=2009 |título=Algae |url=https://archive.org/details/algae0000grah |edición=2nd |editorial=Benjamin Cummings (Pearson) |ubicación=San Francisco, CA |isbn=9780321559654 }}</ref> Si la célula recibe un estímulo, ya sea de tipo mecánico, químico o luminoso, los eyectosomas son descargados, propulsando a la célula lejos de la perturbación en una trayectoria en zig-zag. Los eyectosomas grandes, visibles al microscopio óptico, están asociados a la invaginación; los más pequeños se sitúan por debajo de la periplasto.
+
+Algunas criptofitas presentan una [[mancha ocular]], un orgánulo sensible a luz, constituido por una sola hilera de gránulos y que puede estar situado dentro de la membrana que rodea al cloroplasto o en otros lugares de la célula. En todas las especies de agua dulce está presente una [[vacuola]] contráctil para la regulación de la presión [[ósmosis|osmótica]] localizada en el vértice de la célula. Las [[mitocondria]]s tienen [[cresta mitocondrial#Tipos de crestas|crestas planas]]. 
+
+La reproducción es asexual, por simple división longitudinal y la [[mitosis]] es abierta. Las especies sésiles o coloniales producen [[zoospora]]s. La reproducción sexual ha sido observada recientemente.
+
+Para las características de los plastos, véase la clase [[Cryptophyceae]].
+
+== Clasificación ==
+Se distinguen tres órdenes en dos clases.<ref name="Adl et al 2012"/>
+* [[Cryptomonadales]]. Presentan [[cloroplasto]]s o [[leucoplastos]], estos últimos presentes en tres linajes que perdieron la capacidad fotosintética. No presentan [[citostoma]] ni citofaringe, aunque son capaces de ingerir bacterias aparentemente utilizando [[vacuola]]s contráctiles. Comprende unos veinticinco géneros y a la mayor parte de las especies.
+* [[Goniomonadales]]. Carecen de todo tipo de [[plasto]]s y presentan un [[citostoma]] que utilizan para la ingestión de bacterias. Solo se ha descrito un género, ''[[Goniomonas]]''.
+* [[Kathablepharida]]. Es un grupo de organismos depredadores relacionados con los anteriores, que ingieren presas eucariotas a través de un [[citostoma]] apical con el apoyo de bandas de microtúbulos longitudinales. No se han observado plastos, aunque algunas especies son [[cleptoplastia|cleptoplásticas]], robando los cloroplastos de las presas que ingieren. Se conocen unos cuatro géneros.
+
+[[Cavalier-Smith]] las incluye en el propuesto reino [[Chromista]] en el grupo [[Cryptista]], integrado por criptomonadas, goniomonadas, [[kathablepharida|katablefáridas]] y otros organismos heterótrofos relacionados.<ref>Cavalier-Smith, T., Chao, E. E., & Lewis, R. (2015). [http://www.sciencedirect.com/science/article/pii/S1055790315002080 Multiple origins of Heliozoa from flagellate ancestors: New cryptist subphylum Corbihelia, superclass Corbistoma, and monophyly of Haptista, Cryptista, Hacrobia and Chromista]. Molecular phylogenetics and evolution, 93, 331-362.</ref><ref name="Cavalier-Smith2010b">Cavalier-Smith, T. (2010). [http://rsbl.royalsocietypublishing.org/content/6/3/342.short Kingdoms Protozoa and Chromista and the eozoan root of the eukaryotic tree]. Biology Letters, 6(3), 342-345.</ref> Sin embargo varios especialistas sugieren que son necesarios más estudios filogenéticos para definir la relación entre Cryptophyta y Chromista.
+
+== Referencias ==
+
+{{listaref}}
+
+== Enlaces externos ==
+{{wikispecies|Cryptophyta}}
+
+{{Control de autoridades}}
+[[Categoría:Algas]]
+[[Categoría:Cryptophyta]]

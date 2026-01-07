@@ -1,0 +1,37 @@
+{{Redirige aquí|Cm}}
+El '''centímetro''' (símbolo '''cm''') es una [[unidad de longitud]]. Es el segundo submúltiplo del [[metro]] y equivale a la centésima parte de él.
+
+: ''1 cm = 0.01 [[Metro|m]] = 10<sup>−2</sup> m''
+
+Se trata de una [[Unidades derivadas del Sistema Internacional|unidad de longitud derivada]] en el [[Sistema Internacional de Unidades]], al mismo tiempo que es la unidad de longitud básica en el [[Sistema Cegesimal de Unidades]].<ref>{{Cita web |url=http://www.bipm.org/en/publications/si-brochure/chapter3.html |título=Decimal multiples and submultiples of SI units |idioma=inglés |editorial=Bureau International des Poids et Mesures |fecha=10 de enero de 2018}}</ref>
+
+== Equivalencias ==
+[[Archivo:Regla horizontal 10.svg|625px|centro|Comparaciones de milímetro, centímetro y decímetro]]
+8
+* 10 [[milímetro|mm]]
+* 0,1 [[decímetro|dm]]
+* 0,01 [[metro|m]]
+* 0,001 [[decámetro|dam]]
+* 0,000&nbsp;1 [[hectómetro|hm]]
+* 0,000&nbsp;01 [[kilómetro|km]]
+* 0,000&nbsp;001 [[miriámetro|mam]]
+
+== Otros usos ==
+Además de unidad de medida de longitud, el centímetro es usado en:
+*El [[Sistema Cegesimal de Unidades]] para medir la capacitancia, donde 1 cm. = 1.113x10<sup>-12</sup> [[Faradio|F]].<ref>{{Cita web |url=http://scienceworld.wolfram.com/physics/Capacitance.html |título=Capacitance - from Eric Weisstein's World of Physics |idioma=inglés |editorial=Wolfram.com |fecha=10 de enero de 2018}}</ref>
+
+== Véase también ==
+* [[Prefijos del Sistema Internacional]].
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://micro.magnet.fsu.edu/primer/java/scienceopticsu/powersof10/index.html Potencias de 10] {{en}}. Gráfico animado que empieza con una vista de la [[Vía Láctea]] a 10<sup>23</sup> metros y acaba con partículas subatómicas a 10<sup>−16</sup> metros.
+* [http://www.alcyone.com/max/physics/orders/metre.html Órdenes de magnitud: distancia] {{en}}.
+
+{{Unidades de longitud del SI}}
+
+{{Control de autoridades}}
+[[Categoría:Sistema Cegesimal de Unidades]]
+[[Categoría:Submúltiplos del metro]]

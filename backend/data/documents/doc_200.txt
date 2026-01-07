@@ -1,0 +1,29 @@
+{{Ficha de taxón 
+| name = Acrobatidae
+| image = Beutelmaus brehm.png 
+| regnum = [[Animalia]]
+| phylum = [[Chordata]]
+| classis = [[Mammalia]]
+| subclassis = [[Marsupialia]]
+| ordo = [[Diprotodontia]]
+| subordo = [[Phalangeriformes]]
+| familia = '''Acrobatidae'''
+| familia_authority = Aplin, 1987
+| subdivision_ranks = Géneros
+| subdivision = 
+Véase el texto
+}}
+Los '''acrobátidos''' ('''Acrobatidae''') son una [[familia (biología)|familia]] de [[mamíferos]] [[marsupiales]] que incluye dos [[género (biología)|géneros]], con una [[especie]] cada uno.
+
+== Géneros y especies ==
+* '''Género''' ''[[Acrobates]]''
+** ''[[Acrobates pygmaeus]]''
+* '''Género''' ''[[Distoechurus]]''
+** ''[[Distoechurus pennatus]]''
+
+== Enlaces externos ==
+{{wikispecies|Acrobatidae}}
+
+{{Control de autoridades}}
+[[Categoría:Acrobatidae]]
+[[Categoría:Familias de mamíferos]]

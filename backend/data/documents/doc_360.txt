@@ -1,0 +1,78 @@
+{{Ficha de taxón 
+| name = Castaño japonés
+| image = Castanea crenata2.jpg
+| image_caption = Agallas en castaño 
+| regnum = [[Plantae]] 
+| divisio = [[Magnoliophyta]] 
+| classis = [[Magnoliopsida]] 
+| ordo = [[Fagales]] 
+| familia = [[Fagaceae]]
+| subfamilia = [[Quercoideae]]
+| genus = [[Castanea]] 
+| binomial = '''''Castanea crenata'''''
+| binomial_authority = [[Philipp Franz von Siebold|Siebold]] & [[Joseph Gerhard Zuccarini|Zucc.]], 1846
+}}
+'''''Castanea crenata''''', el '''castaño japonés''', es un [[árbol]] de la familia [[Fagaceae]].
+
+[[Archivo:Castanea crenata3.jpg|thumb|Hojas.]]
+[[Archivo:Japanese Chestnut02.jpg|thumb|Amentos masculinos.]]
+[[Archivo:Japanese Chestnut04.jpg|thumb|Frutos incipientes.]]
+[[Archivo:Japanese Chestnut03.jpg|thumb|Frutos inmaduros ''in situ''.]]
+
+== Descripción ==
+Es un [[árbol]] o [[arbusto]] [[caducifolio]] que llega a los 15 metros de altura, con corteza parda, hendida longitudinalmente y ramitas glabrescentes, castaño-rojizas, brillantes. El [[peciolo]] de las [[hoja]]s mide 0,5-2,5cm y el limbo es oblongo-lanceolado de 8-19 cm de largo por 3-5 cm de ancho. Dichas hojas tienen la base redondeada o cordada y el envés con nervios tomentosos cuando jóvenes, el ápice acuminado-agudo y dientes finos y regulares en los márgenes crenado-dentados. Las [[inflorescencia]]s masculinas son [[amento]]s de 7-20 cm erguidos en lo alto del árbol, y las femeninas, que están en la parte inferior del amento, constan de 3 por [[Cúpula (botánica)|cúpula]]. Los [[fruto]]s son [[nuez (fruto)|nueces]]/[[aquenio]]s de 5-6 cm de diámetro con [[calibio]] cubierto de espinas de 1-1,5 cm de largo, con 2-3 (o sea el número de flores fecundadas no abortadas), aquenios de 2-3 cm obtusos y redondeados en el ápice.
+Florece en abril-junio y fructifica en  septiembre-octubre.<ref name = FLC>[http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=210000190 ''Castanea crenata'' en Flora of China]</ref><ref name = FLIB/>
+
+== Distribución ==
+Es nativo de [[Japón]] y [[Corea del Sur]] de donde ha sido introducido en [[China continental|China]] en los años 1910 y donde está ampliamente cultivado;<ref name = FLC/> también introducido en países como [[Italia]], [[Portugal]], [[España]]{{Refn|1=Introducida y cultivada, por su resistencia a la "enfermedad de la tinta del castaño"<ref name = SERIDA>[http://www.serida.org/publicacionesdetalle.php?id=2208 González Varela G. &  González Fernández A.J., Plagas y enfermedades del castaño, ''Tecnol. Aliment.'', Nº 5. pp. 37-42, 2008]</ref>] provocada por ''[[Phytophthora cinnamomi]]'', aunque en áreas poco extensas, desde principios de siglo; por su lento crecimiento no tiene mucho interés forestal, aunque se utiliza con frecuencia como patrón para injertar ''C. sativa''. Dispersa por el norte y centro peninsular (Lugo, Soria, San Sebastián).<ref name = FLIB></ref>|group=nota}} y [[Estados Unidos]] ([[Florida]])<ref>[http://www.ars-grin.gov/cgi-bin/npgs/html/taxon.pl?9434#dist ''Castanea crenata'' en USDA-GRIN Taxonomy for Plants] {{Wayback|url=http://www.ars-grin.gov/cgi-bin/npgs/html/taxon.pl?9434 |date=20131202222600 }}</ref><ref name = USDA>[http://plants.usda.gov/core/profile?symbol=CACR27 ''Castanea crenata'' en USDA-NRCS-Plant Database]</ref>
+
+== Taxonomía ==
+''Castanea crenata'' fue descrita por [[Philipp Franz von Siebold|Siebold]] & [[Joseph Gerhard Zuccarini|Zucc.]] y publicado en ''[[Abhandlungen der Mathematisch-Physikalischen Classe der Königlich Bayerischen Akademie der Wissenschaften]]'' 4(3): 224. 1846.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/13100497 |título= ''Castanea crenata''|fechaacceso=12 de febrero de 2013 |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref>
+;[[Citología]]:
+Número de [[cromosoma]]s de ''Castanea crenata'' (Fam. Fagaceae) y taxones infraespecíficos: n=12; 2n=22, 24<ref name = FLIB/><ref>Um híbrido espontáneo de ''Castanea crenata'' Sieb. Zucc. (var. sibakuri) e ''C. sativa'' Miller (var. ''longal''). Leao Ferreira de Almeida J., ''Agron. Lusit.'', 9(4), p. 265-275, 1947</ref>
+;[[Etimología]]:
+* '''''Castanea''''': nombre genérico que deriva del [[idioma griego|Griego]] ''χάστανον'' y luego el Latín ''castănĕa, -ae'', nombre del castaño y de la castaña ([[Virgilio]], [[Bucolicas]],1, 82), esta última también llamada ''castanea nux'' (Virgilio, Bucolicas, 2, 52), la nuez del castaño.<ref>[http://www.lexilogos.com/latin/gaffiot.php?q=castanea Gaffiot F., Dictionnaire Latin-Français, p. 271, Hachette, Paris, 1934]</ref> También podría derivar de ''Castanaea, -ae'' o ''Castana, -ae'', ciudad de Asia Menor o, según otros, del nombre armenio de este árbol.<ref name = FLIB>[http://www.floraiberica.es/floraiberica/texto/pdfs/02_041_02_Castanea.pdf ''Castanea'' en Flora Ibérica, RJB/CSIC, Madrid]</ref>
+
+* '''''crenata''''': [[epíteto]] [[latin]]o [[neologismo|neológico]] que significa "con muescas".<ref>[http://www.winternet.com/~chuckg/dictionary/dictionary.68.html En Epítetos Botánicos]</ref>
+
+;[[sinonimia (biología)|Sinonimia]]:
+* ''Castanea castanea var. pubinervis'' [[Sarg.]]
+* ''Castanea chinensis'' [[Hassk.]]
+* ''Castanea japonica'' [[Blume]]
+* ''Castanea kusakuri'' (Blume) [[Koidz.]]
+* ''Castanea pubinervis'' [[C.K.Schneid.]]
+* ''Castanea sativa'' var. ''japonica'' (Blume) [[Seemen]]
+* ''Castanea sativa'' var. ''pubinervis'' (C.K.Schneid.) [[Makino]]
+* ''Castanea stricta'' [[Siebold]] & [[Zucc.]]
+* ''Castanea vulgaris'' var. ''elongata'' [[A.DC.]]
+* ''Castanea vulgaris'' var. ''japonica'' (Blume) A.DC.
+* ''Castanea vulgaris'' var. ''kusakuri'' (Blume) A.DC.
+* ''Castanea vulgaris'' var. ''subdentata'' A.DC.<ref>[http://www.theplantlist.org/tpl/search?q=Castanea+crenata ''Castanea crenata'' en PlantList]</ref>
+
+== Nombre común ==
+* Castellano: castaño japonés.<ref>Nombres en [http://www.anthos.es Real Jardín Botánica]</ref>
+
+== Véase también ==
+
+* [[Magosto]], fiesta de las castañas asadas.
+
+== Notas ==
+{{listaref|group="nota"}}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=210000190 Flora of China: ''Castanea crenata'']
+* [https://web.archive.org/web/20060617145429/http://www.apsnet.org/online/feature/chestnut/ American Phytopathological Society: chestnut breeding]
+
+{{wikispecies|Castanea crenata}}
+
+{{Control de autoridades}}
+[[Categoría:Castanea|crenata]]
+[[Categoría:Plantas medicinales]]
+[[Categoría:Flora de Japón]]
+[[Categoría:Flora de Corea]]
+[[Categoría:Plantas descritas en 1846]]
+[[Categoría:Plantas descritas por Siebold]] 
+[[Categoría:Plantas descritas por Zuccarini]]

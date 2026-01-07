@@ -1,0 +1,339 @@
+__NOTOC__
+
+=[[:Categoría:Química]] =
+
+==2301 [[:Categoría:Química analítica]]==
+:01 [[Espectroscopia]] de absorción ''(ver 2209.01)''
+:02 Análisis bioquímico
+:03 Análisis cromatográfico
+:04 analisis electroquimicos                                                                                                                                   :05 Espectroscopia de emisión ''(ver 2209.04)''
+:06 [[Fluorimetría]]
+:07 [[Gravimetría]]
+:08 Espectroscopia de [[infrarrojo]]s
+:09 Espectroscopia de la resonancia magnética
+::-1 Estructura de polipéptidos y [[proteína]]s
+:10 Espectroscopia de masas
+:11 Análisis microquímico
+:12 [[Microscopía]] ''(ver 2209.12)''
+:13 Espectroscopia de microondas
+:14 [[Fosforimetría]]
+:15 Análisis de [[polímero]]s ''(ver 2304.16)''
+:16 Análisis de radioquímico
+:17 [[Espectroscopía Raman]]
+:18 Métodos analíticos térmicos
+:19 [[Volumetría]]
+:20 Espectroscopia de [[rayos X]]
+:21 bioquimica nuclear
+
+==2302 [[:Categoría:Bioquímica]]==
+:01 [[Alcaloide]]s
+:02 [[Aminoácido]]s
+:03 Antimetabólicos
+:04 Genética bioquímica
+:05 Biosíntesis
+:06 [[Quimioterapia]]
+:07 Química clínica
+:08 Coenzimas
+:09 Enzimología
+:10 Aceites esenciales
+:11 Ácidos grasos
+:12 [[Fermentación]] ''(ver 3302.02 y 3309.01)''
+:13 Regulación por retroalimentación
+:14 [[Glúcido]]s ''(ver 2304.19, 2306.06 y 3309.26)''
+:15 [[Hormona]]s
+::-1 Hormonas de insectos
+:16 Inmunoquímica ''(ver 2412.07, 3207.10 y 3208.05)''
+:17 Metabolismo intermedio
+:18 [[Lípido]]s ''(ver 3309.28)''
+:19 Procesos metabólicos
+:20 Química microbiológica ''(ver 3302.03)''
+:21 Biología molecular ''(ver 2415)''
+:22 Farmacología molecular ''(ver 3209)''
+:23 Ácidos nucleicos
+:24 [[Péptido]]s
+::-1 Síntesis de péptidos
+:25 [[Fotosíntesis]]
+:26 Bioquímica física
+:27 [[Proteína]]s ''(ver 2304.18 y 3309.2l)''
+:28 Almidón ''(ver 3309.24)''
+:29 [[Esteroide]]s ''(ver 2306.17)''
+:30 Terpenos
+:31 Oligoelementos ''(ver 3206.14)''
+:32 [[Vitamina]]s ''(ver 3206.15)''
+:33 Ceras
+:90 Química y bioquímica de alimentos
+::-1 Productos lácteos
+::-2 [[Pigmento]]s
+::-3 [[Lípido]]s
+:91 Química de macromoléculas biológicas
+:92 Bioquímica vegetal
+:99 Otras (especificar)
+
+==2303 [[Química inorgánica|Química Inorgánica]] ''(ver 3303)''==
+:01 Química de los [[actínido]]s
+:02 Tierras alcalinas
+:03 [[Elementos alcalnos]]
+:04 Compuesto de [[boro]]
+:05 [[Carbono]]
+:06 Compuestos de [[cloro]]
+:07 [[Química de coordinación|Compuestos de coordinación]]
+:08 Compuestos deficientes (de [[electrón|electrones]])
+:09 Elementos electropositivos
+:10 Compuestos de [[flúor]]
+:11 [[Germanio]]
+:12 [[Grafito]]
+:13 [[Halógeno]]s
+:14 [[Hidrógeno]]
+:15 [[Hidruro]]s
+:16 Mecanismos de las reacciones inorgánicas
+:17 Compuestos de [[plomo]]
+:18 [[Metal]]es
+:19 [[Alquilo]]s metálicos
+:20 Compuestos del [[nitrógeno]]
+:21 Compuestos organometálicos ''(ver 2306.11)''
+::-1 Síntesis de nuevos materiales a partir de compuestos organometálicos
+:22 Compuestos de [[fósforo (elemento)|fósforo]]
+:23 Química de los pigmentos
+:24 Tierras raras
+:25 Compuestos de [[sodio]]
+:26 Estructura de los compuestos inorgánicos
+:27 Compuestos de [[azufre]]
+:28 Elementos sintéticos
+:29 Elementos de transición
+:30 Elementos transuránidos
+:31 Química del [[agua]] ''(ver 2508.11)''
+:99 Otras (especificar)
+
+==2304 [[Química Macromolecular]]==
+:01 Plásticos celulares
+:02 [[Celulosa]]
+:03 Polímeros compuestos
+:04 [[Elastómero]]s
+:05 Gomas
+:06 Polímeros de alto peso molecular
+:07 Polímeros inorgánicos
+:08 Macromoléculas
+:09 Modificación de macromoléculas
+:10 Química de los [[monómero]]s
+:11 Fibras naturales
+:12 Polímeros reticulados
+:13 [[Polielectrolito|Polielectrolitos]]
+:14 Poliésteres
+:15 Polietileno
+:16 Análisis de polímeros ''(ver 2301.15)''
+:17 Polímeros en forma dispersa
+:18 Polipéptidos y [[proteína]]s ''(ver 2302.27)''
+:19 Polisacáridos ''(ver 2302.14 y 2302.28)''
+:20 Poliestireno
+:21 Poliuretanos
+:22 Estabilidad de las macromoléculas
+:23 Síntesis de las macromoléculas
+:24 Fibras sintéticas
+:99 Otras (especificar)
+:00 Clasificacion de reacciones inorganicas
+
+==2305 [[Química del medio ambiente]]==
+:01 Química de átomos radiactivos
+:02 [[Isótopo]]s trazadores
+:03 Moléculas marcadas
+:04 Química de la radiación
+:05 Radioquímica
+:06 Radioisótopos ''(ver 2207.13)''
+:07 Separación de isótopos ''(ver 2207.13)''
+:99 Otros (especificar)
+
+==2306 [[Química Orgánica]]==
+:01 [[Hidrocarburo]]s alifáticos
+:02 Hidrocarburos aromáticos
+:03 Derivados del [[benceno]]
+:04 Química de los compuestos bicíclicos
+:05 Química de los carbaniones
+:06 Química de los carbohidratos ''(ver 2302.14)''
+:07 Química del carbono
+:08 Química de los colorantes ''(ver 3309.21)''
+:09 [[Radicales libres]] ''(ver 2206.01)''
+:10 Compuestos heterocíclicos
+:11 Compuestos organometálicos
+:12 Química de los organofosforados
+:13 Química de los organosilícicos
+:14 Química de los organosulfurados
+:15 Mecanismos de reacción
+:16 Esteroquímica y análisis conformacional
+:17 Química de los esteroides ''(ver 2302.29)''
+:18 Estructura de moléculas orgánicas
+:90 Química de productos naturales orgánicos
+:91 Síntesis y estructura de productos naturales
+:99 Otras (especificar)
+
+==2307 [[Química física|Química Física]] ''(ver 2210)''==
+
+==2390 [[Química Farmaceutica]]==
+:01 Diseño, síntesis y estudio de nuevos fármacos
+
+==2391 [[Química Ambiental]]==
+
+==2399 Otras especialidades químicas==
+:00 [[Otras especialidades]] químicas
+
+----
+
+'''Véase también:''' [[Clasificación Unesco]], [[Clasificación Unesco 4 dígitos]] y [[Clasificación Unesco 6 dígitos]]
+
+[[Categoría:Wikipedia:Clasificación Unesco de 6 dígitos]]
+
+==2302 [[Bioquímica]]==
+:01 [[Alcaloide]]s
+:02 [[Aminoácido]]s
+:03 Antimetabólicos
+:04 Genética bioquímica
+:05 Biosíntesis
+:06 [[Quimioterapia]]
+:07 Química clínica
+:08 Coenzimas
+:09 Enzimología
+:10 Aceites esenciales
+:11 Ácidos grasos
+:12 [[Fermentación]] ''(ver 3302.02 y 3309.01)''
+:13 Regulación por retroalimentación
+:14 [[Glúcido]]s ''(ver 2304.19, 2306.06 y 3309.26)''
+:15 [[Hormona]]s
+::-1 Hormonas de insectos
+:16 Inmunoquímica ''(ver 2412.07, 3207.10 y 3208.05)''
+:17 Metabolismo intermedio
+:18 [[Lípido]]s ''(ver 3309.28)''
+:19 Procesos metabólicos
+:20 Química microbiológica ''(ver 3302.03)''
+:21 Biología molecular ''(ver 2415)''
+:22 Farmacología molecular ''(ver 3209)''
+:23 Ácidos nucleicos
+:24 [[Péptido]]s
+::-1 Síntesis de péptidos
+:25 [[Fotosíntesis]]
+:26 Bioquímica física
+:27 [[Proteína]]s ''(ver 2304.18 y 3309.2l)''
+:28 Almidón ''(ver 3309.24)''
+:29 [[Esteroide]]s ''(ver 2306.17)''
+:30 Terpenos
+:31 Oligoelementos ''(ver 3206.14)''
+:32 [[Vitamina]]s ''(ver 3206.15)''
+:33 Ceras
+:90 Química y bioquímica de alimentos
+::-1 Productos lácteos
+::-2 [[Pigmento]]s
+::-3 [[Lípido]]s
+:91 Química de macromoléculas biológicas
+:92 Bioquímica vegetal
+:99 Otras (especificar)
+
+==2303 [[Química inorgánica|Química Inorgánica]] ''(ver 3303)''==
+:01 Química de los [[actínido]]s
+:02 Tierras alcalinas
+:03 [[Elementos alcalnos]]
+:04 Compuesto de [[boro]]
+:05 [[Carbono]]
+:06 Compuestos de [[cloro]]
+:07 [[Química de coordinación|Compuestos de coordinación]]
+:08 Compuestos deficientes (de [[electrón|electrones]])
+:09 Elementos electropositivos
+:10 Compuestos de [[flúor]]
+:11 [[Germanio]]
+:12 [[Grafito]]
+:13 [[Halógeno]]s
+:14 [[Hidrógeno]]
+:15 [[Hidruro]]s
+:16 Mecanismos de las reacciones inorgánicas
+:17 Compuestos de [[plomo]]
+:18 [[Metal]]es
+:19 [[Alquilo]]s metálicos
+:20 Compuestos del [[nitrógeno]]
+:21 Compuestos organometálicos ''(ver 2306.11)''
+::-1 Síntesis de nuevos materiales a partir de compuestos organometálicos
+:22 Compuestos de [[fósforo (elemento)|fósforo]]
+:23 Química de los pigmentos
+:24 Tierras raras
+:25 Compuestos de [[sodio]]
+:26 Estructura de los compuestos inorgánicos
+:27 Compuestos de [[azufre]]
+:28 Elementos sintéticos
+:29 Elementos de transición
+:30 Elementos transuránidos
+:31 Química del [[agua]] ''(ver 2508.11)''
+:99 Otras (especificar)
+
+==2304 [[Química Macromolecular]]==
+:01 ayala verginton
+:02 [[Celulosa]]
+:03 Polímeros compuestos
+:04 [[Elastómero]]s
+:05 Gomas
+:06 Polímeros de alto peso molecular
+:07 Polímeros inorgánicos
+:08 Macromoléculas
+:09 Modificación de macromoléculas
+:10 Química de los [[monómero]]s
+:11 Fibras naturales
+:12 Polímeros reticulados
+:13 [[Polielectrolito|Polielectrolitos]]
+:14 Poliésteres
+:15 Polietileno
+:16 Análisis de polímeros ''(ver 2301.15)''
+:17 Polímeros en forma dispersa
+:18 Polipéptidos y [[proteína]]s ''(ver 2302.27)''
+:19 Polisacáridos ''(ver 2302.14 y 2302.28)''
+:20 Poliestireno
+:21 Poliuretanos
+:22 Estabilidad de las macromoléculas
+:23 Síntesis de las macromoléculas
+:24 Fibras sintéticas
+:99 Otras (especificar)
+:00 Clasificacion de reacciones inorganicas
+
+==2305 [[Química Nuclear]]==
+:01 Química de átomos radiactivos
+:02 [[Isótopo]]s trazadores
+:03 Moléculas marcadas
+:04 Química de la radiación
+:05 Radioquímica
+:06 Radioisótopos ''(ver 2207.13)''
+:07 Separación de isótopos ''(ver 2207.13)''
+:99 Otros (especificar)
+
+==2306 [[Química Orgánica]]==
+:01 [[Hidrocarburo]]s alifáticos
+:02 Hidrocarburos aromáticos
+:03 Derivados del [[benceno]]
+:04 Química de los compuestos bicíclicos
+:05 Química de los carbaniones
+:06 Química de los carbohidratos ''(ver 2302.14)''
+:07 Química del carbono
+:08 Química de los colorantes ''(ver 3309.21)''
+:09 [[Radicales libres]] ''(ver 2206.01)''
+:10 Compuestos heterocíclicos
+:11 Compuestos organometálicos
+:12 Química de los organofosforados
+:13 Química de los organosilícicos
+:14 Química de los organosulfurados
+:15 Mecanismos de reacción
+:16 Esteroquímica y análisis conformacional
+:17 Química de los esteroides ''(ver 2302.29)''
+:18 Estructura de moléculas orgánicas
+:90 Química de productos naturales orgánicos
+:91 Síntesis y estructura de productos naturales
+:99 Otras (especificar)
+quimica del culo
+
+==2307 [[Química física|Química Física]] ''(ver 2210)''==
+
+==2390 [[Química Farmaceutica]]==
+:01 Diseño, síntesis y estudio de nuevos fármacos
+
+==2391 [[Química Ambiental]]==
+
+==2399 Otras especialidades químicas==
+:00 [[Otras especialidades]] químicas
+
+----
+
+'''Véase también:''' [[Clasificación Unesco]], [[Clasificación Unesco 4 dígitos]] y [[Clasificación Unesco 6 dígitos]]
+
+[[Categoría:Wikipedia:Clasificación Unesco de 6 dígitos]]

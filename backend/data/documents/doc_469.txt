@@ -1,0 +1,216 @@
+{{otros usos|Candela (desambiguación)}}
+{{Ficha de unidad
+| bgcolour =
+| nombre = Candela
+| imagen = 
+| pie = 
+| estándar = [[Unidades básicas del Sistema Internacional]]
+| magnitud = [[Intensidad luminosa]]
+| símbolo = cd
+| nombradapor = 
+| unidad1 = 
+| enunidad1 =
+| unidad2 = 
+| enunidad2 = 
+| unidad3 = 
+| enunidad3 = 
+| unidad4 = 
+| enunidad4 = 
+}}
+La '''candela''' (símbolo: '''cd''') es la [[unidades básicas del Sistema Internacional|unidad básica del Sistema Internacional]] que mide la [[intensidad luminosa]]. Se define como la intensidad luminosa en una dirección dada, de una fuente que emite una radiación monocromática de frecuencia 540×10<sup>12</sup> [[hercio]]s y de la cual la intensidad radiada en esa dirección es 1/683 [[vatio]]s por [[estereorradián]].<ref>{{cita web
+ | título = Base unit definitions: Candela
+ | obra = The [[NIST]] Reference on Constants, Units, and Uncertainty
+ | url = http://physics.nist.gov/cuu/Units/candela.html
+ | fechaacceso = 27 de septiembre de 2010
+ }}</ref><ref>{{cite web| url = http://www.cvrl.org/database/text/lum/scvl.htm| title = CIE Scotopic luminosity curve (1951)}}</ref>(verde) funciones de eficiencia luminosa. El fotópico incluye la norma CIE 1931<ref>{{cite web| url = http://www.cvrl.org/database/text/cmfs/ciexyz31.htm| title = CIE (1931) 2-deg color matching functions}}</ref>
+
+Esta cantidad es equivalente a la que, en 1948 en la [[Conferencia General de Pesas y Medidas]], se definió como una sexagésima parte de la luz emitida por un centímetro cuadrado de [[Platino|platino puro]] en estado sólido a la temperatura de su punto de fusión (2046{{esd}}[[Kelvin|K]]).
+== Definición ==
+La 26ª [[Conferencia General de Pesas y Medidas]] (CGPM) redefinió la candela en 2018.<ref>{{cite web |title=Convocatoria de la Conferencia General de Pesas y Medidas (26ª reunión) |location=Versailles |date=13 de noviembre de 2018 |publisher=Bureau International des Poids et Mesures |url=https://www.bipm.org/utils/en/pdf/CGPM/Convocation-2018.pdf#page=25 |access-date=10 de febrero de 2019 |archive-date=19 de septiembre de 2019 |archive-url=https://web. archive.org/web/20190919050548/https://www.bipm.org/utils/en/pdf/CGPM/Convocation-2018.pdf#page=25 }}</ref><ref>{{Cite web|last=BIPM|date=22 de marzo de 2021|title=Mise en pratique para la definición de la candela en el SI|url=https://www.bipm.org/documents/20126/41489685/SI-App2-candela.pdf/1603b2e8-64a3-1fda-d9b4-7b748bad9c01?version=1.7&t=1637237944393&download=false|website=BIPM}}</ref> La nueva definición, que entró en vigor el 20 de mayo de 2019, es:
+
+<blockquote>La candela [...] se define tomando el valor numérico fijo de la [[eficacia luminosa]] de una radiación monocromática de frecuencia 540×10<sup>12</sup> Hz,,{{Refn|Esta frecuencia corresponde a una [[longitud de onda]] de 555&nbsp;nm en el aire, que es la luz verde amarillenta aproximadamente en el pico de la respuesta visual humana. El color puede aproximarse en una pantalla [[sRGB]] con el valor de color [[CSS]] <code>rgb(120,255,0)</code> o hexadecimal <code>#78ff00</code> {{Colorsample|#78ff00|border=#55b900}}. |group=lower-alpha}} ''K''<sub>cd</sub>, que es 683 cuando se expresa en la unidad lm&nbsp; W<sup>-1</sup>, que es igual a {{nowrap|cd sr W<sup>-1</sup>}}, o {{nowrap|cd sr kg<sup>-1</sup> m<sup>-2</sup> s<sup>3</sup>}}, donde el kilogramo metro y segundo se definen en términos de ''[[constante de Planck|h]]''', ''[[velocidad de la luz en el vacío|c]]'' y [[frecuencia de transición hiperfina del estado básico no perturbado del átomo de cesio 133|Δ''ν''<sub>Cs</sub>]]].</blockquote>
+
+==Historia==
+Antes de 1948, varios estándares de intensidad luminosa estaban en uso en varios países. Por lo general, se basaban en el brillo de la llama de una "vela estándar" de composición definida, o el brillo de un filamento incandescente de diseño específico. Uno de los más conocidos fue el estándar inglés de la potencia de las velas. Una potencia de vela era la luz producida por una vela pura de [[espermaceti]] que pesaba un sexto de libra y ardía a una velocidad de 120&nbsp;[[Grano (unidad)|granos]] por hora. Alemania, Austria y Escandinavia utilizaron la [[Hefnerkerze]], una unidad basada en la salida de una [[lámpara Hefner]].<ref>{{cite web |url=http://www.sizes.com/units/hefner.htm |title=Hefner unit, or Hefner candle |work=Sizes.com |date=30 May 2007 |access-date=2009-02-25}}</ref>
+
+Quedó claro que se necesitaba una unidad mejor definida. [[Jules Violle]] había propuesto un estándar basado en la luz emitida por 1&nbsp;cm<sup>2</sup> de [[platino]] en su punto de fusión (o punto de congelación), llamándolo Violle. La intensidad de la luz se debió al efecto del [[Ley de Planck|radiador de Planck]] (un [[cuerpo negro]]) y, por lo tanto, era independiente de la construcción del dispositivo. Esto facilitó que cualquiera pudiera medir el estándar, ya que el platino de alta pureza estaba ampliamente disponible y se preparaba fácilmente.
+
+La ''[[Commission internationale de l'éclairage]]'' (Comisión Internacional de Iluminación) y el CIPM propusieron una "nueva candela" basada en este concepto básico. Sin embargo, el valor de la nueva unidad se eligió para que fuera similar a la anterior unidad candela, dividiendo la Violle por 60. La decisión fue promulgada por el CIPM en 1946:
+<blockquote>El valor de la '''nueva candela''' es tal que la luminosidad del radiador lleno a la temperatura de solidificación del platino es de 60&nbsp;nuevas candelas por [[centímetro cuadrado]].<ref>{{cite book |title = The Metric System: El Sistema Internacional de Unidades (SI) |autor = Barry N. Taylor |editorial = Departamento de Comercio de EE.UU. |año = 1992 |isbn = 0-941375-74-9 |página = 18 |url = https://books.google.com/books?id=y2-BDaoBVnwC&pg=PA18 }} (NIST Special Publication 330, 1991 ed.)</ref></blockquote>
+
+Posteriormente, fue ratificado en 1948 por el noveno&nbsp;CGPM<ref>
+[http://www.bipm.org/utils/common/pdf/CGPM/CGPM9.pdf#page=54 Actas del 9º CGPM], 1948, página 54 (francés)</ref> que adoptó un nuevo nombre para esta unidad, la ''candela''. En 1967, la 13.ª CGPM eliminó el término ''vela nueva'' y dio una versión modificada de la definición de candela, especificando la presión atmosférica aplicada al platino congelado:
+<blockquote>La candela es la intensidad luminosa, en la dirección perpendicular, de una superficie de {{nowrap|1&thinsp;/&thinsp;600&thinsp;000}} metros cuadrados de un cuerpo negro a la temperatura del platino congelado bajo una presión de {{nowrap|101&thinsp;325}}&nbsp;newtons por metro cuadrado.<ref>Resolución 5 del CGPM, CR, 104 (1967), y ''Metrologia'', '''4''', 43-44 (1968).</ref></blockquote>
+
+En 1979, debido a las dificultades para realizar un radiador Planck a altas temperaturas y a las nuevas posibilidades que ofrecía la [[radiometría]], el decimosexto&nbsp;CGPM adoptó una nueva definición de la candela:<ref>16º CGPM Resolución 3, CR, 100 (1979), y ''Metrologia'', '''16''', 56 (1980).</ref><ref>{{cite web
+|title = Definiciones de unidades base: Candela
+|work = La [[NIST]] Reference on Constants, Units, and Uncertainty.
+|url = http://physics.nist.gov/cuu/Units/candela.html
+|access-date =27 de septiembre de 2010}}</ref>
+
+<blockquote>
+La candela es la intensidad luminosa, en una dirección determinada, de una fuente que emite radiación monocromática de frecuencia 540x10<sup>12</sup> hertz y que tiene una [[intensidad radiante]] en esa dirección de {{sfrac|683}}&nbsp;[[vatio]] por [[estereorradián]].
+</blockquote>
+
+La definición describe cómo producir una fuente de luz que (por definición) emite una candela, pero no especifica la función de luminosidad para ponderar la radiación en otras frecuencias.  Una fuente de este tipo podría utilizarse para calibrar instrumentos diseñados para medir la intensidad luminosa con referencia a una función de luminosidad especificada. Un apéndice del folleto del SI<ref>{{cite web |url=http://www1.bipm.org/utils/en/pdf/SIApp2_cd_en. pdf |title=''Mise en pratique'' para la definición de la candela y las unidades derivadas asociadas para las magnitudes fotométricas y radiométricas en el Sistema Internacional de Unidades (SI) |work=Folleto del SI Apéndice 2 |date=Julio de 2015 |publisher=Bureau International des Poids et Mesures |access-date=2017-12-07 }}</ref> aclara que la función de luminosidad no está especificada de forma única, sino que debe seleccionarse para definir completamente la candela.
+
+El término arbitrario (1/683) se eligió para que la nueva definición coincidiera exactamente con la antigua. Aunque la candela se define ahora en términos del [[segundo]] (una unidad base del SI) y del vatio (una unidad derivada del SI), la candela sigue siendo una unidad base del sistema SI, por definición.<ref>{{cite web |url=http://www1.bipm.org/utils/en/pdf/SIApp2_cd_en.pdf |title=La unidad base fotométrica - la candela |work=Folleto del SI |date=7 de septiembre de 2007 |publisher=Bureau International des Poids et Mesures }}</ref>
+
+La 26.ª CGPM aprobó la definición moderna de la candela en 2018 como parte de la [[Redefinición de las unidades del SI|redefinición de las unidades base del SI de 2019]], que redefinió las unidades base del SI en términos de constantes físicas fundamentales.
+
+== Luminosidades típicas en candelas (cd) ==
+Dado que resulta un poco más complejo evaluarlas teóricamente, la valoración de las intensidades medidas en candela son señaladas a través de algunos ejemplos que podemos observar<ref>C. V. Raman, H. J. L. Tien, and L. S. Radha (Editors)  Physics of Light and Optics. (2006)
+Lightwave Publishing 506 pag. ISBN: 978-0979461900</ref>:
+{| class="wikitable" text-align=center
+| '''Fuente''' || '''Potencia aproximada<br />en [[vatio]]s (W)''' || '''Luminosidad aproximada <br />en candelas (cd)''' ||'''Imagen'''
+|-
+| [[vela (iluminación)|Vela, bujía o candela de cera]] || No notoria || 1 cd||[[Archivo:Candle 02.jpg|70px]]
+|-
+| [[LED|Led poco luminoso]] || Decenas de [[mili]][[vatio]]s || Decenas de [[mili]]candelas||[[Archivo:LEDs.jpg|70px]]
+|-
+| [[SMD_LED_Module|SMD]]-[[LED|Led de potencia]] || 1 [[Vatio|W]]  || [https://web.archive.org/web/20160921004552/http://www.gelighting.com/LightingWeb/la/north/productos/tecnologias/led/led-gu10-3w-5w/descripcion/index.jsp 90] '''cd''' x [[Estereorradián|sr]]||[[Archivo:Hexagonal White LED module.jpg|70x70px]]
+|-
+| [[Lámpara incandescente]] || 40 [[vatio|W]] || 40 cd||[[Archivo:Gluehlampe 01 KMJ.png|70px]]
+|-
+| [[Lámpara incandescente]] || 100 [[vatio|W]] || 130 cd||[[Archivo:Gluehlampe 01 KMJ.png|70px]]
+|-
+| [[Lámpara fluorescente]] || 40 [[vatio|W]] || 200 cd||[[Archivo:Energiesparlampe 01.jpg|70px]]
+|-
+|Proyector de alta potencia ||Decenas de miles de [[vatio]]s ||Millones de candelas||[[Archivo:Airforce Museum Berlin-Gatow 301.JPG|80px]]
+|}
+
+[[Archivo:Luminosity.png|thumb|right|300px|Luminosidad con [[visión fotópica|fotópica]] (negro) y [[visión escotópica|escotópica.]] (verde)]]
+[[Archivo:Spectrum4websiteEval.png|thumb|right|300px|[[Espectro visible|Espectro lumínico visible.]]]]
+
+== La curva de sensibilidad ==
+
+Para ser de utilidad práctica, la candela debe poder indicar la intensidad luminosa de una fuente de luz de cualquier color. Por ejemplo, en la realización de un panel luminoso donde se ubican dispositivos que emiten luces de diversos colores se debe tener una medida que indique cómo son percibidos por el ojo humano.<ref>Peter M. Smits.  The Science of Photovoltaics: Solar Energy from the Atom to the Grid (2016)
+ Imperial College Press 360 pag. ISBN: 978-1786340971</ref>
+
+Ya que el ojo humano no posee la misma sensibilidad a los diversos colores, puesto que es máxima para el color verde, y siempre más baja para el rojo y violeta, este problema es similar a aquel de la percepción de los sonidos donde se encuentra establecida una curva que define la sensibilidad del oído humano a las diversas frecuencias denominada [[curva isofónica]].
+
+Para la percepción de los colores, ha sido definido un estándar de sensibilidad para un ojo normal en una curva obtenida con una prueba sobre muestras o ejemplos representativos de la población humana. La curva obtenida es generalmente llamada <math>\overline{y}(\lambda)</math> y tiene un valor de [[longitud de onda]] de aproximadamente 555{{esd}}[[Nanómetro|nm]] descendiendo hasta cero, ya sea hacia longitudes de onda más cortas, luego del color violeta o, por el contrario, hacia longitudes de onda mayores que la del color rojo.
+
+==Unidades SI fotométricas de la luz==
+{| class="wikitable plainrowheaders"
+|+ Cantidades fotométricas SI
+|- 
+! scope="col" colspan="2" | Cantidad
+! scope="col" colspan="2" | Unidad
+! scope="col" rowspan="2" | Dimensión<br>{{#tag:ref|Los símbolos en esta columna  "'''L'''", "'''T'''" y "'''J'''" indican magnitudes que expresan longitud, tiempo e intensidad luminosa respectivamente, no los símbolos de las unidades litro, tesla y joule.}}
+! scope="col"  rowspan="2" | Notas
+|-
+! scope="col" | Nombre
+! scope="col" | Símbolo{{#tag:ref|Las Organizaciones de Estándares recomiendan que las cantidades fotométricas se expresen con un subíndice "v" (de "visual") para evitar confusiones con las cantidades radiométricas o de fotón. Por ejemplo: ''USA Standard Letter Symbols for Illuminating Engineering'' USAS Z7.1-1967, Y10.18-1967}}
+! scope="col" | Nombre
+! scope="col" | Símbolo
+|- 
+! scope="row" | [[Energía luminosa]]
+| {{math|''Q''<sub>v</sub>}}{{#tag:ref|Simbolos alternativas a veces utilizados: {{mvar|W}} para la energía luminosa, {{mvar|P}} o {{mvar|F}} para el flujo luminoso, y {{mvar|ρ}} por eficacia luminosa de una fuente.}}
+| lumen segundo
+| [[lumen|lm]]⋅s
+| '''T'''⋅'''J'''
+| A veces el lúmen segundo es denominado ''talbot''.
+|- 
+! scope="row" | [[Flujo luminoso]], potencia luminosa
+| {{math|Φ<sub>v</sub>}}
+| [[lumen]] (=&nbsp;candela [[estereorradián]])
+| lm (=&nbsp;cd⋅sr)
+| '''J'''
+| Energía luminosa por unidad de tiempo
+|- 
+! scope="row" | [[Intensidad luminosa]]
+| {{math|''I''<sub>v</sub>}}
+| [[candela]] (=&nbsp;lumen por estereorradián)
+| [[candela|cd]] (=&nbsp;lm/sr)
+| '''J'''
+| Flujo luminoso por unidad de [[ángulo sólido]]
+|- 
+! scope="row" | [[Luminancia]]
+| {{math|''L''<sub>v</sub>}}
+| [[candela por metro cuadrado]]
+| cd/m{{sup|2}} (=&nbsp;lm/(sr⋅m{{sup|2}}))
+| '''L'''{{sup|−2}}⋅'''J'''
+| Flujo luminoso por unidad de ángulo sólido por unidad de área fuente ''proyectada''. La candela por metro cuadrado a veces es denominada ''[[nit]]''.
+|- 
+! scope="row" | [[Iluminancia]]
+| {{math|''E''<sub>v</sub>}}
+| [[lux]] (=&nbsp;lumen por metro cuadrado)
+| [[lux|lx]] (=&nbsp;lm/m{{sup|2}})
+| '''L'''{{sup|−2}}⋅'''J'''
+| Flujo luminoso ''incidente'' en una superficie
+|-
+! scope="row" | [[Luminous exitance]], emitancia luminosa
+| {{math|''M''<sub>v</sub>}}
+| lumen por metro cuadrado
+| lm/m{{sup|2}}
+| '''L'''{{sup|−2}}⋅'''J'''
+| Luminous flux ''emitido'' por una superficie
+|- 
+! scope="row" | [[Exposición luminosa]]
+| {{math|''H''<sub>v</sub>}}
+| lux segundo
+| lx⋅s
+| '''L'''{{sup|−2}}⋅'''T'''⋅'''J'''
+| Iluminancia integrada en el tiempo
+|- 
+! scope="row" | Densidad de energía luminosa
+| {{math|''ω''<sub>v</sub>}}
+| lumen segundo por metro cúbico
+| lm⋅s/m{{sup|3}}
+| '''L'''{{sup|−3}}⋅'''T'''⋅'''J'''
+| 
+|- 
+! scope="row" | [[Eficacia luminosa]] (de radiación)
+| {{math|''K''}}
+| lumen por [[vatio]]
+| lm/[[vatio|W]]
+| '''M'''{{sup|−1}}⋅'''L'''{{sup|−2}}⋅'''T'''{{sup|3}}⋅'''J'''
+| Relación entre el flujo luminoso y el [[flujo radiante]] 
+|- 
+! scope="row" | [[Eficacia luminosa]] (de una fuente)
+| {{mvar|η}}
+| lumen por [[vatio]]
+| lm/[[vatio|W]]
+| '''M'''{{sup|−1}}⋅'''L'''{{sup|−2}}⋅'''T'''{{sup|3}}⋅'''J'''
+| Relación entre el flujo luminoso y el consumo de potencia
+|- 
+! scope="row" | [[Eficiencia luminosa]], coeficiente luminoso
+| {{mvar|V}}
+| 
+| 
+| '''1'''
+| Eficacia luminosa normalizada con la máxima eficiencia posible
+|- 
+|}
+
+===Relaciones entre  intensidad luminosa, flujo luminoso e iluminancia===
+Si una fuente emite una intensidad luminosa conocida {{math|''I''<sub>v</sub>}} (en candelas) en un cono bien definido, el [[flujo luminoso]] total {{math|''Φ''<sub>v</sub>}} en [[lumen|lúmen]]es queda determinado como
+<math display="block">\Phi_\mathrm{v} = I_\mathrm{v} 2 \pi [1 - \cos(A/2)]</math>
+donde {{math|''A''}} es el ''ángulo de radiación'' de la lámpara—el ángulo de vértice completo del cono de emisión. Por ejemplo, una lámpara que emite 590 cd con un ángulo de radiación de 40° emite unos 224&nbsp;lumenes. Véase [[MR16]] para ángulos de emisión de algunas lámparas comunes.
+
+Si la fuente emite luz uniformemente en todas las direcciones, el flujo se puede encontrar multiplicando la intensidad por 4 x π: una fuente uniforme de 1 candela emite 12,6 lúmenes.
+
+A los efectos de medir la iluminación, la candela no es una unidad práctica, ya que solo se aplica a fuentes de luz puntuales idealizadas, cada una aproximada por una fuente pequeña en comparación con la distancia desde la cual se mide su radiación luminosa, suponiendo también que así se haga. en ausencia de otras fuentes de luz. Lo que se mide directamente con un [[fotómetro]] es la luz incidente sobre un sensor de área finita, o sea la [[iluminancia]] en lm/m<sup>2</sup> (lux).Sin embargo, si se diseña iluminación a partir de muchas fuentes de luz puntuales, como bombillas, de intensidades omnidireccionalmente uniformes aproximadas conocidas, siendo aditivas las contribuciones a la iluminancia de la [[luz incoherente]], se estima matemáticamente de la siguiente manera. Si {{math|'''r'''<sub>''i''</sub>}} es la posición de la fuente ''i-ésima'' de intensidad uniforme  {{math|''I<sub>i</sub>''}}, y {{math|'''â'''}} es el vector unidad perpendicular al área elemental opaca iluminada {{math|''dA''}} que se mide, y siempre que todas las fuentes de luz se encuentren en el mismo semiespacio dividido por el plano de esta área, <math display="block"> \text{iluminancia en el punto } \mathbf{r}\text{ en } dA\text{, } E_\mathrm v(\mathbf{r}) = \sum _{i}{ \frac{|\mathbf{\hat{a}}\cdot(\mathbf{r}-\mathbf{r}_i)|}{|\mathbf{r}-\mathbf{r}_i|^3} I_i }.</math>
+En el caso de una fuente de luz de un solo punto de intensidad ''I<sub>v</sub>'', a una distancia ''r'' e incidiendo en forma perpendicular, la expresión se reduce a <math display="block"> E_\mathrm{v} (r) = \frac{I_\mathrm v}{r^2}.</math>
+
+== Otros usos del término ==
+El término '''candela''' se usa como sinónimo de [[fuego]] en países como [[España]], [[Cuba]], [[Puerto Rico]], [[República Dominicana]] y [[Venezuela]].
+
+== Véase también ==
+* [[Lumen]]
+* [[Lux]]
+* [[Candela estándar]]
+* [[Luz]]
+* [[Luminancia]]
+* [[Vela (medida)]] (también llamada en español ''bujía'')
+* [[Vatio]]
+
+== Notas ==
+<references group="lower-alpha"/>
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Unidades básicas del Sistema Internacional]]
+[[Categoría:Fotometría]]

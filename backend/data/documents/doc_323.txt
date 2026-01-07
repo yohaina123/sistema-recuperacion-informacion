@@ -1,0 +1,153 @@
+{{Ficha de taxón 
+| name = Brassicales
+| image = Brassica rapa plant.jpg
+| image_width = 265px
+| image_caption = ''[[Brassica rapa]]''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Eudicotyledoneae]]
+| subclassis = [[Rosidae]]<br>[[Malvidae]]
+| ordo = '''Brassicales'''
+| ordo_authority = [[Edward French Bromhead|Bromhead]], 1838
+| subdivision_ranks = familia
+| subdivision = Ver texto
+| synonyms =
+*Batales
+*Capparales
+*Caricales
+*Gyrostemonales
+*Limnanthales
+*Moringales
+*Resedales
+*Salvadorales
+*Tropaeolales
+}}
+
+'''Brassicales''' es un orden de plantas [[Eudicotyledoneae|eudicotiledóneas]] introducido por el [[Grupo para la filogenia de las angiospermas]]. Reemplaza a Capparales. Este orden de plantas con flores (angiospermas) es conocido por su diversidad taxonómica, importancia económica, ecológica y evolutiva.
+
+Sus especies presentan [[flor|flores]] dialipétalas, sincárpicas, de [[placentación]] frecuentemente parietal, perianto evidente y células con mirosinasa (enzima que por hidrólisis de [[glucosinolato|glucosinolatos]] sintetiza compuestos azufrados llamados mostazas).
+
+El orden Brassicales comprende plantas con flores que incluye [[col]]es y [[alcaparra]]s, así como [[reseda]], [[mostaza]] y capuchinas. Brassicales incluye 17 familias, 398 géneros y 4450 especies. Hay cinco grupos familiares: [[Brassicaceae]], [[Capparidaceae]] y [[Cleomaceae]]; [[Akaniaceae]] y [[Tropaeolaceae]]; caricáceas y moringáceas; [[Bataceae]], [[Salvadoraceae]] y [[Koeberliniaceae]]; y [[Resedaceae]], [[Gyrostemonaceae]], [[Tovariaceae]] y [[Pentadiplandraceae]]. No están claramente ubicadas Limnanthaceae, Setchellanthaceae y Emblingiaceae.
+
+El orden es muy distinto desde el punto de vista anatómico, ultraestructural y químico, además de ser fácilmente reconocible en las comparaciones moleculares. De hecho, el olor y el sabor de las plantas en Brassicales resultan de la presencia de [[glucosinolato]]s: compuestos que contienen [[azufre]] que también se conocen como aceites de mostaza.<ref>BioExplorer.net. "Brassicales / Mustard & Cabbage Flowers" Bio Explorer, 12 August 2023, https://www.bioexplorer.net/order-brassicales/.</ref> Estos compuestos se encuentran en casi todos los miembros del orden y pueden impedir la depredación, por bacterias hasta mamíferos. Sin embargo, estos mismos compuestos pueden atraer a otras especies. Las mariposas del género ''Pieris'' y sus parientes (mariposa aurora ''[[Anthocharis cardamines]]'') se sienten atraídas por los miembros de Brassicaceae en particular, y pueden ser plagas muy graves de Brassica cultivada.<ref>“Brassicales – an overview | ScienceDirect Topics”. Accessed May 20, 2022. [https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/brassicales]</ref> De hecho, Brassicaceae a menudo es fuertemente atacada por escarabajos derméstidos y otras plagas de herbario, mientras que Resedaceae, por ejemplo, está mayormente libre de plagas. Solo una familia fuera del orden Brassicales, Putranjivaceae del orden Malpighiales, se sabe que tiene glucosinolatos. Una familia de Brassicales, Koeberliniaceae, no tiene glucosinolatos, aunque otra evidencia la coloca firmemente en ese orden.
+
+Las plantas en Brassicales presentan una amplia gama de características morfológicas. Pueden ser hierbas anuales o perennes, arbustos o pequeños árboles. Muchas especies tienen flores distintivas con cuatro pétalos dispuestos en forma de cruz, característico de la familia Brassicaceae. Las plantas Brassicales están adaptadas a diversos nichos ecológicos en todo el mundo. Se encuentran en hábitats que van desde regiones templadas hasta selvas tropicales y desiertos. Esta adaptabilidad se refleja en su capacidad para prosperar en diferentes tipos de suelo y tolerar una variedad de condiciones ambientales.
+
+Muchas plantas Brassicales son importantes económicamente debido a su uso como alimento, producción de aceites y propósitos ornamentales. Ejemplos incluyen vegetales como el brócoli, la col y el rábano (Brassicaceae), así como cultivos oleaginosos como el colza (Brassica napus) y la mostaza (Brassica juncea). Algunas especies también se utilizan en la medicina tradicional.
+
+El orden Brassicales ha experimentado una diversificación evolutiva significativa, incluidas duplicaciones completas del genoma que han moldeado la diversidad genética y el potencial adaptativo de sus especies miembro. Esta historia evolutiva se refleja en las variadas vías bioquímicas e interacciones ecológicas observadas dentro del grupo.
+
+==Importancia de los glucosinolatos en las plantas del orden Brassicales==
+Los [[glucosinolato]]s (GSL) son compuestos naturales del metabolismo secundario de las plantas, principalmente presentes en las Brassicas. Los glucosinolatos son [[metabolitos secundarios]] de casi todas las [[planta]]s del [[orden (biología)|orden]] Brassicales. Esto incluye la familia de importancia económica [[Brassicaceae]], así como [[Capparaceae]] y [[Caricaceae]].<ref>{{cite journal|title=Moléculas, morfología y orden ampliado Capparales de Dahlgren | author = Rodman JE, Karol KG, Price RA, Sytsma KJ |journal= Systematic Botany |volume=21 |issue=3 |pages=289-307 |year=1996 |jstor=2419660 |doi=10.2307/2419660}}</ref>
+Los glucosinolatos se encuentran en varias plantas comestibles como la [[col]] (col blanca, col china, [[brócoli]]), las [[coles de Bruselas]], los [[berros]], los [[rábanos rusticanos]], las [[alcaparra]]s y los [[rábanos]], cuyos productos de descomposición contribuyen a menudo de forma significativa al sabor característico. Los glucosinolatos también se encuentran en las semillas de estas plantas.<ref name=ishida/><ref>{{cite journal |doi=10.1016/S0031-9422(00)00316-2 |title=La diversidad química y la distribución de los glucosinolatos y los isotiocianatos entre las plantas |year=2001 |last1=Fahey |first1=Jed W. |last2=Zalcmann |first2=Amy T. |last3=Talalay |first3=Paul |journal=Phytochemistry |volume=56 |issue=1 |pages=5-51 |pmid=11198818 |bibcode=2001PChem..56....5F }}</ref>  Los [[glucosinolato]]s  desempeñan un papel crucial en la biología, ecología y evolución de las plantas del orden Brassicales. Entre los aspectos clave que destacan la importancia de los GSLs en Brassicales, se cuentan:
+
+* Defensa contra herbívoros y patógenos:
+
+Las GSL son conocidas principalmente por su papel en la defensa de las plantas. Cuando se daña el tejido vegetal (por ejemplo, por herbívoros), las GSL se hidrolizan enzimáticamente para liberar productos de descomposición tóxicos como isotiocianatos y nitrilos. Estos compuestos disuaden a los herbívoros y reducen potencialmente los ataques de patógenos, proporcionando un mecanismo de defensa directo para las plantas.<ref name="ishida">{{cite journal | author = Ishida M, Hara M, Fukino N, Kakizaki T, Morimitsu Y | title = Glucosinolate metabolism, functionality and breeding for the improvement of Brassicaceae vegetables | journal = Breeding Science | volume = 64 | issue = 1 | pages = 48–59 | date = May 2014 | pmid = 24987290 | pmc = 4031110 | doi = 10.1270/jsbbs.64.48 }}</ref>
+
+* Arsenal diverso de defensa química:
+
+Las especies de Brassicales presentan una notable diversidad de estructuras GSL. Esta diversidad permite a las plantas defenderse contra una amplia gama de herbívoros y patógenos, ya que los diferentes GSL y sus productos de descomposición pueden tener diferentes efectos tóxicos y disuasorios. La capacidad de sintetizar y diversificar las GSL proporciona ventajas adaptativas en diversos nichos ecológicos.<ref name="ishida"/>
+
+* Nutrición humana y beneficios para la salud:
+
+Los GSL y sus productos de degradación han suscitado un gran interés por sus posibles beneficios para la salud humana. Algunos de sus productos de degradación, en particular los isotiocianatos como el sulforafano, se han estudiado por sus propiedades anticancerígenas, sus efectos antioxidantes y su papel en la promoción de la salud en general. Las hortalizas del género Brassica, como el brécol, la col y la berza, son ricas en GSL y se recomiendan a menudo en la dieta humana por sus propiedades beneficiosas para la salud.<ref>M. Traka and R. Mithen, Glucosinolates, isothiocyanates and human health, Phytochemistry Reviews, 2009. 8:269–282</ref>
+
+* Interacciones ecológicas y coevolución:
+
+La presencia de GSL influye en las interacciones entre las plantas Brassicales y sus herbívoros. Los herbívoros han desarrollado mecanismos para desintoxicar los productos de descomposición de los GSL, lo que puede impulsar carreras armamentísticas coevolutivas entre plantas y herbívoros. Esta interacción dinámica determina la evolución tanto de las defensas de las plantas (diversidad de GSL) como de las adaptaciones de los herbívoros, lo que influye en la ecología de las comunidades y en la diversificación de las especies.<ref>Hopkins, R. J., van Dam, N. M., & van Loon, J. J. A. (2009). Role of glucosinolates in insect-plant relationships and multitrophic interactions. Annual Review of Entomology, 54, 57-83. https://doi.org/10.1146/annurev.ento.54.110807.090623</ref>
+
+* Adaptación ambiental y respuestas al estrés:
+
+Las GSL no sólo intervienen en la defensa directa, sino que también desempeñan un papel en la adaptación ambiental y las respuestas al estrés. En ellas influyen factores ambientales como la luz, la temperatura y la disponibilidad de nutrientes, que pueden afectar a la biosíntesis y acumulación de GSL en las plantas. Esta capacidad de respuesta a las señales ambientales permite a las plantas Brassicales modular sus estrategias de defensa en función de las condiciones imperantes.<ref>Beekwilder, J., van Leeuwen, W., van Dam, N. M., Bertossi, M., Grandi, V., Mizzi, L., ... & de Vos, R. C. H. (2008). The impact of the absence of aliphatic glucosinolates on insect herbivory in Arabidopsis. PloS one, 3(4), e2068. https://doi.org/10.1371/journal.pone.0002068</ref>
+
+* Ecología química y diversificación evolutiva:
+
+La evolución de la [[biosíntesis]] y diversidad de GSL ha contribuido al éxito evolutivo y a la diversificación de las plantas Brassicales. Diferentes linajes de Brassicales han desarrollado perfiles de GSL distintos, reflejando adaptaciones a nichos ecológicos específicos e interacciones con diferentes herbívoros. Esta diversificación está íntimamente ligada a acontecimientos históricos como las duplicaciones del genoma completo (WGDs), que proporcionaron la base genética para la expansión y diversificación de las vías biosintéticas de las GSLs.
+En resumen, las GSL son compuestos bioquímicos fundamentales en las plantas Brassicales, que desempeñan funciones polifacéticas en la defensa contra herbívoros y patógenos, la nutrición humana, las interacciones ecológicas y la evolución adaptativa. Su diversidad y significado ecológico subrayan su importancia en el contexto más amplio de la biología vegetal y la dinámica de los ecosistemas.<ref>Neik, T.X., Barbier, F.F., Chong, S.M., Makarenko, O., Fraser, T., van Herwerden, L., Crisp, M.D., 2019. Understanding the evolution of specialized metabolites from comparative biology. New Phytologist 225, 1461-1480. https://doi.org/10.1111/nph.16188</ref>
+
+==Familias==
+Incluye las siguientes familias:
+
+En [[Sistema de clasificación APG III|APG III]], 2009<ref>[http://onlinelibrary.wiley.com/doi/10.1111/j.1095-8339.2009.00996.x/pdf An update of the Angiosperm Phylogeny Group classiﬁcation for the orders and families of ﬂowering plants: APG III - Botanical Journal of the Linnean Society, 2009, 161, 105–121. With 1 ﬁgure]</ref>
+
+Orden '''Brassicales''' Bromhead, 1838
+
+* [[Akaniaceae]] [[Otto Stapf|Stapf]],1912 
+* ([[Bretschneideraceae]] [[Adolf Engler|Engl.]] & [[Ernest Friedrich Gilg|Gilg]] ) - optionalmente incluida en la anterior
+* [[Bataceae]] [[Carl Friedrich Philipp von Martius|Mart.]] ex [[Karl Julius Perleb|Perleb]], 1838
+* [[Brassicaceae]] [[Gilbert Thomas Burnett|Burnett]], 1835
+* [[Capparaceae]] [[Antoine-Laurent de Jussieu|Juss]]., 1789
+* [[Caricaceae]] [[Barthélemy Charles Joseph Dumortier|Dumort.]], 182)
+* [[Cleomaceae]] [[Friedrich von Berchtold|Bercht.]] & [[Jan Svatopluk Presl|J.Presl]], 1825
+* [[Emblingiaceae]] [[Jacob Georg Agardh|J.Agardh]], 1958
+* [[Gyrostemonaceae]] [[Adrien-Henri de Jussieu|A.Juss.]], 1845
+* [[Koeberliniaceae]] Engl., 1895
+* [[Limnanthaceae]] [[Robert Brown|R.Br.]], 1833
+* [[Moringaceae]] [[Iván Martýnov|Martinov]], 1820
+* [[Pentadiplandraceae]] [[John Hutchinson|Hutch.]] & [[John McEwan Dalziel|Dalziel]], 1928
+* [[Resedaceae]] Martinov, 1820
+* [[Salvadoraceae]] [[John Lindley|Lindl.]], 1836
+* [[Setchellanthaceae]] [[Hugh Hellmut Iltis|Iltis]], 1999
+* [[Tovariaceae]] [[Ferdinand Albin Pax|Pax]], 1891
+* [[Tropaeolaceae]] Juss. ex [[Augustin Pyrame de Candolle|DC.]], 1824
+
+En [[Sistema de clasificación APG II|APG II]], 2003<ref>[http://onlinelibrary.wiley.com/doi/10.1046/j.1095-8339.2003.t01-1-00158.x/pdf An update of the Angiosperm Phylogeny Group classiﬁcation for the orders and families of ﬂowering plants: APG II - Botanical Journal of the Linnean Society, 2003, 141, 399–436. With 1 figure]</ref> solo incluía:
+
+* [[Akaniaceae]]
+* ([[Bretschneideraceae]]) - optionalmente incluida en la anterior
+* [[Bataceae]]
+* [[Brassicaceae]] (= ''Cruciferae'') (incluida [[Capparaceae]])  
+* [[Caricaceae]]
+* [[Emblingiaceae]]
+* [[Gyrostemonaceae]]
+* [[Koeberliniaceae]]
+* [[Limnanthaceae]]
+* [[Moringaceae]]
+* [[Pentadiplandraceae]]
+* [[Resedaceae]]
+* [[Salvadoraceae]]
+* [[Setchellanthaceae]]
+* [[Tovariaceae]]
+* [[Tropaeolaceae]]
+
+Bajo el antiguo [[Sistema de Cronquist]] (1981)<ref name="Cronquist 1981">Cronquist, A. 1981. ''An integrated system of classification of flowering plants''. [[Columbia University Press]], New York.</ref> (1988),<ref name="Cronquist 1988">Cronquist, A. 1988. ''The evolution and classification of flowering plants''. 2nd ed. New York Botanical Garden, Bronx.</ref> las Brassicales eran llamadas '''Capparales''' e incluidas entre las [[Dilleniidae]]. Las únicas familias que incluía eran las Brassicaceae y Capparaceae (que ya no se consideran por separado) y las [[Tovariaceae]], [[Resedaceae]] y [[Moringaceae]]. Las demás familias clasificadas aquí se colocaban en diferentes órdenes.
+
+Las familias Capparaceae y Brassicaceae están estrechamente relacionadas. Un grupo, formado por [[Cleome]] y géneros afines, se incluía tradicionalmente en las Capparaceae, pero al hacerlo se obtiene una Capparaceae parafilética,<ref name="hall2002">{{cite journal |author=Jocelyn C. Hall, Kenneth J. Sytsma & Hugh H. Iltis |year=2002 |title=Phylogeny of Capparaceae and Brassicaceae based on chloroplast sequence data |journal=[[American Journal of Botany]] |volume=89 |issue=11 |pages=1826–1842 |pmid=21665611 |doi=10.3732/ajb.89.11.1826| idioma = inglés }}</ref> por lo que este grupo se incluye ahora generalmente en las Brassicaceae o como su propia familia, Cleomaceae.<ref name="Haston">{{cite journal |author1=Elspeth Haston |author2=James E. Richardson |author3=Peter F. Stevens |author4=Mark W. Chase |author5=David J. Harris |year=2007 |title=A linear sequence of Angiosperm Phylogeny Group II families |journal=[[Taxon (revista)|Taxon]] |volume=56 |issue=1 |pages=7–12 |doi=10.2307/25065731 |jstor=25065731 |url=http://www.ingentaconnect.com/content/iapt/tax/2007/00000056/00000001/art00002}}</ref><ref>{{cite journal |author=Jocelyn C. Hall, Hugh H. Iltis & Kenneth J. Sytsma |year=2004 |title=Molecular phylogenetics of core Brassicales, placement of orphan genera ''Emblingia'', ''Forchhammeria'', ''Tirania'', and character evolution |journal=[[Systematic Botany]] |volume=29 |issue=3 |pages=654–669 |doi=10.1600/0363644041744491 |s2cid=86218316 |url=http://www.botany.wisc.edu/sytsma/pdf/Hall2004.pdf |archive-url=https://wayback.archive-it.org/all/20110401041157/http://www.botany.wisc.edu/sytsma/pdf/Hall2004.pdf |archive-date=2011-04-01 |access-date=2016-08-26 }}</ref>
+
+El 20 de abril de 2020, una especie monotípica recientemente descrita de [[Namibia]], [[Tiganophyton karasense]] Swanepoel, F.Forest & A.E. van Wyk se incluye en este orden como miembro monotípico de la nueva familia Tiganophytaceae, estrechamente relacionada con [[Bataceae]], [[Salvadoraceae]] y [[Koeberliniaceae]].<ref>{{Cite journal|last1=Swanepoel|first1=Wessel|last2=Chase|first2=Mark W.|author-link2=Mark Wayne Chase|last3=Christenhusz|first3=Maarten J.M.|last4=Maurin|first4=Olivier|last5=Forest|first5=Félix|last6=van Wyk|first6=Abraham E.|author-link6=Abraham Erasmus van Wyk|year=2020|title=From the frying pan: an unusual dwarf shrub from Namibia turns out to be a new brassicalean family|journal=Phytotaxa|volume=439|number=3|pages=171–185|doi=10.11646/phytotaxa.439.3.1| idioma = inglés}}</ref>
+
+== Galería de géneros tipo ==
+
+<gallery mode=packed> 
+Akania bidwillii leaves.jpg |''[[Akania bidwillii]]''    |alt="foliage"
+Batis maritima male.jpg |''[[Batis maritima]]'' (familia de las batáceas)  |alt="flowers and foliage"
+Cabbage fertilized with compost and urine (15470416069).jpg |''[[Brassica oleracea]]'' (familia de los coles) |alt="foliage"
+Kappari01.jpg |''[[Capparis spinosa]]'' (familia de las alcaparras) |alt="flowers and foliage"
+Carica papaya 005.JPG |''[[Carica papaya]]'' (familia de la papaya) |alt="fruit and foliage"
+Cleome (Spider Flower) in Gavi.jpg |''[[Cleome hassleriana]]''  |alt="flowers and foliage"
+Emblingia calceoliflora.jpg |''[[Emblingia calceoliflora]]''   |alt="botanical illustration"
+Gyrostemon ramulosis habitus.jpg |''[[Gyrostemon ramulosis]]''  |alt="tree"
+Koeberlinia spinosa, the Crucifixion Thorn (10584228396).jpg |''[[Koeberlinia spinosa]]'' (familia de los espinos)  |alt="flowers"
+Limnanthes douglasii flowers.JPG |''[[Limnanthes douglasii]]''   |alt="flowers"
+辣木 Moringa oleifera -新加坡植物園 Singapore Botanic Gardens- (9237473791).jpg |''[[Moringa oleifera]]'' (familia del árbol de las moringas)  |alt="flowers"
+Pentadiplandra etching 1909.jpg |''[[Pentadiplandra brazzeana]]'' (familia oubli) |alt="botanical illustration"
+Reseda lutea RHu.JPG |''[[Reseda lutea]]'' (familia mignonette) |alt="flowers"
+Salvadora persica kz04.jpg |''[[Salvadora persica]]'' (familia del árbol cepillo de dientes) |alt="flowers"
+Tovaria pendula 03.jpg |''[[Tovaria pendula]]'' (Familia del arbusto hediondo) |alt="flowers, fruit and foliage"
+Nasturtium-Tropaeolum.jpg |''[[Tropaeolum majus]]'' (Familia nasturtium) |alt="flowers"
+</gallery>
+
+A veces [[Setchellanthaceae]] es denominada familia azulita.<ref>{{cite book | last1=Christenhusz | first1=Maarten | last2=Fay | first2= Michael Francis| last3=Chase | first3=Mark Wayne | title=Plants of the World: An Illustrated Encyclopedia of Vascular Plants | publisher=Kew Publishing and The University of Chicago Press | location=Chicago, Illinois | year=2017 | isbn=978-0-226-52292-0 | pages=401–419 }}</ref>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+
+* [http://www.mobot.org/MOBOT/Research/APWeb/orders/Brassicalesweb.htm#Brassicales  Angiosperm Phylogeny Website Brassicales] {{en}}
+* [https://www.tela-botanica.org/bdtfx-nn-102747-synthese Tela Botanica Brassicales] {{fr}}
+
+{{control de autoridades}}
+
+[[Categoría:Brassicales| ]]

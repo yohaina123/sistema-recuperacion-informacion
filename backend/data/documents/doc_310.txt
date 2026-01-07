@@ -1,0 +1,33 @@
+ {{Ficha de unidad
+|nombre      = Centímetro cúbico
+|imagen           = Messbecher.png
+|tamaño de imagen = 
+|pie de imagen    = Una taza de medir 1000 centímetros cúbicos, es decir, un litro (1 L) o 1000 mililitros (1000 ml)
+|estándar    = Unidad derivada SI prefijada
+|magnitud    = volumen
+|símbolo     = cm³
+|nombradapor = 
+|denominacion=
+|unidad1     = Unidades del SI
+|enunidad1   = 0,000&nbsp;001&nbsp;m³
+}}
+El '''centímetro cúbico''' es una unidad de [[volumen]]. Se corresponde con el volumen de un cubo de un [[centímetro]] de lado. Equivale a la millonésima parte de un [[metro cúbico]] y también a un [[mililitro]]. Es el segundo submúltiplo del metro cúbico.
+
+Su símbolo es '''cm³'''. Aunque a veces es abreviado como '''cc''' o '''c.c.''', esta abreviatura no se recomienda.<ref>{{Cita web|url=https://www.rae.es/dpd/ayuda/simbolos-alfabetizables|título=Símbolos alfabetizables {{!}} Diccionario panhispánico de dudas|fechaacceso=2022-10-11|apellido=RAE|sitioweb=«Diccionario panhispánico de dudas»|idioma=es}}</ref><ref>{{Cita web|url=https://www.wordreference.com/gramatica/cent%C3%ADmetro%20c%C3%BAbico|título=centímetro cúbico - Gramática - WordReference.com|fechaacceso=2022-10-11|sitioweb=www.wordreference.com|idioma=es}}</ref>
+
+Se suele usar para catalogar los motores de vehículos, como los de [[motocicletas]] (p.&nbsp;ej., motor de 250&nbsp;cm³), [[automóvil]]es, [[Camión|camiones]], etc.
+
+== Equivalencias<ref>[http://unit-converter.org/es/volumen/cm%25C2%25B3.html Conversor de centímetro cúbico en otras unidades de volumen]</ref> ==
+* 1000 [[milímetro cúbico|mm³]]
+* 0,001 [[decímetro cúbico|dm³]]
+* 0,000 001 [[metro cúbico|m³]]
+* 1 [[mililitro|ml]]
+* 0,1 [[centilitro|cl]]
+* 0,01 [[decilitro|dl]]
+* 0,001 [[litro]]s
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Unidades de volumen|Centímetro cúbico]]

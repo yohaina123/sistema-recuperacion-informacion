@@ -1,0 +1,12 @@
+{{Museo}}
+De momento, la especificación de las condiciones de licencia de algunos artículos se deberán indicar en '''Discute esta página''' del artículo respectivo.
+
+Todo artículo con [[Wikipedia:Páginas con copyright|copyright o derecho autor alertado]] será eliminada después de un periodo de tiempo determinado en el cual se verificarán las condiciones de su derecho de autor.
+-----
+Además ver:
+* [[Wikipedia:Páginas con copyright|Páginas con copyright]]
+*[[Wikipedia:Derechos de autor|Derechos de autor]]
+*[[Wikipedia:Enlaces útiles|Enlaces útiles]]
+*[[Wikipedia:Recursos de dominio público|Recursos de dominio público]]
+*[[Wikipedia Discusión:Políticas|Discusión de politicas]]
+-----

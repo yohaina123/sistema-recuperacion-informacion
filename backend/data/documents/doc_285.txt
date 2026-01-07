@@ -1,0 +1,1037 @@
+{{Ficha de entidad subnacional
+| nombre completo = Cádiz
+| país = {{ESP|España}}
+| imagen = no
+| unidad = [[Provincias de España|Provincia]] de [[España]]
+| bandera = Flag Cádiz Province.svg
+| escudo = Escudo de la provincia de Cádiz.svg
+| artículo escudo = Escudo de la provincia de Cádiz
+| mapa = Cadiz in Spain (plus Canarias).svg
+| tamaño_mapa = 266px
+| mapa1 = {{Map draw|geotype=geoshape|width=266|height=150|align=center|zoom=6|fill=#4D87CA|fill-opacity=0.1| frameless=yes}}
+| capital = [[Cádiz]]
+| ciudad_grande = [[Jerez de la Frontera|Jerez]]<br>{{coord|36.7|-6.116667|formato=dms}}
+| subdivisión = 45 [[Anexo:Municipios de la provincia de Cádiz|municipios]]<br>15 [[Anexo:Partidos judiciales de Andalucía|partidos judiciales]]<br>6 [[comarca]]s
+| idiomas = [[Idioma español|Castellano]]
+| dirigentes_títulos = [[Congreso de los Diputados de España|Congreso]]<br>[[Senado de España|Senado]]<br>[[Parlamento de Andalucía|Parlamento]]<br>[[Diputación Provincial de Cádiz|Diputación]]
+| dirigentes_nombres = 9 diputados<br>4 senadores<br>15 diputados autonómicos<br>31 diputados provinciales<ref>{{Cita web |url=http://www.dipucadiz.es/corporacion/ |título= Diputación de Cádiz |obra=dipucadiz.es |fechaacceso=4 de noviembre de 2013}}{{enlace roto|1=Diputación de Cádiz|2=http://www.dipucadiz.es/opencms/opencms/dipucadiz/diputacion/organigrama/corporacion/}}</ref>
+| superficie = 7435,85
+| superficie_puesto = 34
+| superficie_post = &nbsp;([[Anexo:Provincias y ciudades autónomas de España|1,47 %]])
+| población = 1258730
+| población_puesto = [[Anexo:Provincias de España por población|8]]
+| población_post = &nbsp;([[Anexo:Provincias y ciudades autónomas de España|2,59 %]])
+| población_año = 2024
+| densidad = 169,38
+| tipo_superior_1 = [[Comunidad autónoma|Comunidad]]
+| superior_1 = {{bandera|Andalucía}} [[Andalucía]]
+| gentilicio = gaditano, -a
+| página web = www.dipucadiz.es
+| código ISO = ES-CA
+| código postal = 11
+| fundación_fechas = [[División territorial de España en 1833|División territorial de 1833]]
+| clima = [[Clima mediterráneo|Mediterráneo]]
+| elevación_alta = [[El Torreón (pico)|El Torreón]]<br>1654
+| elevación_baja = 260 kilómetros de costa<br>0
+| PIB_puesto = [[Anexo:Provincias de España por PIB|16]]
+| PIB = 22&nbsp;535&nbsp;246 miles de [[Euro|€]]
+| PIB_per_capita = 18&nbsp;050 [[Euro|€]] (2018)
+}}
+
+[[Archivo:AparcamientoGrazalema.jpg|miniatura|[[Grazalema]], en la sierra de Cádiz, conformada por el territorio montañoso situado en la provincia]]
+[[Archivo:Spain Cabo Trafalgar.jpg|miniatura|La provincia de Cádiz destaca por la gran longitud de su costa, lo que ha influenciado decisivamente su existencia. Foto del [[Cabo de Trafalgar]] ]]
+
+'''Cádiz''' es una [[Provincia de España|provincia]] [[España|española]] situada en el [[sur]] de la [[comunidad autónoma]] de [[Andalucía]]. Su [[Capital (política)|capital]] es la [[ciudad]] de [[Cádiz]], tercera más [[Población humana|poblada]] de la [[Provincia (España)|provincia]] tras [[Jerez de la Frontera]] y [[Algeciras]]. Está dividida en [[Anexo:Municipios de la provincia de Cádiz|45 municipios]], entre los que destacan [[Jerez de la Frontera|Jerez]], [[Algeciras]], [[Cádiz]], [[San Fernando (Cádiz)|San Fernando]], [[El Puerto de Santa María]], [[Chiclana de la Frontera]], [[Conil]], [[Sanlúcar de Barrameda]] y [[La Línea de la Concepción]].
+
+La población de la provincia es de 1&nbsp;258&nbsp;730 habitantes ([[Instituto Nacional de Estadística (España)|INE]] 2024),<ref name="censo INE">{{Cita web |url=https://www.ine.es/jaxiT3/Datos.htm?t=67988 |título=Censo anual de población 2021-2024 |fechaacceso= 31 de diciembre de 2024 |sitioweb=[[Instituto Nacional de Estadística (España)|INE]] |idioma=es}}</ref> de los cuales 638&nbsp;807 viven en el [[área metropolitana de la Bahía de Cádiz-Jerez]] y 273&nbsp;811 en el [[área metropolitana de la Bahía de Algeciras]]. Posee una superficie de 7435,85&nbsp;km², siendo su densidad de población de 169,38&nbsp;hab./km². La ciudad más poblada es [[Jerez de la Frontera]] con 212&nbsp;730 habitantes (2022).
+
+La provincia limita al norte con las provincias de [[Provincia de Sevilla|Sevilla]] y [[Provincia de Huelva|Huelva]], al este con la provincia de [[Provincia de Málaga|Málaga]], al suroeste con el [[océano Atlántico]], al sureste con el [[mar Mediterráneo]], y al sur con el [[estrecho de Gibraltar]].
+
+Las principales actividades económicas son el [[turismo]] y otras actividades del sector terciario (67 % del PIB provincial), seguido de las industrias (naval, aeronáutica, petroquímica...) que constituyen el 28 % del PIB. La renta bruta per cápita es de 15 814 €, en el tercer trimestre de 2015 (INE).
+
+La provincia se divide en seis comarcas: la [[Comarca de la Bahía de Cádiz|Bahía de Cádiz]], la [[Campiña de Jerez]], la [[Costa Noroeste de Cádiz|Costa Noroeste]], la [[Sierra de Cádiz|Sierra]], la [[La Janda|Janda]] y el [[Campo de Gibraltar]], además de regiones históricas como [[Cádiz y los Puertos]], y El [[Marco de Jerez]]. De entre sus variados espacios naturales protegidos destacan los seis parques naturales.
+
+== Toponimia ==
+La provincia toma su nombre de la ciudad de Cádiz, cuyo nombre es de origen [[Fenicia|fenicio]].
+
+== Símbolos ==
+{{VT|Escudo de la provincia de Cádiz|Heráldica municipal de la provincia de Cádiz}}
+
+[[Archivo:Escudo de la provincia de Cádiz.svg|izquierda|160px|Escudo de la provincia de Cádiz]]
+=== Escudo ===
+El escudo de la provincia de Cádiz fue adoptado por acuerdo de la [[Diputación Provincial de Cádiz|Diputación Provincial]] el 2 de enero de 1886 y sufrió una modificación en 1927. Situado sobre un pergamino, está compuesto por doce cuarteles que recogen los blasones de los municipios gaditanos de [[Algeciras]], [[San Fernando (Cádiz)|San Fernando]], [[Arcos de la Frontera]], [[Olvera]], [[Cádiz]], [[San Roque (Cádiz)|San Roque]] (antiguo escudo de [[Gibraltar]]), [[Medina Sidonia]], [[Jerez de la Frontera]], [[El Puerto de Santa María]], [[Chiclana de la Frontera]], [[Sanlúcar de Barrameda]] y [[Grazalema]]. Lo flanquean dos columnas de plata que portan una [[filacteria]] de plata con la leyenda latina ''Plus Ultra'' de [[sable]] y al timbre [[corona real]].
+
+=== Bandera ===
+La bandera provincial es de color verde, con orla de castillos y leones en alusión a la [[Corona de Castilla]] y con el escudo provincial en el centro.
+
+== Historia ==
+{{VT|Historia de Cádiz|2=Historia de Andalucía|e=sí}}
+
+La provincia de Cádiz se creó mediante el [[División territorial de España en 1833|Real Decreto del 30 de noviembre de 1833]] y se formó uniendo localidades del [[Reino de Sevilla (Corona de Castilla)|Reino de Sevilla]], excepto las que pasaron a formar parte de la [[Provincia de Sevilla]] y de la [[Provincia de Huelva]]. Asimismo, la nueva provincia de Cádiz incorporó [[Alcalá del Valle]], [[Benaocaz]], [[Grazalema]], [[Setenil de las Bodegas|Setenil]] y [[Ubrique]], que hasta entonces había pertenecido al [[Reino de Granada (Corona de Castilla)|Reino de Granada]]. En 1995 la ciudad de [[Ceuta]] se segregó de la provincia de Cádiz, adquiriendo el estatuto de [[ciudad autónoma]]. Actualmente la provincia está compuesta por los municipios que pueden verse en el anexo ''[[Anexo:Municipios de la provincia de Cádiz|Municipios de la provincia de Cádiz]]''.
+
+=== Prehistoria ===
+
+El [[Arte rupestre del extremo sur de la península ibérica]] es un importante testimonio del paso de los primeros homínidos por el territorio provincial. Existen más de 300 cuevas con [[arte rupestre sureño]].<ref>{{Cita noticia|título=El arte rupestre de Cádiz, uno de los monumentos más amenazados de Europa|url=http://www.lavanguardia.com/local/sevilla/20180406/442200479064/arte-rupestre-cadiz-monumentos-amenazados-europa.html|fechaacceso=6 de abril de 2018|periódico=La Vanguardia}}</ref> [[El Aculadero]] es un importante yacimiento del Paleolítico, en un territorio entonces inundado por el [[Lacus Ligustinus]].
+
+=== Edad Antigua ===
+
+[[Archivo:BAELO CLAUDIA.jpg|miniatura|[[Baelo Claudia]] ]]
+
+En torno al {{siglo|IX|a|s}}, se produjo un proceso colonizador con la creación de colonias fenicias y factorías en territorio tartesio, como [[Gadir]] (Cádiz), la [[Yacimiento arqueológico de Doña Blanca|Ciudad del Castillo de Doña Blanca]], en El Puerto de Santa María, el yacimiento del [https://cadizpedia.wikanda.es/wiki/Yacimiento_Arqueol%C3%B3gico_del_Cerro_del_Castillo_(Chiclana_de_la_Frontera) Cerro del Castillo] en Chiclana de la Frontera y [[Medina Sidonia]], cuyo nombre hace referencia a sus fundadores procedentes de [[Sidón]]. El [[Templo de Hércules Gaditano]] se convierte desde entonces en un importante lugar de culto. De la presencia griega queda testimonio en el Puerto de [[Menesteo]].
+
+Durante el Imperio romano el territorio de la actual provincia era una parte de la circunscripción administrativa conocida como ''Conventus Gaditanus'', inscrita en la provincia romana de la ''[[Hispania Ulterior]]'' y posteriormente en la provincial senatorial de la ''[[Bética]]'', a partir de la época augusta. La [[Vía Augusta]], una de las principales del Imperio, conectaba [[Gades]] con [[Antigua Roma|Roma]]. Entre los lugares y las poblaciones más importantes en época romana se encontraban [[Baelo Claudia]], [[Carteia]], [[Iulia Traducta]], [[Medina Sidonia|Asido Caesarina]], [[Luciferi Fanum]], [[Lucus Oleastrum]], [[Asta Regia]], [[Ebura]], [[Portus Gaditanus]], [[Iptuci]], [[Carissa Aurelia]]... La actividad económica se centraba en la producción y exportación de vino, aceite, trigo y [[garum]].
+
+=== Edad Media ===
+[[Archivo:Ataifor (21345660848).jpg|miniatura|Ataifor andalusí de [[Jerez de la Frontera|Jerez]] ]]
+[[Archivo:Señoríos del Reino de Sevilla.svg|miniatura|Jurisdicciones realengas y señoriales de la actual provincia de Cádiz, pertenecientes hasta 1833 al Reino de Sevilla, según las Respuestas Generales del Catastro de Ensenada (1750-1754)]]
+[[Archivo:Señoríos del Reino de Granada.svg|miniatura|Jurisdicciones realengas y señoriales de la actual provincia de Cádiz, pertenecientes hasta 1833 al Reino de Granada, según las Respuestas Generales del Catastro de Ensenada (1750-54)]]
+
+En el 711, se produjo la [[batalla del Guadalete]] y la [[conquista musulmana de la península ibérica]]. Durante el [[Califato de Córdoba]] en el territorio existían las [[cora (división territorial)|coras]] de Sidonia y de al-Yazirat (Medina Sidonia y Algeciras respectivamente).
+
+* [[Taifa de Arcos]]
+* [[Taifa de Algeciras]]
+* [[Taifa de Morón]]
+* [[Taifa de Ronda]]
+
+Murallas y [[Alcázar de Jerez de la Frontera|Alcázar de Jerez]]
+
+Con la reconquista cristiana de las tierras del valle del Guadalquivir en tiempos de [[Fernando III de Castilla|Fernando III]], el área gaditana quedó bajo un régimen de protectorado, permaneciendo en la zona la población [[mudéjar]]. Sin embargo tras la revuelta de 1264, se produjo la reconquista definitiva del área gaditana por parte de [[Alfonso X el Sabio]] y la expulsión de la mayor parte de la población musulmana.
+
+[[Guzmán el Bueno]] defensa de Tarifa
+
+Tras la reconquista y la decisiva [[batalla del Salado]] se produjo un proceso de repoblación y feudalización del territorio, siendo la [[casa de Medina Sidonia]] el linaje con más [[señorío|señoríos jurisdiccionales]] en el territorio de la actual provincia, junto con la [[casa de Alcalá de los Gazules]], la [[casa de Arcos]] y la [[casa de Medinaceli]].
+
+=== Edad Moderna ===
+
+A principios del {{siglo|XVII||s}} Andalucía sufría la creciente decadencia española, que le condujo a una aguda crisis y estancamiento económico. En el periodo entre 1640 y 1655 los abusos fiscales del [[Conde-Duque de Olivares|conde-duque de Olivares]] llevaron en 1641 al [[Ducado de Medina Sidonia|duque de Medina Sidonia]] y al [[Marquesado de Ayamonte|marqués de Ayamonte]] a organizar una [[Conspiración independentista en Andalucía (1641)|Conspiración independentista en Andalucía]], con [[Sanlúcar de Barrameda|Sanlúcar]], [[Jerez de la Frontera|Jerez]] y [[Huelva]] como tres de sus apoyos clave.
+
+En 1717 se trasladó la [[Casa de Contratación]] de Indias desde Sevilla a Cádiz, lo que revitalizó el papel comercial de dicha y de otras localidades de su entorno, como Sanlúcar de Barrameda y El Puerto de Santa María, donde las [[casas-palacio de Cargadores a Indias|casas de cargadores a Indias]] son un claro testimonio de dicha actividad mercantil, como la excepcional [[Casa de Arizón]].
+
+A finales de siglo, se crearon multitud de [[Sociedades Económicas de Amigos del País]], como son la [[Sociedad Económica de Amigos del País de Sanlúcar de Barrameda|de Sanlúcar]], Jerez, Alcalá, Medina Sidonia, etc.
+
+=== Edad Contemporánea ===
+{{VT|Sucesos de Casas Viejas|Batalla de Trafalgar}}
+[[Archivo:CanosMecaTrafalgar.JPG|miniatura|[[Tómbolo de Trafalgar]] ]]
+[[Archivo:Amaldus Nielsen - Ved Cadiz (1925).jpg|miniatura|[[Amaldus Nielsen]] pintó este cuadro de la costa gaditana en 1925]]
+El antecedente más próximo de lo que hoy abarca la administración de la provincia de Cádiz se encuentra en 1810, durante el Reinado de [[José Bonaparte]], y según el proyecto del clérigo
+[[Juan Antonio Llorente|Llorente]] se realizó
+[[Historia de la organización territorial de España#Prefecturas de 1810|una nueva división administrativa de España en 38 prefecturas]],<ref name="Sánchez Fernández">{{Cita libro|apellidos=Sánchez Fernández |nombre=Jorge |título=Valladolid durante la Guerra de la Independencia Española (1808-1814) |año=2002 |editorial=Valladolid: Universidad de Valladolid |isbn = 84-7852-213-1}} Disponible en la [http://descargas.cervantesvirtual.com/servlet/SirveObras/12260516449003734198624/008805_1.pdf Biblioteca virtual Miguel de Cervantes] {{Wayback|url=http://descargas.cervantesvirtual.com/servlet/SirveObras/12260516449003734198624/008805_1.pdf |date=20120125030559 }} [http://www.cervantesvirtual.com/FichaObra.html?Ref=8805&portal=33 Ficha] (Consultado el 14 de julio de 2008)</ref> equivalentes a las provincias actuales. Las nuevas prefecturas se realizaron partiendo de cero e ignorando condicionantes históricos anteriores y rigiéndose exclusivamente por cuestiones sociales y económicas, así se denominaron con el nombre del accidente geográfico más próximo. Jerez fue designada capital de la «Prefectura del Guadalete»,<ref name="Champán amargo en Jerez">{{Cita web |autor= Juan P. Simó para Diario de Jerez |fecha=18 de mayo de 2008 |url= http://www.diariodejerez.es/article/jerez/131896/champan/amargo/jerez.html |título= 'Champán amargo' en Jerez |fechaacceso=14 de julio de 2008 }} "La organización administrativa francesa otorgó a ''Xerez de la Frontera'' una vastísima prefectura que asumió un almeriense, (...) Joaquín María Sotelo."</ref><ref name="Muñoz de Bustillo">{{Cita libro|apellidos=Muñoz de Bustillo |nombre=C. |título=Bayona en Andalucía, El Estado bonapartista en la prefectura de Xerez. |año=1991 |editorial=Madrid: Centro de Estudios Constitucionales |isbn = 84-259-0879-5}}</ref><ref name="Sánchez Fernández" /> aunque era común referirse a ella como «Prefectura de Xerez».<ref name="Sánchez Fernández" /><ref name="Muñoz de Bustillo" /><ref name="Champán amargo en Jerez" /> La [[chancillería]] de la prefectura se encontraba en [[Sevilla]].<ref name="Sánchez Fernández" /> Esta división administrativa, aún vigente a nivel político, nunca llegó a llevarse a cabo de forma efectiva debido a la deriva de la [[Guerra de la Independencia Española|guerra de la Independencia]].
+
+En 1811 las [[Cortes de Cádiz]] derogan los señoríos jurisdiccionales, desapareciendo así la división entre [[señorío]] y [[realengo]], que a pesar de la restauración del absolutismo por parte de [[Fernando VII de España|Fernando VII]] en 1812 no volverán a entrar el vigor.
+
+Al tiempo, las Cortes de Cádiz intentan crear un nuevo régimen, también liberal, en el que todas las provincias tengan las mismas obligaciones. La [[constitución de 1812]] no reconoce la personalidad política de los antiguos territorios históricos. Esto fue aprobado por los diputados de todas las provincias, incluidos los territorios americanos. Las Cortes llegan a un sistema nuevo que sí tiene en cuenta los condicionamientos históricos. Se crean 32 provincias, según el [[nomenclátor de Floridablanca]], con algunas correcciones. Pero, además, en 1813 encargan una nueva división provincial a [[Felipe Bauzá]], que determina 36 provincias, con siete provincias subalternas, con criterios históricos. Pero nada de esto se aprobó, y el regreso de [[Fernando VII de España|Fernando VII]] supuso la vuelta al [[Antiguo Régimen]], con ciertas modificaciones. En 1817 España estaba dividida en 29 intendencias y 13 consulados.
+
+Tras el levantamiento del [[Rafael del Riego|general Riego]], durante el [[Trienio Liberal]] (1820-1823), se impulsa la construcción del [[Estado liberal]], y con él se promueve una nueva división provincial, aunque primero se recuperan las diputaciones de 1813. Se trataba de que esta división alcanzara a todo el país, sin excepciones, y fuera la trama única para las actividades administrativas, gubernativas, judiciales y económicas, según criterios de igualdad jurídica, unidad y eficacia.
+
+En enero de 1822 se aprueba, con carácter provisional, una división provincial de España en 52 provincias, ya agrupadas en 15 [[región|regiones]]. Se crea la actual provincia de Cádiz, con un territorio semejante, aunque menor,<ref name="Muñoz de Bustillo" /> al del Prefectorado del Guadalete, o de Xerez, definido en 1810. Para esta división se tuvieron en cuenta condicionantes históricos y se establece la capitalidad de la provincia en la ciudad de [[Cádiz]], hay que recordar que esta ciudad resistió la invasión napoleónica y fue donde se constituyeron las Cortes Constituyentes de 1812. Como fue costumbre en las nuevas provincias, toda la provincia tomó el nombre de la capital.
+
+Entre los días 13 y 18 -ambos inclusive- de julio de 1936 se programaron en el polígono de González Hontoria de Cádiz unas prácticas militares, entre las 21 y las 24 horas, con experiencias de proyectiles iluminados de 106 con 6 milímetros.<ref>[https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=2000493739 Prácticas militares], en el diario ''La Prensa'', 10 de julio de 1936, pág. 3.</ref> 
+
+Durante la [[Guerra civil española|guerra civil]] la provincia se produjeron episodios de represión.<ref>{{Cita noticia|título=Las cifras de la represión en la provincia: más de 1500 víctimas y 118 fosas comunes|url=https://www.lavozdelsur.es/las-cifras-de-la-represion-en-la-provincia-mas-de-1500-victimas-y-118-fosas-comunes|fecha=5 de abril de 2018|fechaacceso=6 de abril de 2018|periódico=lavozdelsur.es|idioma=es|urlarchivo=https://web.archive.org/web/20180406230113/https://www.lavozdelsur.es/las-cifras-de-la-represion-en-la-provincia-mas-de-1500-victimas-y-118-fosas-comunes|fechaarchivo=6 de abril de 2018}}</ref> Igualmente, destaca su importancia en la [[Segunda Guerra Mundial]].<ref>[http://www.diariodejerez.es/jerez/huellas-nazis_0_1251175129.html]</ref>
+
+== Geografía ==
+
+La provincia de Cádiz está situada al sur de [[Europa]], de la [[península ibérica]] y de [[Andalucía]], junto al [[océano Atlántico]], al [[mar Mediterráneo]] y al [[estrecho de Gibraltar]].
+
+{{Ubicación geográfica
+|width = 40%
+|Noroeste = [[Provincia de Huelva]]
+|Norte = [[Provincia de Sevilla]]
+|Noreste = [[Provincia de Sevilla]]
+|Oeste = [[Océano Atlántico]]
+|Este = [[Provincia de Málaga]]
+|Suroeste = [[Océano Atlántico]]
+|Sur = [[Estrecho de Gibraltar]]
+|Sureste = [[Mar Mediterráneo]] / '''[[Gibraltar]]''' ('''[[Reino Unido]]''')
+}}
+
+=== Relieve ===
+[[Archivo:PicoTorreón.jpg|miniatura|Vista del ascenso al Torreón, el pico más alto de la provincia con 1654&nbsp;m<ref>[[Anexo:Picos más altos de cada provincia española]]</ref>]]
+Los mayores accidentes orográficos de la provincia son las estribaciones de los [[Sistemas Béticos]]. Entre las Sierras que contiene la provincia se encuentra la [[sierra de Grazalema]], parte de la [[Serranía de Ronda]] y los sistemas más bajos sobre los que se asienta el [[parque natural de los Alcornocales]]. En la sierra de Grazalema se encuentra el punto más alto de la provincia, el [[El Torreón (pico)|pico de El Torreón]] con 1654&nbsp;m sobre el nivel del mar. Siguiendo hacia el sur la cordillera Bética es cortada abruptamente por el [[estrecho de Gibraltar]]. La comarca del [[Campo de Gibraltar]] tiene así un relieve abrupto y su costa está formada por acantilados excepto en la [[bahía de Algeciras]]. La erosión de este sistema y el aporte de sedimentos de los ríos [[Guadalquivir]], [[Guadalete]] y [[Barbate]] (estos dos últimos extraordinariamente importantes para el consumo hídrico de la provincia) durante las Eras [[Era terciaria|Terciaria]] y Cuaternaria construyeron la llanura litoral que se extiende desde las faldas de la Sierra, la [[Campiña de Jerez]] la Comarca Noroeste y [[La Janda]]. La [[bahía de Cádiz]] se formó posteriormente a partir de las aportaciones del [[río Guadalete]] que junto con los procesos de deriva oceánica configuraron la costa occidental.
+
+=== Hidrografía ===
+[[Archivo:Majaceite.jpg|miniatura|[[Río Majaceite]] es el afluente más importante del [[Guadalete]] ]]
+
+La provincia de Cádiz está ocupada por varias cuencas importantes:
+* [[Cuenca del Guadalquivir]], también conocida como «Bajo Guadalquivir» que incluye [[Sanlúcar de Barrameda|Sanlúcar]]. Es una zona baja donde el agua vierte al río Guadalquivir y a las marismas.
+* Cuenca del Guadalete. Quizás el río gaditano por excelencia sea el río [[Guadalete]] al ocupar su cuenca gran parte de la provincia. Nace en [[Grazalema]], en la [[sierra de Cádiz]] y desemboca en [[El Puerto de Santa María]]. A su paso riega un valle agrícola muy productivo y de este depende gran parte del abastecimiento de aguas potables de la provincia. Recoge los ríos provenientes de la [[vertiente atlántica de la Sierra de Cádiz]].
+* Cuenca del Barbate, aunque sería más correcto decir la zona de la Janda, ya que el río [[Barbate]] producía una laguna natural llamada la Janda, de donde viene el nombre de la comarca homónima. Al igual que el [[río Guadalete]] recoge las aguas de la sierra y abastece a la zona sur de la provincia.
+* Vertiente mediterránea, donde quedarían los ríos que vierten al Mediterráneo, como el [[río Guadiaro]].
+
+Además, cuenta con diversos [[humedal]]es y complejos [[endorreico]]s,<ref>[http://www.entornoajerez.com/2009/06/humedales-de-cadiz-veinte-anos-de.html Humedales de Cádiz: veinte años de conservación]</ref> destacando la [[laguna de Medina]]<ref>[http://www.juntadeandalucia.es/medioambiente/consolidado/publicacionesdigitales/CA-147-11_RESERVAS_NATURALES_LAGUNAS_DE_CADIZ/CA-147-11.htm Reservas naturales Lagunas de Cádiz] Francisco Lebreros Contreras y F. Oliveros. Patronato de las Reservas Naturales de las Lagunas de Cádiz, Cádiz (1994)</ref> y el [[complejo endorreico de Espera]].<ref>[http://www.juntadeandalucia.es/medioambiente/servtc5/ventana/resultadoPublicacionesEUPAction.do?tipo=EN&idEspacio=7365 Mapa de las Lagunas de Cádiz]</ref> A pesar de que muchos de los que existían siglos atrás han desaparecido, en la segunda década del {{siglo|XXI||s}} se comenzaron actuaciones para recuperar algunos de ellos.<ref>{{Cita noticia|apellidos=Jerez|nombre=Diario de|título=Por la Laguna de las Quinientas (y II)|url=http://www.diariodejerez.es/jerez/Laguna-Quinientas-II_0_1217578509.html|fechaacceso=11 de febrero de 2018|periódico=Diario de Jerez|idioma=es}}</ref>
+
+En sus costas se han catalogado más de medio centenar de especies en [[peligro de extinción]].<ref>[http://www.lavozdigital.es/jerez/20090105/sociedad/medio-ambiente-censa-especies-20090105.html]</ref>
+
+=== Clima ===
+El clima de la provincia se caracteriza por ser mediterráneo con una marcada ausencia de lluvias en verano, sin embargo por la cercanía del océano Atlántico este tiene gran influencia en el clima siendo las lluvias en invierno muy cuantiosas. En la sierra de Grazalema se producen las máximas precipitaciones de la península con niveles superiores a 2500&nbsp;mm/año. En cuanto a las temperaturas se pueden decir que son suaves en invierno y cálidas en verano teniendo en las llanuras cercanas a la costa unos 18&nbsp;°C de temperatura media anual. Las heladas en la costa son pocos frecuentes aunque si se pueden ver en el interior. En verano es normal superar algún día los 40&nbsp;°C.
+
+=== Flora y fauna ===
+[[Archivo:Theba pisana 0115.JPG|miniatura|''[[Theba pisana]]'']]
+Existen estudios del siglo pasado, destacando el de [[José María Pérez Lara]], autor de revisión sistemática de la flora de la provincia, en su libro ''Florula gaditana''.<ref>{{Cita noticia|apellidos=Jerez|nombre=Diario de|título=Una excursión botánica|url=http://www.diariodejerez.es/jerez/excursionbotanica_0_1246975596.html|fechaacceso=20 de mayo de 2018|periódico=Diario de Jerez|idioma=es}}</ref> Actualmente existe un [[Catálogo de Bosques-Isla de la Provincia de Cádiz]].<ref>{{Cita noticia|apellidos=Jerez |nombre=Diario de |título=Pinos y pinares |url=http://www.diariodejerez.es/jerez/Pinos-pinares_0_1112589298.html |fechaacceso=26 de febrero de 2017|periódico=Diario de Jerez}}</ref> También destaca la iniciativa de turismo ornitológico.<ref>[https://www.lavozdelsur.es/avifauna-amenazada-en-la-provincia-de-cadiz-el-ibis-eremita-el-aguila-imperial-iberica-y-la-cerceta-pardilla/]</ref>Existe una asociación dedicada al estudio y conservación de la biodiversidad de la provincia de Cádiz llamada [https://sociedadgaditanahistorianatural.com/ Sociedad Gaditana de Historia Natural]. Entre los endemismos, destacan:
+
+* ''[[Theba pisana]] arietina'', caracol endémico de la [[sierra de San Cristóbal]].
+* ''Phlegra blaugrana'', araña endémica de la zona del Campo de Gibraltar.
+* ''[[Taraxacum gaditanum]]'', endemismo presente en la zona litoral de Chipiona.
+
+=== Espacios de interés medioambiental ===
+[[Archivo:Parque Barbate.jpg|miniatura|[[Parque Natural de la Breña y Marismas del Barbate|Breña y Marismas del Barbate]] ]]
+
+;Parques naturales
+{{lista de columnas|2|
+* [[Parque natural de la Bahía de Cádiz|Bahía de Cádiz]]
+* [[Parque natural de la Breña y Marismas del Barbate|Breña y Marismas del Barbate]]
+* [[Parque natural del Estrecho|Estrecho]]
+* [[Parque nacional de Doñana|Doñana]]
+* [[Parque natural Los Alcornocales|Los Alcornocales]]
+* [[Sierra de Grazalema]]
+}}
+[[Archivo:Olvera.JPG|miniatura|[[Olvera]], [[Sierra de Cádiz]] ]]
+
+;Parajes naturales
+{{lista de columnas|2|
+* [[Paraje natural Cola del embalse de Arcos|Cola del Embalse de Arcos]]
+* [[Paraje natural Cola del embalse de Bornos|Cola del Embalse de Bornos]]
+* [[Paraje natural del estuario del Río Guadiaro|Estuario del Río Guadiaro]]
+* [[Isla del Trocadero]]
+* [[Marismas de Sancti Petri]]
+* [[Paraje natural de las marismas del Río Palmones|Marismas del Río Palmones]]
+* [[Paraje natural playa de los Lances|Playa de los Lances]]
+}}
+[[Archivo:NoroestePicacho.jpg|miniatura|Vista desde [[El Picacho (Cádiz)|El Picacho]], [[Parque Natural Los Alcornocales|Los Alcornocales]] ]]
+;Reservas naturales
+{{lista de columnas|2|
+* [[Peñón de Zaframagón]]
+* [[Laguna de Medina]]
+* [[Complejo endorreico del Puerto de Sta. María]]
+** Laguna Salada del Puerto de Santa María
+** Laguna Juncosa
+** Laguna Chica
+* [[Complejo endorreico de Puerto Real]]
+** Laguna de Taraje
+** Laguna de Comisario
+** Laguna de San Antonio
+* [[Complejo endorreico de Espera]]
+** Laguna Hondilla
+** Laguna Salada de Zorrilla
+** Laguna Dulce de Zorrilla
+* [[Complejo endorreico de Chiclana]]
+** Laguna de Jeli
+** Laguna de Montellano
+* [[Lagunas de Las Canteras y el Tejón]]
+}}
+[[Archivo:Beach of Bolonia - 005 - beach.jpg|miniatura|[[Playa de Bolonia]] ]]
+;Reserva natural concertada
+* [[Laguna de la Paja]]
+
+;Parques periurbanos
+{{lista de columnas|2|
+* [[Pinares y Dunas de San Antón]]
+* [[La Suara]]
+* [[Parque Periurbano La Barrosa|La Barrosa]]
+}}
+;Monumentos naturales<ref>[https://www.lavozdigital.es/cadiz/provincia/lvdi-seis-maravillas-cadiz-merecen-declarados-monumento-natural-andalucia-201904251247_noticia.html]</ref>
+{{lista de columnas|2|
+* [[Corrales de pesca|Corrales de Rota]]
+* [[Duna de Bolonia]]
+* [[Punta del Boquerón]]
+* [[Tómbolo de Trafalgar]]
+* [[Escarpes del Río Trejo en Setenil]]
+}}
+
+== Organización territorial ==
+[[Archivo:Comarcas de Cádiz.png|miniatura|Mapa de las distintas comarcas que componen la provincia de Cádiz]]
+
+=== Comarcas ===
+{{AP|Comarcas de la provincia de Cádiz}}
+De acuerdo con el mapa comarcal elaborado por la Consejería de Turismo y Deporte de la [[Junta de Andalucía]] en marzo de 2003, en la provincia de Cádiz existen seis comarcas.<ref>{{Cita web|url=https://www.juntadeandalucia.es/boja/2003/59/1|title=ORDEN de 14 de marzo de 2003, por la que se aprueba el mapa de comarcas de Andalucía a efectos de la planificación de la oferta turística y deportiva.|fechaacceso=29 de mayo de 2025|fecha =27 de marzo de 2003 |sitioweb =www.juntadeandalucia.es| urlarchivo =https://web.archive.org/web/20140208094710/https://www.juntadeandalucia.es/boja/2003/59/1| fechaarchivo =8 de febrero de 2014}}</ref><ref>{{Cita web|url=https://www.juntadeandalucia.es/boja/2003/85/1|title=CORRECCION de errores de la Orden de 14 de marzo de 2003, por la que se aprueba el mapa de comarcas de Andalucía a efectos de la planificación de la oferta turística y deportiva (BOJA núm. 59, de 27.3.2003).| fechaacceso= 29 de mayo de 2025|fecha=7 de mayo de 2003 |sitioweb =www.juntadeandalucia.es|language=es|archive-url=https://web.archive.org/web/20250518182037/https://www.juntadeandalucia.es/boja/2003/85/1|fechaarchivo =18 de mayo de 2025}}</ref>
+* La [[Bahía de Cádiz (Cádiz)|Bahía de Cádiz]], donde se encuentra la [[Cádiz (ciudad)|capital de provincia]], [[El Puerto de Santa María]], [[Puerto Real]], [[Chiclana de la Frontera]] y [[San Fernando (Cádiz)|San Fernando]].
+* La [[Campiña de Jerez]] con ciudad más importante en [[Jerez de la Frontera]], y donde se encuentra todas sus barriadas rurales, pedanías y la localidad vecina de [[San José del Valle]]
+* La [[Costa Noroeste de Cádiz]], con ciudad más importante en [[Sanlúcar de Barrameda]], y que se extiende por todo el frente noroeste de la provincia.
+* La [[Sierra de Cádiz]], con centros urbanos como [[Arcos de la Frontera]], [[Ubrique]], [[Villamartín]], [[Olvera]] y donde se encuentra la [[Sierra de Grazalema]].
+* La [[La Janda|Janda]], que ocupa el centro de la provincia interior y litoral, con centros en [[Medina Sidonia]] y [[Barbate]].
+* El [[Campo de Gibraltar]], cuya ciudad más poblada es [[Algeciras]] y donde se encuentran otras ciudades importantes como [[La Línea de la Concepción]], [[San Roque (Cádiz)|San Roque]], [[Tarifa (Cádiz)|Tarifa]], o [[Los Barrios (Cádiz)|Los Barrios]]
+
+* Véanse también los artículos dedicados al [[Marco de Jerez]] y a [[Cádiz y los Puertos]]
+
+=== Municipios ===
+{{AP|Anexo:Municipios de la provincia de Cádiz|l1=Municipios de la provincia de Cádiz}}
+
+La provincia gaditana cuenta con un total de 45 [[municipio]]s,<ref>{{Cita noticia|título=San Martín del Tesorillo logra su ‘independencia’ y eleva a 45 los municipios de la provincia de Cádiz - DIARIO Bahía de Cádiz|url=https://www.diariobahiadecadiz.com/noticias/el-resto-del-mundo/san-martin-del-tesorillo-logra-su-independencia-y-se-convierte-en-el-municipio-numero-45-de-la-provincia-de-cadiz/|fecha=2 de octubre de 2018|fechaacceso=3 de octubre de 2018|periódico=DIARIO Bahía de Cádiz|idioma=es-ES}}</ref> que se agrupan en seis [[Comarcas de la provincia de Cádiz|comarcas]] y 14 [[Partido judicial (España)|partidos judiciales]]. Estos municipios formaban parte de los antiguos reinos de [[Reino de Sevilla (Corona de Castilla)|Sevilla]] y de [[Reino de Granada (Corona de Castilla)|Granada]], antes de que se produjera la [[División territorial de España en 1833|actual división provincial de España]].
+
+El municipio más extenso es el de [[Jerez de la Frontera]] (1187,92&nbsp;km²), que además es el más poblado con 212&nbsp;801 habitantes (2021<ref>[http://www.diariodejerez.es/jerez/Jerez-vuelve-senda-crecimiento-poblacion_0_1204679662.html]</ref>). Otros municipios extensos son [[Arcos de la Frontera]] (526,81&nbsp;km²), [[Medina Sidonia]] (487,23&nbsp;km²), [[Alcalá de los Gazules]] (479,07&nbsp;km²), [[Tarifa]] (419,77&nbsp;km²), y [[Los Barrios]] (330,47&nbsp;km²). Mientras, el municipio de [[Cádiz]] capital es el menos extenso (12,3&nbsp;km²), seguido de [[Paterna de Rivera]] (13,83&nbsp;km²), [[Torre Alháquime]] (17,36&nbsp;km²), [[Algar]] (26,61&nbsp;km²), [[La Línea de la Concepción]] (26,67&nbsp;km²) y [[El Gastor]] (27,54&nbsp;km²).
+
+Los municipios más poblados son [[Jerez de la Frontera]], [[Algeciras]], [[Cádiz]], [[San Fernando (Cádiz)|San Fernando]], [[Chiclana de la Frontera]] y [[El Puerto de Santa María]]. Los menos habitados son [[Villaluenga del Rosario]], [[Benaocaz]] y [[Torre Alháquime]].<ref>[http://www.elpais.com/articulo/andalucia/Cadiz/Granada/activan/planes/evitar/fuerte/perdida/poblacion/elpepiespand/20100104elpand_7/Tes Cádiz y Granada activan planes para evitar la fuerte pérdida de población]</ref> Además, de multitud de núcleos rurales habitados, que contienen un importante patrimonio agrario-rural.<ref>http://www.jerezrural.com/documents/10113/243708/Catalogaci%C3%B3n+del+Patrimonio+Agrario-Rural+de+la+Provincia+de+C%C3%A1diz+%28tomo+2%29+parte+1.pdf/792a3302-8e24-45e9-99d3-3677644ed156?version=1.0&download=true Catalogación del Patrimonio Agrario-Rural de la Provincia de Cádiz (tomo 2) parte 1.pdf </ref>
+
+== Gobierno y administración provincial ==
+[[Archivo:Palacio de la Aduana, Cádiz, España.jpg|miniatura|[[Palacio de la Aduana (Cádiz)|Diputación Provincial]] de [[Cádiz]] ]]
+{{AP|Diputación Provincial de Cádiz}}
+Las provincias son Entidades Administrativas Regionales, inferiores a la comunidad autónoma, determinadas por la agrupación de municipios, con [[personalidad jurídica]] propia y plena capacidad para el cumplimiento de la garantía de los principios de solidaridad y equilibrio intermunicipales, en el marco de la política económica y social.
+
+El Gobierno y la administración autónoma de la provincia tienen sede en la ciudad de [[Cádiz]]. En ella están ubicados los entes administrativos de ámbito provincial, tanto dependiente del gobierno autonómico como del [[Administración Central del Estado|Estado]]. Por parte de la [[Junta de Andalucía]] hay una delegación provincial de cada una de las consejerías de Gobierno, coordinadas por un ''Delegado de Gobierno'' dependiente de la ''Consejería de Gobernación de la Junta de Andalucía'',<ref>{{Cita web
+ |url = http://www.juntadeandalucia.es/gobernacion/opencms/portal/Administrador/OrganigramaFunciones/Organigrama2?entrada=servicios
+ |título = Organigrama de la Consejería de Gobernación de la Junta de Andalucía
+ |editor = Junta de Andalucía. Consejería de Gobernación
+ |fechaacceso = 25 de julio de 2009
+ |urlarchivo = https://web.archive.org/web/20090804072459/http://www.juntadeandalucia.es/gobernacion/opencms/portal/Administrador/OrganigramaFunciones/Organigrama2?entrada=servicios
+ |fechaarchivo = 4 de agosto de 2009
+}}</ref> por parte del [[Gobierno de España]] se ubica la ''Subdelegación del Gobierno en Cádiz'' dependiendo del Delegado del Gobierno en la comunidad autónoma.<ref>{{Cita web
+ |url = http://www9.map.es/ministerio/delegaciones_gobierno/subdelegaciones/c/sub_cadiz.html
+ |título = Directorio de la Subdelegación del Gobierno en Cádiz
+ |editor = Ministerio de Administraciones Públicas (MAP)
+ |fechaacceso = 25 de julio de 2009
+ |urlarchivo = https://web.archive.org/web/20090826084316/http://www.map.es/ministerio/delegaciones_gobierno/subdelegaciones/c/sub_cadiz.html
+ |fechaarchivo = 26 de agosto de 2009
+}}</ref>
+
+Asimismo se ubica en la ciudad la sede de [[Diputación Provincial de Cádiz]], con poco poder en la ciudad pero que gestiona, da apoyo técnico y organiza a diferentes niveles las competencias de los municipios de la provincia de Cádiz. Tiene su sede en el [[Palacio de la Aduana (Diputación de Cádiz)|Palacio de la Aduana]].
+
+Está compuesta por treinta y un representantes de los cuarenta y cinco ayuntamientos que componen la provincia. Tras las elecciones de 2023 quedó configurado de la forma siguiente: catorce representantes del [[Partido Socialista Obrero Español]], catorce del [[Partido Popular]], dos representantes de [[La Línea 100x100]] y un representante de [[Izquierda Unida Los Verdes-Convocatoria por Andalucía|Izquierda Unida]].<ref>{{Cita web|url=https://www.dipucadiz.es/secretaria_general/pleno/#:~:text=El%20Presidente%2C%20los%20Vicepresidentes%2C%20la,el%20Presidente%20y%20los%20Diputados.|título=Organigrama de la diputación|fechaacceso=17 de abril|año=2024|editor=Diputación de Cádiz}}</ref>
+
+Existe una tendencia descentralizadora respecto a políticas de gobierno y sedes de administraciones públicas y empresariales. Ejemplo de ello es la [[Audiencia Provincial]],<ref>De las ocho ''Secciones Funcionales'' que la constituyen, tres de ellas se encuentran «desplazadas» —la ''Sección Sexta'' en [[Ceuta]], la ''Sección Séptima'' en [[Algeciras]] y la ''Sección Octava'' en [[Jerez de la Frontera|Jerez]]—.</ref> la [[Dirección General de Tráfico]] (en Cádiz y La Línea)—, la [[Institución Ferial de Cádiz]] con sede en Jerez, la [[Universidad de Cádiz]] (con campus en Cádiz, Puerto Real, Jerez y Algeciras), la [[diócesis de Cádiz]] y la [[diócesis de Jerez|de Jerez]]), tres sedes regionales de la [[Canal Sur Televisión|televisión]] y [[Canal Sur Radio|radio autonómicas]] (Cádiz, Jerez y Algeciras), el [[Aeropuerto de Jerez|aeropuerto internacional de la provincia]] se encuentra ubicado en Jerez, el mayor [[puerto de Algeciras|puerto de tráfico de mercancías en]] Algeciras y el mayor [[puerto de la Bahía de Cádiz|puerto de cruceros]] en Cádiz, etc.
+
+== Demografía ==
+=== Municipios más poblados ===
+{{AP|Anexo:Municipios de la provincia de Cádiz}}
+
+De acuerdo al padrón municipal del [[Instituto Nacional de Estadística (España)|INE]] los veinte municipios más poblados de la provincia en 2024 fueron:
+{{clear}}
+{|class="infobox" style="text-align:center; width:97%; margin-right:10px; font-size:90%"
+! align=center colspan=11 style="background:#f5f5f5;"|Municipios más poblados de la provincia de Cádiz (2024)
+|-
+! rowspan=13 width:100|<br>
+[[Archivo:Elcarmen tejado2.JPG|100px]]<br>[[Jerez de la Frontera]]<br>
+[[Archivo:Plaza Alta de Algeciras (1).JPG|borde|100px]]<br>[[Algeciras]]<br>
+[[Archivo:Cádiz, harbour.jpg|border|100px]]<br>[[Cádiz]]<br>
+[[Archivo:Casa Consistorial S. Fernando.jpg|border|100px]]<br>[[San Fernando]]<br>
+<br>
+! align=center style="background:#f5f5f5;"|
+! align=center style="background:#f5f5f5;"|Municipio
+! align=center style="background:#f5f5f5;"|Comarca
+! align=center style="background:#f5f5f5;" colspan="2"|Población
+| align=center style="background:#f5f5f5;"|
+! align=center style="background:#f5f5f5;"|Municipio
+! align=center style="background:#f5f5f5;"|Comarca
+! align=center style="background:#f5f5f5;"|Población
+! rowspan=13|<br>
+[[Archivo:Valdelagrana paseo.jpg|borde|100px]]<br>[[El Puerto de Santa María]]<br>
+[[Archivo:Villa de Chiclana.JPG|borde|100px]]<br>[[Chiclana de la Frontera]]<br>
+[[Archivo:Vista barrio alto sanlúcar barrameda.jpg|100px]]<br>[[Sanlúcar de Barrameda]]<br>
+[[Archivo:(La Línea de la Concepción) Гибралтар. Начало Испании - от Атлантического океана до Средиземного моря. - panoramio (cropped).jpg|border|100px]]<br>[[La Línea de la Concepción]]<br>
+|-
+|align=center style="background:#f0f0f0;"| 1 ||align=left| [[Jerez de la Frontera]] ||align=left| [[Campiña de Jerez]] ||align=right| 213 688 ||&nbsp; ||align=center style="background:#f0f0f0;"| 11 ||align=left| [[Arcos de la Frontera]] ||align=left| [[Comarca de Antequera|Antequera]] ||align=right| 31 046
+|-
+|align=center style="background:#f0f0f0;"| 2 ||align=left| [[Algeciras]] ||align=left| [[Campo de Gibraltar]] ||align=right| 124 978 ||&nbsp; ||align=center style="background:#f0f0f0;"| 12 ||align=left| [[Rota]] ||align=left| [[Costa Noroeste de Cádiz|Costa Noroeste]] ||align=right| 29 552
+|-
+|align=center style="background:#f0f0f0;"| 3 ||align=left| [[Cádiz]] ||align=left| [[Bahía de Cádiz]] ||align=right| 110 914 ||&nbsp; ||align=center style="background:#f0f0f0;"| 13 ||align=left| [[Los Barrios (Cádiz)|Los Barrios]] ||align=left| [[Campo de Gibraltar]] ||align=right| 24 404
+|-
+| align="center" style="background:#f0f0f0;" | 4 || align="left" | [[San Fernando (Cádiz)|San Fernando]]|| align="left" | [[Bahía de Cádiz]]|| align="right" | 93 645 ||&nbsp;|| align="center" style="background:#f0f0f0;" | 14 || align="left" | [[Conil de la Frontera]]|| align="left" | [[La Janda]]|| align="right" | 23 996
+|-
+| align="center" style="background:#f0f0f0;" | 5 || align="left" | [[El Puerto de Santa María]]|| align="left" | [[Bahía de Cádiz]]|| align="right" | 89 960 ||&nbsp;|| align="center" style="background:#f0f0f0;" | 15 || align="left" | [[Barbate]]|| align="left" | [[La Janda]]|| align="right" | 22 709
+|-
+|align=center style="background:#f0f0f0;"| 6 ||align=left| [[Chiclana de la Frontera]] ||align=left| [[Bahía de Cádiz]] ||align=right| 89 794 ||&nbsp; ||align=center style="background:#f0f0f0;"| 16 ||align=left| [[Chipiona]] ||align=left| [[Costa Noroeste de Cádiz|Costa Noroeste]] ||align=right| 19 915
+|-
+|align=center style="background:#f0f0f0;"| 7 ||align=left| [[Sanlúcar de Barrameda]] ||align=left| [[Costa Noroeste de Cádiz|Costa Noroeste]] ||align=right| 69 876 ||&nbsp; ||align=center style="background:#f0f0f0;"| 17 ||align=left| [[Tarifa (Cádiz)|Tarifa]] ||align=left| [[Campo de Gibraltar]] ||align=right| 18 664
+|-
+|align=center style="background:#f0f0f0;"| 8 ||align=left| [[La Línea de la Concepción]] ||align=left| [[Campo de Gibraltar]] ||align=right| 64 177 ||&nbsp; ||align=center style="background:#f0f0f0;"| 18 ||align=left| [[Ubrique]] ||align=left| [[Sierra de Cádiz]] ||align=right| 16 439
+|-
+|align=center style="background:#f0f0f0;"| 9 ||align=left| [[Puerto Real]] ||align=left| [[Bahía de Cádiz]] ||align=right| 42 151 ||&nbsp; ||align=center style="background:#f0f0f0;"| 19 ||align=left| [[Vejer de la Frontera]] ||align=left| [[La Janda]] ||align=right| 12 915
+|-
+|align=center style="background:#f0f0f0;"| 10 ||align=left| [[San Roque]] ||align=left| [[Campo de Gibraltar]] ||align=right| 34 190 ||&nbsp; ||align=center style="background:#f0f0f0;"| 20 ||align=left| [[Villamartín]] ||align=left| [[Sierra de Cádiz]] ||align=right| 12 169
+|-
+| colspan="9" align=center style="background:#f5f5f5;" |<small>Padrón de habitantes 2024</small><ref>{{cita web|url=https://www.ine.es/jaxiT3/Datos.htm?t=2864#_tabs-tabla|título=Instituto nacional de estadística|fechaacceso=25 de septiembre de 2025|año=2024}}</ref>
+|}
+{{clear}}
+
+La provincia de Cádiz es la 49.ª (penúltima) de España en que existe un menor porcentaje de habitantes concentrados en su capital (9,07 %).
+
+La ciudad de [[Cádiz]] es la única capital de provincia en España que es superada en población por dos municipios de su misma provincia: [[Jerez de la Frontera]] y [[Algeciras]].<ref>http://www.eldiario.es/andalucia/Cadiz-envejece_0_355214749.html Cádiz, la ciudad despoblada</ref>
+
+=== Evolución demográfica ===
+{{Gráfica de evolución
+|tipo=demográfica
+|anchura=750
+|posición=centro
+|nombre=la provincia de Cádiz
+|1900|451|1910|471|1920|550|1930|512|1940|590|1950|693|1960|813|1970|878|1981|988|1991|1078|2001|1116|2011|1243|2021|1245|2023|28=1251
+|notas=Fuente: Instituto Nacional de Estadística de España<br />Datos en miles de habitantes.}}
+
+=== Áreas metropolitanas ===
+{{Columnas}}
+{| class="wikitable"
+|-
+|+[[Área metropolitana de la Bahía de Cádiz-Jerez]]
+|-
+! <center>'''Municipio'''</center> !! <center>'''Población (2023)'''</center> !! <center>'''Extensión (km²)'''</center>
+|-
+|[[Archivo:Flag of Jerez.svg|20px]] [[Jerez de la Frontera]]||align="right" |213&nbsp;231||align="right" |1188,14
+|-
+|[[Archivo:Bandera de Cádiz.svg|20px]] [[Cádiz]]||align="right" |111&nbsp;811||align="right" |14,2
+|-
+|[[Archivo:Bandera de San Fernando (Cádiz).svg|20px]] [[San Fernando (Cádiz)|San Fernando]]||align="right" |93&nbsp;927||align="right" |35,2
+|-
+|[[Archivo:Bandera de El Puerto de Santa María (Cádiz).svg|20px]] [[El Puerto de Santa María]]||align="right" |89&nbsp;813||align="right" |159,4
+|-
+|[[Archivo:Flag of Chiclana de la Frontera Spain.svg|20px]] [[Chiclana de la Frontera]]||align="right" |88&nbsp;709||align="right" |205,3
+|-
+|[[Archivo:Bandera puerto real.svg|20px]] [[Puerto Real]]||align="right" |42&nbsp;069||align="right" |197,6
+|-
+|'''TOTAL'''||align="right" |'''639&nbsp;560'''||align="right" |'''1.799,84'''
+|}
+{{Nueva columna}}
+{| class="wikitable"
+|-
+|+[[Área metropolitana de la Bahía de Algeciras]]
+|-
+! <center>'''Municipio'''</center> !! <center>'''Población (2023)'''</center> !! <center>'''Extensión (km²)'''</center>
+|-
+| [[Archivo:Flag of Algeciras.svg|20px]] [[Algeciras]] || align="right" |123&nbsp;639|| align="right" | 86,00
+|-
+| [[Archivo:Bandera lalinea.JPG|20px]] [[La Línea de la Concepción]] || align="right" |63&nbsp;773|| align="right" | 19,27
+|-
+| [[Archivo:Bandera de San Roque.svg|18px]] [[San Roque (Cádiz)|San Roque]] || align="right" |33&nbsp;646|| align="right" | 146,88
+|-
+| [[Archivo:Bandera de Los Barrios.png|20px]] [[Los Barrios]] || align="right" |24&nbsp;219|| align="right" | 331,33
+|-
+| [[Archivo:Flag_of_Tarifa_Spain.svg|18px]] [[Tarifa (Cádiz)|Tarifa]] || align="right" |18&nbsp;621|| align="right" | 419,67
+|-
+| [[Archivo:Bandera de Jimena de la Frontera.svg|18px]] [[Jimena de la Frontera]] || align="right" |6&nbsp;675|| align="right" | 345,66
+|-
+| [[Archivo:Bandera de Castellar de la Frontera.png|18px]] [[Castellar de la Frontera]] || align="right" |3&nbsp;020|| align="right" | 178,84
+|-
+| [[Archivo:Bandera de San Martín del Tesorillo (Cádiz).svg|18px]] [[San Martín del Tesorillo]] || align="right" |2&nbsp;742|| align="right" | 48,57
+|-
+|'''TOTAL'''||align="right" |'''276&nbsp;335'''||align="right" |'''1.576,22'''
+|}
+{{Final columnas}}
+
+=== Gráficos demográficos ===
+<gallery mode="packed" heights="180" style="margin:0;">
+Cadiz-densidad-2021.png|alt=|miniatura|Mapa de densidad de población por municipios de la provincia de Cádiz<ref name="ref_duplicada_1" />
+Cadiz-poblacion-2021.png|alt=|miniatura|Mapa de población por municipios de la provincia de Cádiz<ref name="ref_duplicada_1">Elaboración propia a partir de datos del IEA-SIMA</ref>
+Cadiz-crecimiento-poblacion-01-11.png|miniatura|Crecimiento de la población por municipio entre 2001 y 2011
+Cadiz-crecimiento-poblacion-11-21.png|miniatura|Crecimiento de la población por municipio entre 2011 y 2021
+Pirmamide Cádiz.PNG|miniatura|[[Pirámide de población]] de la provincia de Cádiz en el año 2008, comparada con 1981 (en rojo)<ref>Elaboración propia a partir de datos del IAE-SIMA</ref>
+Crepob Cádiz.png|miniatura|Evolución del [[crecimiento vegetativo]] ([[natalidad]] - [[mortalidad]]) en ‰ en la provincia de Cádiz<ref name="ref_duplicada_1" />
+</gallery>
+
+=== Inmigración ===
+[[Archivo:Inmigracion cádiz.png|miniatura|Mapa municipal de inmigrantes en la provincia de Cádiz en 2007<ref name="ref_duplicada_1" />]]
+
+{| class="wikitable"
+|+Población Inmigrante
+|-
+!País/Zona
+!Hombres
+!Mujeres
+!Total
+!% Total Ext. And.
+!% Total And.
+!% Pob.
+|-
+| '''{{EU}}'''
+| 10&nbsp;924
+| 9&nbsp;580
+| 20&nbsp;504
+| 48,05%
+| 6,67%
+| 1,68%
+|-
+| {{ALE}}
+| 1&nbsp;304
+| 1&nbsp;287
+| 2&nbsp;591
+| 6,07%
+| 10,76%
+| 0,21%
+|-
+| {{BUL}}
+| 130
+| 94
+| 224
+| 0,52%
+| 2,18%
+| 0,02%
+|-
+| {{FRA}}
+| 774
+| 794
+| 1&nbsp;568
+| 3,67%
+| 11,39%
+| 0,13%
+|-
+| {{ITA}}
+| 950
+| 617
+| 1&nbsp;567
+| 3,67%
+| 9,09%
+| 0,13%
+|-
+| {{UK}}
+| 4&nbsp;187
+| 3&nbsp;652
+| 7&nbsp;839
+| 18,37%
+| 7,88%
+| 0,64%
+|-
+| {{ROM}}
+| 1&nbsp;442
+| 1&nbsp;377
+| 2&nbsp;819
+| 6,61%
+| 3,56%
+| 0,23%
+|-
+| '''EUROPA NO UE'''
+| 481
+| 677
+| 1&nbsp;158
+| 2,71%
+| 4,15%
+| 0,09%
+|-
+| {{RUS}}
+| 70
+| 181
+| 251
+| 0,59%
+| 2,89%
+| 0,02%
+|-
+| {{UKR}}
+| 115
+| 245
+| 360
+| 0,84%
+| 3,45%
+| 0,03%
+|-
+| '''ÁFRICA'''
+| 4&nbsp;418
+| 3&nbsp;046
+| 7&nbsp;464
+| 17,49%
+| 6,20%
+| 0,61%
+|-
+| {{MAR}}
+| 3&nbsp;659
+| 2&nbsp;668
+| 6&nbsp;327
+| 14,83%
+| 6,82%
+| 0,52%
+|-
+| '''AMÉRICA'''
+| 5&nbsp;225
+| 6&nbsp;948
+| 12&nbsp;173
+| 28,53%
+| 8,61%
+| 1,00%
+|-
+| {{ARG}}
+| 729
+| 651
+| 1&nbsp;380
+| 3,23%
+| 5,40%
+| 0,11%
+|-
+| {{BOL}}
+| 1&nbsp;409
+| 2&nbsp;158
+| 3&nbsp;567
+| 8,36%
+| 16,16%
+| 0,29%
+|-
+| {{COL}}
+| 486
+| 925
+| 1&nbsp;411
+| 3,31%
+| 6,77%
+| 0,12%
+|-
+| {{ECU}}
+| 311
+| 370
+| 681
+| 1,60%
+| 2,98%
+| 0,06%
+|-
+| {{PER}}
+| 191
+| 244
+| 435
+| 1,02%
+| 9,60%
+| 0,04%
+|-
+| '''ASIA'''
+| 727
+| 609
+| 1&nbsp;336
+| 3,13%
+| 7,26%
+| 0,11%
+|-
+| {{CHN}}
+| 492
+| 401
+| 893
+| 2,09%
+| 8,68%
+| 0,07%
+|-
+| '''OTROS'''
+| 17
+| 22
+| 39
+| 0,09%
+| 12,11%
+| 0%
+|-
+| '''TOTAL'''
+| 21&nbsp;792
+| 20&nbsp;882
+| 42&nbsp;674
+| 100%
+| 6,93%
+| 3,50%
+|}
+
+== Infraestructuras y equipamientos ==
+=== Transportes y comunicaciones ===
+[[Archivo:Port of Algeciras.jpg|miniatura|[[Puerto Bahía de Algeciras|Puerto de Algeciras]] ]]
+
+==== Carreteras ====
+'''Principales carreteras de entrada y salida de la provincia:'''
+
+* [[Autopista del Sur|Autopista del Sur (AP-4/E-5)]] desde [[Sevilla]]. Desde el 1 de enero de 2020 se encuentra totalmente libre de peaje, liberación que se inició en octubre de 2005 para el tramo entre Jerez y Cádiz. Como alternativa a la autopista se puede utilizar la [[N-IV]], conocida como Nacional IV.
+
+* [[A-7|Autovía del Mediterráneo]] (AP-7). Enlaza [[Algeciras]] con el resto de ciudades del litoral mediterráneo, finalizando en [[Barcelona]].
+
+'''Principales carreteras interiores:'''
+
+* [[A-381|Autovía Jerez-Los Barrios]] (A-381), la más moderna autovía de la provincia, se diseñó para provocar el menor impacto posible al [[parque de los Alcornocales]], el cual atraviesa. Une el [[Campo de Gibraltar]] con [[Jerez de la Frontera]].
+
+* Carretera [[N-340]], esta carretera une las poblaciones del litoral gaditano (junto al tramo ya terminado de la [[A-48]], comenzando en [[San Fernando (Cádiz)|San Fernando]] y hasta llegar a [[Algeciras]], donde enlaza con la [[A-7]] o [[autovía del Mediterráneo]]. Esta carretera progresivamente está siendo convertida en autovía y pasará a ser la A-48 en toda su extensión.
+
+* [[A-480|Autovía Chipiona-Jerez]] (A-480), autovía que conecta la [[Costa Noroeste (Cádiz)|Costa Noroeste]] de la provincia (Chipiona y Sanlúcar, fundamentalmente) con [[Jerez de la Frontera]].
+
+* [[A-382|Autovía Jerez-Arcos de la Frontera]] (A-382), principal vía de comunicación de la [[Sierra de Cádiz]] con Jerez y el resto de la provincia.<ref>[http://www.lavozdigital.es/jerez/20070727/temas/chaves-pone-servicio-ultimo_200707271736.html Chaves pone en servicio el último tramo de la autovía A-382 para "dar solución a un tráfico muy denso"] La Voz edición Jerez.</ref>
+
+* [[A-491|Autovía Chipiona-El Puerto de Santa María]], que conecta el municipio de Chipiona con Rota, donde después de bordear la base naval de Rota y el término municipal, se convierte en una autovía que bordea El Puerto de Santa María y conecta con la [[AP4/E-5]]
+
+* [[CA-33|Carretera que conecta San Fernando con Cádiz]], que conecta las dos localidades de la Bahía de Cádiz por la playa de Cortadura.
+
+* [[CA-35|Autopista de Acceso al Centro de Cádiz]], une la [[CA-36]], [[CA-37]] y la [[AP-4|E-5]] con la Avenida de Huelva y la Avenida de los astilleros por medio del puente de la Constitución de 1812, conocido como "Puente de la Pepa"
+
+* [[CA-36|Autopista de Acceso al Sur de Cádiz]], une la [[CA-35]], [[CA-37]] y la [[AP-4|E-5]] con la Avenida Periodista Beatriz Cienfuegos al Sur de la Península de Cádiz. 
+
+* [[CA-37|Autopista de Unión de El Puerto de Santa María-Puerto Real]] Une la [[A-491]] con la [[AP-4|E-5]] entre El Puerto de Santa María y Puerto de Santa María.
+
+* [[A-48|Autopista Cádiz-Algeciras]] Une la [[AP-4|E-5]] y la [[AP-7]] por la costa de la provincia.
+
+==== Aeropuertos ====
+[[Archivo:XRY Jerez Airport Airside.JPG|miniatura|Terminal del aeropuerto de Jerez, principal conexión aérea]]
+
+{{AP|Aeropuerto de Jerez}}
+
+El [[Aeropuerto Internacional de Jerez]], es el único aeropuerto civil de la provincia, que conecta la ciudad con otras ciudades de España y Europa. El [[helipuerto de Algeciras]] ofrece vuelos de helicópteros con destino a la ciudad autónoma de [[Ceuta]].
+
+También existe un aeropuerto militar, dentro de la [[Base Naval de Rota]] de soberanía española y uso compartido con los Estados Unidos y varios pequeños aeródromos repartidos por la provincia.
+
+De forma alternativa, la población del [[Campo de Gibraltar]] puede usar el [[Aeropuerto de Gibraltar]] para volar a [[Madrid]], [[Londres]] y otras ciudades de Europa.<ref name="gibraltar">[https://web.archive.org/web/20070928035836/http://www.maec.es/NR/rdonlyres/5C2CCE58-5373-4E6F-B572-95F08635A6D2/0/declaraci%C3%B3naeropuertofinalespa%C3%B1ol.pdf Declaración de Córdoba] (firmada por Peter Caruana, Gobernador de Gibraltar) dice textualmente que «La presente Declaración y los entendimientos que implica (“los entendimientos”), que deberán aplicarse de conformidad con las exigencias, procedimientos y prácticas internacionales y de la UE, se refieren al tráfico aéreo civil y no tendrán efecto alguno en relación con la soberanía y la jurisdicción o control, y toda actividad realizada o medida adoptada en aplicación de dichos entendimientos, o como consecuencia de ellos, se entenderá sin perjuicio de las respectivas posiciones jurídicas en relación con la controversia acerca de la soberanía y jurisdicción sobre el territorio en el que está situado el aeropuerto. El Gobierno de Gibraltar entiende y acepta que las referencias a la soberanía son bilaterales al Reino Unido y España.</ref>
+
+==== Ferrocarriles ====
+* '''Línea de ferrocarril Madrid-Cádiz'''.
+En esta línea discurren cercanías, regionales y trenes de largo recorrido. El Cercanías tiene diversas paradas en los términos municipales de Cádiz, San Fernando, Puerto Real, El Puerto de Santa María y Jerez de la Frontera. Además transcurre un regional que enlaza la provincia de Cádiz con la de Sevilla, tiene paradas en Cádiz, San Fernando, Puerto Real, El Puerto de Santa María, Jerez de la Frontera, Las Cabezas de San Juan, Utrera, Dos Hermanas, y Sevilla. También transcurren trenes de largo recorrido hacia Madrid, Barcelona, etc. En la actualidad esta vía está siendo desdoblada y convertida al ancho de vía europeo{{cr}}, dentro del proyecto de tren de alta velocidad Sevilla-Cádiz.
+
+También se tiene en conexión con Jaén por la misma línea que conecta la ciudad de Cádiz son Jaén, en un tren AVANT, que es la gama situada justamente inferior al AVE. Tiene como estaciones (después de Sevilla) ciudades tan importantes como Córdoba, Andújar o Jaén.
+
+* '''Línea de ferrocarril Algeciras-La Bobadilla'''.
+Transcurre un tren regional con paradas en las varias localidades del Campo de Gibraltar, provincia de Málaga y Granada, así como en la localidad serrana de Setenil de las Bodegas. En esta línea, el trayecto Algeciras Bobadilla resalta por su belleza paisajística, aunque es una vía muy anticuada y lenta.
+
+==== Puertos ====
+* '''[[Puerto de Algeciras]]'''. Es el mayor puerto de España por cantidad de mercancías y pasaje transportados. Se ha convertido en unos de los principales puertos de contenedores de Europa. En España, tan solo pueden competir con él los puertos de Barcelona (al que casi duplica en número de toneladas transportadas por año) y Valencia en número de operaciones. Es una de las principales vías de comunicación con [[África]], principalmente con [[Ceuta]] y [[Tánger]].
+
+* '''[[Puerto de la Bahía de Cádiz]]'''. Ha perdido su casi toda importancia como puerto mercante en favor del de Algeciras. Aun así es en los últimos años un importante punto de parada de cruceros y transatlánticos, además une la península con [[Islas Canarias]] por ferry.
+
+* '''[[Puerto de Tarifa]]'''. Antiguo puerto pesquero en declive con importante actividad de embarcaciones de recreo, destaca por sus conexiones por ferry con [[Ceuta]] y [[Tánger]].
+
+La provincia de Cádiz tiene numerosos pequeños puertos, como [[Conil]] o [[Barbate]], que en su día tuvieron una importantísima actividad pesquera y que en la actualidad se están reconvirtiendo en puertos deportivos y de recreo. Además existen numerosas infraestructuras construidas para embarcaciones de recreo, como [[Sotogrande]] que son muy importantes para el turismo de la provincia.
+
+=== Educación ===
+En Cádiz existen más de 500 colegios. Concretamente se encuentran registrados 473 colegios públicos, 89 concertados y 8 privados. El listado completo ha sido extraído del listado de [http://www.colegios-cadiz.es Colegios de Cádiz].
+
+[[Archivo:Cúpula CASEM Campus de Puerto Real.jpg|miniatura|[[Centro Andaluz Superior de Estudios Marinos]], en el [[Campus de Puerto Real]] ]]
+{{AP|Universidad de Cádiz}}
+
+La ''Universidad de Cádiz'' es la [[universidad]] pública de la provincia de Cádiz, en la que estudiaron 18&nbsp;694 alumnos y trabajan 1504 profesores (PDI) y 757 profesionales de administración y servicios (PAS), según los datos del curso 2015-16.
+
+Fue fundada el 30 de octubre de 1979. No obstante, muchos de los centros que se integraron en ella ya existían anteriormente, tanto como escuelas independientes como pertenecientes a otras universidades, como la ''E.U. de Estudios Empresariales y Administración Pública de Jerez'' integrada a la [[Universidad de Sevilla]] en 1972 o el colegio de Jesuitas en la Universidad Literaria de Sevilla en 1785.<ref>{{Cita web |autor= Universidad de Cádiz |url= http://www.uca.es/web/organizacion/historia/origen1 |título= Orígenes físicos de la Universidad de Cádiz |fechaacceso= 22 de octubre de 2008 |urlarchivo= https://web.archive.org/web/20080427032928/http://www.uca.es/web/organizacion/historia/origen1 |fechaarchivo= 27 de abril de 2008 }}</ref>
+
+Entre sus aspectos peculiares podemos destacar la especialización que tiene la Universidad en las disciplinas de Ciencias del Mar, Ciencias Náuticas e ingenierías navales. Todas ellas se imparten en el [[Centro Andaluz Superior de Estudios Marinos]] (CASEM), en el Campus de Puerto Real. También fue una de las primeras universidad españolas en tener una [https://web.archive.org/web/20180611011551/http://softwarelibre.uca.es/ Oficina de Software Libre].
+
+El [https://web.archive.org/web/20120705235444/http://www.uca.es/consejosocial/presentacion Consejo Social de la UCA] busca integrar la Universidad con la sociedad en la que tiene su origen y fin, procurando mantener a ambas unidas, en una permanente interacción.
+
+El Consejo Social se configura como el máximo órgano de representación de la sociedad en la Universidad y ejerce las funciones que se le atribuyen en la Ley orgánica 6/2001, de 21 de diciembre, de Universidades, en la Ley 15/2003, de 22 de diciembre, Andaluza de Universidades, y en los propios Estatutos de la Universidad de Cádiz (Decreto 281/2003, de 7 de octubre, BOJA núm. 207, de 28 de octubre BOE 279/2003, de 21 de noviembre).
+
+El Consejo Social está concebido para que, a través de la participación social, la Universidad tenga presente la problemática real de su entorno, en el que desarrolla su misión docente e investigadora. Y a su vez, para que el entorno socioeconómico se aperciba de las necesidades de su universidad y de las potencialidades de desarrollo y progreso que ésta le ofrece.
+
+De este permanente y recíproco conocimiento se busca que derive tanto la evidencia de aportar a la Universidad los recursos precisos para el mejor desarrollo de su vida académica e investigadora, como el encauzamiento de la tarea universitaria hacia la búsqueda de soluciones para los problemas de la sociedad, y la utilización de cuantos logros se deriven de la actividad universitaria, en beneficio de todos.
+
+Las tareas que el Consejo Social tiene encomendadas son de forma genérica: la aprobación del presupuesto general, la Programación Plurianual de Inversiones, la supervisión de las actividades de carácter económico y del rendimiento de los servicios de la Universidad, y toda la promoción para la mejor colaboración con la sociedad que la rodea.
+
+A través de la [http://www.fueca.org/wfuca/index.asp FUECA] tiene un [http://www.uca.es/cslm Centro Superior de Lenguas Modernas de la UCA] en el que ofrece estudios de inglés, francés, italiano, alemán, árabe, portugués, ruso y español para extranjeros.
+
+La Universidad de Cádiz en un esfuerzo por la integración de todos los componentes de la Comunidad Universitaria también acoge a las Asociaciones que espontáneamente se generan en su seno, pueden consultarse en [https://web.archive.org/web/20120503025912/http://www.uca.es/es/nuestra-universidad/organizacion/asociaciones Asociaciones UCA], destacando la labor que desde 2005 desarrolla la asociación cultural de la Universidad: [https://web.archive.org/web/20120524002316/http://www.uca.es/web/organizacion/asociaciones_uca/alace ÁLACE]
+
+La Universidad tiene sus centros repartidos en cuatro [[campus]]:
+{{lista de columnas|2|
+* [[Campus Bahía de Algeciras]]
+* [[Campus de Cádiz]]
+* [[Campus de Jerez de la Frontera]]
+* [[Campus de Puerto Real]]
+}}
+
+=== Sanidad ===
+
+== Economía ==
+[[Archivo:Airbus at Puerto Real - Cádiz.jpg|miniatura|Factoría de Airbus en Puerto Real ]]
+Dentro del sector primario existen diversas producciones agrícolas (destacando los viñedos de la [[Campiña de Jerez]] y los olivares de la [[Sierra de Cádiz]]) y ganaderas, numerosos puertos pesqueros ([[almadraba]]) y producción de productos alimenticios: [[sal (condimento)|sal]], derivados del cerdo, productos lácteos, salazones como la [[mojama]], conservas, chacinas, etc.
+
+Existen instalaciones industriales de construcción naval ([[Navantia]]), aeronáutica ([[Airbus]], [[CASA]]), petroquímica ([[Cepsa]], [[CLH]]), energética ([[Endesa]]) y metalurgia ([[Acerinox]]).
+
+También son importantes para la economía los puertos de [[Puerto Bahía de Algeciras|Algeciras]] y [[Puerto de Cádiz|Cádiz]].
+
+Una importante fuente de ingresos de la provincia es el [[turismo]] en sus diversas formas: playas, cultura, golf, deportes de viento, cruceros. Los turistas son principalmente de nacionalidad española, seguidos de británicos y alemanes.
+
+La distribución económica por sectores es ([[INE (España)|INE]] 2018):
+{| class="wikitable" border="1" border=1 width="400px"
+|- bgcolor=silver
+! <center>'''Sector'''</center>
+! <center>'''Actividades principales'''</center>
+! width="40px" | <center>'''% PIB'''</center>
+|-
+| align="center" | 1.º
+| Agricultura, ganadería y pesca.
+| align="right" | 3,29 %
+|-
+| align="center" | 2.º
+| Industria (energía, industria y construcción)
+| align="right" | 21,28 %
+|-
+| align="center" | 3.º
+| Servicios (turismo, hostelería y admin. pública)
+| align="right" | 75,42 %
+|}
+
+La provincia posee una tasa de desempleo del 22,09% (Encuesta de Población Activa para el segundo trimestre de 2023, [[INE (España)|INE]] 2023), la segunda más alta del país.<ref>[https://www.ine.es/jaxiT3/Datos.htm?t=3996]</ref> La tasa de paro registrado en junio de 2023 de las tres ciudades más pobladas es de 26,30% para [[Jerez de la Frontera]], de un 25,81% para [[Algeciras]] y de un 22,66% para [[Cádiz]].
+
+El siguiente cuadro refleja una lista de indicadores representativos municipales, reflejando los datos económicos más relevantes:
+
+<center>
+{|class="wikitable"
+|+Municipios con más de 20&nbsp;000 hab.
+|-
+! width=220px | Municipio
+! width=150px | Población 2024<ref>INE 2024</ref>
+! width=150px | Renta media bruta 2022<ref>https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfmunicipios/2022/jrubikf1521934d2275c1b78682651983d3b2e6f4b3b357.html</ref>
+! width=150px | N.º de parados <br /><small>(mayo de 2024)</small><ref name="Sin-nombre-p1pF-1">https://datosmacro.expansion.com/paro/espana/municipios/andalucia/cadiz/cadiz</ref>
+! width=150px | Tasa de paro <br /><small>(mayo de 2024)</small><ref name="Sin-nombre-p1pF-1" />
+! width=150px | Tasa de actividad <small>(2022)</small><ref>https://www.ine.es/ss/Satellite?L=es_ES&c=INESeccion_C&cid=1259944583587&p=1254735110672&pagename=ProductosYServicios%2FPYSLayout&param1=PYSDetalleFichaSeccionUA&param3=1259944561392</ref>
+! width=150px | Turistas<br /><small>(junio 2023) 
+! width=150px | Establecimientos con actividad económica <br />(2022)<ref name="Sin-nombre-p1pF-2">https://www.juntadeandalucia.es/institutodeestadisticaycartografia/sima/provincia.htm?prov=11</ref>
+! width=150px | Plazas Hoteleras <br />(2023)<ref name="Sin-nombre-p1pF-2" />
+! width=150px | Transacciones inmobiliarias <br />(3.ºT 2024)
+! width=150px | Matriculaciones de vehículos <br /><small>(marzo 2024)
+|-
+| [[Jerez de la Frontera]]
+| align="right" | 213&nbsp;688
+| align="right" | 26&nbsp;096
+| align="right" | 23&nbsp;350
+| align="right" | 25,10 %
+| align="right" | 56,16 %
+| align="right" | 90 367
+| align="right" | 14 558
+| align="right" | 3688
+| align="right" | 729
+| align="right" | 580
+|-
+| [[Algeciras]]
+| align="right" | 124&nbsp;978
+| align="right" | 29&nbsp;253
+| align="right" | 13&nbsp;764
+| align="right" | 25,79 %
+| align="right" | 57,26 %
+| align="right" | 56 851
+| align="right" | 6780
+| align="right" | 1040
+| align="right" | 448
+| align="right" | 283
+|-
+| [[Cádiz]]
+| align="right" | 110&nbsp;914
+| align="right" | 30&nbsp;344
+| align="right" | 10&nbsp;097
+| align="right" | 22,04 %
+| align="right" | 51,02 %
+| align="right" | 59 522
+| align="right" | 7891
+| align="right" | 3122
+| align="right" | 307
+| align="right" | 170
+|-
+| [[San Fernando (Cádiz)|San Fernando]]
+| align="right" | 93&nbsp;645
+| align="right" | 27&nbsp;297
+| align="right" | 9543
+| align="right" | 23,49 %
+| align="right" | 55,64 %
+| align="right" | 14 147
+| align="right" | 3925
+| align="right" | n/d
+| align="right" | 284
+| align="right" | 143
+|-
+| [[El Puerto de Santa María]]
+| align="right" | 89&nbsp;960
+| align="right" | 29&nbsp;476
+| align="right" | 8314	
+| align="right" | 21,27 %
+| align="right" | 56,35 %
+| align="right" | 58 566
+| align="right" | 6447
+| align="right" | 1988
+| align="right" | 405
+| align="right" | 164
+|-
+| [[Chiclana de la Frontera]]
+| align="right" | 89&nbsp;794 
+| align="right" | 24&nbsp;895
+| align="right" | 8933	
+| align="right" | 22,56 %
+| align="right" | 59,23 %
+| align="right" | 58 430
+| align="right" | 5651
+| align="right" | 8917
+| align="right" | 426
+| align="right" | 164
+|-
+| [[Sanlúcar de Barrameda]]
+| align="right" | 69&nbsp;876
+| align="right" | 21&nbsp;189
+| align="right" | 6859	
+| align="right" | 22,77 %
+| align="right" | 57,83 %
+| align="right" | 29 768
+| align="right" | 2422
+| align="right" | 752
+| align="right" | 205
+| align="right" | 118
+|-
+| [[La Línea de la Concepción]]
+| align="right" | 64&nbsp;177
+| align="right" | 25&nbsp;755
+| align="right" | 9097
+| align="right" | 32,46 %
+| align="right" | 57,53 %
+| align="right" | 28 736
+| align="right" | 3134
+| align="right" | 1360
+| align="right" | 239
+| align="right" | 107
+|-
+| [[Puerto Real]]
+| align="right" | 42&nbsp;151
+| align="right" | 26&nbsp;431
+| align="right" | 3879	
+| align="right" | 20,73 %
+| align="right" | n/d
+| align="right" | 11 505
+| align="right" | 2043
+| align="right" | n/d
+| align="right" | 159
+| align="right" | 93
+|-
+| [[San Roque (Cádiz)|San Roque]]
+| align="right" | 34&nbsp;190
+| align="right" | 32&nbsp;122
+| align="right" | 3192
+| align="right" | 21,43 %
+| align="right" | n/d
+| align="right" | 28 774
+| align="right" | 2880
+| align="right" | 1017
+| align="right" | 179
+| align="right" | 80
+|-
+| [[Arcos de la Frontera]]
+| align="right" | 31&nbsp;046
+| align="right" | 20&nbsp;094
+| align="right" | 3480	
+| align="right" | 25,22 %
+| align="right" | n/d
+| align="right" | 10 697
+| align="right" | 1862
+| align="right" | 606
+| align="right" | 149
+| align="right" | 55
+|-
+| [[Rota (Cádiz)|Rota]]
+| align="right" | 29&nbsp;552
+| align="right" | 27&nbsp;000
+| align="right" | 2356	
+| align="right" | 18,12 %
+| align="right" | n/d
+| align="right" | 48 182
+| align="right" | 2105
+| align="right" | 2748
+| align="right" | 140
+| align="right" | 120
+|-
+| [[Los Barrios (Cádiz)|Los Barrios]]
+| align="right" | 24&nbsp;404
+| align="right" | 29&nbsp;027
+| align="right" | 2172	
+| align="right" | 20,05 %
+| align="right" | n/d
+| align="right" | 13 240
+| align="right" | 1949
+| align="right" | 844
+| align="right" | 59
+| align="right" | 69
+|-
+| [[Conil de la Frontera]]
+| align="right" | 23&nbsp;996
+| align="right" | 25&nbsp;778
+| align="right" | 1603	
+| align="right" | 15,63 %
+| align="right" | n/d
+| align="right" | 45 706
+| align="right" | 2238
+| align="right" | 5330
+| align="right" | 59
+| align="right" | 33
+|-
+| [[Barbate (Cádiz)|Barbate]]
+| align="right" | 22&nbsp;709
+| align="right" | 20&nbsp;182
+| align="right" | 2395
+| align="right" | 23,80 %
+| align="right" | n/d
+| align="right" | 31 877
+| align="right" | 1501
+| align="right" | 1561
+| align="right" | 87
+| align="right" | 34
+|}</center>
+
+=== Sector primario y secundario ===
+
+Dentro del sector primario existen diversas producciones agrícolas de gran importancia para el social y económica<ref>[http://www.diariodejerez.es/article/provincia/1541781/campo/cadiz/cree/y/crea.html El campo de Cádiz: cree y crea]</ref> (destacando los viñedos de la [[Campiña de Jerez]] y los olivares de la [[Sierra de Cádiz]]<ref>{{Cita noticia|apellidos=Jerez|nombre=Diario de|título=40 años al servicio del campo|url=https://www.diariodejerez.es/jerez/anos-servicio-campo_0_1263773815.html|fechaacceso=15 de julio de 2018|periódico=Diario de Jerez|idioma=es}}</ref>) y ganaderas (como la autóctona [[Vaca retinta|retinto]]), numerosos puertos pesqueros (almadraba) y producción de productos alimenticios: sal, derivados del cerdo, productos lácteos, salazones como la mojama, conservas, chacinas, etc.
+
+Existen instalaciones industriales de construcción naval (Navantia), aeronáutica (Airbus, CASA), agroalimentaria (Azucarera), petroquímica (Cepsa, CLH), energética (Endesa) y metalurgia (Acerinox).
+
+También son importantes para la economía los puertos de Algeciras y Cádiz.
+
+=== Sector terciario ===
+Posee uno de los climas más templado de la [[península ibérica]] durante buena parte del año, lo que lo hace muy interesante para el turismo nacional e internacional. Una importante fuente de ingresos de la provincia es el turismo en sus diversas formas: playas, cultura, golf, deportes de viento, cruceros. Los turistas son principalmente de nacionalidad española, seguidos de británicos y alemanes.
+[[Archivo:PuntaPaloma.JPG|miniatura|Diversos deportes se practican en [[Punta Paloma]], [[Tarifa]] ]]
+
+==== Playas ====
+
+En sus 260&nbsp;km de costa atlántica y mediterránea destacan sus playas largas y de arena fina, muchas de ellas aún no urbanizadas ni extremadamente explotadas turísticamente. Casi todo el litoral forma parte de la [[Costa de la Luz]], a excepción de [[San Roque (Cádiz)|San Roque]] y [[La Línea de la Concepción]], que además forman parte de la [[Costa del Sol]].
+
+En 2005 la provincia obtuvo número más alto de [[Bandera Azul|Banderas Azules]]<ref>[http://www.blueflag.org/ Banderas azules]</ref> de todas las provincias costeras de [[Europa]].
+[[Archivo:LaBarrosa-DSC08338.jpg|miniatura|[[Playa de La Barrosa]], en [[Chiclana de la Frontera|Chiclana]] ]]
+[[Archivo:Playa de la Victoria - Cometas.JPG|miniatura|[[Playa de la Victoria]], en [[Cádiz]] ]]
+
+Hay playas urbanas de excelente calidad como las de ''[[Playa de la Victoria|La Victoria]]'' en [[Cádiz|Cádiz capital]] o ''[[Playa de la Barrosa|La Barrosa]]'' en [[Chiclana de la Frontera|Chiclana]], ''[[Playa de la Cachucha|Playa urbana de la Cachucha]]'' y ''[[Playa del Río San Pedro]]'' en [[Puerto Real]] y playas vírgenes como las de [[Playa de Levante (El Puerto de Santa María)|Levante]] en [[El Puerto de Santa María|El Puerto]]; [[Los Caños de Meca]] y ''[[Playa de Zahora|Zahora]]'' en el municipio de [[Barbate]], [[Zahara de los Atunes]] y ''[[Playa de Bolonia|Bolonia]]'' en [[Tarifa (Cádiz)|Tarifa]], ''[[Camposoto]]'' en [[San Fernando (Cádiz)|San Fernando]] y ''[[El Palmar de Vejer|El Palmar]]'' en [[Vejer de la Frontera|Vejer]]. Municipios como el de [[Conil de la Frontera|Conil]] poseen muchos kilómetros de playas de variada naturaleza: desde largos arenales hasta calas solitarias apropiadas para el nudismo, como las ''calas de [[Cabo Roche|Roche]]''. Especial mención a los más de 11&nbsp;km de playa de [[La Línea de la Concepción]].
+
+Las playas de Tarifa son famosas por sus excelentes condiciones para practicar [[windsurf]] y otros deportes de viento y/o agua.
+
+Más al norte de la capital gaditana existen otras ciudades y pueblos costeros, con un carácter diferente como [[Rota]], [[Chipiona]], [[Sanlúcar de Barrameda]] y [[El Puerto de Santa María]], famoso por sus langostinos y bodegas.
+
+En la provincia de Cádiz ondearon 24 banderas azules en 2011, siendo así la provincia andaluza que más posee. {{Cita web |url=http://www.andaluciainformacion.es/portada/?i=22&a=126479&f=0 |título=La provincia recibe hasta 24 banderas azules para sus playas |fechaacceso=17 de mayo de 2011 |apellido=Nachet |nombre=Younes |fecha=2 de junio de 2010 |ubicación=Cádiz}}
+
+'''Fases de mantenimiento de las playas durante todo el año''': {{Cita web |url=http://www.cadiz.es/Category/medio-ambiente/playas/100 |título=Playas |fechaacceso=11 de mayo de 2011 |nombre=Ayuntamiento de Cádiz |ubicación=Cádiz |urlarchivo=https://web.archive.org/web/20110816204048/http://www.cadiz.es/Category/medio-ambiente/playas/100 |fechaarchivo=16 de agosto de 2011 }}
+
+1.-Fase invernal:
+Encuadrada entre los meses de noviembre a marzo, y los trabajos se centran en la eliminación de los residuos aportados por las mareas y por los usuarios. El personal disponible es menor y la periodicidad de la limpieza es escasa, una o dos veces por semana, consiguiendo un aspecto visual agradable evitando el enterramiento de objetos.
+
+2.- Fase preestival:
+Se centra en los meses de abril a mayo y en ella se comienzan los trabajos para dejar la playa en perfectas condiciones de utilización. Se continúan eliminando los residuos aportados por las mareas y los usuarios, aunque esta limpieza es más exhaustiva y prácticamente diaria.
+Comienzan los trabajos de eliminación de piedras con máquinas despedregadoras, que a la vez realizan un volteo de la arena presentando a la acción del sol las zonas enterradas.
+
+3.- Fase estival:
+Se siguen eliminando los residuos de las mareas, de los usuarios y papeleras con una periodicidad diaria en toda la superficie de la playa. Se continúa con las máquinas despedregadoras y limpia-playas, volteando la arena diariamente. Coincide con la apertura al público de todos los Servicios Públicos, así como el inicio de los Servicios de Protección Civil, Sanidad, Turismo y Juventud y Deporte en coordinación con los Servicios de playas.
+
+==== Naturaleza ====
+
+Existe una amplia oferta de actividades de turismo activo para los amantes de la naturaleza, como [[senderismo]],<ref>{{Cita web|url=https://www.diariodejerez.es/senderismo-cadiz/Senderos-elegir_0_1338466359.html|título=Senderos para elegir|fechaacceso=12 de diciembre de 2019|apellido=Cádiz|nombre=Diario de|fecha=3 de diciembre de 2019|sitioweb=Diario de Jerez|idioma=es-ES}}</ref> rutas a caballo, escalada, observación de aves<ref>{{Cita web |url=https://www.lavozdelsur.es/cadiz-se-proyecta-como-destino-de-turismo-ornitologico/ |título=Copia archivada |fechaacceso=7 de octubre de 2018 |fechaarchivo=7 de octubre de 2018 |urlarchivo=https://web.archive.org/web/20181007145507/https://www.lavozdelsur.es/cadiz-se-proyecta-como-destino-de-turismo-ornitologico/ |deadurl=yes }}</ref> y barranquismo entre otros. Cabe destacar el [[Zoobotánico Jerez|Zoológico Botánico de Jerez]] y sus Parques naturales:
+
+[[Archivo:Llanos del Endrinal.jpg|miniatura|[[Llanos del Endrinal]] en [[Grazalema]] ]]
+{{lista de columnas|2|
+* Parque natural de la [[Sierra de Grazalema]]
+* [[Parque nacional de Doñana]]
+* [[Parque natural de Los Alcornocales]]
+* [[Parque natural de la Bahía de Cádiz]]
+* [[Parque natural de La Breña y Marismas del Barbate]]
+* [[Parque natural del Estrecho]]
+}}
+En el sur de provincia (Campo de Gibraltar, La Janda y zonas limítrofes) existe un importante conjunto de [[arte rupestre]] de Europa, conocido localmente como [[arte sureño]].
+
+== Cultura ==
+[[Archivo:Baelo Claudia.jpg|miniatura|Yacimiento de [[Baelo Claudia]] ]]
+La larga historia de muchas de las poblaciones de la provincia hace que se encuentren innumerables monumentos, iglesias, edificios emblemáticos, museos y restos arqueológicos. El conjunto monumental más importante de la provincia es la [[Cartuja de Jerez de la Frontera]].<ref>{{Cita web|url=http://www.lavozdigital.es/jerez/v/20120219/ciudadanos/esencia-cadiz-20120219.html|título=La esencia de Cádiz|fechaacceso=29 de abril de 2018|apellido=Digital|nombre=La Voz|sitioweb=www.lavozdigital.es|idioma=es}}</ref>
+
+También existen numerosas fiestas típicas de cada localidad a lo largo de todo el año, como el [[Carnaval de Cádiz]] o la [[Feria de Jerez]]. De especial interés es la [[Semana Santa]], con procesiones en varias poblaciones. En [[Sanlúcar de Barrameda|Sanlúcar]] todos los años en agosto y en función del ciclo de mareas -la competición debe desarrollarse con bajamar- se celebran dos tandas de tres días de las famosas [[Carreras de caballos de Sanlúcar|carreras de caballos en la playa]], también declarada como Fiesta de Interés Turístico Internacional.
+
+En el turismo de interior cabe destacar las [[Bodega (vitivinicultura)|bodegas]] de Jerez y de Sanlúcar, o la [[Ruta de los Pueblos Blancos]] y la [[Ruta del Toro]].
+
+=== Tradiciones y festejos ===
+
+[[Archivo:SemanaSanta2011Jerez-DSC07710.JPG|miniatura|[[Semana Santa de Jerez de la Frontera|Semana Santa de Jerez]] ]]
+
+El [[carnaval]], caracterizado por sus chirigotas y comparsas, además de las [[Feria|ferias andaluzas]], por sus casetas, [[Jerez|vino]] y atracciones, son las fiestas más destacadas. Destacan como festividades la Feria del Caballo de Jerez de la Frontera en mayo y el Carnaval de Cádiz en febrero, ambas declaradas de Interés Turístico Internacional. También la [[Semana Santa]] es otra de las festividades más destacadas en la provincia destacando la de Jerez de la Frontera. En ambas se refleja su tradición [[Flamenco|flamenca]] con saetas, alegrías y bulerías entre otros palos.<ref>{{Cita web|url=https://www.diariodejerez.es/ocio/Diputacion-Dia-Flamenco-provincia-Federacion-penas_0_1353765030.html|título=Diputación y las peñas de Cádiz fijan el Día del Flamenco en la provincia|fechaacceso=12 de mayo de 2019|apellido=Jerez|nombre=Diario de|fecha=12 de mayo de 2019|sitioweb=Diario de Jerez|idioma=es-ES}}</ref>
+
+El día de la provincia se celebra el 19 de marzo, conmemorando las [[Cortes constituyentes de Cádiz]].<ref>{{Cita web|url=https://www.lavozdigital.es/cadiz/20070319/temas/cadiz-celebra-provincia-marcado_200703191648.html|título=Cádiz celebra su Día de la Provincia marcado por la crisis de Delphi|fechaacceso=20 de marzo de 2019|fecha=19 de marzo de 2007|sitioweb=La Voz de Cádiz|idioma=es}}</ref>
+
+=== Deporte ===
+[[Archivo:Fernando Alonso 2010 Jerez test.jpg|miniatura|[[Fernando Alonso]] en Jerez]]
+
+[[Jerez de la Frontera|Jerez]] ha recibido atención mundial debido a los numerosos eventos deportivos que acoge como el [[Gran Premio de España de Motociclismo]] prueba perteneciente al [[Campeonato del mundo de motociclismo]], el [[Gran Premio de Europa]] de [[Fórmula 1]], los [[Juegos Ecuestres Mundiales de 2002]] y numerosos Meetings internacionales de [[Atletismo]]. [[Sotogrande]] en [[San Roque (Cádiz)|San Roque]] es el escenario donde se desarrolló el [[Volvo Masters]] de [[golf]] y actualmente acoge el [[Andalucía Masters|Andalucía Valderrama Masters]].
+
+En cuanto al fútbol es famoso el [[Trofeo Ramón de Carranza]], aunque en los últimos años su cartel ha perdido potencial.
+
+== Personas destacadas ==
+{{AP|Categoría:Personas de la provincia de Cádiz}}
+
+== Véase también ==
+{{Portal|Cádiz}}
+{{lista de columnas|3|
+* [[Heráldica municipal de Cádiz]]
+* [[Anexo:Banderas municipales de Cádiz|Banderas municipales de Cádiz]]
+* [[Wikiproyecto:Cádiz]]
+* [[Gastronomía de la provincia de Cádiz]]
+* [[Alfarería en la provincia de Cádiz]]
+* [[Anexo:Despoblados de la provincia de Cádiz|Despoblados de la provincia de Cádiz]]
+}}
+
+== Referencias ==
+{{Listaref|2}}
+
+== Enlaces externos ==
+{{commonscat|Province of Cádiz|la provincia de Cádiz}}
+* [https://www.dipucadiz.es/ Diputación Provincial de Cádiz]
+
+{{control de autoridades}}
+[[Categoría:Provincia de Cádiz| ]]

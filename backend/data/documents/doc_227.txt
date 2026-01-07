@@ -1,0 +1,42 @@
+{{Ficha de taxón
+| name = Balsaminaceae
+| image = Impatiens parviflora.jpg
+| image_caption = ''[[Impatiens parviflora]]''
+| image_width = 250px
+| regnum = [[Plantae]]
+| divisio  = [[Magnoliophyta]]
+| classis  = [[Magnoliopsida]]
+| ordo = [[Ericales]]
+| familia = '''Balsaminaceae'''<ref>[http://www.mobot.org/mobot/research/apweb/ en APWeb]</ref>
+| familia_authority = [[Bedřich Všemír von Berchtold|Berchtold]] y [[Jan Svatopluk Presl|J.Presl]]
+| subdivision_ranks = Géneros
+| subdivision = Ver texto.
+| synonyms =
+*Impatientaceae
+*[http://web.archive.org/web/http://biopl-a-181.plantbio.cornell.edu/]
+}}
+
+'''Balsaminaceae''' es una [[Familia (biología)|familia]] de [[hierba]]s perteneciente al orden [[Ericales]].
+==Descripción==
+Tienen [[hoja]]s alternas, simples, sin [[estípula]]s. [[Flor]]es [[hermafrodita]]s, [[zigomorfa]]s, conspicuas, solitarias o en racimos; [[cáliz]] con 3 o raramente 5 [[wikt:sépalo|sépalo]]s, el posterior espolonado; [[corola]] con 5 [[pétalo]]s normalmente reducida a 3 piezas por unión de los pares laterales; [[androceo]] con 5 [[estambre]]s alternipétalos y con [[antera]]s conniventes; [[gineceo]] [[súpero]]. [[Fruto]]s en cápsula loculicida. Unas 500 especies de los países cálidos y templados.
+== Géneros ==
+*Según APWeb<ref>[http://data.kew.org/cgi-bin/vpfg1992/genlist.pl?BALSAMINACEAE Géneros en APWeb]</ref>
+* ''[[Hydrocera]]''
+* ''[[Impatiens]]''
+** ''[[Impatiens balsamina]]'' L., [[balsamina]]; 
+** ''[[Impatiens noli-tangere]]'' L., pétalos amarillos muy prontamente caedizos ante cualquier estrés; 
+** ''[[Impatiens balfouri]]'', requiere alta humedad, alegría de la casa, de origen himalayico.
+* ''[[Impatientella]]'' H.Perrier	 =  ''[[Impatiens]]'' L.
+* ''[[Semeiocardium]]'' Zoll.	 =  ''[[Impatiens]]'' L.
+
+==Referencias==
+{{listaref}}
+== Enlaces externos ==
+
+* [http://www.mobot.org/MOBOT/Research/APweb/orders/ericalesweb.htm#Balsaminaceae Die Familie der Balsaminaceae] bei der [http://www.mobot.org/MOBOT/Research/APweb/welcome.html APWebsite] (engl.)
+* [http://delta-intkey.com/angio/www/balsamin.htm Die Familie der Balsaminaceae bei DELTA.] {{Wayback|url=http://delta-intkey.com/angio/www/balsamin.htm |date=20121009235231 }} (engl.)
+* [http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=10092 Beschreibung der Familie in der Flora of China.] (engl.)
+* David Moresby Moore: ''Impatiens L.'' In: [[Thomas Gaskell Tutin]] u.a.: ''Flora Europaea''. Band 2, Seite 240-241. [[Cambridge University Press]] 1968
+{{control de autoridades}}
+
+[[Categoría:Balsaminaceae| ]]

@@ -1,0 +1,57 @@
+{{Ficha de taxón 
+| name = Casuarináceas
+| image = Casuarina equisetifolia GS298.png
+| image_caption = ''[[Casuarina equisetifolia]]'' en [[E.Gilg]] & [[K.Schumann]], ''Das Pflanzenreich. Hausschatz des Wissens'', ''circa'' 1900.
+| image_width = 257px
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| ordo = [[Fagales]]
+| familia = '''Casuarinaceae'''
+| familia_authority = [[R.Br.]], 1814 
+| subdivision_ranks = Géneros
+| subdivision = 
+*''[[Allocasuarina]]'' [[L.A.S.Johnson]]
+*''[[Casuarina]]'' [[L.]]
+*''[[Ceuthostoma]]'' L.A.S.Johnson
+*''[[Gymnostoma]]'' L.A.S.Johnson<ref name = kew/>
+| range_map = Casuarina distribution.svg
+}}
+[[Archivo:Casuarina equisetifolia flowers.jpg|thumb|Ramillas con hojas escuamiformes verticiladas, inflorescencias espiciformes péndulas masculinas y capituliformes femeninas en una especie monoica, ''Casuarina equisetifolia''.]]
+[[Archivo:Allocasuarina distyla cones and flowers 1.jpg|thumb|Un ejemplo de flores femeninas y seudo-conos en ''Allocasuarina distyla''.]]
+[[Archivo:Casuarina sp. MHNT.BOT.2007.40.60.jpg|thumb|Seudo-conos maduros post apertura de las bracteólas y frutos samaroides de una ''Casuarina''.]]
+
+Las '''casuarináceas''' ('''Casuarinaceae''') es una [[familia (biología)|familia]] del [[orden (biología)|orden]] [[Fagales]] que comprende 4 [[género (biología)|géneros]] y unas 90 [[especie]]s aceptadas<ref name = kew>[http://data.kew.org/cgi-bin/vpfg1992/genlist.pl?CASUARINACEAE Casuarinaceae en Vascular Plant Families and Genera, Kew Royal Botanic Gardens]</ref> de [[árbol]]es y [[arbusto]]s [[Clima tropical|tropicales]] y [[subtropical]]es de [[Morfología (biología)|morfología]] muy singular dentro de las [[Angiospermas]].
+
+Son [[plantas actinoricicas]] que fijan el [[nitrógeno]] por [[simbiosis]] con [[bacteria]]s filamentosas (''[[Frankia]]'').<ref name = APGW/>
+
+== Características ==
+Son plantas leñosas, [[árbol|arbóreas]] o [[arbusto|arbustivas]], [[siempreverde]]s -refiriéndose a los artículos [[clorofila|clorofílicos]] de las ramillas, no a las [[hoja]]s-, [[Monoico|monoicas]] o [[Dioico|dioicas]] (incluso un mismo género puede tener especies monoicas y otras dioicas), con ramillas jóvenes delgadas estriadas, [[Equisetaceae|equisetiformes]], articuladas, [[clorofila|clorofílicas]], y hojas inconspicuas, [[marcescente]]s o no, escuamiformes, en [[verticilo]]s que delimitan cada artículo y que, a primera vista y para los neofitas -y menos neofitas-, se asemejan curiosamente a las [[Gimnosperma]]s. Las [[flor]]es son muy simplificadas, pero su desarrollo es muy complejo;<ref>Flores, E. M., & Moseley, M. F., Jr., The anatomy of the pistillate inflorescence and flower of ''Casuarina verticilllata'' Lamarck (Casuarinaceae). ''American J. Bot.'', nº 69, p. 1673-1684, 1982</ref> están dispuestas en [[inflorescencia]]s [[espiga|espiciformes]] las masculinas, o [[Capítulo (botánica)|capituliformes]] las femeninas, en verticilos alternando con filas de [[bráctea]]s escuamiformes; las masculinas con 4 [[bractéola]]s –las internas interpretadas a veces como [[sépalo]]s–,<ref name = FLIB>[http://www.floraiberica.es/floraiberica/texto/pdfs/02_043_00_CASUARINACEAE.pdf Casuarinaceae en Flora Ibérica, RJB/CSIC,Madrid]</ref> y un solo [[estambre]] de [[antera]] [[estambre|basifija]] bilocular y las femeninas sin [[perianto]], con un [[pistilo]] bífido rojizo y un [[gineceo]] [[Carpelo|bicarpelar]] con solo uno de los carpelos -que están fusionados- fértil. Las [[infrutescencia]]s son [[Cono (botánica)|coniformes]], compuestas por numerosos [[fruto]]s individuales [[sámara (fruto)|samaroides]] rodeados por las 2 [[bractéola]]s escamosas [[Lignina|lignificadas]], tuberculadas o no, muy acrescentes y que se abren ampliamente cuando [[Fruto#Maduración|maduran]] para liberar dichos frutos que contienen una única [[semilla]] cada uno.<ref name = FNA>[http://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=10167 Casuarinaceae en Flora of North America]</ref><ref name = FOC>[http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=10167 Casuarinaceae en Flora of China]</ref><ref name = FCMU>[http://www.thecompositaehut.com/www_tch/webcurso_spv/familias_pv/casuarinaceae.html Casuarinaceae en Laboratorio de Sistemática de Plantas vasculares, Facultad de Ciencias, Universidad de la República, Montevideo, Uruguay, 2013]</ref><ref name = APGW>[http://www.mobot.org/MOBOT/research/APweb/ Angiosperm Phylogeny Group, Fagales, Casuarinaceae (requiere búsqueda interna)]</ref><ref name = FLIB/>
+
+== Distribución ==
+La familia es nativa del [[Viejo Mundo]], los trópicos indo-malasios, [[Australia]] y las [[Anexo:Islas del Pacífico|islas del Pacífico]] hasta [[Colombo]] y [[Madagascar]].<ref name = FCMU/> Una cuantas de sus especies son ampliamente naturalizadas y cultivadas como ornamental en todo el mundo tropical, subtropical y templado.
+
+== Nombres comunes ==
+El nombre común más usado para las especies de Casuarinaceae es '''roble hembra''' (sheoak or she-oak). Otros nombres incluyen  '''palo hierro''' (ironwood), '''roble toro''' (bull-oak or buloke), y '''palo res''' (beefwood).
+
+== Taxonomía ==
+La familia fue descrita por [[Robert Brown]] y publicado en ''[[A Voyage to Terra Australis]]'', vol. 2, p. 571, 1814.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/42000065 |título= ''Casuarinaceae''|fechaacceso=31 de octubre de 2013 |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> El [[género tipo]] es: ''[[Casuarina]]''.
+
+== Referencias ==
+{{listaref}}
+
+== Bibliografía ==
+#  Berendsohn, W.G., A. K. Gruber & J. A. Monterrosa Salomón. 2009. Nova Silva Cuscatlanica. Árboles nativos e introducidos de El Salvador. Parte 1: Angiospermae - Familias A a L. Englera 29(1): 1–438.
+# Hamilton, C. W. 2001. Casuarinaceae. ''In'': Stevens, W.D., C. Ulloa, A. Pool & O.M. Montiel. Flora de Nicaragua. Monogr. Syst. Bot. Missouri Bot. Gard. 1: 592–593. View in BotanicusView in Biodiversity Heritage Library
+# Idárraga-Piedrahíta, A., R. D. C. Ortiz, R. Callejas Posada & M. Merello. (eds.) 2011. Fl. Antioquia: Cat. 2: 9–939. Universidad de Antioquia, Medellín.
+# Jørgensen, P. M., M. H. Nee & S. G. Beck. (eds.) 2013. Catálogo de las plantas vasculares de Bolivia. Monogr. Syst. Bot. Missouri Bot. Gard.
+# Nasir, E. & S. I. Ali (eds). 1980-2005. Fl. Pakistan Univ. of Karachi, Karachi.
+# Nee, M. 1983. Casuarinaceae. Fl. Veracruz 27: 1–6.
+# Stevens, W. D., C. Ulloa Ulloa, A. Pool & O. M. Montiel Jarquín. 2001. Flora de Nicaragua. Monogr. Syst. Bot. Missouri Bot. Gard. 85: i–xlii.
+
+== Enlaces externos ==
+
+{{wc|Cuasarináceas}}
+{{control de autoridades}}
+
+[[Categoría:Casuarinaceae| ]]

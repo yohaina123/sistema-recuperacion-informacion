@@ -1,0 +1,233 @@
+{{otros usos|Estadio de Anoeta|el estadio de San Sebastián}}
+{{Ficha de localidad de España
+| nombre             = Anoeta
+| nombre_oficial     =
+| bandera            = no
+| escudo             = Escudo de Anoeta.svg
+| mapa_loc           = España
+| mapa_loc_1         = Guipúzcoa
+| apodo              =
+| lema               =
+| cod_provincia      = 20
+| cod_municipio      = 010
+| comarca            = [[Tolosaldea]]
+| partido            = [[Partido judicial de Tolosa|Tolosa]]
+| mancomunidad       =
+| juntas_generales   = [[Juntas Generales de Guipúzcoa#Circunscripciones|Oria]]
+| altitud            = 77
+| altitud_min        =
+| altitud_max        =
+| distancia          = 24
+| referencia         = [[San Sebastián]]
+| superficie         = 4.14
+| gentilicio         = anoetarra
+| cp                 = 20270
+| alcalde            = Egoitz Luisa Urkola ([[Euskal Herria Bildu|EH Bildu]])
+| alcalde_año        = 2023
+| patrón             = [[Juan el Bautista|San Juan]]
+| patrona            =
+| web                = [https://www.anoeta.eus/es/inicio www.anoeta.eus]
+| imageninferior     = Gipuzkoa municipalities Anoeta.JPG
+| imageninferior_pie = Extensión del municipio en la [[Guipúzcoa|provincia]]
+| notas              =
+}}
+
+'''Anoeta''' es una localidad y [[municipio]] [[Guipúzcoa|guipuzcoano]] situado en la parte central de la comarca de [[Tolosaldea]], en la [[comunidad autónoma]] del [[País Vasco]] en [[España]]. Se encuentra en el valle medio del [[río Oria]], a 20 [[kilómetro|km]] del [[mar Cantábrico]] y a 24 km de la capital de la provincia, [[San Sebastián]]. La población cuenta con buenas comunicaciones (autovía N-1 y [[Línea Madrid-Hendaya|ferrocarril Irún-Madrid]]).
+
+Limita con los municipios de [[Irura]], [[Tolosa (Guipúzcoa)|Tolosa]], [[Hernialde]], [[Alquiza]], [[Asteasu]], [[Cizúrquil]] y [[Villabona (Guipúzcoa)|Villabona]]. En su término municipal se encuentra el yacimiento arqueológico de [[Basagain]], un poblado fortificado de la [[Edad del Hierro]].
+
+[[Archivo:Anoetako ikuspegi orokorra.jpg|miniatura|izquierda|Vista general de Anoeta, con las localidades de [[Hernialde]] y [[Alquiza]] al fondo]]
+
+La principal actividad económica es la [[industria]]l: existen modernas industrias de construcciones metálicas, dedicadas principalmente a la maquinaria del papel y sus complementos. Con una joven pirámide de edad dada su reciente expansión urbanística, cuenta con los principales servicios necesarios ([[educación]], servicio médico, bancario y comercial) y está junto a importantes poblaciones (solo a 2 km de [[Tolosa (Guipúzcoa)|Tolosa]] y a 9 km de [[Andoáin]], con centros comerciales y administrativos.
+
+El municipio tiene 4,14 km² de superficie y 1997 habitantes (2016). El río Oria la separa del vecino municipio de Irura.
+
+Siendo una "Universidad" independiente, en 1374 decidió unirse a Tolosa, para posteriormente adquirir el Título de Villa en 1615.
+
+En el casco de este municipio destaca la [[iglesia de San Juan Bautista (Anoeta)|iglesia de San Juan Bautista]], edificio del {{siglo|XVI||s}}, con remodelaciones en el {{siglo|XVII||s}} y el {{siglo|XVIII||s}}, cubierto con bóvedas de crucería. Cuenta también la localidad con la Casa-Torre de Ateaga, magnífico caserío con escudo de armas. Hasta seis miembros de este caserío sirvieron en la Casa Real. En 1888, la [[Infanta Eulalia]] pasó una temporada de descanso en esta casa, durante la cual recibió la visita de la reina [[María Cristina de Habsburgo-Lorena|María Cristina]].
+
+Para realizar excursiones montañeras es recomendable el ascenso a los montes [[Ernio]] y Uzturre. En las proximidades de la localidad existe una cruz de piedra labrada donde se llevaba a los niños a aprender a andar.
+
+Sus fiestas patronales se celebran el día del [[Corpus Christi]]. También se celebran las de San Juan, el 24 de junio.
+
+== Demografía == 
+ 
+Anoeta cuenta con una población de {{población-es wd}}.
+ 
+{{Gráfica de evolución|color_2=OceanBlue|color_3=OceanBlue|tipo=demográfica|posición=center|nombre=Anoeta<ref name = Evo>{{cita web|url=https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=20&codigoMunicipio=010&btnBuscarCod=Consultar+selecci%C3%B3n|título=Alteraciones de los municipios en los Censos de Población desde 1842|autor=Instituto Nacional de Estadística (España)|fechaacceso=11 de julio de 2025}}</ref>|1842|211|1857|386|1860|400|1877|301|1887|273|1897|300|1900|331|1910|298|1920|318|1930|375|1940|384|1950|436|1960|562|1970|1054|1981|1721|1991|1801|2001|1709|2011|1836|2021|2078|notas={{leyenda|#99B2FF|[[Población de derecho]] según los [[censo de población|censos de población]] del [[Instituto Nacional de Estadística (España)|INE]]}}{{leyenda|#007fcc|[[Población de hecho]] según los censos de población del INE}}}}<!-- El consenso sobre esta gráfica de censos no permite añadir datos del padrón a la gráfica, por lo que el dato siguiente al censo de 2021 en esta gráfica será el censo de 2031. -->
+
+== Administración y política ==
+
+{{Alcaldes de España
+|Periodo_1 = 1979-1983 |Alcalde_1 = Andoni Argoitia Garmendia |Color_1 = |Partido_1 = Anoetako Independienteak-Independientes de Anoeta
+|Periodo_2 = 1983-1987 |Alcalde_2 = Andoni Argoitia Garmendia |Color_2 = |Partido_2 = Anoetako Independienteak-Independientes de Anoeta
+|Periodo_3 = 1987-1991 |Alcalde_3 = Pedro María Peñagaricano Labaca |Color_3 = |Partido_3 = Anoetako Independienteak-Independientes de Anoeta
+|Periodo_4 = 1991-1995 |Alcalde_4 = José María Uzcudun Aguirre |Color_4 = EA |Partido_4 = [[Eusko Alkartasuna (EA)]]
+|Periodo_5 = 1995-1999 |Alcalde_5 = José María Sarasola Goenaga |Color_5 = HB |Partido_5 = [[Herri Batasuna (HB)]]
+|Periodo_6 = 1999-2003 |Alcalde_6 = José María Sarasola Goenaga |Color_6 = EH |Partido_6 = [[Euskal Herritarrok (EH)]]
+|Periodo_7 = 2003-2007 |Alcalde_7 = Fidel Azpiroz Arrillaga |Color_7 = PNV |Partido_7 = [[Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco (EAJ-PNV)]]
+|Periodo_8 = 2007-2011 |Alcalde_8 = Pedro María Peñagaricano Labaca |Color_8 = ANV |Partido_8 = [[Eusko Abertzale Ekintza-Acción Nacionalista Vasca (EAE-ANV)]]
+|Periodo_9 = 2011-2015 |Alcalde_9 = Pedro María Estanga Lasa |Color_9 = Bildu |Partido_9 = [[Bildu (2011)|Bildu]]
+|Periodo_10 = 2015-2019 |Alcalde_10 = Pedro María Estanga Lasa
+|Color_10 = EHB |Partido_10 = [[Euskal Herria Bildu]]
+|Periodo_11 = 2019-2023 |Alcalde_11 = Pedro María Estanga Lasa
+|Color_11 = EHB |Partido_11 = Euskal Herria Bildu
+
+|Periodo_12 = 2023-act. |Alcalde_12 = Egoitz Luisa Urkola |Color_12 = EHB |Partido_12 = Euskal Herria Bildu}}
+
+<div style="overflow:auto; overflow-y:hidden; overflow-x:auto; white-space: nowrap; width:auto; padding: 0;">
+{| class="wikitable" style="font-size: 90%; text-align:center;" align="center"
+|+ style="font-weight:bold; font-size:1.1em; text-align:left;" | Resultados de las elecciones municipales en Anoeta<ref>{{Cita web |url= https://elecciones.eldiario.es/municipales/28-mayo-2023/euskadi/gipuzkoa/anoeta|título=Resultados de las elecciones municipales en Anoeta |publicación=Eldiario.es}}</ref>
+|- style="background:#eee"
+!rowspan="2"|Partido político
+|colspan="2"|[[Elecciones municipales españolas de 2015|2015]]
+|colspan="2"|[[Elecciones municipales españolas de 2011|2011]]
+|colspan="2"|[[Elecciones municipales españolas de 2007|2007]]
+|colspan="2"|[[Elecciones municipales españolas de 2003|2003]]
+|colspan="2"|[[Elecciones municipales españolas de 1999|1999]]
+|colspan="2"|[[Elecciones municipales españolas de 1995|1995]]
+|colspan="2"|[[Elecciones municipales españolas de 1991|1991]]
+|- style="background:#eee"
+|%||Concejales||%||Concejales||%||Concejales||%||Concejales||%||Concejales||%||Concejales||%||Concejales
+|-
+| align="left"|[[Euskal Herria Bildu (EH Bildu)]]-[[Bildu (2011)|Bildu]]
+| style="background:#D3D3D3" |50,59
+| style="background:#D3D3D3" |5
+| style="background:#D3D3D3" |64,25
+| style="background:#D3D3D3" |7
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+|-
+| align="left"|[[Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco (EAJ-PNV)]]
+| 43,97
+| 4
+| 23,97
+| 2
+| 24,56
+| 2
+| style="background:#D3D3D3" |81,17
+| style="background:#D3D3D3" |9
+| 43,21
+| 4
+| 25,44
+| 2
+| 12,26
+| 1
+|-
+| align="left"|[[Partido Socialista de Euskadi-Euskadiko Ezkerra (PSE-EE PSOE)]]
+| 2,47
+| 0
+| 4,21
+| 0
+| 4,35
+| 0
+| 9,02
+| 0
+| 4,12
+| 0
+| 4,28
+| 0
+| 5,76
+| 0
+|-
+| align="left"|[[Partido Popular del País Vasco (PP)]]
+| —
+| —
+| 4,64
+| 0
+| 3,42
+| 0
+| 8,54
+| 0
+| 5,25
+| 0
+| —
+| —
+| —
+| —
+|-
+| align="left"|[[Eusko Abertzale Ekintza-Acción Nacionalista Vasca (EAE-ANV)]]
+| —
+| —
+| —
+| —
+| style="background:#D3D3D3" |62,08
+| style="background:#D3D3D3" |7
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+|-
+| align="left"|[[Aralar]]
+| —
+| —
+| —
+| —
+| 3,11
+| 0
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+| —
+|-
+| align="left"|[[Euskal Herritarrok (EH)]]-[[Herri Batasuna (HB)]]
+| —
+| —
+| —
+| —
+| —
+| —
+| colspan="2"|<small>Ilegalizado</small>
+| style="background:#D3D3D3" |47,12
+| style="background:#D3D3D3" |5
+| style="background:#D3D3D3" |46,49
+| style="background:#D3D3D3" |5
+| style="background:#D3D3D3" |44,35
+| style="background:#D3D3D3" |4
+|-
+| align="left"|[[Eusko Alkartasuna (EA)]]
+| —
+| —
+| —
+| —
+| —
+| —
+| colspan="2"|<small>Con [[PNV]]</small>
+| colspan="2"|<small>Con [[PNV]]</small>
+| 22,26
+| 2
+| 36,57
+| 4
+|}
+</div>
+
+== Véase también ==
+* [[Caserío Etxeberri]]
+
+== Referencias ==
+{{Listaref}}
+
+== Enlaces externos ==
+{{commonscat|Anoeta}}
+* [https://www.anoeta.eus/es/ Ayuntamiento de Anoeta]
+
+{{Control de autoridades}}
+[[Categoría:Municipios de Guipúzcoa]]
+[[Categoría:Localidades de Guipúzcoa]]
+[[Categoría:Anoeta]]

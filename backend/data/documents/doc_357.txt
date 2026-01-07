@@ -1,0 +1,26 @@
+{{Ficha de taxón 
+| color = khaki 
+| name = ''Ceratium''
+| image = Ceratium sp umitunoobimusi.jpg
+| image_caption = Ceratium sp
+| regnum = [[Protista]]
+| unranked_phylum = [[Alveolata]]
+| phylum = [[Miozoa]]
+| superclassis  = [[Dinoflagellata]]
+| classis = [[Dinophyceae]]
+| ordo    = [[Gonyaulacales]]
+| familia = [[Ceratiaceae]]
+| genus   = '''Ceratium'''
+| subdivision_ranks = species
+| subdivision = 
+}}
+
+{{otros usos}}
+'''''Ceratium''''' es un género de [[protista]]s [[dinoflagelado]]s de la clase [[Dinophyceae]], orden [[Gonyaulacales]], familia Ceratiaceae, con dos flagelos heterocontos en el [[wikt:sulcus|sulcus]] y el [[wikt:cíngulo|cíngulo]]. Las placas de la [[teca (protista)|teca]] presentan prolongaciones largas.
+Sus células son asimétricas, comprimidas dorsiventralmente; placas gruesas y bien visibles, a menudo reticuladas, con procesos o cuernos, uno anterior y 2 o 3 posteriores; en la parte media ventral se localiza una placa gruesa y desarrollada, cromatóforos discoideos y numerosos.Las especies de este género junto con Peridinium, son las más comunes en la costa peruana; pocas son de agua dulce.
+
+
+
+
+{{Control de autoridades}}
+[[Categoría:Dinophyceae]]

@@ -1,0 +1,1011 @@
+{{distinguir|Conmutación de circuitos}}
+{{distinguir|Conmutación de paquetes}}
+{{distinguir|Redes de comunicación}}
+
+{{vt|Circuito eléctrico}}
+{{vt|Conmutador (dispositivo)}}
+{{vt|Relé}}
+{{vt|Contactor}}
+
+En [[electricidad]] y [[electrónica]], las leyes del [[álgebra de Boole]] <ref> {{cita libro  |autor= Richard Johnsonbaugh |año= 2005 |título= Matemática discreta |traductor= Marcia Aída González Osuna |página= 472 |capítulo= 11 |edición= 6 |editorial= Pearson Educación |idioma= español |isbn= 978-97-02606-37-6}} </ref>  y de la [[lógica binaria]], pueden estudiarse mediante '''circuitos de conmutación'''. Un circuito de conmutación estará compuesto por una serie de [[Conmutador (dispositivo)|conmutadores]] o de [[interruptor]] <ref> {{cita libro  |apellido= Lladonosa Giró |nombre= Vicente |año= 1993 |título= Circuitos básicos de contactores y temporizadores |página= 9 |capítulo= 1 |editorial= Marcombo |idioma= español |isbn= 978-84-2670-916-5}} </ref>  que representarán las [[Variable lógica|variables lógicas]] de entrada y una o varias cargas que representarán las variables lógicas o funciones de salida.
+{|
+| [[Archivo:TE Conex 05.svg|70px]]
+| [[Archivo:TE Interu 20.svg|70px]]
+| [[Archivo:TE Compon 00a.svg|70px]]
+| [[Archivo:TE Conex 09.svg|70px]]
+
+| [[Archivo:TE Conex 05.svg|70px]]
+| [[Archivo:TE Interu 20a.svg|70px]]
+| [[Archivo:TE Compon 00b.svg|70px]]
+| [[Archivo:TE Conex 09.svg|70px]]
+|-
+| [[Archivo:TE Conex 07.svg|70px]]
+| [[Archivo:TE Interu 60.svg|70px]]
+| [[Archivo:TE Compon 00b.svg|70px]]
+| [[Archivo:TE Conex 11.svg|70px]]
+
+| [[Archivo:TE Conex 07.svg|70px]]
+| [[Archivo:TE Interu 60a.svg|70px]]
+| [[Archivo:TE Compon 00a.svg|70px]]
+| [[Archivo:TE Conex 11.svg|70px]]
+|-
+| [[Archivo:TE Conex 06.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+| [[Archivo:TE Compon 05.svg|70px]]
+| [[Archivo:TE Conex 10.svg|70px]]
+
+| [[Archivo:TE Conex 06.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+| [[Archivo:TE Compon 05.svg|70px]]
+| [[Archivo:TE Conex 10.svg|70px]]
+|}
+
+Los contactos pueden ser normalmente abiertos (NA) o normalmente cerrados (NC). Los primeros permanecerán abiertos mientras no se actúe sobre ellos (por ejemplo al pulsar sobre interruptor, saturar un [[transistor]], etc.). Los contactos NC funcionarán justamente al contrario. Esto significa que si se actúa sobre un contacto NA se cerrará y si se hace sobre uno NC se abrirá.
+
+== Conceptos básicos ==
+{| align=right
+| [[Archivo:Interruptor lógico 000.svg|120px]]
+|-
+| [[Archivo:Interruptor lógico 001.svg|120px]]
+|}
+Los circuitos de conmutación se basan en interruptores que permiten o no la circulación de una corriente eléctrica, estos interruptores pueden ser manuales si se actúan directamente, como un interruptor de la luz, por ejemplo; eléctricos: relés o contactores, si su actuación es electro-mecánica, o electrónicos, transistores o puertas lógicas, si se basan en la tecnología electrónica.
+
+Por sencillez, representaremos un interruptor o conmutador por sus contactos eléctricos, si un interruptor conecta dos puntos '''a''' y '''b''', diremos que está abierto si no permite la circulación eléctrica entre esos dos puntos: '''a''' y '''b'''. Diremos que está cerrado si permite la circulación eléctrica entre esos dos puntos.
+{{clear}}
+
+{| align="right"
+| [[Archivo:Interruptor lógico 002.svg|120px]]
+|-
+| [[Archivo:Interruptor lógico 003.svg|120px]]
+|}
+Un interruptor diremos que esta normalmente abierto (NA) si cuando no se actúa sobre él está abierto, a la posición normal también se le denomina posición de reposo, que el interruptor tendrá normalmente por la actuación de un muelle o resorte que lo lleva a esa posición.
+
+Cuando se actúa sobre un interruptor normalmente abierto (NA), el interruptor se cierra, permitiendo la circulación eléctrica a su través.
+
+Venciendo la fuerza ejercida por el muelle o resorte, y dando lugar al contacto eléctrico entre sus terminales.
+
+En la figura se representa un pulsador normalmente abierto, en reposo en la parte superior, con el muelle en reposo y sus contactos separados, en la parte inferior se ve ese mismo pulsador actuado, con el muelle comprimido y sus terminales eléctricos en contacto, permitiendo la circulación eléctrica entre los puntos '''a''' y '''b'''.
+{{clear}}
+
+{| align="right"
+| [[Archivo:Interruptor lógico 004.svg|120px]]
+|-
+| [[Archivo:Interruptor lógico 005.svg|120px]]
+|}
+Si entre dos puntos '''a''' y '''b''', colocamos un interruptor normalmente cerrado (NC), que cuando no se actúa sobre él está cerrado, en este caso, la relajación del muelle o resorte da lugar a poner en contacto los terminales eléctricos del interruptor, permitiendo la circulación eléctrica a su través, el interruptor está cerrado. Si actuamos sobre él venciendo la acción del muelle, separando los contactos, el interruptor se abre, no permitiendo la circulación eléctrica. En estos interruptores el resultado es el contrario de la acción, si actuamos sobre el interruptor el interruptor se abre, cortando el paso de la corriente eléctrica, si no actuamos sobre el, se cierra permitiendo la circulación eléctrica.
+{{clear}}
+
+{| align=right
+| [[Archivo:Interruptor lógico 006.svg|120px]]
+| [[Archivo:Interruptor lógico 008.svg|120px]]
+|-
+| [[Archivo:Interruptor lógico 007.svg|120px]]
+| [[Archivo:Interruptor lógico 009.svg|120px]]
+|}
+
+Como se ha visto, los interruptores pueden ser actuados manualmente, o mecánicamente mediante fines de carrera, presostatos u otros elementos que partiendo de una acción exterior den lugar a una conexión o desconexión eléctrica.
+
+Pero un circuito puede actuar sobre otro circuito, mediante relés o contactores, de modo que podemos disponer de un circuito de conmutación, cuyo resultado es la actuación sobre otro circuito, en estos casos la presencia o no de una corriente eléctrica da lugar a la modificación del estado de un interruptor, que pasara de su posición de reposo a la de actuado.
+
+En la figura podemos ver, una serie de interruptores de este tipo. La actuación sobre ellos se hace mediante un solenoide, que genera un campo magnético y que desplaza el núcleo ferromagnético de la armadura, venciendo al muelle, y cambiando los contactos eléctricos. Cuando la corriente eléctrica no actúa, el muelle eleva al interruptor a la posición de reposo.
+
+== Convenio de representación ==
+{| align=right
+| [[Archivo:TE Conex 05.svg|70px]]
+| [[Archivo:TE Interu 5a.svg|70px]]
+| [[Archivo:TE Conex 13.svg|70px]]
+| [[Archivo:TE Interu 7b.svg|70px]]
+| [[Archivo:TE Conex 09.svg|70px]]
+|-
+| [[Archivo:TE Conex 07.svg|70px]]
+| [[Archivo:TE Interu 07.svg|70px]]
+| [[Archivo:TE Conex 10.svg|70px]]
+| [[Archivo:TE Conex 00.svg|70px]]
+| [[Archivo:TE Conex 03.svg|70px]]
+|-
+| [[Archivo:TE Conex 06.svg|70px]]
+| [[Archivo:TE Interu 09.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+| [[Archivo:TE Compon 05.svg|70px]]
+| [[Archivo:TE Conex 10.svg|70px]]
+|-
+| [[Archivo:TE Conex 12.svg|70px]]
+| [[Archivo:TE Interu 07.svg|70px]]
+| [[Archivo:TE Medida 02.svg|70px]]
+| [[Archivo:TE Compon 08.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+|}
+
+En un circuito de conmutación se realiza un análisis de la lógica del circuito, haciendo abstracción de los detalles de funcionamiento de los mecanismos que intervienen, así como del dimensionado de los aparatos y resto del circuito para las intensidades de corriente y diferencia de potencial con los que trabaja, prestando atención prioritaria a la lógica de la conmutación, por ello no son necesarios, algunos de los detalles eléctricos, propios de los [[Circuito|circuitos eléctricos]], y si es necesario determinar un convenio de representación de los circuitos que impida errores en su interpretación, teniendo en cuenta lo siguiente:
+# Circuito de conmutación, es un esquema de funcionamiento y no un plano de construcción, por lo tanto la situación de los aparatos se hará según esa lógica.
+# En un circuito de conmutación no se señalan detalles eléctricos, como intensidades o tensiones eléctricas.
+# Los aparatos se representan siempre en su posición de reposo, aunque estén conectados directamente a una fuente de energía.
+# La actuación de los interruptores es siempre de arriba hacia abajo, la posición de reposo es la más alta y la actuada la más baja.
+
+== Componentes para un circuito de interruptores. ==
+{| align=right
+| [[Archivo:TE Interu 01.svg|70px]]
+| [[Archivo:TE Conex 00.svg|70px]]
+| [[Archivo:TE Interu 02.svg|70px]]
+|-
+| [[Archivo:TE Interu 03.svg|70px]]
+| [[Archivo:TE Conex 00.svg|70px]]
+| [[Archivo:TE Interu 04.svg|70px]]
+|-
+| [[Archivo:TE Interu 05.svg|70px]]
+| [[Archivo:TE Conex 00.svg|70px]]
+| [[Archivo:TE Interu 06.svg|70px]]
+|-
+|
+| align=center | Figura 1
+|}
+
+Se deberán de tener en cuenta los siguientes convenios (ver Figura 1): 
+* Un contacto NA representa una variable conmutable
+* Un contacto NC representa una variable lógica negada (A').
+* Un circuito cerrado se considera un uno lógico (1).
+* Un circuito abierto se considera un cero lógico (0).
+* Si no se actúa sobre un contacto se considera que la variable que representa es 0. 
+* Si se actúa sobre un contacto se considera que la variable que representa es 1.
+* Si la carga no se excita la función se considera 0 (por ejemplo una lámpara apagada). 
+* Si la carga se excita la función se considera 1 (lámpara encendida).
+
+{{clear}}
+
+=== Interruptor múltiple ===
+{| align=right
+| [[Archivo:TE Conex 12.svg|70px]]
+| [[Archivo:TE Interu 07.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+|-
+| [[Archivo:TE Conex 12.svg|70px]]
+| [[Archivo:TE Interu 07.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+|-
+| [[Archivo:TE Conex 12.svg|70px]]
+| [[Archivo:TE Interu 08.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+|-
+| align=center | Figura 2
+|}
+
+Un interruptor múltiple, es el que con solo un mando mueve varios contactos simultáneamente, este tipo de interruptor, no tan sencillo, se emplea para conmutar varios circuitos al mismo tiempo, electivamente separados.
+
+Este tipo de interruptor puede tener contactos directos e inversos, en la figura los dos primeros son directos y el tercero inverso, que a su vez pueden ser de distinta sección, según la intensidad de corriente que circule por cada uno de ellos.
+
+{{clear}}
+
+=== El relé ===
+{| align=right
+| [[Archivo:TE Conex 12.svg|70px]]
+| [[Archivo:TE Interu 09.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+|-
+| [[Archivo:TE Conex 12.svg|70px]]
+| [[Archivo:TE Interu 07.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+|-
+| [[Archivo:TE Conex 12.svg|70px]]
+| [[Archivo:TE Interu 08.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+|}
+Un [[relé]] o [[Contactor]], es un interruptor automático controlado eléctricamente, de este modo una señal eléctrica da lugar a nuevos contactos que, a su vez, alimentan o dejan de alimentar otros circuitos.
+
+En la figura, se puede ver la representación esquemática de un relé. Los contactos se representan en reposo, en la posición que tendrían cuando la bobina no está alimentada; cuando recibe tensión, la armadura se desplaza, cambiando la posición de los contactos.
+
+{{clear}}
+
+== Circuito en serie ==
+{| align=right
+| [[Archivo:TE Interu 5a.svg|70px]]
+| [[Archivo:TE Interu 5b.svg|70px]]
+| [[Archivo:TE Conex 02.svg|70px]]
+| [[Archivo:TE Interu 5n.svg|70px]]
+|-
+|
+|
+|
+| align=center | Figura 3
+|}
+De este modo la Figura 3 representa la función lógica [[Puerta lógica#Puerta Y (AND)|Y]] (AND), esto es, L=a·b· ... ·n. De acuerdo con la [[tabla de verdad]] de dicha función, El circuito está cerrado solo si cada uno de los interruptores que intervienen está cerrados.
+{{clear}}
+
+== Circuito en paralelo ==
+{| align=right
+| [[Archivo:TE Conex 05.svg|70px]]
+| [[Archivo:TE Interu 5n.svg|70px]]
+| [[Archivo:TE Conex 09.svg|70px]]
+|-
+| [[Archivo:TE Conex 01.svg|70px]]
+|
+| [[Archivo:TE Conex 01.svg|70px]]
+|-
+| [[Archivo:TE Conex 07.svg|70px]]
+| [[Archivo:TE Interu 5b.svg|70px]]
+| [[Archivo:TE Conex 11.svg|70px]]
+|-
+| [[Archivo:TE Conex 14.svg|70px]]
+| [[Archivo:TE Interu 5a.svg|70px]]
+| [[Archivo:TE Conex 14.svg|70px]]
+|-
+|
+|
+| align=center | Figura 4
+|}
+
+Del mismo modo la Figura 4 representa la función lógica [[Puerta lógica#Puerta O (OR)|O]] (OR), esto es, L= a+b+ ... +n; y de acuerdo con su tabla de verdad, el circuito está cerrado si al menos uno de los interruptores está cerrado.
+{{clear}}
+
+== Conmutador ==
+{| align=right
+| [[Archivo:TE Conex 05.svg|70px]]
+| [[Archivo:TE Interu 6a.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+|-
+| [[Archivo:TE Conex 14.svg|70px]]
+| [[Archivo:TE Interu 08.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+|-
+|
+|
+| align=center | Figura 5
+|}
+
+El conmutador está formado por un interruptor directo y otro inverso, ver Figura 5, que actúan conjuntamente, de modo que con una sola actuación se aísla un circuito y se conecta otro, conmutando los dos circuitos.
+
+En la figura puede verse que la conexión de la izquierda está conectada con la inferior de la derecha cuando '''a''' no está actuado.
+
+Si '''a''' esta actuada la salida es por la conexión superior de la derecha.
+
+{{clear}}
+
+{| align=right
+| [[Archivo:TE Conex 05.svg|70px]]
+| [[Archivo:TE Interu 6a.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+| [[Archivo:TE Interu 6b.svg|70px]]
+| [[Archivo:TE Conex 09.svg|70px]]
+|-
+| [[Archivo:TE Conex 14.svg|70px]]
+| [[Archivo:TE Interu 08.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+| [[Archivo:TE Interu 08.svg|70px]]
+| [[Archivo:TE Conex 14.svg|70px]]
+|-
+|
+|
+|
+|
+| align=center | Figura 6
+|}
+
+Dos conmutadores conectados según la Figura 6, da como resultado un circuito, que está abierto o cerrado alternativamente, con tan solo modificar uno de los dos conmutadores, si los dos están en la misma posición el circuito está conectado, si se modifica uno cualesquiera de los dos, se desconecta, que volverá a conectarse al actuar sobre uno de ellos, sin importar cual. este circuito se utiliza comúnmente para el encendido de luces en escaleras o la operación desde dos puntos distintos. también es llamada three way o tres vías.
+
+
+
+{{clear}}
+
+== Interruptor de cruce ==
+{| align=right
+|
+| [[Archivo:TE Conex 05.svg|70px]]
+| [[Archivo:TE Interu 6a.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+| [[Archivo:TE Conex 09.svg|70px]]
+|
+|-
+| <math> a \, </math>
+| [[Archivo:TE Conex 14.svg|70px]]
+| [[Archivo:TE Interu 08.svg|70px]]
+| [[Archivo:TE Conex 13.svg|70px]]
+| [[Archivo:TE Conex 16.svg|70px]]
+| <math> c \, </math>
+|-
+|
+| [[Archivo:TE Conex 05.svg|70px]]
+| [[Archivo:TE Interu 07.svg|70px]]
+| [[Archivo:TE Conex 10.svg|70px]]
+| [[Archivo:TE Conex 03.svg|70px]]
+|
+|-
+| <math> b \, </math>
+| [[Archivo:TE Conex 14.svg|70px]]
+| [[Archivo:TE Interu 08.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+| [[Archivo:TE Conex 14.svg|70px]]
+| <math> d \, </math>
+|-
+|
+|
+|
+|
+| align=center | Figura 7
+|
+|-
+|
+| [[Archivo:TE Conex 00.svg|70px]]
+| [[Archivo:TE Conex 05.svg|70px]]
+| [[Archivo:TE Interu 6a.svg|70px]]
+| [[Archivo:TE Conex 09.svg|70px]]
+|
+|-
+| <math> a \, </math>
+| [[Archivo:TE Conex 13.svg|70px]]
+| [[Archivo:TE Conex 16.svg|70px]]
+| [[Archivo:TE Interu 08.svg|70px]]
+| [[Archivo:TE Conex 14.svg|70px]]
+| <math> c \, </math>
+|-
+| <math> b \, </math>
+| [[Archivo:TE Conex 16.svg|70px]]
+| [[Archivo:TE Conex 14.svg|70px]]
+| [[Archivo:TE Interu 08.svg|70px]]
+| [[Archivo:TE Conex 13.svg|70px]]
+| <math> d \, </math>
+|-
+|
+| [[Archivo:TE Conex 06.svg|70px]]
+| [[Archivo:TE Conex 12.svg|70px]]
+| [[Archivo:TE Interu 07.svg|70px]]
+| [[Archivo:TE Conex 10.svg|70px]]
+|
+|-
+|
+|
+|
+|
+| align=center | Figura 8
+|
+|}
+
+Un interruptor de cruce permuta las dos líneas de entrada (a, b) con las dos de salida (c, d), en las figuras 7 y 8, se pueden ver dos esquemas equivalentes de este tipo de interruptor.
+
+En una posición se conecta a con c y b con d y en la otra se permutan conectándose a con d y c con b.
+
+En estas dos figuras se puede apreciar perfectamente, que distintas distribuciones de los aparatos y distintos cableados pueden dar lugar a los mismos resultados.
+
+{{clear}}
+
+== Oscilador electromecánico ==
+{| align=right
+| [[Archivo:TE Conex 05.svg|70px]]
+| [[Archivo:TE Interu 09.svg|70px]]
+| [[Archivo:TE Interu 01.svg|70px]]
+| [[Archivo:TE Conex 09.svg|70px]]
+|-
+| [[Archivo:TE Conex 06.svg|70px]]
+| [[Archivo:TE Interu 08.svg|70px]]
+| [[Archivo:TE Compon 05.svg|70px]]
+| [[Archivo:TE Conex 10.svg|70px]]
+|}
+
+La construcción de un [[Oscilador]], con medios exclusivamente electromecánicos, se hace sencillamente, conectando la bobina de un relé a uno de sus contactos normalmente conectados (NC), cuando el relé se excita, el contacto (NC) se desconecta, desconectando la bobina, que da lugar a que el contacto (NC) entre en contacto de nuevo.
+
+Este es el mecanismo en el que se basa el [[timbre eléctrico]] clásico.
+
+== Sistema combinacional ==
+En [[teoría de autómatas]] un [[sistema combinacional]] es un sistema lógico basado en el [[álgebra de Boole]], tanto en tecnología [[electrónica]] como [[electromecánica]]. Podemos ver una implementación en conmutadores, de sistemas combinacionales, ordenando por el número de variables que intervienen.
+
+=== Número de combinaciones ===
+Partiendo de un número '''n''' de variables, cada una de las cuales puede tomar el valor verdadero: '''1''', o falso: '''0''', por combinatoria, podemos saber que el número total de combinaciones: '''C''', que se pueden presentar es:
+: <math>
+   C =
+   2^n
+</math>
+
+el número de combinaciones que se pueden dar con '''n''' variable, cada una de las cuales puede tomar uno entre dos valores lógicos es de dos elevado a '''n''', esto es, el número de combinaciones: '''C''', tiene crecimiento exponencial respecto al número de variable '''n''':
+: <math>
+   \begin{array}{r|r}
+      n & C  \\
+      \hline
+      0 & 1  \\
+      1 & 2  \\
+      2 & 4  \\
+      3 & 8  \\
+      4 & 16 \\
+      5 & 32 \\
+     \ldots & \ldots \\
+     n & 2^n
+   \end{array}
+</math>
+
+Si consideramos que un ''sistema combinacional'' de '''n''' variables binarias, puede presentar un resultado verdadero: '''1''', o falso: '''0''', para cada una de las posibles combinaciones de entrada tenemos que se pueden construir un número de funciones: '''F''' con '''n''' variables de entrada, donde:
+: <math>
+   F =
+   2^{C} =
+   2^{2^{n}}
+</math>
+
+Que da como resultado la siguiente tabla:
+: <math>
+   \begin{array}{r|r}
+      n & F \\
+      \hline
+      0 &               2 \\
+      1 &               4 \\
+      2 &              16 \\
+      3 &             256 \\
+      4 &         65_.536 \\
+      5 &  4_.294.967.296 \\
+     \ldots & \ldots \\
+     n & 2^{2^{n}}
+   \end{array}
+</math>
+
+Para componer una tabla de verdad, pondremos las '''n''' variables en una línea horizontal, debajo de estas variables desarrollamos las distintas combinaciones que se pueden formar con '''1''' y '''0''', dando lugar a las distintas '''C''', número de combinaciones. Normalmente solo se representa la función para la que se confecciona la tabla de verdad, y en todo caso funciones parciales que ayuden en su cálculo, en la figura, se pueden ver todas las funciones posibles '''F''', que pueden darse para el número de variables dado.
+
+[[Archivo:Tabla de verdad 2.svg|700px]]
+
+Así podemos ver que para dos variables binarias: '''a''' y '''b''', '''n'''= 2 , que pueden tomar los valores '''1''' y '''0''', se pueden desarrollar cuatro combinaciones: '''C'''= 4, con estos valores se pueden definir dieciséis resultados distintos, '''F'''= 16, cada una de las cuales sería una función de dos variables binarias. Para otro número de variables se obtendrán los resultados correspondientes, dado el crecimiento exponencial de '''F''', cuando '''n''' toma valores mayores de cuatro o cinco, la representación en un cuadro resulta compleja, y si se quiere representar las combinaciones posibles '''F''', resulta ya complejo para '''n'''= 3.
+
+=== Tabla de verdad de cero variables ===
+: n= 0
+: C= 1
+: F= 2
+
+: <math>
+   \begin{array}{c|cc}
+     \cdot & f_1 & f_2  \\
+     \hline
+     \cdot & 1   & 0    \\
+   \end{array}
+</math>
+
+==== Caso: 1. <math> x= f_{1}() </math> ====
+{{ap|Tautología}}
+[[Archivo:Conmutador 0 01 0.svg|derecha|260px]]
+Esta función se denomina tautología y presenta el resultado verdadero (1) en todos los casos.
+
+[[Archivo:Conmutador 0 01 1.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{1}()
+   \; = \;
+   1
+</math>
+
+Estas funciones son equivalentes:
+: <math>
+   \top
+   \quad \longleftrightarrow \quad
+   f_{1}()
+</math>
+
+==== Caso: 2. <math> x= f_{2}() </math> ====
+{{ap|Contradicción}}
+[[Archivo:Conmutador 0 02 0.svg|derecha|260px]]
+Esta función se denomina contradicción y presenta el resultado falso(0) en todos los casos.
+[[Archivo:Conmutador 0 02 1.svg|izquierda|260px]]
+
+{{clear}}
+Esta función se representa:
+: <math>
+   f_{2}()
+   \; = \;
+   0
+</math>
+
+Estas funciones son equivalentes:
+: <math>
+   \bot
+   \quad \longleftrightarrow \quad
+   f_{2}()
+</math>
+
+=== Tabla de verdad de una variable ===
+: n= 1
+: C= 2
+: F= 4
+
+: <math>
+   \begin{array}{c|cccc}
+     a & f_1 & f_2 & f_3 & f_4  \\
+     \hline
+     1 & 1   & 1   & 0   & 0   \\
+     0 & 1   & 0   & 1   & 0   \\
+   \end{array}
+</math>
+
+==== Caso: 1. <math> x= f_{1}(a) </math> ====
+{{ap|Tautología}}
+[[Archivo:Conmutador 1 01 0.svg|derecha|260px]]
+Esta función se denomina tautología y presenta el resultado verdadero (1) en todos los casos.
+[[Archivo:Conmutador 1 01 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 1 01 2.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{1}(a)
+   \; = \;
+   1
+</math>
+
+Estas funciones son equivalentes:
+: <math>
+   \top
+   \quad \longleftrightarrow \quad
+   f_{1}()
+   \quad \longleftrightarrow \quad
+   f_{1}(a)
+</math>
+
+==== Caso: 2. <math> x= f_{2}(a) </math> ====
+{{ap|Afirmación lógica}}
+[[Archivo:Conmutador 1 02 0.svg|derecha|260px]]
+Esta función se denomina: afirmación lógica, asigna a la función el mismo valor lógico que tiene la variable.
+
+[[Archivo:Conmutador 1 02 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 1 02 2.svg|izquierda|260px]]
+
+{{clear}}
+Esta función se representa:
+: <math>
+   f_{2}(a)
+   \; = \;
+   a
+</math>
+
+==== Caso: 3. <math> x= f_{3}(a) </math> ====
+{{ap|Negación lógica}}
+[[Archivo:Conmutador 1 03 0.svg|derecha|260px]]
+Esta función se denomina: negación lógica, asigna a la función el valor lógico opuesto al que tiene la variable.
+
+[[Archivo:Conmutador 1 03 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 1 03 2.svg|izquierda|260px]]
+
+{{clear}}
+Esta función se representa:
+: <math>
+   f_{3}(a)
+   \; = \;
+   \neg a
+   \; = \;
+   \bar{a}
+</math>
+
+==== Caso: 4. <math> x= f_{4}(a) </math> ====
+{{ap|Contradicción}}
+[[Archivo:Conmutador 1 04 0.svg|derecha|260px]]
+Esta función se denomina contradicción y presenta el resultado falso(0) en todos los casos.
+[[Archivo:Conmutador 1 04 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 1 04 2.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{4}(a)
+   \; = \;
+   0
+</math>
+
+Estas funciones son equivalentes:
+: <math>
+   \bot
+   \quad \longleftrightarrow \quad
+   f_{2}()
+   \quad \longleftrightarrow \quad
+   f_{4}(a)
+</math>
+
+=== Tabla de verdad de dos variables ===
+: n= 2
+: C= 4
+: F= 16
+
+: <math>
+   \begin{array}{cc|cccccccccccccccc}
+     a & b & f_1 & f_2 & f_3 & f_4 & f_5 & f_6 & f_7 & f_8 & f_9 & f_{10} & f_{11} & f_{12} & f_{13} & f_{14} & f_{15} & f_{16} \\
+     \hline
+     1 & 1 & 1   & 1   & 1   & 1   & 1   & 1   & 1   & 1   & 0      & 0      & 0      & 0      & 0      & 0      & 0   & 0      \\
+     1 & 0 & 1   & 1   & 1   & 1   & 0   & 0   & 0   & 0   & 1      & 1      & 1      & 1      & 0      & 0      & 0   & 0      \\
+     0 & 1 & 1   & 1   & 0   & 0   & 1   & 1   & 0   & 0   & 1      & 1      & 0      & 0      & 1      & 1      & 0   & 0      \\
+     0 & 0 & 1   & 0   & 1   & 0   & 1   & 0   & 1   & 0   & 1      & 0      & 1      & 0      & 1      & 0      & 1   & 0      \\
+   \end{array}
+</math>
+
+==== Caso: 1. <math> x= f_{1}(a,b) </math> ====
+{{ap|Tautología}}
+[[Archivo:Conmutador 2 01 0.svg|derecha|260px]]
+Esta función se una tautología y presenta el resultado verdadero(1) en todos los casos.
+
+[[Archivo:Conmutador 2 01 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 01 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 01 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 01 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{1}(a,b)
+   \; = \;
+   1
+</math>
+
+Estas funciones son equivalentes:
+: <math>
+   \top
+   \quad \longleftrightarrow \quad
+   f_{1}()
+   \quad \longleftrightarrow \quad
+   f_{1}(a)
+   \quad \longleftrightarrow \quad
+   f_{1}(a,b)
+</math>
+
+==== Caso: 2. <math> x= f_{2}(a,b) </math> ====
+{{ap|Disyunción lógica}}
+[[Archivo:Conmutador 2 02 0.svg|derecha|260px]]
+Esta función se denomina: Disyunción lógica, y presenta el resultado falso(0) solo cuando las dos variablea: a, b; son falsos(0).
+
+[[Archivo:Conmutador 2 02 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 02 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 02 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 02 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{1}(a,b)
+   \; = \;
+   a \lor b
+   \; = \;
+   a \oplus b
+   \; = \;
+   a + b
+</math>
+
+==== Caso: 3. <math> x= f_{3}(a,b) </math> ====
+{{ap|Implicación opuesta}}
+[[Archivo:Conmutador 2 03 0.svg|derecha|260px]]
+
+[[Archivo:Conmutador 2 03 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 03 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 03 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 03 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{3}(a,b)
+   \; = \;
+   a \leftarrow b
+</math>
+
+==== Caso: 4. <math> x= f_{4}(a,b) </math> ====
+{{ap|Afirmación lógica}}
+[[Archivo:Conmutador 2 04 0.svg|derecha|260px]]
+
+[[Archivo:Conmutador 2 04 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 04 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 04 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 04 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{4}(a,b)
+   \; = \;
+   a 
+</math>
+
+Estas funciones son equivalentes:
+: <math>
+   f_{2}(a)
+   \quad \longleftrightarrow \quad
+   f_{4}(a,b)
+</math>
+
+==== Caso: 5. <math> x= f_{5}(a,b) </math> ====
+{{ap|Implicación lógica}}
+[[Archivo:Conmutador 2 05 0.svg|derecha|260px]]
+
+[[Archivo:Conmutador 2 05 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 05 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 05 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 05 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{5}(a,b)
+   \; = \;
+   a \rightarrow b
+</math>
+
+==== Caso: 6. <math> x= f_{6}(a,b) </math> ====
+{{ap|Afirmación lógica}}
+[[Archivo:Conmutador 2 06 0.svg|derecha|260px]]
+
+[[Archivo:Conmutador 2 06 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 06 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 06 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 06 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{6}(a,b)
+   \; = \;
+   b
+</math>
+
+Estas funciones son equivalentes:
+: <math>
+   f_{2}(b)
+   \quad \longleftrightarrow \quad
+   f_{6}(a,b)
+</math>
+
+==== Caso: 7. <math> x= f_{7}(a,b) </math> ====
+{{ap|Bicondicional}}
+[[Archivo:Conmutador 2 07 0.svg|derecha|260px]]
+
+[[Archivo:Conmutador 2 07 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 07 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 07 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 07 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{7}(a,b)
+   \; = \;
+   a \leftrightarrow b
+</math>
+
+==== Caso: 8. <math> x= f_{8}(a,b) </math> ====
+{{ap|Conjunción lógica}}
+[[Archivo:Conmutador 2 08 0.svg|derecha|260px]]
+
+[[Archivo:Conmutador 2 08 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 08 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 08 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 08 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{8}(a,b)
+   \; = \;
+   a \land b
+   \; = \;
+   a \odot b
+   \; = \;
+   a \cdot b
+   \; = \;
+   a \, b
+</math>
+
+==== Caso: 9. <math> x= f_{9}(a,b) </math> ====
+{{ap|Conjunción opuesta}}
+[[Archivo:Conmutador 2 09 0.svg|derecha|260px]]
+
+[[Archivo:Conmutador 2 09 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 09 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 09 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 09 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{9}(a,b)
+   \; = \;
+   a \uparrow b
+</math>
+
+==== Caso: 10. <math> x= f_{10}(a,b) </math> ====
+{{ap|Disyunción exclusiva}}
+[[Archivo:Conmutador 2 10 0.svg|derecha|260px]]
+
+[[Archivo:Conmutador 2 10 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 10 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 10 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 10 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{10}(a,b)
+   \; = \;
+   a \nleftrightarrow b
+</math>
+
+==== Caso: 11. <math> x= f_{11}(a,b) </math> ====
+{{ap|Negación lógica}}
+[[Archivo:Conmutador 2 11 0.svg|derecha|260px]]
+
+[[Archivo:Conmutador 2 11 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 11 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 11 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 11 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{10}(a,b)
+   \; = \;
+   \neg b
+   \; = \;
+   \bar{b}
+</math>
+
+Estas funciones son equivalentes:
+: <math>
+   f_{3}(b)
+   \quad \longleftrightarrow \quad
+   f_{11}(a,b)
+</math>
+
+==== Caso: 12. <math> x= f_{12}(a,b) </math> ====
+{{ap|Adjunción lógica}}
+[[Archivo:Conmutador 2 12 0.svg|derecha|260px]]
+
+[[Archivo:Conmutador 2 12 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 12 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 12 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 12 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{10}(a,b)
+   \; = \;
+   a \nrightarrow b
+   \; = \;
+   a - b
+</math>
+
+==== Caso: 13. <math> x= f_{13}(a,b) </math> ====
+{{ap|Negación lógica}}
+[[Archivo:Conmutador 2 13 0.svg|derecha|260px]]
+
+[[Archivo:Conmutador 2 13 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 13 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 13 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 13 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{13}(a,b)
+   \; = \;
+   \neg a
+   \; = \;
+   \bar{a}
+</math>
+
+Estas funciones son equivalentes:
+: <math>
+   f_{3}(a)
+   \quad \longleftrightarrow \quad
+   f_{13}(a,b)
+</math>
+
+==== Caso: 14. <math> x= f_{14}(a,b) </math> ====
+{{ap|Adjunción opuesta}}
+[[Archivo:Conmutador 2 14 0.svg|derecha|260px]]
+
+[[Archivo:Conmutador 2 14 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 14 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 14 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 14 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{10}(a,b)
+   \; = \;
+   a \nleftarrow b
+   \; = \;
+   b - a
+</math>
+
+==== Caso: 15. <math> x= f_{15}(a,b) </math> ====
+{{ap|Disyunción opuesta}}
+[[Archivo:Conmutador 2 15 0.svg|derecha|260px]]
+
+[[Archivo:Conmutador 2 15 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 15 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 15 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 15 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{10}(a,b)
+   \; = \;
+   a \downarrow b
+</math>
+
+==== Caso: 16. <math> x= f_{16}(a,b) </math> ====
+{{ap|Contradicción}}
+[[Archivo:Conmutador 2 16 0.svg|derecha|260px]]
+
+[[Archivo:Conmutador 2 16 1.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 16 2.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 16 3.svg|izquierda|260px]]
+[[Archivo:Conmutador 2 16 4.svg|izquierda|260px]]
+{{clear}}
+
+Esta función se representa:
+: <math>
+   f_{16}(a,b)
+   \; = \;
+   0
+</math>
+
+Estas funciones son equivalentes:
+: <math>
+   \bot
+   \quad \longleftrightarrow \quad
+   f_{2}()
+   \quad \longleftrightarrow \quad
+   f_{4}(a)
+   \quad \longleftrightarrow \quad
+   f_{16}(a,b)
+</math>
+
+== Véase también ==
+* [[Electromecánica]]
+* [[Interruptor]]
+* [[Circuito eléctrico]]
+* [[Función booleana]]
+* [[Formas canónicas (álgebra de Boole)]]
+* [[Lógica binaria]]
+* [[Puerta lógica]]
+* [[Sistema digital]]
+* [[Tabla de verdad]]
+* [[Circuitos de ayuda a la conmutación de transistores]]
+
+== Enlaces externos ==
+*[https://www.ermec.es/Pulsadores-e-Interruptores/Pulsadores-circuito-impreso/Pulsador-NC-NO-de-Mec ¿Que es un pulsador pulsador NC-NO?]
+* [https://web.archive.org/web/20150701144127/http://www2.elo.utfsm.cl/~lsb/elo211/clases/ap4.pdf Circuitos de Conmutación]
+* [http://ocw.usal.es/ensenanzas-tecnicas/electronica/contenido/electronica/Tema5_CircConmutac.pdf CIRCUITOS EN CONMUTACIÓN]
+* [http://r-luis.xbot.es/ebasica/eb08.html Circuitos de conmutación]
+* [https://web.archive.org/web/20040303122944/http://huitoto.udea.edu.co/SistemasDiscretos/contenido/a_conmutacion.html ÁLGEBRA DE CONMUTACIÓN]
+
+== Bibliografía ==
+#{{cita libro 
+ |apellido= Valentín Labarta
+ |nombre= José Luis
+ |año= 2012
+ |título= Introducción a los circuitos eléctricos básicos
+ |páginas= 64
+ |editorial= Editorial Donostiarra, S.A.
+ |idioma= español
+ |isbn= 978-84-7063-459-8
+}} 
+#{{cita libro 
+ |apellido= Bragós Bardia
+ |nombre= Ramon
+ |año= 1999
+ |título= Circuitos y dispositivos electrónicos
+ |páginas= 463
+ |edición= 6
+ |editorial= Edicions de la UPC, S.L.
+ |idioma= español
+ |isbn= 978-84-8301-291-8
+}}
+# {{cita libro 
+ |apellido= García Rodríguez
+ |nombre= Alfonso
+ |año= 1974
+ |título= Teoría de la conmutación
+ |edición= 
+ |editorial= Ministerio de Educación
+ |idioma= español
+ |isbn= 84-369-0369-2
+}}
+
+== Referencias==
+ {{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Álgebra de Boole]]
+[[Categoría:Circuitos electrónicos]]
+[[Categoría:Hardware]]
+
+[[vi:Nối chuyển mạch]]

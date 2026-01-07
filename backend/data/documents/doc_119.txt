@@ -1,0 +1,32 @@
+{{Ficha de taxón
+| image = Apogonia - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBAINV0274 020 07 0003.tif
+| image_alt = 
+| image_caption = 
+| status = 
+| status_system = 
+| status_ref = 
+| regnum        = [[Animalia]]
+| phylum        = [[Arthropoda]]
+| classis       = [[Insecta]]
+| ordo          = [[Coleoptera]]
+| superfamilia  = [[Scarabaeoidea]] 
+| familia       = [[Scarabaeidae]]
+| subfamilia    = [[Melolonthinae]]
+| genus         = '''Apogonia'''
+| display_parents = 4
+| genus_authority = [[Émile Blanchard|Blanchard]], 1850
+| synonyms = 
+| synonyms_ref = 
+| subdivision_ranks = Species
+| subdivision = 
+*''[[Apogonia cribricollis]]''
+*''[[Apogonia cupreoviridis]]''
+}}
+
+'''''Apogonia''''' es un género de [[Scarabaeidae|escarabajos]].<ref name=NCBI>{{cite web|author1=<!-- not stated -->|title=Apogonia|url=https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=207354&lvl=3&lin=f&keep=1&srchmode=1&unlock|website=NCBI taxonomy|publisher=National Center for Biotechnology Information|accessdate=10 de julio de 2018|location=Bethesda, MD|language=inglés|format=HTML|quote=Lineage(full) cellular organisms; Eukaryota; Opisthokonta; Metazoa; Eumetazoa; Bilateria; Protostomia; Ecdysozoa; Panarthropoda; Arthropoda; Mandibulata; Pancrustacea; Hexapoda; Insecta; Dicondylia; Pterygota; Neoptera; Holometabola; Coleoptera; Polyphaga; Scarabaeiformia; Scarabaeoidea; Scarabaeidae; Melolonthinae }}</ref>  Algunos son plagas de los árboles de [[durio]].<ref name="Brown">{{cite book |last1=Brown |first1=Michael J. |title=Durio, a Bibliographic Review |date=1997 |publisher=Bioversity International |location=New Delhi |isbn=9789290433187 |url=https://books.google.com/?id=3AcGwT0CdSwC&lpg=PA107&dq=Monogatus%20fruit%20borer&pg=PA100#v=onepage&q&f=false |accessdate=1 de julio de 2018 |language=inglés |format=PNG |oclc=38754437}}</ref>
+
+==Referencias==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Melolonthinae]]

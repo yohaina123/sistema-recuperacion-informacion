@@ -1,0 +1,215 @@
+[[Archivo:Klassieren.jpg|thumb|250px|Célula solar monocristalina durante su fabricación]]
+[[Archivo:Celula fotovoltaica.svg|thumb|Símbolo de la célula fotovoltaica]]
+Una '''célula fotoeléctrica''', también llamada '''celda solar, célula solar, fotocélula o célula fotovoltaica''', es un dispositivo electrónico que permite transformar la energía lumínica ([[Fotón|fotones]]) en energía eléctrica ([[corriente eléctrica|flujo de electrones libres]]) mediante el [[efecto fotoeléctrico]], generando [[energía solar fotovoltaica]]. Compuesto de un material que presenta efecto fotoeléctrico: absorbe fotones de luz y emite electrones. Cuando estos electrones libres son capturados, el resultado es una corriente eléctrica que puede ser utilizada como electricidad.
+
+La eficiencia de conversión media obtenida por las células disponibles comercialmente (producida a partir de [[silicio monocristalino]]) está alrededor del 16{{esd}}%, pero según la tecnología utilizada varía desde el 6{{esd}}% de las células de [[silicio amorfo]] hasta el 22{{esd}}% de las células de silicio monocristalino. También existen las células multicapa, normalmente de [[arseniuro de galio]], que alcanzan una eficiencia del 30{{esd}}%. En laboratorio se ha superado el 46{{esd}}% con células experimentales.<ref>{{cita web
+| url = http://www.ise.fraunhofer.de/en/press-and-media/press-releases/press-releases-2014/new-world-record-for-solar-cell-efficiency-at-46-percent
+| título = ''New world record for solar cell efficiency at 46% French-German cooperation confirms competitive advantage of European photovoltaic industry''
+| editorial = Fraunhofer Institute
+| fechaacceso = 16 de enero de 2016
+| fecha = 1 de diciembre de 2014
+| idioma=inglés
+}}</ref><ref>{{cita web
+| url = http://www.pv-tech.org/news/soitec_fraunhofer_ise_multi_junction_cpv_cell_hits_world_record_46_conversi
+| título = Soitec-Fraunhofer ISE multi-junction CPV cell hits world record 46% conversion efficiency
+| editorial = PV Tech
+| fechaacceso = 16 de enero de 2016
+| fecha = 2 de diciembre de 2014
+| idioma = inglés
+| fechaarchivo = 8 de julio de 2017
+| urlarchivo = https://web.archive.org/web/20170708230054/https://www.pv-tech.org/news/soitec_fraunhofer_ise_multi_junction_cpv_cell_hits_world_record_46_conversi
+| deadurl = yes
+}}</ref>
+
+La vida útil media a máximo rendimiento se sitúa en torno a los 25 años, período a partir del cual la potencia entregada disminuye por debajo de un valor considerable.
+
+Al grupo de células fotoeléctricas para energía solar se le conoce como [[panel fotovoltaico]].
+
+Los paneles fotovoltaicos son una red de células solares conectadas como [[circuito en serie]] para aumentar la tensión de salida hasta el valor deseado (usualmente se utilizan 12&nbsp;[[Voltio|V]] o 24&nbsp;V) a la vez que se conectan varias redes como [[circuito paralelo]] para aumentar la [[corriente eléctrica]] que es capaz de proporcionar el dispositivo.
+
+El tipo de corriente eléctrica que proporcionan es [[corriente continua]], pero se puede emplear un [[inversor (electrónica)|inversor]] si se necesita [[corriente alterna]], y un [[convertidor de potencia]] si se desea aumentar su [[Tensión (electricidad)|tensión]].
+
+== Historia ==
+
+{{AP|Anexo:Cronología del desarrollo de las células solares}}
+
+El [[efecto fotovoltaico]] fue experimentalmente demostrado por primera vez por el físico francés [[Edmond Becquerel]]. En 1839, a los 19{{esd}}años, construyó la primera célula fotovoltaica del mundo en el laboratorio de su padre. [[Willoughby Smith]] describió por primera vez el «Effect of Light on Selenium during the passage of an Electric Current» -Efecto de la luz sobre el selenio durante el paso de una corriente eléctrica- el 20 de febrero de 1873 en la revista [[Nature (revista)|Nature]]. En 1883 [[Charles Fritts]] construyó la primera célula fotovoltaica de [[estado sólido (electrónica)|estado sólido]] mediante el recubrimiento del [[selenio]] [[semiconductor]] con una capa delgada de [[oro]] para formar las uniones; el dispositivo tuvo solo alrededor del 1{{esd}}% de eficiencia.
+
+En 1888 el físico ruso [[Aleksandr Stoletov]]  construyó la primera célula basada en el efecto fotoeléctrico externo descubierto por [[Heinrich Hertz]] en 1887.<ref name="Gevorkian2007">{{cite book|last=Gevorkian |first=Peter |title=Sustainable energy systems engineering: the complete green building design resource|url={{google books|id=i8rcHsOfPScC|p=498|plainurl=y}}|year=2007|publisher=McGraw Hill Professional|isbn=978-0-07-147359-0}}</ref>
+
+En 1905 [[Albert Einstein]] propuso una nueva teoría cuántica de la luz y explicó el efecto fotoeléctrico en un artículo de referencia, por el que recibió el [[Premio Nobel de Física]] en 1921.<ref>[http://nobelprize.org/nobel_prizes/physics/laureates/1921/ "The Nobel Prize in Physics 1921: Albert Einstein"], Nobel Prize official page</ref>
+
+[[Vadim Lashkaryov]]  descubrió uniones  ''p''-''n''  en Cu<math>_2</math>O y protocélulas de sulfuro de plata en 1941.<ref>V. E. Lashkaryov, Investigation of a barrier layer by the thermoprobe method, Izv. Akad. Nauk SSSR, Ser. Fiz. '''5''', 442-446 (1941), English translation: Ukr. J. Phys. '''53''', 53-56 (2008),{{cita web |url=http://ujp.bitp.kiev.ua/files/journals/53/si/53SI11p.pdf |título=Copia archivada |fechaacceso=24 de agosto de 2015 |urlarchivo=https://web.archive.org/web/20150928014344/http://ujp.bitp.kiev.ua/files/journals/53/si/53SI11p.pdf |fechaarchivo=28 de septiembre de 2015 }}</ref>
+
+[[Russell Ohl]] patentó la moderna célula solar en unión semiconductora en 1946<ref>"Light sensitive device" {{US patent|2402662}} Issue date: June 1946</ref> mientras trabajaba en la serie de avances que conducirían al [[transistor]].
+
+La primera célula fotovoltaica práctica se mostró públicamente el 25 de abril de 1954 en los [[Laboratorios Bell]].<ref>{{cite journal |title=April 25, 1954: Bell Labs Demonstrates the First Practical Silicon Solar Cell |work=APS News |volume=18 |issue=4 |date=Abril de 2009 |publisher=American Physical Society |url=http://www.aps.org/publications/apsnews/200904/physicshistory.cfm }}</ref> Los inventores fueron Daryl Chapin,  [[Calvin Souther Fuller]] y [[Gerald Pearson]].<ref>{{cita publicación | título = ''A New Silicon p-n Junction Photocell for Converting Solar Radiation into Electrical Power'' | autor = D. M. Chapin, C. S. Fuller, and G. L. Pearson | publicación = Journal of Applied Physics | volumen = 25 | número = 5 | fecha = mayo  de 1954 | páginas = 676–677 | doi = 10.1063/1.1721711}}</ref><ref name="Tsokos2010">{{cite book|first=K. A. |last=Tsokos|title=Physics for the IB Diploma Full Colour|url={{google books |plainurl=y |id=uWVQrIZqz_MC}}|date=28 de enero de 2010|publisher=[[Cambridge University Press]]|isbn=978-0-521-13821-5}}</ref>
+
+Las células solares adquirieron notoriedad con su incorporación en el satélite artificial [[Vanguard I]] en 1958, y su subsiguiente utilización en satélites más avanzados, durante la década de 1960.
+
+Las mejoras fueron graduales durante las siguientes dos décadas. Sin embargo, este éxito fue también la razón de que los costos se mantuvieran altos, porque los usuarios de aplicaciones espaciales estaban dispuestos a pagar las mejores células posibles, sin tener ninguna razón para invertir en las de menor costo, en soluciones menos eficientes. El precio estaba determinado en gran parte por la industria de los semiconductores; su traslado a los [[circuito integrado|circuitos integrados]] en la década de 1960 llevó a la disponibilidad de lingotes más grandes a precios relativamente más bajos. Al caer su precio, el de las células resultantes también lo hizo. Estos efectos bajaron los costos en 1971 a unos ${{esd}}100 por vatio.{{sfn|Perlin|1999|p= 50}}
+
+== Principio de funcionamiento ==
+[[Archivo:Pn-junction-equilibrium-graphs.png|thumb|350px|Esquema del [[campo eléctrico]] creado en una célula fotovoltaica mediante la [[Célula fotovoltaica#Unión pn|unión pn]] entre dos capas de semiconductores dopados.]]
+En un [[semiconductor]] expuesto a la luz, un [[fotón]] de energía arranca un [[electrón]], creando a la vez un «[[Hueco de electrón|hueco]]» en el átomo excitado. Normalmente, el electrón encuentra rápidamente otro hueco para volver a llenarlo, y la energía proporcionada por el fotón, por tanto, se disipa en forma de calor. El principio de una célula fotovoltaica es obligar a los electrones y a los «huecos» a avanzar hacia el lado opuesto del material en lugar de simplemente recombinarse en él: así, se producirá una [[diferencia de potencial]] y por lo tanto tensión entre las dos partes del material, como ocurre en una [[pila galvánica|pila]].
+
+Para ello, se crea un [[campo eléctrico]] permanente, a través de una [[Unión PN|unión pn]], entre dos capas dopadas respectivamente, p y n. En las células de silicio, que son mayoritariamente utilizadas, se encuentran por tanto:
+
+* La capa superior de la celda, que se compone de silicio [[Dopaje (semiconductores)#dopaje tipo n y tipo p|dopado de tipo n]].<ref group="nota">Una pequeña proporción de átomos de silicio se sustituye por un elemento de [[Valencia (química)|valencia]] superior en la [[tabla periódica]], es decir, que tiene más electrones en su [[capa de valencia]] que el silicio. El silicio tiene 4 electrones en su capa de valencia: se pueden utilizar elementos del [[grupo del nitrógeno|columna 15]], por ejemplo, [[fósforo]].</ref> En esta capa, hay un número de electrones libres mayor que en una capa de silicio puro, de ahí el nombre del dopaje n, negativo. El material permanece eléctricamente neutro, ya que tanto los átomos de silicio como los del material dopante son neutros: pero la red cristalina tiene globalmente una mayor presencia de electrones que en una red de silicio puro.
+
+* La capa inferior de la celda, que se compone de silicio dopado de tipo p.<ref group="nota">Por un elemento de valencia menor que el silicio. Puede ser [[boro]] (B) u otro elemento de la columna 13.</ref> Esta capa tiene por lo tanto una cantidad media de electrones libres menor que una capa de silicio puro. Los electrones están ligados a la red cristalina que, en consecuencia, es eléctricamente neutra pero presenta ''huecos'', positivos (p). La conducción eléctrica está asegurada por estos portadores de carga, que se desplazan por todo el material.
+
+En el momento de la creación de la unión pn, los electrones libres de la capa n entran instantáneamente en la capa p y se recombinan con los huecos en la región p. Existirá así durante toda la vida de la unión, una carga ''positiva'' en la región n a lo largo de la unión (porque faltan electrones) y una carga ''negativa'' en la región en p a lo largo de la unión (porque los ''huecos'' han desaparecido); el conjunto forma la «Zona de Carga de Espacio» (ZCE) o «zona de barrera» y existe un [[campo eléctrico]] entre las dos, de n hacia p. Este campo eléctrico hace de la ZCE un [[diodo]], que solo permite el flujo de portadores en una dirección: en ausencia de una fuente de corriente exterior y bajo la sola influencia del campo generado en la ZCE los electrones solo pueden moverse de la región p a la n, pero no en la dirección opuesta y por el contrario los ''huecos'' no pasan más que de n hacia p.
+
+En funcionamiento, cuando un fotón arranca un electrón a la matriz, creando un electrón libre y un ''hueco'', bajo el efecto de este campo eléctrico cada uno va en dirección opuesta: los electrones se acumulan en la región n (para convertirse en polo negativo), mientras que los ''huecos'' se acumulan en la región dopada p (que se convierte en el polo positivo). Este fenómeno es más eficaz en la ZCE, donde casi no hay portadores de carga (electrones o ''huecos''), ya que son anulados, o en la cercanía inmediata a la ZCE: cuando un fotón crea un par electrón-hueco, se separaron y es improbable que encuentren a su opuesto, pero si la creación tiene lugar en un sitio más alejado de la unión, el electrón (convertido en ''hueco'') mantiene una gran oportunidad para recombinarse antes de llegar a la zona n. Pero la ZCE es necesariamente muy delgada, así que no es útil dar un gran espesor a la célula.<ref group="nota">Sin embargo, se le puede dar una forma ondulada, para aumentar la superficie activa.</ref> Efectivamente, el grosor de la capa n es muy pequeño, ya que esta capa solo se necesita básicamente para crear la ZCE que hace funcionar la célula. En cambio, el grosor de la capa p es mayor: depende de un compromiso entre la necesidad de minimizar las recombinaciones ''electrón-hueco'', y por el contrario permitir la captación del mayor número de fotones posible, para lo que se requiere cierto mínimo espesor.
+
+En resumen, una célula fotovoltaica es el equivalente de un [[Célula fotovoltaica#generador de energía eléctrica|generador de energía]] a la que se ha añadido un [[diodo]]. Para lograr una célula solar práctica, además es preciso añadir contactos eléctricos (que permitan extraer la energía generada), una capa que proteja la célula pero deje pasar la luz, una capa [[Reflexión (física)|antirreflectante]] para garantizar la correcta absorción de los [[foton]]es, y otros elementos que aumenten la eficiencia del misma.
+
+== Técnica de fabricación ==
+[[Archivo:Wafers on the conveyor (3347741252).jpg|thumb|Obleas utilizadas para su posterior conversión en [[Célula solar|células fotovoltaicas]], en la cinta transportadora durante su proceso de fabricación.]]
+[[Archivo:Solar World wafer (3347743800).jpg|thumb|[[Célula solar|Células fotovoltaicas]] listas para su uso.]]
+El silicio es actualmente el material más comúnmente usado para la fabricación de células fotovoltaicas. Se obtiene por [[reducción-oxidación|reducción]] de la [[sílice]], [[compuesto]] más abundante en la corteza de la Tierra, en particular en la [[arena]] o el [[cuarzo]].
+
+El primer paso es la producción de silicio metalúrgico, puro al 98{{esd}}%, obtenido de piedras de cuarzo provenientes de un filón mineral (la técnica de producción industrial no parte de la arena). El silicio se purifica mediante procedimientos químicos (Lavado + Decapado) empleando con frecuencia destilaciones de compuestos clorados de silicio, hasta que la concentración de impurezas es inferior al 0.2{{esd}}partes por millón. Así se obtiene el silicio semiconductor con un grado de pureza superior al requerido para la generación de energía solar fotovoltaica. Este ha constituido la base del abastecimiento de materia prima para aplicaciones solares hasta la fecha, representando en la actualidad casi las tres cuartas partes del aprovisionamiento de las industrias.
+
+Sin embargo, para usos específicamente solares, son suficientes (dependiendo del tipo de impureza y de la técnica de cristalización), concentraciones de impurezas del orden de una parte por millón. Al material de esta concentración se le suele denominar ''silicio de grado solar''.
+
+Con el silicio fundido, se realiza un proceso de crecimiento cristalino que consiste en formar capas monomoleculares alrededor de un germen de cristalización o de un cristalito inicial. Nuevas moléculas se adhieren preferentemente en la cara donde su adhesión libera más energía. Las diferencias energéticas suelen ser pequeñas y pueden ser modificadas por la presencia de dichas impurezas o cambiando las condiciones de cristalización. La semilla o germen de cristalización que provoca este fenómeno es extraída del silicio fundido, que va solidificando de forma cristalina, resultando, si el tiempo es suficiente, un monocristal y si es menor, un policristal. La temperatura a la que se realiza este proceso es superior a los 1500&nbsp;°C.
+
+El procedimiento más empleado en la actualidad es el [[Proceso Czochralski]], pudiéndose emplear también técnicas de colado. El silicio cristalino así obtenido tiene forma de lingotes.
+
+Estos lingotes son luego cortados en láminas delgadas cuadradas (si es necesario) de 200{{esd}}[[micrómetro (unidad de longitud)|micrómetros]] de espesor, que se llaman «[[Oblea (electrónica)|obleas]]». Después del tratamiento para la inyección del enriquecido con dopante ([[fósforo|P]], [[arsénico|As]], [[antimonio|Sb]] o [[boro|B]]) y obtener así los semiconductores de silicio tipo P o N.
+
+Después del corte de las obleas, las mismas presentan irregularidades superficiales y defectos de corte, además de la posibilidad de que estén sucias de polvo o virutas del proceso de fabricación. Esta situación puede disminuir considerablemente el rendimiento del panel fotovoltaico así que se realizan un conjunto de procesos para mejorar las condiciones superficiales de las obleas tales como un lavado preliminar, la eliminación de defectos por ultrasonidos, el decapado, el pulido o la limpieza con productos químicos. Para las celdas con más calidad (monocristal) se realiza un tratado de texturizado para hacer que la oblea absorba con más eficiencia la [[radiación solar]] incidente.
+
+Posteriormente, las obleas son «metalizadas», un proceso que consiste en la colocación de unas cintas de metal incrustadas en la superficie conectadas a [[Conector|contactos]] eléctricos que son las que absorben la energía eléctrica que generan las uniones P/N a causa de la irradiación solar y la transmiten.
+
+La producción de células fotovoltaicas requiere energía, y se estima que un módulo fotovoltaico debe trabajar alrededor de 2 a 3{{esd}}años<ref>[AIE {{cita web |url=http://www.eupvplatform.org/fileadmin/Documents/Brochure-indicateurs_26_pays.pdf |título=Copia archivada |fechaacceso=15 de septiembre de 2007 |urlarchivo=https://web.archive.org/web/20070928181342/http://www.eupvplatform.org/fileadmin/Documents/Brochure-indicateurs_26_pays.pdf |fechaarchivo=28 de septiembre de 2007 }} - En comparación con la evaluación de diversos indicadores ambientales de la electricidad fotovoltaica en las ciudades de la OCDE]{{pdf}}</ref> según su tecnología para producir la energía que fue necesaria para su producción (módulo de retorno de energía).
+
+Las técnicas de fabricación y características de los principales tipos de células se describen en los siguientes 3{{esd}}párrafos. Existen otros tipos de células que están en estudio, pero su uso es casi insignificante.
+
+Los materiales y procesos de fabricación son objeto de programas de investigación ambiciosos para reducir el costo y el reciclado de las células fotovoltaicas. Las tecnologías de película delgada sobre sustratos sin marcar recibió la aceptación de la industria más moderna. En 2006 y 2007, el crecimiento de la producción mundial de paneles solares se ha visto obstaculizado por la falta de células de silicio y los precios no han caído tanto como se esperaba. La industria busca reducir la cantidad de silicio utilizado. Las células monocristalinas han pasado de 300{{esd}}[[micra]]s de espesor a 200 y se piensa que llegarán rápidamente a las 180 y 150{{esd}}micras, reduciendo la cantidad de silicio y la energía requerida, así como también el precio.
+
+=== Células de silicio amorfo ===
+El silicio durante su transformación, produce un gas que se proyecta sobre una lámina de vidrio. La celda es gris muy oscuro. Es la célula de las [[calculadora]]s y relojes llamados  «solares».
+
+Estas células fueron las primeras en ser manufacturadas, ya que se podían emplear los mismos métodos de fabricación de [[diodo]]s.
+* '''Ventajas:'''
+** Funciona con una luz difusa baja (incluso en días nublados),
+** Un poco menos costosa que otras tecnologías,
+** Integración sobre soporte flexible o rígido.
+* '''Inconvenientes:'''
+** Rendimiento a pleno sol bajo, del 5{{esd}}% al 7{{esd}}%,<ref name="INES Education">{{cita web|url=http://www.ines-solaire.com/solpv/page5.html|título=Cours solaire thermique - INES Education|urlarchivo=https://web.archive.org/web/20081114141014/http://www.ines-solaire.com/solpv/page5.html|fechaarchivo=14 de noviembre de 2008|fechaacceso=27 de mayo de 2009}}<!--Título generado por Muro Bot--></ref>
+** Rendimiento decreciente con el tiempo (~7{{esd}}%).
+
+=== Célula de silicio monocristalino ===
+[[Archivo:Solar cell.png|right|200px|thumb|Célula de silicio monocristalino]]
+Al enfriarse, el silicio fundido se solidifica formando un único cristal de grandes dimensiones. Luego se corta el cristal en delgadas capas que dan lugar a las células. Estas células generalmente son de un azul uniforme.
+* '''Ventajas:'''
+** Buen rendimiento de 14{{esd}}% al 16{{esd}}%<ref name='INES Education'/>
+** Buena relación potencia-superficie (~150&nbsp;Wp/m², lo que ahorra espacio en caso necesario)
+** Número de fabricantes elevado.
+* '''Inconvenientes:'''
+** Coste más elevado
+
+=== Células de silicio policristalino ===
+[[Archivo:Solar-cell-polycrystalline.jpg|200px|thumb| Una célula fotovoltaica basada en silicio multicristalino.]]
+Durante el enfriamiento del silicio en un molde, se forman varios [[cristal]]es. La fotocélula es de aspecto azulado, pero no es uniforme, se distinguen diferentes colores creados por los diferentes cristales.
+* '''Ventajas:'''
+** Células cuadradas (con bordes redondeados en el caso de Si monocristalino) que permite un mejor funcionamiento en un módulo,
+** Eficiencia de conversión óptima, alrededor de 100&nbsp;Wp/m², pero un poco menor que en el monocristalino
+** Lingote más barato de producir que el monocristalino.
+** Rendimiento:14{{esd}}%
+* '''Inconveniente'''
+** Bajo rendimiento en condiciones de iluminación baja.
+
+¿Policristalino o multicristalino? Hablamos aquí de silicio multicristalino (ref. IEC TS 61836, vocabulario fotovoltaico internacional ). El término policristalino se utiliza para las capas depositadas sobre un sustrato (granos pequeños).
+
+=== Célula tándem ===
+Apilamiento monolítico de dos células individuales. Mediante la combinación de dos células (capa delgada de silicio amorfo sobre silicio cristalino, por ejemplo) que absorben en el espectro al mismo tiempo se solapan, mejorando el rendimiento en comparación con las células individuales separadas, sean amorfas, cristalinas o microcristalinas.
+* '''Ventajas'''
+** Alta sensibilidad en un amplio rango de [[Longitud de onda|longitudes de onda]]. Excelente rendimiento.
+* '''Inconveniente'''
+** El costo es alto debido a la superposición de dos células.
+
+=== Célula multiunión ===
+{{AP|Célula fotovoltaica multiunión}}
+Estas células tienen una alta eficiencia y han sido desarrolladas para aplicaciones espaciales. Las células multiunión están compuestas de varias capas delgadas usando la [[epitaxia]] por haz molecular.
+
+Un células de triple unión, por ejemplo, se compone de semiconductores ''GaAs, Ge y GaInP2''. Cada tipo de semiconductores se caracteriza por un máximo de longitud de onda más allá del cual no es capaz de convertir los fotones en energía eléctrica (ver [[banda prohibida]]). Por otro lado, por debajo de esta longitud de onda, el exceso de energía transportada por el fotón se pierde. De ahí el valor de la selección de materiales con longitudes de onda tan cerca el uno al otro como sea posible, de forma que absorban la mayoría del espectro solar, generando un máximo de electricidad a partir del flujo solar. El uso de materiales compuestos de cajas [[cuántica]]s permitirá llegar al 65{{esd}}% en el futuro (con un máximo teórico de 87{{esd}}%). Los dispositivos de células de uniones múltiples GaAs son más eficaces. Spectrolab ha logrado el 40,7{{esd}}% de eficiencia (diciembre de 2006) y un consorcio (liderado por investigadores de la Universidad de Delaware) ha obtenido un rendimiento de 42,8{{esd}}%<ref>[http://www.greencarcongress.com/2007/07/ud-led-team-set.html Green Car ongress: UD-Led Team Sets Solar CellEficiency Record of 42.8%; Joins DuPont on $100M Project]</ref> (septiembre de 2007). El coste de estas células es de aproximadamente 40&nbsp;$/cm².
+
+=== El semiconductor fbi ===
+La técnica consiste en depositar un material semiconductor que contiene [[cobre]], [[galio]], [[indio (elemento)|indio]] y [[selenio]] sobre un soporte.
+
+Una preocupación, sin embargo: los recursos de materias primas. Estas nuevas técnicas utilizan metales raros, como [[Indio (elemento)|indio]], cuya producción mundial es de 25{{esd}}[[tonelada]]s por año y el precio a fecha de abril de 2007 es de 1000{{esd}}dólares por kg; el [[teluro]], cuya producción mundial es de 250{{esd}}toneladas al año; el [[galio]] con una producción de 55{{esd}}toneladas al año y el [[germanio]] con una producción de 90{{esd}}toneladas al año. Aunque las cantidades de estas materias primas necesarias para la fabricación de células solares son infinitesimales, un desarrollo masivo de paneles fotovoltaicos solares debería tener en cuenta esta disponibilidad limitada.
+
+== Uso ==
+Las células fotovoltaicas se utilizan a veces solas (iluminación de jardín, calculadoras, etc.) o agrupadas en [[Panel fotovoltaico|paneles solares fotovoltaicos]].
+
+Se utilizan para reemplazar a las [[batería (electricidad)|baterías]] (cuya energía es por mucho la más cara para el usuario), las células han invadido las calculadoras, relojes, aparatos, etc.
+
+Es posible aumentar su rango de utilización almacenándola mediante un [[condensador eléctrico|condensador]] o [[pila galvánica|pilas]]. Cuando se utiliza con un dispositivo para almacenar energía, es necesario colocar un [[diodo]] en serie para evitar la descarga del sistema durante la noche.
+
+Se utilizan para producir electricidad para muchas aplicaciones ([[satélite artificial|satélites]], [[parquímetro]]s, etc.) y para la alimentación de los hogares o en una red pública en el caso de una [[Energía solar fotovoltaica|central solar fotovoltaica]].
+
+== Las tres generaciones de células fotoeléctricas ==
+Las células fotoeléctricas se clasifican en tres generaciones que indican el orden de importancia y relevancia que han tenido históricamente. En el presente hay investigación en las tres generaciones mientras que las tecnologías de la primera generación son las que más están representadas en la producción comercial con el 89,6{{esd}}% de producción en 2007.
+
+=== Primera generación ===
+Las células de la primera generación tienen gran superficie, alta calidad y se pueden unir fácilmente. Las tecnologías de la primera generación no permiten ya avances significativos en la reducción de los costes de producción. Los dispositivos formados por la unión de células de silicio se están acercando al límite de eficacia teórica que es del 31{{esd}}%<ref name="Green2002">{{cita publicación| apellido = Green| nombre = Martin A|author-link = Martin Green (professor)|título = Third generation photovoltaics: solar cells for 2020 and beyond|publicación = Physica E: Low-dimensional Systems and Nanostructures|volumen = 14|número = 1-2|páginas = 65–70|fecha = abril de 2002|doi = 10.1016/S1386-9477(02)00361-2}}</ref> y tienen un periodo de amortización de 5-7{{esd}}años.<ref name="NRELPV">{{cita web|formato=PDF|url=http://www.nrel.gov/docs/fy05osti/37322.pdf|título=What is the Energy Payback for PV?|fechaacceso=30 de diciembre de 2008}}</ref>
+
+=== Segunda generación ===
+Los materiales de la segunda generación han sido desarrollados para satisfacer las necesidades de suministro de energía y el mantenimiento de los costes de producción de las células solares. Las técnicas de fabricación alternativas, como la [[deposición química de vapor]], y la [[galvanoplastia]] tiene más ventajas,<ref>[http://dx.doi.org/10.1021/cm901950q "de IBM el 12% de eficiencia de la CEI de la célula solar preparado mediante un proceso de solución de hidracina"]</ref> ya que reducen la temperatura del proceso de forma significativa.
+
+Uno de los materiales con más éxito en la segunda generación han sido las [[Película fina|películas finas]] de [[teluro de cadmio]] (CdTe), [[CIGS]], de [[silicio amorfo]] y de [[silicio microamorfo]] (estos últimos consistentes en una capa de silicio amorfo y microcristalino).<ref>{{Cita web |url=http://eng.sfe-solar.com/pv-modules/sharp/sharp-na-f128gk-thin-film-amorphous-microcrystalline/ |título=Sharp NA-F128GK solar panel Amorphous Microcrystalline Thin Film |fechaacceso=19 de abril de 2013 |urlarchivo=https://web.archive.org/web/20130402113320/http://eng.sfe-solar.com/pv-modules/sharp/sharp-na-f128gk-thin-film-amorphous-microcrystalline/ |fechaarchivo=2 de abril de 2013 }}</ref><ref>[http://www.vicoexport.com/paneles-solares/sharp-solar/ Microamorfo]</ref> Estos materiales se aplican en una [[película fina]] en un sustrato de apoyo tal como el vidrio o la [[cerámica]], la reducción de material y por lo tanto de los costos es significativa. Estas tecnologías prometen hacer mayores las eficiencias de conversión, en particular, el [[CIGS|CIGS-CIS]], el [[Celda Solar Graetzel|DSC]] y el [[teluro de cadmio|CdTe]] que son los que ofrecen los costes de producción significativamente más baratos. Estas tecnologías pueden tener eficiencias de conversión más altas combinadas con costos de producción mucho más baratos.
+
+Entre los fabricantes, existe una tendencia hacia las tecnologías de la segunda generación, pero la comercialización de estas tecnologías ha sido difícil.<ref name="survey140-74">{{cita publicación|url=http://www.photon-magazine.com/|título=Market Survey: Cell & Module Production 2007|last1=Hirshman|first1=William P|last2=Hering|first2=Garret|fecha=marzo de 2008|publicación=[http://web.archive.org/web/http://www.photon-magazine.com Photon International]|páginas=140–174|urlarchivo=https://web.archive.org/web/20100308010425/http://www.photon-magazine.com/|fechaarchivo=8 de marzo de 2010|last3=Schmela|first3=Michael|fechaacceso=7 de noviembre de 2009|deadurl=yes}}</ref> En 2007, [[First Solar]] produjo 200&nbsp;MW de células fotoeléctricas de CdTe, el quinto fabricante más grande de células en 2007.<ref name=survey140-74 /> Wurth Solar comercializó su tecnología de CIGS en 2007 produciendo 15&nbsp;MW. Nanosolar comercializó su tecnología de CIGS en 2007 y con una capacidad de producción de 430&nbsp;MW para 2008 en los EE.{{esd}}UU. y Alemania.<ref>[https://web.archive.org/web/20090503124737/http://www.nanosolar.com/cache/GlobeSt100MM.htm Largest Solar Cell Factory Coming to Bay Area]</ref> Honda Soltec también comenzó a comercializar su base de paneles solares CIGS en 2008.
+
+En 2007, la producción de CdTe representó 4,7{{esd}}% del mercado, el silicio de película fina el 5,2{{esd}}%, y el CIGS 0,5{{esd}}%.<ref name=survey140-74 />
+
+=== Tercera generación ===
+{{AP|Célula solar de tercera generación}}
+Se denominan células solares de tercera generación a aquellas que permiten eficiencias de conversión eléctrica teóricas mucho mayores que las actuales y a un precio de producción mucho menor. La investigación actual se dirige a la eficiencia de conversión del 30-60{{esd}}%, manteniendo los materiales y técnicas de fabricación a un bajo costo.<ref Name=Green2002 /> Se puede sobrepasar el [[Límite de Shockley–Queisser|límite teórico de eficiencia]] de conversión de energía solar para un solo material, que fue calculado en 1961 por Shockley y Queisser en el 31{{esd}}%.<ref name="unsw1">[http://www.pv.unsw.edu.au/Research/3gp.asp School of Photovoltaic and Renewable Energy Engineering, UNSW: Third Generation Photovoltaics]</ref> Existen diversos métodos para lograr esta alta eficiencia incluido el uso de [[Célula fotoeléctrica#C.C3.A9lula multiuni.C3.B3n|células fotovoltaicas con multiunión]], la concentración del espectro incidente, el uso de la generación térmica por [[Radiación ultravioleta|luz ultravioleta]] para aumentar la [[Tensión (electricidad)|tensión]], o el uso del [[Radiación infrarroja|espectro infrarrojo]] para la actividad nocturna.
+
+== Eficiencia ==
+{{VT|Ley de Naam}}
+[[Archivo:NREL PV Cell Record Efficiency Chart.png|miniaturadeimagen|Eficiencia de conversión de células fotovoltaicas (1976-2022)]]
+El récord de eficiencia, sin [[Energía solar fotovoltaica de concentración|concentración solar]], está actualmente establecido en el 45{{esd}}%.<ref>{{Cita web|url=https://www.energias-renovables.com/fotovoltaica/desarrollan-una-celula-solar-con-eficiencia-record-20130416|título=Fotovoltaica - Desarrollan una célula solar con eficiencia récord|fechaacceso=2021-09-19|apellido=Viaintermedia.com|fecha=2013-04-16|sitioweb=Energías Renovables, el periodismo de las energías limpias.|idioma=es}}</ref> En concentrada, el [[Instituto Tecnológico de Massachusetts]] están probando células solares que pueden superar la eficiencia del 80{{esd}}% y que están compuestas de una capa de [[nanotubo de carbono|nanotubos de carbono]] con [[cristal fotónico|cristales fotónicos]], para crear un “absorbedor-emisor”.<ref>{{Cita web|url=http://www.smh.com.au/environment/climate-change/mit-researchers-eye-potential-of-80-solar-pv-efficiency-20140121-315fi.html|título=MIT researchers eye potential of 80% solar PV efficiency|fechaacceso=2021-12-12|fecha=2014-01-25|urlarchivo=https://web.archive.org/web/20140125024308/http://www.smh.com.au/environment/climate-change/mit-researchers-eye-potential-of-80-solar-pv-efficiency-20140121-315fi.html|fechaarchivo=2014-01-25}}</ref><ref>{{Cita web|url=http://www.quantumday.com/2014/01/mit-solar-thermophotovoltaic-system.html|título=MIT Solar Thermophotovoltaic System Increase Solar Cell Efficiency Up To 80%|fechaacceso=2021-12-12|apellido=Vizcarra|nombre=Jon|fecha=2014-01-20}}</ref>
+
+== Véase también ==
+* [[Anexo:Materiales semiconductores]] (Grupo III-V).
+* [[Anexo:Cronología del desarrollo de las células solares]]
+* [[Calentador solar]]
+* [[Colector solar]]
+* [[Concentrador solar]]
+* [[Efecto fotoeléctrico]]
+* [[Electrónica de estado sólido]]
+* [[Energía solar fotovoltaica]]
+* [[Energía solar]]
+* [[Fotodiodo]]
+* [[Fotorresistor]]
+* [[Panel solar]]
+* [[Panel fotovoltaico]]
+* [[Película fina]]
+* [[Semiconductor]]
+
+== Notas ==
+{{Listaref|grupo="nota"|2}}
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+{{commons|Solar cell}}
+* [http://www.ise.fraunhofer.de/press-and-media/press-releases/press-releases-2009/world-record-41.1-efficiency-reached-for-multi-junction-solar-cells-at-fraunhofer-ise Récord Mundial de 41.1% de eficiencia en una célula fotovoltaica]
+* [http://pubs.acs.org/doi/abs/10.1021/ar980112j Fotovoltaica Molecular] {{en}}
+
+{{ORDENAR:Celula fotoelectrica}}
+{{Control de autoridades}}
+[[Categoría:Generación de energía eléctrica]]
+[[Categoría:Transductores]]
+[[Categoría:Fotovoltaica]]
+[[Categoría:Cosecha de energía]]
+[[Categoría:Inventos de Estados Unidos del siglo XIX]]
+[[Categoría:Ciencia de 1883]]
+[[Categoría:Estados Unidos en 1883]]

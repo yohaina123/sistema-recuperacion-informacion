@@ -1,0 +1,1161 @@
+{{Redirige aquí|CC. AA.}}
+{{ficha de tipo de subdivisión
+|categoría = [[Entidad territorial|Primer nivel administrativo]]
+|país = {{bandera2|España}}
+|nombre=Comunidad autónoma|subdivisión=[[Provincia (España)|Provincias]]|gobierno=[[Consejo de Gobierno#Comunidad Autónoma|Consejo de Gobierno]]|inicio_legislación=[[Estatutos de autonomía]]|número_actual=17|número_fecha=1981|fecha_inicio=1978|mapa={{Mapa de autonomías de España}}}}
+En [[España]], una '''comunidad autónoma''' ('''C.&nbsp;A.'''){{Refn|1=La abreviatura CC.&nbsp;AA., aunque usada comúnmente tanto para el singular como por el plural, debe emplearse solo para hacer referencia a la forma plural, a saber, «comunidades autónomas». La abreviatura C.&nbsp;A. y la sigla CA son las abreviaciones correctas para indicar la forma singular.<ref>{{Cita web|url=http://www.fundeu.es/consulta/comunidades-autonomas-1284/|título=comunidades autónomas|fecha=15 de abril de 2009|fechaacceso=13 de julio de 2015|editorial=[[Fundéu BBVA]]}}</ref>|group="n"}}<ref>M. Z. Dankowski, ''Zagadnienie stołeczności miast w regionach autonomicznych Hiszpanii, Przegląd Prawa Konstytucyjnego,'' s. 173-187.</ref> es una [[Organización territorial de España|entidad territorial]] que, dentro del actual [[ordenamiento jurídico]] [[Constitución española de 1978|constitucional]], está dotada de autonomía, con [[institucion]]es y representantes propios y determinadas competencias [[poder legislativo|legislativas]], [[poder ejecutivo|ejecutivas]] y [[Administración|administrativas]], lo que la asimila en muchos aspectos a [[Estado federado|entidades federadas]].
+
+== Historia ==
+{{ap|Construcción del Estado de las autonomías}}
+
+La promulgación de la [[Constitución española de 1978]], que recoge «el derecho a la autonomía de las nacionalidades y regiones» que forman el Estado, supuso un cambio de 180 grados con respecto al régimen anterior, la [[Dictadura de Francisco Franco|dictadura franquista]], que se basaba en planes centralizados tradicionales. La Constitución de 1978 daba así respuesta a un problema que había surgido repetidamente en la [[historia de España]] como resultado de las diferentes identidades sobre las que se ha construido la unidad de España.<ref name=":0">{{Cita web|url=https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229|título=BOE-A-1978-31229 Constitución Española.|fechaacceso=2025-05-23|sitioweb=www.boe.es|urlarchivo=https://web.archive.org/web/20250510203158/https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229|fechaarchivo=2025-05-10|urlmuerta=no}}</ref><ref>{{Cita noticia|título=Amplio debate sobre la autonomía y las nacionalidades|url=https://elpais.com/diario/1978/05/13/espana/263858413_850215.html|periódico=El País|fecha=1978-05-13|fechaacceso=2025-05-23|issn=1134-6582|idioma=|nombre=|apellidos=|cita=El artículo 2 se justifica, en tercer lugar, por la necesidad de enfrentarse con la crisis palpable del Estado centralista autoritario, resultado, en estos momentos, de la centralización inherente a la formación del Estado contemporáneo y del centralismo inherente a la concentración de poder propia del régimen dictatorial de los últimos cuarenta años.}}</ref><ref>{{Cita noticia|título=El enigma de las ‘nacionalidades’|url=https://elpais.com/politica/2013/12/05/actualidad/1386269379_384129.html|periódico=El País|fecha=2013-12-05|fechaacceso=2025-05-23|issn=1134-6582|idioma=|nombre=Vera|apellidos=Gutiérrez Calvo|cita=Un concepto nuevo en la historia de España, el de las “nacionalidades”, encarna el encaje de bolillos que fue la Constitución de 1978. Fruto de la obsesión de los constituyentes por llegar a un amplísimo acuerdo, perseguía garantizar la unidad de España y, a la vez, satisfacer a los nacionalistas catalanes y vascos tras cuatro décadas de centralismo.|urlarchivo=https://web.archive.org/web/20250126144031/https://elpais.com/politica/2013/12/05/actualidad/1386269379_384129.html|urlmuerta=no|fechaarchivo=2025-01-26}}</ref>
+
+Tras la ratificación de la [[Constitución|carta magna]], y como resultado de la implementación de los principios contenidos en el Título VIII, entre 1979 y 1983 se completó el proceso de instauración de las 16 comunidades autónomas y de la [[comunidad foral]],<ref group='n'>La única comunidad foral de España, la Comunidad Foral de Navarra, se rige por la [[LORAFNA]] en vez de por un Estatuto de Autonomía.</ref> mediante la aprobación de sus [[Estatuto de Autonomía|Estatutos de Autonomía]], aunque solo cuatro de ellos —[[Cataluña]], [[País Vasco]], [[Galicia]] y [[Andalucía]]— han sido [[referendum|refrendados]] por sus ciudadanos. Han sido también dotadas de su propio órgano de gobierno e instituciones representativas. Hay que destacar que el proceso que ofrece la Constitución española no obliga ni a las regiones ni a las nacionalidades, sino que es, en teoría, un derecho para ellas. No obstante, en la práctica, los pactos autonómicos obligaron a las provincias a formar comunidades autónomas. De hecho, sirva como ejemplo que, en marzo de 1983, la única provincia que no formaba parte de ninguna comunidad, [[Provincia de Segovia|Segovia]], fue obligada por decreto del Gobierno a integrarse en [[Castilla y León]] «por motivos de interés nacional».<ref>{{Cita web|url=https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229|título=BOE-A-1978-31229 Constitución Española.|fechaacceso=2025-05-23|sitioweb=www.boe.es|cita='''Artículo 143.1''' En el ejercicio del derecho a la autonomía reconocido en el artículo 2 de la Constitución, las provincias limítrofes con características históricas, culturales y económicas comunes, los territorios insulares y las provincias con entidad regional histórica podrán acceder a su autogobierno y constituirse en Comunidades Autónomas con arreglo a lo previsto en este Título y en los respectivos Estatutos.|urlarchivo=https://web.archive.org/web/20250510203158/https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229|fechaarchivo=2025-05-10|urlmuerta=no}}</ref><ref>{{Cita noticia|título=Los pactos autonómicos UCD-PSOE reprodujeron la política de consenso en Administración Territorial|url=https://elpais.com/diario/1982/10/04/espana/402534003_850215.html|periódico=El País|fecha=1982-10-04|fechaacceso=2025-05-23|issn=1134-6582|nombre=Javier|apellidos=Angulo|urlarchivo=https://web.archive.org/web/20240614133415/https://elpais.com/diario/1982/10/04/espana/402534003_850215.html|urlmuerta=no|fechaarchivo=2024-06-14|cita=El 24 de septiembre de 1980 Martín Villa afirmó en el Senado la intención del Gobierno de igualar los techos autonómicos de todas las comunidades autónomas, "sean cuales fueran las vías de acceso", y de generalizar el proceso autonómico, "que debe quedar concluido a principio de 1983". Dos meses después manifestó en Valencia su deseo de alcanzar unos "pactos de la Moncloa de carácter autonómico" capaces de lograr una homogeneización del proceso de las autonomías}}</ref><ref>{{Cita web|url=https://www.boe.es/buscar/doc.php?id=BOE-A-1983-6484|título=Ley Orgánica 5/1983, de 1 de marzo, por la que se aplica el artículo 144, c), de la Constitución a la provincia de Segovia.|fechaacceso=2025-05-24|sitioweb=Agencia Estatal Boletín Oficial del Estado|cita=Por razones de interés nacional y al amparo de lo dispuesto en el artículo 144, c), de la Constitución, se incorpora la provincia de Segovia al proceso autonómico de Castilla y León|urlarchivo=https://web.archive.org/web/20240913094305/https://www.boe.es/buscar/doc.php?id=BOE-A-1983-6484|fechaarchivo=2024-08-13|urlmuerta=no}}</ref>
+
+El 31 de julio de 1981, [[Leopoldo Calvo-Sotelo]], presidente del Gobierno, y [[Felipe González Márquez|Felipe González]], líder de la oposición, acuerdan los primeros pactos autonómicos, que prevén un mapa de 17 autonomías, con las mismas instituciones pero con distintas competencias. En 1995, se actualizó con los [[Pactos autonómicos#Segundos Pactos Autonómicos de 1992|Segundos Pactos Autonómicos]], firmado entre el entonces presidente, Felipe González, y el líder de la oposición, [[José María Aznar]], por el cual se crean las dos ciudades autónomas, [[Ceuta]] y [[Melilla]]. Fruto de estos acuerdos, en 1995 se dará por cerrado el «mapa de las autonomías» a nuevas remodelaciones o ampliaciones.
+
+Desde 2003, y para fines estadísticos, basadas en las normativas europeas y fijadas por la [[Eurostat]], se encuentran las unidades [[Nomenclatura de las Unidades Territoriales Estadísticas|NUTS]] en vigor en la [[Unión Europea]]. Las 17 comunidades autónomas españolas se encuentran clasificadas en los niveles [[NUTS de España|NUTS 2]].
+
+== Organización básica de la administración autonómica ==
+
+{{Mapa provincias de España|ancho=300}}
+
+El artículo 152.1 de la [[Constitución española de 1978|Constitución]] establece la organización institucional básica de aquellas comunidades autónomas que accedieron a la autonomía por la denominada «vía rápida», esto es, [[País Vasco]], [[Cataluña]], [[Galicia]] y [[Andalucía]]. No obstante, dicha organización institucional básica ha sido la que, mediante sus respectivos [[Estatutos de Autonomía]], han asumido todas las comunidades autónomas, con independencia de su vía de acceso a la autonomía política.
+
+Así, en la actualidad, los órganos básicos comunes a todas las comunidades autónomas son una [[Parlamento|Asamblea Legislativa]], elegida por [[sufragio universal]]; un [[Consejo de Gobierno]], con funciones ejecutivas; y un [[presidente]] de la comunidad autónoma, elegido por la Asamblea Legislativa de entre sus miembros, que ostenta la más alta representación de la Comunidad.
+
+=== La asamblea legislativa ===
+{{AP|Parlamento autonómico (España)}}
+La asamblea es el [[Parlamento autonómico (España)|parlamento autonómico]] unicameral, que en las distintas comunidades se denomina de diferentes formas:
+* ''Parlamento'': [[Parlamento de Andalucía|Andalucía]], [[Parlamento de Canarias|Canarias]], [[Parlamento de Cantabria|Cantabria]], [[Parlamento de Cataluña|Cataluña]], [[Parlamento de Galicia|Galicia]], [[Parlamento de las Islas Baleares|Islas Baleares]], [[Parlamento de La Rioja|La Rioja]], Comunidad foral de [[Parlamento de Navarra|Navarra]] y [[Parlamento Vasco|País Vasco]].
+* ''Cortes'': [[Cortes de Aragón|Aragón]], [[Cortes de Castilla-La Mancha|Castilla-La Mancha]], [[Cortes de Castilla y León|Castilla y León]] y [[Cortes Valencianas|Comunidad Valenciana]].
+* ''Asamblea'': [[Asamblea de Extremadura|Extremadura]], [[Asamblea de Madrid|Comunidad de Madrid]], [[Asamblea de Ceuta|Ceuta]], [[Asamblea de Melilla|Melilla]] y [[Asamblea Regional de Murcia|Región de Murcia]].
+* ''Junta General'': [[Junta General del Principado de Asturias|Principado de Asturias]].
+
+;Elección
+El sistema de elección de los miembros es por sufragio universal, siguiendo el mismo régimen de incompatibilidad e inelegibilidad que las [[Cortes Generales]]. Las elecciones se celebran el último domingo de mayo cada cuatro años, en todas las comunidades excepto en:
+* [[Andalucía]], [[Canarias]], [[Cataluña]], [[Galicia]], [[País Vasco]], la [[Comunidad Valenciana]] y [[Castilla y León]] pueden disolver el parlamento y convocar elecciones cuando le parezca oportuno al respectivo presidente autonómico siempre que sea antes de que termine su legislatura.
+* Comunidad Foral de [[Navarra]], el [[Asturias|Principado de Asturias]] y [[Aragón]] sí que las celebran el cuarto domingo de mayo cada cuatro años, aunque después de la reforma de sus estatutos, y el ''Amejoramiento'' del fuero en el caso navarro, el presidente de cada comunidad autónoma puede disolver las cortes y convocar elecciones cuando le parezca oportuno, siempre que sea antes de que termine su legislatura.
+
+;Funciones
+Las comunidades autónomas gozan de [[Poder legislativo|potestad legislativa]], la cual reside en su asamblea. Además de otras funciones: presupuestarias, control del ejecutivo autonómico, elección del gobierno, del presidente del ejecutivo, participación en las reformas de la Constitución, control de la constitucionalidad de Leyes y disposiciones con fuerza de Ley, participación en la composición del [[Senado de España|Senado]].
+
+=== Poder ejecutivo ===
+[[Archivo:Madrid - Senado de España 2.jpg|300px|derecha|miniatura|Banderas de las 19 autonomías de [[España]], junto con las banderas de España y la [[Unión Europea]], en la fachada del [[Palacio del Senado (España)|Palacio del Senado]] en [[Madrid]]]]
+
+==== El presidente ====
+
+===== Nombramiento =====
+Una vez celebradas las elecciones y constituida la asamblea legislativa, en las comunidades autónomas en que solo es posible un candidato a presidirla, el presidente del parlamento autonómico lo propone. El candidato propuesto resulta elegido si es apoyado por una [[mayoría absoluta]] en primera votación o en segunda por [[mayoría simple]]. En las comunidades autónomas es que es posible varios candidatos estos son propuestos por los grupos parlamentarios y son elegidos en primera votación los que consigan mayoría absoluta. De no obtenerse mayoría absoluta, será elegido el candidato que obtenga mayoría simple en una segunda votación, en la que participan todos los candidatos en el País Vasco y solo los dos más votados en Asturias.
+
+Si no obtuviese el apoyo se repetirán las votaciones con distintas candidaturas, hasta que si pasados 2 meses desde la primera votación ninguno de los candidatos hubiese obtenido el apoyo, se disolverá la cámara, y se volverán a convocar elecciones.
+
+===== Funciones =====
+Dirección del consejo de gobierno y suprema representación de la Comunidad, representación del Estado en la comunidad autónoma. [[Promulgación|Promulga]] y ordena la publicación de las Leyes y del nombramiento del [[Tribunal Superior de Justicia de España|poder judicial en la comunidad]].
+
+==== El Consejo de Gobierno ====
+Es el máximo órgano [[Poder ejecutivo|ejecutivo]] [[wikt:es:colegiado|colegiado]] de la Comunidad autónoma. Sus funciones son la administración civil, ejecución de las leyes y [[reglamento|reglamentación]]. Los miembros responden ante el [[Tribunal Superior de Justicia (España)|Tribunal Superior de Justicia]], tanto en el ámbito civil, como penal. Están sometidos a control político a través de la [[cuestión de confianza]] y la [[moción de censura]]. Está presidido por el presidente de la comunidad autónoma, que nombra y cesa a sus miembros.
+
+=== Otros órganos ===
+
+Las Comunidades pueden crear sus propios [[Tribunal de Cuentas (España)|Tribunales de Cuentas]], [[Defensor del Pueblo|Defensores del Pueblo]] (en [[Aragón]] es la figura del [[Justicia de Aragón]] quien cumple con ese deber además de ser la tercera autoridad junto al presidente de la [[Diputación General de Aragón]] y al presidente de las [[Cortes de Aragón]]) y otros organismos para su buen funcionamiento.
+
+== Competencias y financiación ==
+Los artículos 148 y 149 de la [[Constitución española de 1978|Constitución española]] enumeran las «competencias» potenciales de las comunidades autónomas, así como las áreas que el gobierno central mantiene como «competencias» exclusivas o compartidas.<ref>{{Cita web|url=http://www.congreso.es/consti/constitucion/indice/titulos/articulos.jsp?ini=143&fin=158&tipo=2|título=Título VIII. De la Organización Territorial del Estado - Constitución Española|fechaacceso=27 de agosto de 2016|sitioweb=www.congreso.es}}</ref> Así, «las Comunidades Autónomas podrán asumir competencias» en educación, sistema de salud, cultura y lengua, patrimonio, asistencia social, ordenación del territorio y urbanismo, protección del medio ambiente, transporte público, agricultura, etc. Las competencias transferidas dependen de los estatutos de autonomía y pueden variar considerablemente; por ejemplo, el País Vasco y Navarra disponen de un poder y autonomía fiscal más extensivos, mientras que los servicios básicos de las ciudades autónomas de Ceuta y Melilla son generalmente provistos por el gobierno central, debido a su localización y circunstancias.<ref>{{Cita publicación|url=https://www.hacienda.gob.es/CDI/cuentas%20territorializadas/scpt%202012%20informe.pdf|título=Informe sobre la dimensión territorial de la actuación de las Administraciones Públicas, Ejercicio 2012|fecha=2015-07-01|publicación=Ministerio de Hacienda|fechaacceso=2025-06-07|formato=PDF|urlarchivo=https://web.archive.org/web/20240625125930/https://www.hacienda.gob.es/CDI/cuentas%20territorializadas/scpt%202012%20informe.pdf|fechaarchivo=2024-06-25}}</ref>
+
+Las comunidades autónomas de régimen común (todas las CC. AA. excepto País Vasco y Navarra, que tienen un [[régimen foral]]) comparten la gestión de impuestos con el gobierno central, por ejemplo recogiendo sus propios impuestos patrimoniales y sucesiones, recogiendo una parte del impuesto sobre la renta (IRPF), mientras que el 50% de los fondos generados por el IVA y el impuesto especial sobre el alcohol son cedidos a las CC. AA. por el gobierno central. La división territorial de España se basa en el principio de equidad, pues existen medidas para garantizar un nivel similar de financiación para los servicios públicos de las distintas comunidades, a pesar de las diferencias económicas entre las CC. AA.<ref>{{Cita web|url=https://www.hacienda.gob.es/es-ES/Areas%20Tematicas/Financiacion%20Autonomica/Paginas/Regimen%20comun.aspx|título=Régimen común: Sistema de Financiación|fechaacceso=2025-06-07|autor=Ministerio de Hacienda y Administraciones Públicas|enlaceautor=|fecha=|sitioweb=Ministerio de Hacienda (España)|editorial=|idioma=|urlarchivo=https://web.archive.org/web/20250325023804/https://www.hacienda.gob.es/es-ES/Areas%20Tematicas/Financiacion%20Autonomica/Paginas/Regimen%20comun.aspx|fechaarchivo=2025-03-25|urlmuerta=no}}</ref><ref>{{Cita web|url=https://www.boe.es/buscar/pdf/1980/BOE-A-1980-21166-consolidado.pdf|título=Ley Orgánica 8/1980, de 22 de septiembre, de Financiación de las Comunidades Autónomas.|fechaacceso=2025-06-07|fecha=1980-10-21|sitioweb=Agencia Estatal Boletín Oficial del Estado|formato=PDF|urlarchivo=https://web.archive.org/web/20250508020631/https://www.boe.es/buscar/pdf/1980/BOE-A-1980-21166-consolidado.pdf|fechaarchivo=2025-05-08|urlmuerta=no}}</ref>
+
+== Índice de comunidades y ciudades autónomas ==
+
+{| class="wikitable" border="1"
+|-
+! Comunidad<br>autónoma
+! Bandera
+! Escudo
+! width="200" | [[Provincia (España)|Provincia]]
+! width="200" | Capital provincial
+! Capital autonómica
+! Estatuto de Autonomía
+! Localización
+|-
+| rowspan="8" align="center" | '''[[Andalucía]]'''<ref name="Sin nombre oficial">En los Estatutos de Autonomía de Andalucía, Aragón, Islas Canarias, Castilla-La Mancha, Castilla y León, Cataluña, Extremadura, Galicia y La Rioja no se especifica una denominación oficial para estas comunidades autónomas. En el caso de Cataluña, el nombre figura como ''Cataluña'' en la redacción en castellano del Estatuto, mientras que en las redacciones en [[Idioma catalán|catalán]] y en [[Idioma occitano|occitano]], que también son lenguas oficiales, figura como ''Catalunya'' y ''Catalonha'' respectivamente.</ref>
+| rowspan="8" |[[Archivo:Flag of Andalucía.svg|60px|border|center]]
+| rowspan=8|[[Archivo:Escudo de Andalucía (oficial2).svg|60x60px|center]]
+| {{ESP|AL}}
+| [[Almería]]
+|rowspan=8| [[Sevilla]]
+|rowspan=8| [[Estatuto de Autonomía de Andalucía de 2007|2007]] (en sustitución del anterior Estatuto, [[Estatuto de Autonomía de Andalucía de 1981|de 1981]])
+|rowspan=8| [[Archivo:Localización de Andalucía.svg|120px]]
+|-
+| {{ESP|CA}}
+| [[Cádiz]]
+|-
+| {{ESP|CO}}
+| [[Córdoba (España)|Córdoba]]
+|-
+| {{ESP|GR}}
+| [[Granada]]
+|-
+| {{ESP|H}}
+| [[Huelva]]
+|-
+| {{ESP|J}}
+| [[Jaén]]
+|-
+| {{ESP|MA}}
+| [[Málaga]]
+|-
+| {{ESP|SE}}
+| [[Sevilla]]
+|-bgcolor=beige
+| rowspan="3" align="center" | '''[[Aragón]]'''<ref name="Sin nombre oficial" />
+| rowspan="3" |[[Archivo:Flag of Aragón.svg|60px|border|center]]
+| rowspan=3|[[Archivo:Escudo d'Aragón.svg|60x60px|center]]
+| {{ESP|HU}}
+| [[Huesca]]
+|rowspan=3| [[Zaragoza]]
+|rowspan=3| [[Estatuto de Autonomía de Aragón (1982)|1982]] (reformado en 1994, 1996 y 2007)
+|rowspan=3| [[Archivo:Localización de Aragón.svg|120px]]
+|-bgcolor=beige
+| {{ESP|TE}}
+| [[Teruel]]
+|-bgcolor=beige
+| [[Archivo:Bandera de la provincia de Zaragoza.svg|border|20px]] [[Provincia de Zaragoza|Zaragoza]]
+| [[Zaragoza]]
+|-
+| align="center" | '''[[Principado de Asturias]]'''<ref>"La Comunidad Autónoma, comunidad histórica constituida en el ejercicio del derecho al autogobierno amparado por la Constitución, se denomina '''Principado de Asturias'''" (art. 1.2 del Estatuto de Autonomía del Principado de Asturias).</ref>
+| [[Archivo:Flag of Asturias.svg|60px|border|center]]
+| [[Archivo:Escudo de Asturias (oficial).svg|60x60px|center]]
+|<center>[[Provincia de Asturias|Asturias]]
+| colspan="2" align="center" | [[Oviedo]]
+| [[Estatuto de Autonomía del Principado de Asturias|1981]] (reformado en 1991, 1994 y 1999)
+| [[Archivo:Localización de Asturias.svg|120px]]
+|-bgcolor=beige
+| align="center" |'''[[Islas Baleares]]'''<ref>"La denominación de la Comunidad Autónoma es '''Illes Balears'''." (art. 1.2 del Estatuto de Autonomía de Baleares).</ref>
+| [[Archivo:Flag of the Balearic Islands.svg|60px|border|center]]
+| [[Archivo:Escudo de las Islas Baleares.svg|50x50px|center]]
+|<center>[[Provincia de Baleares|Baleares]]
+| colspan="2" align="center" | [[Palma de Mallorca|Palma]]<ref>{{cita web |url=https://www.ultimahora.es/noticias/local/2016/01/28/173303/cort-aprueba-recuperar-nombre-historico-palma.html|título=Cort aprueba recuperar el nombre «histórico» de Palma|fechaacceso=25 de agosto de 2021|apellido=Agüera|nombre=Antoni|fecha=28 de enero de 2016|editorial=Última Hora|ubicación=Noticias/local}}</ref>
+| [[Estatuto de Autonomía de Baleares de 2007|2007]] (en sustitución del anterior Estatuto, [[Estatuto de Autonomía de Baleares de 1983|de 1983]])
+| [[Archivo:Localización de las Islas Baleares.svg|120px]]
+|-
+| rowspan="2" align="center" | '''[[Canarias]]'''<ref name="Sin nombre oficial" />
+| rowspan="2" |[[Archivo:Flag of the Canary Islands.svg|60px|border|center]]
+| rowspan=2|[[Archivo:Canary Islands CoA.svg|60x60px|center]]
+| [[Archivo: Provincia de Las Palmas - Bandera.svg|border|20px]]{{esd}}{{ESP|GC}}
+| [[Las Palmas de Gran Canaria]]
+|rowspan=2| Capitalidad compartida entre [[Las Palmas de Gran Canaria]] y [[Santa Cruz de Tenerife]]<ref>"La capitalidad de Canarias se fija compartidamente en las ciudades de Santa Cruz de Tenerife y Las Palmas de Gran Canaria, regulándose su desarrollo por Ley del Parlamento de Canarias." (art. 3.1 del Estatuto de Autonomía de Canarias).</ref>
+|rowspan=2| [[Estatuto de Autonomía de Canarias|1982]]<ref>{{wikisource|Estatuto de autonomía de Canarias 1982 (reformado 1996)|Estatuto de Autonomía de Canarias}}</ref> (reformado en 1996)
+|rowspan=2| [[Archivo:Localización de la Región de Canarias.svg|120px]]
+|-
+| 
+[[Archivo:Bandera Provincial de Santa Cruz de Tenerife.svg|20x20px]] [[Provincia de Santa Cruz de Tenerife|Santa Cruz de Tenerife]]
+| [[Santa Cruz de Tenerife]]
+|-bgcolor=beige
+| align="center" |'''[[Cantabria]]'''<ref>"La denominación de la Comunidad Autónoma será la de '''Cantabria'''" (art. 1.3 del Estatuto de Autonomía de Cantabria).</ref>
+| [[Archivo:Flag of Cantabria (Official).svg|60px|border|center]]
+| [[Archivo:Escudo de Cantabria (oficial).svg|60x60px|center]]
+|<center>[[Provincia de Cantabria|Cantabria]]
+|colspan=2 align=center| [[Santander (España)|Santander]]
+| [[Estatuto de Autonomía de Cantabria|1981]] (reformado en 1991, 1994, 1997, 1998 y 2002)
+| [[Archivo:Localización de Cantabria.svg|120px]]
+|-
+| rowspan="5" align="center" | '''[[Castilla-La Mancha]]'''<ref name="Sin nombre oficial" />
+| rowspan="5" |[[Archivo:Flag of Castile-La Mancha.svg|60px|border|center]]
+| rowspan=5|[[Archivo:Escudo Castilla-La Mancha.svg|60x60px|center]]
+| {{ESP|AB}}
+| [[Albacete]]
+|rowspan=5| No declarada (''[[de facto]]'', [[Toledo]])<ref>El Estatuto de Autonomía de Castilla-La Mancha, aprobado en 1982 y reformado en 1991, 1994, 1997 y 2002 no define capital alguna para la comunidad autónoma (art. 6 del Estatuto de Autonomía de Castilla-La Mancha). En tanto que la ley autonómica 3/1983 fija a la ciudad de Toledo como sede de las Cortes y el Gobierno de la región, ningún punto de la legislación autonómica hace referencia a la capitalidad de Castilla-La Mancha.</ref>
+|rowspan=5| [[Estatuto de Autonomía de Castilla-La Mancha|1982]]<ref>{{wikisource|Estatuto de autonomía de Castilla-La Mancha de 1982|Estatuto de Autonomía de Castilla-La Mancha}}</ref> (reformado en 1991, 1994, 1997 y 2002)
+|rowspan=5| [[Archivo:Localización de Castilla-La Mancha.svg|120px]]
+|-
+| {{ESP|CR}}
+| [[Ciudad Real]]
+|-
+| {{ESP|CU}}
+| [[Cuenca (España)|Cuenca]]
+|-
+| {{ESP|GU}}
+| [[Guadalajara (España)|Guadalajara]]
+|-
+| {{ESP|TO}}
+| [[Toledo]]
+|-bgcolor=beige
+| rowspan="9" align="center" | '''[[Castilla y León]]'''<ref name="Sin nombre oficial" />
+| rowspan="9" |[[Archivo:Flag of Castile and León.svg|60px|border|center]]
+| rowspan=9|[[Archivo:Escudo de Castilla y León - Versión heráldica oficial.svg|60x60px|center]]
+| {{bandera imagen|Bandera de la provincia de Ávila.svg}} [[Provincia de Ávila|Ávila]]
+| [[Ávila]]
+|rowspan=9| No declarada (''[[de facto]]'', [[Valladolid]])<ref>El Estatuto de Autonomía de Castilla y León, aprobado en 1983 y reformado en 1988, 1994, 1999 y 2007 no define capital alguna para la comunidad autónoma (art. 3 del Estatuto de Autonomía de Castilla y León). En tanto que la ley autonómica 13/1987 fija a la ciudad de Valladolid como sede de las instituciones básicas de la comunidad autónoma, ningún punto de la legislación autonómica hace referencia a la capitalidad de Castilla y León.</ref>
+|rowspan=9| [[Estatuto de Autonomía de Castilla y León de 1983|1983]] (no refrendado, reformado en 1988, 1994, 1999 y 2007)
+|rowspan=9| [[Archivo:Localización de Castilla y León.svg|120px]]
+|-bgcolor=beige
+| {{ESP|BU}}
+| [[Burgos]]
+|-bgcolor=beige
+| {{ESP|LE}}
+| [[León (España)|León]]
+|-bgcolor=beige
+| [[Archivo:Bandera de la provincia de Palencia1.svg|border|20px]] [[Provincia de Palencia|Palencia]]
+| [[Palencia]]
+|-bgcolor=beige
+| {{ESP|SA}}
+| [[Salamanca]]
+|-bgcolor=beige
+| {{ESP|SG}}
+| [[Segovia]]
+|-bgcolor=beige
+| {{ESP|SO}}
+| [[Soria]]
+|-bgcolor=beige
+| {{ESP|VA}}
+| [[Valladolid]]
+|-bgcolor=beige
+| [[Archivo:Bandera de Zamora.svg|20px]] [[Provincia de Zamora|Zamora]]
+| [[Zamora]]
+|-
+| rowspan="4" align="center" | '''[[Cataluña]]'''<ref name="Sin nombre oficial" />
+| rowspan="4" |[[Archivo:Flag of Catalonia.svg|60px|border|center]]
+| rowspan=4|<center>[[Archivo:Coat of Arms of Catalonia.svg|alt=El escudo, símbolo no oficializado|65x65px|center|El [[Escudo de Cataluña|escudo]]]]
+| {{ESP|B}}
+| [[Barcelona]]
+|rowspan=4| [[Barcelona]]
+|rowspan=4| [[Estatuto de Autonomía de Cataluña de 2006|2006]]<ref>{{wikisource|Estatuto de autonomía de Cataluña 2006|Estatuto de Autonomía de Cataluña de 2006}}</ref> (en sustitución del anterior Estatuto, [[Estatuto de Autonomía de Cataluña de 1979|de 1979]])
+|rowspan=4| [[Archivo:Localización de Cataluña.svg|120px]]
+|-
+| {{ESP|GI}}
+| [[Gerona]]
+|-
+| {{ESP|L}}
+| [[Lérida]]
+|-
+| {{ESP|T}}
+| [[Tarragona]]
+|-bgcolor=beige
+| rowspan="3" align="center" | '''[[Comunidad Valenciana]]'''<ref>"El Pueblo Valenciano, históricamente organizado como Reino de Valencia, se constituye en Comunidad Autónoma [...] con la denominación de '''Comunitat Valenciana'''. (art. 1.1 del Estatuto de Autonomía de la Comunidad Valenciana)</ref>
+| rowspan="3" |[[Archivo:Flag of the Valencian Community (2x3).svg|60px|border|center]]
+| rowspan=3|[[Archivo:Emblema de la Generalitat Valenciana.svg|60x60px|center]]
+| {{ESP|A}}
+| [[Alicante]]
+|rowspan=3| [[Valencia]]
+|rowspan=3| [[Estatuto de Autonomía de la Comunidad Valenciana de 2006|2006]]<ref>{{wikisource|Estatuto de Autonomía de la Comunidad Valenciana 2006|Estatuto de Autonomía de la Comunidad Valenciana de 2006}}</ref> (en sustitución del anterior Estatuto, [[Estatuto de Autonomía de la Comunidad Valenciana de 1982|de 1982]])
+|rowspan=3| [[Archivo:Localització del País Valencià respecte Espanya.svg|120px]]
+|-bgcolor=beige
+| {{ESP|CS}}
+| [[Castellón de la Plana]]
+|-bgcolor=beige
+| {{ESP|V}}
+| [[Valencia]]
+|-
+| rowspan="2" align="center" | '''[[Extremadura]]'''<ref name="Sin nombre oficial" />
+| rowspan="2" |[[Archivo:Flag of Extremadura (with coat of arms).svg|60px|border|center]]
+| rowspan=2|[[Archivo:Escudo de Extremadura.svg|60x60px|center]]
+| {{ESP|BA}}
+| [[Badajoz]]
+|rowspan=2| [[Mérida (España)|Mérida]]
+|rowspan=2| [[Estatuto de Autonomía de Extremadura|1983]] (reformado en 1991, 1994, 1999, 2002 y 2011)
+|rowspan=2| [[Archivo:Localización de Extremadura.svg|120px]]
+|-
+| {{ESP|CC}}
+| [[Cáceres]]
+|-bgcolor=beige
+| rowspan="4" align="center" | '''[[Galicia]]'''<ref name="Sin nombre oficial" />
+| rowspan="4" |[[Archivo:Flag of Galicia.svg|60px|border|center]]
+| rowspan=4|[[Archivo:Escudo de Galicia.svg|65x65px|center]]
+| {{ESP|C}}
+| [[La Coruña]] 
+|rowspan=4| [[Santiago de Compostela]] 
+|rowspan=4| [[Estatuto de Autonomía de Galicia|1981]]
+|rowspan=4| [[Archivo:Localización de Galicia.svg|120px]]
+|-bgcolor=beige
+| {{ESP|LU}}
+| [[Lugo]]
+|-bgcolor=beige
+| {{ESP|OR}}
+| [[Orense]] 
+|-bgcolor=beige
+| {{ESP|PO}}
+| [[Pontevedra]]
+|-
+| align="center" |'''[[La Rioja (España)|La Rioja]]'''<ref name="Sin nombre oficial" />
+| [[Archivo:Flag of La Rioja.svg|60px|border|center]]
+| [[Archivo:Escudo de la Comunidad Autonoma de La Rioja.svg|65x65px|center]]
+|<center>[[Provincia de La Rioja (España)|La Rioja]]
+| colspan="2" align="center" | [[Logroño]]
+| [[Estatuto de Autonomía de La Rioja|1982]]<ref>{{wikisource|Estatuto de Autonomía de La Rioja de 1982|Estatuto de Autonomía de La Rioja}}</ref>
+| [[Archivo:Localización de La Rioja.svg|120px]]
+|-bgcolor=beige
+| align="center" |'''[[Comunidad de Madrid]]'''<ref>"La Comunidad Autónoma de Madrid se denomina '''Comunidad de Madrid'''" (art. 1.2 del Estatuto de Autonomía de Madrid).</ref>
+| [[Archivo:Flag of the Community of Madrid.svg|60px|border|center]]
+| [[Archivo:Escudo de la Comunidad de Madrid (oficial).svg|60x60px|center]]
+|<center>[[Provincia de Madrid|Madrid]]
+| colspan="2" align="center" | [[Madrid]]
+| [[Estatuto de Autonomía de la Comunidad de Madrid|1983]]
+| [[Archivo:Localización de la Comunidad de Madrid.svg|120px]]
+|-
+| align="center" | '''[[Región de Murcia]]'''<ref>«La Comunidad Autónoma, que se denomina '''Región de Murcia''', asume el Gobierno y la Administración autónomos de la provincia de Murcia» (art. 1.2 del Estatuto de Autonomía de Murcia) [https://www.carm.es/web/pagina?IDCONTENIDO=1610&IDTIPO=100&RASTRO=c$m22660,127,1605].</ref>
+| [[Archivo:Flag of the Region of Murcia.svg|60px|border|center]]
+| [[Archivo:Escudo-ca-murcia.svg|65x65px|center]]
+|<center>[[Provincia de Murcia|Murcia]]
+| colspan="2" align="center" | [[Murcia]]
+| [[Estatuto de Autonomía de la Región de Murcia|1982]]<ref>{{wikisource|Estatuto de Autonomía de la Región de Murcia|Estatuto de Autonomía de Murcia}}</ref>
+| [[Archivo:Localización de la Región de Murcia.svg|120px]]
+|-bgcolor=beige
+| align="center" | '''[[Comunidad Foral de Navarra]]'''<ref>En el caso de '''Navarra''', si bien no se especifica una denominación oficial, figura también la denominación de ''Comunidad Foral de Navarra'', citándose los «derechos originarios e históricos [...] con arreglo a la Ley de 25 de octubre de 1839, a la Ley Paccionada de 16 de agosto de 1841» (art. 2.1 del Amejoramiento de Navarra). En la redacción del Amejoramiento en [[euskera]], que también es lengua oficial «en las zonas euskoparlantes» (art. 9.2), las denominaciones empleadas son ''Nafarroa'' y ''Nafarroako Foru Komunitatea''.</ref>
+| [[Archivo:Bandera de Navarra.svg|60px|border|center]]
+| [[Archivo:Escudo de Navarra (oficial).svg|65x65px|center]]
+|<center>[[Provincia de Navarra|Navarra]]
+| colspan="2" align="center" | [[Pamplona]]
+| [[Amejoramiento de Navarra|1982]] (Amejoramiento del Fuero)
+| [[Archivo:Localización de Navarra.svg|120px]]
+|-
+| rowspan="3" align="center" | '''[[País Vasco]]'''<ref>«El Pueblo Vasco o Euskal Herria, como expresión de su nacionalidad, y para acceder a su autogobierno, se constituye en Comunidad Autónoma dentro del Estado español bajo la denominación de '''Euskadi o País Vasco''', de acuerdo con la Constitución y con el presente Estatuto, que es su norma institucional básica.» (art. 1 del Estatuto de Autonomía del País Vasco). En la redacción del Estatuto en euskera, que también es lengua oficial, la denominación empleada es «Euskadi» o «Euskal Herria».</ref>
+| rowspan="3" |[[Archivo:Flag of the Basque Country.svg|60px|border|center]]
+|rowspan=3| [[Archivo:Escudo del Pais Vasco.svg|50x50px|center]]
+| {{ESP|VI}}
+| [[Vitoria]]
+|rowspan=3| No declarada<ref>El Estatuto de Autonomía no define explícitamente una capital. [[Vitoria]] es la sede oficial del Parlamento y de las instituciones comunes de la comunidad.</ref><br>(''[[de facto]]'', [[Vitoria]])
+|rowspan=3| [[Estatuto de Autonomía del País Vasco de 1979|1979]]<ref>{{wikisource|Estatuto de Autonomía del País Vasco de 1979|Estatuto de Autonomía del País Vasco|objeto=|preposicion=el}}</ref>
+|rowspan=3| [[Archivo:Localización del País Vasco.svg|120px]]
+|-
+| {{ESP|SS}}
+| [[San Sebastián]]
+|-
+| {{ESP|BI}}
+| [[Bilbao]]
+|-
+! colspan="3" |[[Ciudad autónoma]]
+!Bandera
+! colspan="2" |Escudo
+! Estatuto de Autonomía
+! Localización
+|-bgcolor=beige
+| colspan="3" |<center>'''[[Ceuta]]'''
+|[[Archivo:Flag Ceuta.svg|60px|border|center]]
+| colspan="2" |[[Archivo:Escudo de Ceuta.svg|60x60px|center]]
+| [[Estatuto de Autonomía de Ceuta|1995]]
+| [[Archivo:Localización de Ceuta.svg|120px]]
+|-
+| colspan="3" |<center>'''[[Melilla]]'''
+|[[Archivo:Flag of Melilla.svg|60px|border|center]]
+| colspan="2" |[[Archivo:Escudo de Melilla.svg|60x60px|center]]
+| [[Estatuto de Autonomía de Melilla|1995]]
+| [[Archivo:Localización de Melilla.svg|120px]]
+|}
+
+== Comunidades por superficie y población ==
+{{AP|Anexo:Comunidades y ciudades autónomas de España}}
+En estos cuadros figuran los datos de superficie y de población (datos del [[padrón municipal de habitantes]], [[INE España|INE]] a fecha 1 de enero de 2024) de las comunidades autónomas.
+{|
+|-valign=top style="font-size:100%"
+|
+{| class="wikitable"
+! colspan="4" |Superficie
+|-
+!colspan=2|Comunidad o ciudad autónoma
+!Superficie<br>([[Kilómetro cuadrado|km²]])
+!Porcentaje
+|-
+| align=center | 1
+| {{ESP|CL}}
+| align=right | 94&nbsp;226
+| align=right | 18,6&nbsp;%
+|-
+| align=center | 2
+| {{ESP|AN}}
+| align=right | 87&nbsp;268
+| align=right | 17,2&nbsp;%
+|-
+| align=center | 3
+| {{ESP|CM}}
+| align=right | 79&nbsp;463
+| align=right | 15,7&nbsp;%
+|-
+| align=center | 4
+| {{ESP|AR}}
+| align=right | 47&nbsp;719
+| align=right | 9,4&nbsp;%
+|-
+| align=center | 5
+| {{ESP|EX}}
+| align=right | 41&nbsp;635
+| align=right | 8,2&nbsp;%
+|-
+| align=center | 6
+| {{ESP|CT}}
+| align=right | 32&nbsp;107
+| align=right | 6,3&nbsp;%
+|-
+| align=center | 7
+| {{ESP|GA}}
+| align=right | 29&nbsp;574
+| align=right | 5,8&nbsp;%
+|-
+| align=center | 8
+| {{ESP|VC}}
+| align=right | 23&nbsp;255
+| align=right | 4,6&nbsp;%
+|-
+| align=center | 9
+| {{ESP|MC}}
+| align=right | 11&nbsp;313
+| align=right | 2,9&nbsp;%
+|-
+| align=center | 10
+| {{ESP|AS|Principado de Asturias}}
+| align=right | 10&nbsp;604
+| align=right | 2,1&nbsp;%
+|-
+| align=center | 11
+| {{ESP|NC|Comunidad Foral de Navarra}}
+| align=right | 10&nbsp;391
+| align=right | 2,0&nbsp;%
+|-
+| align=center | 12
+| {{ESP|MD}}
+| align=right | 8022
+| align=right | 1,6&nbsp;%
+|-
+| align=center | 13
+| [[Archivo:Flag of the Canary Islands.svg|border|20px]] [[Canarias]]
+| align=right | 7447
+| align=right | 1,5&nbsp;%
+|-
+| align=center | 14
+| {{ESP|PV}}
+| align=right | 7234
+| align=right | 1,4&nbsp;%
+|-
+| align=center | 15
+| {{ESP|CB}}
+| align=right | 5326
+| align=right | 1,0&nbsp;%
+|-
+| align=center | 16
+| {{ESP|RI}}
+| align=right | 5045
+| align=right | 1,0&nbsp;%
+|-
+| align=center | 17
+| {{ESP|IB}}
+| align=right | 4992
+| align=right | 1,0&nbsp;%
+|-
+| align=center | 18
+| {{ESP|CE}}
+| align=right | 19
+| align=right | 0,0&nbsp;%
+|-
+| align=center | 19
+| {{ESP|ML}}
+| align=right | 12
+| align=right | 0,0&nbsp;%
+|-
+!colspan=2|<center>TOTAL
+! 504&nbsp;645
+! 100&nbsp;%
+|}
+|
+{| class="wikitable"
+! colspan="5" |Población
+|-
+! colspan="2" |Comunidad o ciudad autónoma
+!Población
+!Porcentaje
+!Densidad<br>([[habitante|hab.]]/[[kilómetro cuadrado|km²]])
+|-
+| align=center | 1
+| align=left | {{ESP|AN}}
+| align=right | 8&nbsp;619&nbsp;616
+| align=right |  17,84&nbsp;%
+| align=right |  98,76
+|- 
+| align=center | 2
+| align=left | {{ESP|CT}}
+| align=right | 8&nbsp;012&nbsp;231
+| align=right | 16,35&nbsp;%
+| align=right | 249,5
+|- 
+| align=center | 3
+| align=left | {{ESP|MD}}
+| align=right | 7&nbsp;001&nbsp;715
+| align=right | 14,17&nbsp;%
+| align=right |  844,53
+|- 
+| align=center | 4
+| align=left | {{ESP|VC}}
+| align=right | 5&nbsp;319&nbsp;285
+| align=right | 10,69&nbsp;%
+| align=right | 228,73
+|- 
+| align=center | 5
+| align=left | {{ESP|GA}}
+| align=right | 2&nbsp;705&nbsp;833
+| align=right | 5,65&nbsp;%
+| align=right | 91,51
+|- 
+| align=center | 6
+| align=left | {{ESP|CL}}
+| align=right | 2&nbsp;391&nbsp;682
+| align=right | 4,98&nbsp;%
+| align=right | 25,42
+|- 
+| align=center | 7
+| align=left | {{ESP|PV}}
+| align=right | 2&nbsp;227&nbsp;684
+| align=right | 4,63&nbsp;%
+| align=right | 307,94
+|- 
+| align=center | 8
+| align=left | [[Archivo:Flag of the Canary Islands.svg|border|20px]] [[Canarias]]
+| align=right | 2&nbsp;202&nbsp;048
+| align=right | 4,57&nbsp;%
+| align=right | 292,19
+|- 
+| align=center | 9
+| align=left | {{ESP|CM}}
+| align=right | 2&nbsp;104&nbsp;433
+| align=right | 4,32&nbsp;%
+| align=right | 26,48
+|- 
+| align=center | 10
+| align=left | {{ESP|MC}}
+| align=right | 1&nbsp;552&nbsp;457
+| align=right | 3,22&nbsp;%
+| align=right | 137,22
+|- 
+| align=center | 11
+| align=left | {{ESP|AR}}
+| align=right | 1&nbsp;351&nbsp;591
+| align=right | 2,78&nbsp;%
+| align=right | 28,32
+|- 
+| align=center | 12
+| align=left | {{ESP|IB}}
+| align=right | 1&nbsp;231&nbsp;487
+| align=right | 2,47&nbsp;%
+| align=right | 244,34
+|- 
+| align=center | 13
+| align=left | {{ESP|EX}}
+| align=right | 1&nbsp;054&nbsp;681
+| align=right | 2,21&nbsp;%
+| align=right | 25,33
+|-
+| align=center | 14
+| align=left | {{ESP|AS|Principado de Asturias}}
+| align=right | 1&nbsp;009&nbsp;599
+| align=right | 2,11&nbsp;%
+| align=right | 95,21
+|- 
+| align=center | 15
+| align=left | {{ESP|NC|Comunidad Foral de Navarra}}
+| align=right | 678&nbsp;333
+| align=right | 1,39&nbsp;%
+| align=right | 65,28
+|- 
+| align=center | 16
+| align=left | {{ESP|CB}}
+| align=right | 590&nbsp;851
+| align=right | 1,23&nbsp;%
+| align=right | 111,04
+|- 
+| align=center | 17
+| align=left | {{ESP|RI}}
+| align=right | 324&nbsp;184
+| align=right | 0,67&nbsp;%
+| align=right | 64,27
+|- 
+| align=center | 18
+| align=left | {{ESP|ML}}
+| align=right | 85&nbsp;811
+| align=right | 0,18&nbsp;%
+| align=right | 6976,50
+|-
+| align=center | 19
+| align=left | {{ESP|CE}}
+| align=right | 83&nbsp;229
+| align=right | 0,17&nbsp;%
+| align=right | 4498,86
+|- 
+! colspan="2" align="right" | TOTAL
+! 48&nbsp;797&nbsp;875
+! 100&nbsp;%
+! 95,26
+|}
+|}
+
+== Economía y PIB ==
+
+[[Archivo:European union erdf map.png|miniatura|300px|[[Fondo Europeo de Desarrollo Regional]] para el periodo 2007-2013.
+{{Leyenda|#C14D4D|Regiones en convergencia.}}
+{{Leyenda|#D68787|Regiones en disminución progresiva.}}
+{{Leyenda|#839CCF|Regiones en incremento progresivo.}}
+{{Leyenda|#4568AF|Regiones competitivas y generadoras de empleo.}}]]
+[[Archivo:20250917053951!ERDF 2021-2027 it.svg|alt=Mapa del Fondo Europeo de desarrollo Regional para el periodo 2021-2027|miniaturadeimagen|298x298px|[[Fondo Europeo de Desarrollo Regional]] para el periodo 2021-2027]]
+A continuación encontramos la lista de comunidades autónomas españolas ordenadas por [[renta per cápita]] (2018).<ref name="ine2014">{{Cita web|url=https://www.ine.es/prensa/cre_2018_2.pdf|título=Contabilidad Regional de España|fechaacceso=2025-06-07|fecha=2019-12-20|sitioweb=Instituto Nacional de Estadística (España)|formato=PDF|urlarchivo=https://web.archive.org/web/20241216151235/https://www.ine.es/prensa/cre_2018_2.pdf|fechaarchivo=2024-12-16|urlmuerta=no}}</ref> Es de gran importancia conocer la renta per cápita de una comunidad autónoma, pues de ello depende la cantidad de fondos europeos que recibe una región. Las regiones «menos desarrolladas», cuyo PIB per cápita es inferior al 75 % de la media de la UE, siguen siendo la principal prioridad de la Política de Cohesión (Objetivo 1). Las regiones «en transición», cuyo PIB per cápita está situado entre el 75 % y el 90 % de la media de la UE, serán el Objetivo 2. En el caso de España, en 2010 tan solo [[Extremadura]] se encontraba en dicha situación.<ref>{{Cita web|url=https://www.fondoseuropeos.hacienda.gob.es/sitios/dgfc/es-ES/ipr/fcp1420/c/oacag/Documents/Programa_Operativo_Crecimiento_Inteligente_accesible.pdf|título=Programa Operativo Crecimiento Inteligente 2014-2020|fechaacceso=2025-06-07|editorial=Secretaría General de Fondos Europeos|formato=PDF|urlarchivo=https://web.archive.org/web/20240804133150/https://www.fondoseuropeos.hacienda.gob.es/sitios/dgfc/es-ES/ipr/fcp1420/c/oacag/Documents/Programa_Operativo_Crecimiento_Inteligente_accesible.pdf|fechaarchivo=2024-08-04|urlmuerta=no}}</ref>
+
+{| style="font-size:95%;"
+|-
+!width=50% |Lista de comunidades autónomas 
+por PIB per cápita (2018)<ref name="ine2014" />
+!width=50% |Producto interior bruto nominal (2018)
+|-valign=top
+|
+{| class="wikitable" border=0 cellpadding=5 cellspacing=2
+|- bgcolor=silver
+! #
+! Nombre
+!PIB per cápita
+! España<br>= 100&nbsp;%
+|-
+! 1
+| {{ESP|MD}}
+|align=right|35&nbsp;041 €
+|136,2 %
+|-
+! 2
+| {{ESP|PV}}
+|align=right|33&nbsp;223 €
+|129,1 %
+|-
+! 3
+| {{ESP|NC}}
+|align=right|31&nbsp;389 €
+|122,0 %
+|-
+! colspan="2" | '''{{EUR}}'''
+|align=right|'''30&nbsp;960 €'''
+|'''120,3 %'''
+|-
+! 4
+| {{ESP|CT}}
+|align=right|30&nbsp;426 €
+|118,3 %
+|-
+! 5
+| {{ESP|AR}}
+|align=right|28&nbsp;151 €
+|109,4 %
+|-
+! 6
+| {{ESP|IB}}
+|align=right|27&nbsp;682 €
+|107,6 %
+|-
+! 7
+| {{ESP|RI}}
+|align=right|27&nbsp;225 €
+|105,8 %
+|-
+!colspan=2| {{ESP}}
+|align=right|25&nbsp;727 €
+| '''100,0%'''
+|-
+! 8
+| {{ESP|CL}}
+|align=right|24&nbsp;031 €
+|93,4 %
+|-
+! 9
+| {{ESP|CB}}
+|align=right|23&nbsp;757 € 
+|92,3 %
+|-
+! 10
+| {{ESP|GA}}
+|align=right|23&nbsp;183 €
+|90,1 %
+|-
+! 11
+| {{ESP|AS|Principado de Asturias}}
+|align=right|22&nbsp;789 €
+|88,6 %
+|-
+! 12
+| {{ESP|VC}}
+|align=right|22&nbsp;426 €
+|87,2 %
+|-
+! 13
+| {{ESP|MC}}
+|align=right|21&nbsp;269 €
+|82,7 %
+|-
+! 14
+| [[Archivo:Flag of the Canary Islands.svg|20px]] [[Canarias]]
+|align=right|20&nbsp;892 €
+|81,2 %
+|-
+! 15
+| {{ESP|CM}}
+|align=right|20&nbsp;363 €
+|79,2 %
+|-
+! 16
+| {{ESP|CE}}
+|align=right|20&nbsp;120 €
+|78,2 %
+|-
+! 17
+| {{ESP|AN}}
+|align=right|19&nbsp;107 €
+|74,3 %
+|-
+! 18
+| {{ESP|EX}}
+|align=right|18&nbsp;769 €
+|72,9 %
+|-
+! 19
+| {{ESP|ML}}
+|align=right|18&nbsp;533 €
+|72,0 %
+|}
+|
+{| class="wikitable" border=0 cellpadding=5 cellspacing=2
+|- bgcolor=silver
+! #
+! Nombre
+! PIB (nominal)<br>millones de [[€]]
+! %
+|-
+! 1
+| {{ESP|MD}}
+|align=right|230&nbsp;795
+|19,2 %
+|-
+! 2
+| {{ESP|CT}}
+|align=right|228&nbsp;682
+|19 %
+|-
+! 3
+| {{ESP|AN}}
+|align=right|160&nbsp;622
+|13,4 %
+|-
+! 4
+| {{ESP|VC}}
+|align=right|110&nbsp;979
+| 9,2 %
+|-
+! 5
+| {{ESP|PV}}
+|align=right|72&nbsp;170
+|6 %
+|-
+! 6
+| {{ESP|GA}}
+|align=right|62&nbsp;570
+| 5,2 %
+|-
+! 7
+| {{ESP|CL}}
+|align=right|57&nbsp;926
+|4,8 %
+|-
+! 8
+| {{ESP|CN}}
+|align=right|45&nbsp;720
+|3,8 %
+|-
+! 9
+| {{ESP|CM}}
+|align=right|41&nbsp;345
+|3,4 %
+|-
+! 10
+| {{ESP|AR}}
+|align=right|37&nbsp;038
+| 3,1 %
+|-
+! 11
+| {{ESP|IB}}
+|align=right|32&nbsp;542
+| 2,7 %
+|-
+!12
+| {{ESP|MC}}
+|align=right|31&nbsp;458
+| 2,6 %
+|-
+! 13
+| {{ESP|AS|Principado de Asturias}}
+|align=right|23&nbsp;340
+|1,9 %
+|-
+! 14
+| {{ESP|NC}}
+|align=right|20&nbsp;282
+| 1,7 %
+|-
+!15
+| {{ESP|EX}}
+|align=right|20&nbsp;028
+| 1,7 %
+|-
+! 16
+| {{ESP|CB}}
+|align=right|13&nbsp;801
+|1,1 %
+|-
+! 17
+| {{ESP|RI}}
+|align=right|8513
+| 0,7 %
+|-
+! 18
+| {{ESP|CE}}
+|align=right|1709
+| 0,1 %
+|-
+! 19
+| {{ESP|ML}}
+|align=right|1568
+| 0,1 %
+|-
+|colspan=2| '''Extra-regio'''<ref group="n">Todo el Valor Añadido Bruto de la Extra-Regio está generado en la rama agregada Administración pública y defensa; seguridad social obligatoria; educación; actividades sanitarias y de servicios sociales.</ref>
+|align=right| 1103
+|align=right| 0,1 %
+|-
+!colspan=2| Total
+!1&nbsp;202&nbsp;193
+! 100 %
+|}
+|}
+
+== PIB per cápita de las CC.AA (2022) ==
+[[Archivo:Gdp-pps-spanish-regions-2022.png |miniatura |700px|Mapa actualizado del PIB (PPS) de las CC.AA, según datos actualizados de Eurostat 2022.]]
+
+== Presupuestos y distribución de la renta ==
+La puesta en funcionamiento de las comunidades autónomas determinó la necesidad de crear un sistema de financiación que garantizara la obtención de los recursos necesarios para ejercer las competencias que estas nuevas administraciones territoriales iban asumiendo. La Constitución de 1978 determinaba los aspectos básicos de la financiación autonómica en sus artículos 156 a 158. En ellos se establecen estos principios:
+* Autonomía financiera, que supone la libertad de las Comunidades para decidir sobre sus gastos e ingresos, aunque no de forma absoluta, sino en relación con los demás principios.
+* Solidaridad, en cuanto equilibrio económico adecuado y justo entre las diversas partes del territorio.
+* Igualdad, a los efectos de impedir que las diferencias entre Estatutos impliquen privilegios económicos o sociales.
+* Coordinación con la Hacienda Estatal, como garantía de eficacia del funcionamiento del conjunto del Estado Autonómico.
+
+Sin embargo, estos principios comunes no determinan la existencia de un modelo único. Por el contrario, el reconocimiento de los derechos históricos por la Constitución (Disposición Adicional Primera) se tradujo en un sistema de Convenio y Concierto aplicables exclusivamente a los territorios forales de Navarra y el País Vasco, mientras que el resto de las Comunidades se rige por el régimen común, cuyas bases quedan establecidas en la [[Ley Orgánica de Financiación de las Comunidades Autónomas|Ley Orgánica 8/1980, de 22 de septiembre, de Financiación de las Comunidades Autónomas]] (LOFCA).
+
+=== Régimen foral ===
+El Estatuto de Autonomía para el País Vasco vino a reconocer el régimen de Concierto Económico para la financiación de sus territorios históricos ([[Álava]], [[Guipúzcoa]] y [[Vizcaya]]) configurándose un sistema propio y característico. El primer Concierto Económico fue aprobado por la ley 12/1981, de 13 de mayo y su validez se extendía hasta el 31 de diciembre de 2001. La Ley 12/2002, de 23 de mayo, aprobó, con carácter indefinido, el Concierto Económico vigente, estableciendo que cada cinco años se aprobará una ley de metodología del cupo del quinquenio.
+
+=== Ingresos ===
+La distribución de la renta por comunidades autónomas arroja datos paradójicos. La [[Comunidad de Madrid]], que es una de las mayores en cuanto a PIB, es la peor parada si dividimos los presupuestos de la comunidad entre el número de habitantes, lo que llamamos ''ingresos por persona''. Ordenadas de mayor a menor, las diferencias entre las "comunidades ricas" y las "comunidades pobres" son de, prácticamente, el 100&nbsp;%. En primer lugar, tenemos a [[Navarra]], con 7967&nbsp;€ por persona; en segundo lugar, [[La Rioja (España)|La Rioja]], con 6121&nbsp;€ por persona; en tercer lugar, [[Extremadura]], con 6067&nbsp;€ por persona. 
+
+La ciudad autónoma de [[Ceuta]] dispone de 4717&nbsp;€ por persona; [[Melilla]] ostenta 4251&nbsp;€ por persona; y [[Comunidad de Madrid|Madrid]], paradójicamente una de las de mayor [[Producto interno bruto|PIB]] de [[España]], es el farolillo rojo, contando con 3809&nbsp;€ por persona. 
+
+{| class="sortable" cellpadding="1" style="float: center; border: 1px solid #88a; background: #f7f8ff; padding: 1px; font-size: 100%; margin: 0; width: 50%"
+|-
+|colspan=4|<center>'''Comunidades y ciudades autónomas'''<br>
+|- bgcolor=silver
+! # !! <small>C. A.</small> !! Ingresos<br>(2022) !! Ingr./pers.<br>(2022)
+|-
+| 1 || {{ESP|NC}} || align="right" | 5&nbsp;273&nbsp;127 || align="right" | 7967&nbsp;€
+|-
+| 2 || {{ESP|RI}} || align="right" | 1&nbsp;939&nbsp;235 || align="right" | 6121&nbsp;€
+|-
+| 3 || {{ESP|EX}} || align="right" | 6&nbsp;381&nbsp;008 || align="right" | 6067&nbsp;€
+|-
+| 4 || {{ESP|PV}} || align="right" | 13&nbsp;140&nbsp;577 || align="right" | 6024&nbsp;€
+|-
+| 5 || {{ESP|CT}} || align="right" | 44&nbsp;573&nbsp;733 || align="right" | 5781&nbsp;€
+|-
+| 6 || {{ESP|CB}} || align="right" | 3&nbsp;342&nbsp;637 || align="right" | 5712&nbsp;€
+|-
+| 7 || {{ESP|VC}} || align="right" | 28&nbsp;468&nbsp;015 || align="right" | 5575&nbsp;€
+|-
+| 8 || {{ESP|CM}} || align="right" | 11&nbsp;436&nbsp;318 || align="right" | 5557&nbsp;€
+|-
+| 9 || {{ESP|AR}} || align="right" | 6&nbsp;991&nbsp;666 || align="right" | 5315&nbsp;€
+|-
+| 10 || {{ESP|AS|Principado de Asturias}} || align="right" | 5&nbsp;289&nbsp;634 || align="right" | 5261&nbsp;€
+|-
+| 11 || {{ESP|IB}} || align="right" | 6&nbsp;397&nbsp;822 || align="right" | 5192&nbsp;€
+|-
+| 12 || {{ESP|GA}} || align="right" | 13&nbsp;107&nbsp;581 || align="right" | 4866&nbsp;€
+|-
+| 13 || {{ESP|CL}} || align="right" | 11&nbsp;235&nbsp;461 || align="right" | 4729&nbsp;€
+|-
+| 14 || {{ESP|CE}} || align="right" | 389&nbsp;500 || align="right" | 4717&nbsp;€
+|-
+| 15 || {{ESP|MC}} || align="right" | 6&nbsp;962&nbsp;802 || align="right" | 4547&nbsp;€
+|-
+| 16 || [[Archivo:Flag of the Canary Islands.svg|20px]] [[Canarias]]|| align="right" | 9&nbsp;973&nbsp;597 || align="right" | 4410&nbsp;€
+|-
+| 17 || {{ESP|ML}} || align="right" | 362&nbsp;023 || align="right" | 4251&nbsp;€
+|-
+| 18 || {{ESP|AN}} || align="right" | 36&nbsp;074&nbsp;925 || align="right" | 4225&nbsp;€
+|-
+| 19 || {{ESP|MD}} || align="right" | 25&nbsp;999&nbsp;172 || align="right" | 3809&nbsp;€
+|-
+|colspan=4|<small>* '''{{Versalita|fuente}}''': Datosmacro, 2022. En miles de euros.</small><ref>{{Cita web|url=https://serviciostelematicosext.hacienda.gob.es/SGCIEF/PublicacionPresupuestos/aspx/MenuREP.aspx|título=Informes de Presupuestos Generales de las Comunidades Autónomas (2022)|fechaacceso=2025-06-07|sitioweb=Ministerio de Hacienda (España)|urlarchivo=https://web.archive.org/web/20250208010448/https://serviciostelematicosext.hacienda.gob.es/SGCIEF/PublicacionPresupuestos/aspx/MenuREP.aspx|fechaarchivo=2025-02-08|urlmuerta=no}}</ref>
+|}
+
+
+== Presidentes de las comunidades y ciudades autónomas ==
+<center>
+{| width=50%
+| style="background:{{color político|PP}}; width:68.42%;" |{{color|blanco|'''13'''}}
+| style="background:{{color político|PSOE}}; width:15.79%;" |{{color|blanco|'''4'''}}
+| style="background:{{color político|PNV}}; width:5.26%;" |{{color|blanco|'''1'''}}
+| style="background:{{color político|CC}}; width:5.26%;" |{{color|blanco|'''1'''}}
+
+|}
+</center>
+Los diecisiete presidentes y los dos alcaldes-presidentes autonómicos actuales de España son:
+* '''En negrita''': mandato actual
+{| class="wikitable sortable" style="text-align:center"
+! width="10%" | Comunidad<br>autónoma
+! width="12%" | Gobierno
+! width="5%" | Imagen
+! width="14%" | {{Renglóndoble|[[Anexo:Presidencias de las comunidades autónomas españolas|Presidente]]|Título}}
+! colspan=2 width="8%" | Formación<br>política
+! width="10%" | Mandatos
+! width="10%" | Gobierno
+|-
+| rowspan="2" | {{ESP|AN}}
+| rowspan="2" | [[Junta de Andalucía]]
+| rowspan="2" |[[Archivo:Juan Manuel Moreno 2019 (cropped).jpg|149x149px]]
+| rowspan="2" | {{Renglóndoble|[[Juan Manuel Moreno Bonilla|Juan Manuel Moreno ]]|[[Presidente de la Junta de Andalucía]]}}
+| rowspan="2" bgcolor="#1E90FF" |
+| rowspan="2" | [[Archivo:Logo PP Andalucía 2022.svg|20x20px]] [[Partido Popular Andaluz|PP]]
+| rowspan="2" | 2018-2022
+'''[[Elecciones al Parlamento de Andalucía de 2022|2022]]-Actual'''
+| [[Archivo:Logo PP Andalucía 2022.svg|20x20px]] [[Partido Popular Andaluz|PP]]
+|-
+| height="2%" | <small>Mayoría</small>
+|-
+| rowspan="2" | {{ESP|AR}}
+| rowspan="2" |[[Gobierno de Aragón]]
+| rowspan="2" |[[Archivo:Jorge_Azc%C3%B3n_Alcalde_de_Zaragoza_2019-2.jpg|100px]]
+| rowspan="2" |{{Renglóndoble|[[Jorge Azcón]]|[[Presidente del Gobierno de Aragón]]}}
+| rowspan="2" bgcolor="#1E90FF" |
+| rowspan="2" |[[Archivo:Logo_PP_Arag%C3%B3n_2022.svg|20x20px]] [[Partido Popular de Aragón|PP]]
+| rowspan="2" | '''[[Elecciones a las Cortes de Aragón de 2023|2023]]-Actual'''
+|[[Archivo:Logo_PP_Arag%C3%B3n_2022.svg|20x20px]] [[Partido Popular de Aragón|PP]]
+|-
+| height="2%" |<small>Minoría</small>
+|-
+| rowspan="2" | {{ESP|AS|Principado de Asturias}}
+| rowspan="2" |[[Consejo de Gobierno del Principado de Asturias]]
+| rowspan="2" |[[Archivo:Barbón cropped.jpg|129x129px]]
+| rowspan="2" |{{Renglóndoble|[[Adrián Barbón]]|[[Presidente del Principado de Asturias]]}}
+| rowspan="2" bgcolor="#ff0000" |
+| rowspan="2" |[[Archivo:Logo FSA-PSOE.svg|20x20px]] [[Partido Socialista Obrero Español|PSOE]]
+| rowspan="2" |2019-2023<br>'''[[Elecciones a la Junta General del Principado de Asturias de 2023|2023]]-Actual'''
+|[[Archivo:Logo FSA-PSOE.svg|20x20px]] [[Federación Socialista Asturiana|FSA-PSOE]]<br>[[Archivo:Convocatoria_por_Asturias.jpg|20x20px]] [[Convocatoria por Asturias]]
+|-
+| height="2%" |<small>Mayoría, sumando a [[Podemos Asturies]]</small>
+|-
+| rowspan="2" | {{ESP|IB}}
+| rowspan="2" |[[Gobierno de las Islas Baleares]]
+| rowspan="2" |[[Archivo:Marga Prohens 2023b (cropped).jpg|149x149px]]
+| rowspan="2" |{{Renglóndoble|[[Marga Prohens]]|[[Presidente del Gobierno de las Islas Baleares|Presidenta de las Islas Baleares]]}}
+| rowspan="2" bgcolor="#1E90FF" |
+| rowspan="2" |[[Archivo:Logo PP Baleares 2022.svg|20x20px]] [[Partido Popular|PP]]
+| rowspan="2" |'''[[Elecciones al Parlamento de las Islas Baleares de 2023|2023]]-Actual'''
+|[[Archivo:Logo PP Baleares 2022.svg|20x20px]] [[Partido Popular|PP]]
+|-
+| height="2%" |<small>Minoría, sumando a [[Sa Unió de Formentera|Sa Unió]]</small>
+|-
+| rowspan="2" | [[Archivo:Flag of the Canary Islands.svg|20px]] [[Canarias]]
+| rowspan="2" |[[Gobierno de Canarias]]
+| rowspan="2" |[[Archivo:Fernando Clavijo 2023 (cropped).png|149x149px]]
+| rowspan="2" |{{Renglóndoble|[[Fernando Clavijo Batlle]]|[[Presidente de Canarias]]}}
+| rowspan="2" bgcolor="#FFD700" |
+| rowspan="2" |[[Archivo:Coalici%C3%B3n_Canaria.svg|20x20px]] [[Coalición Canaria|CC]]
+| rowspan="2" |2015-2019<br>'''[[Elecciones al Parlamento de Canarias de 2023|2023]]-Actual'''
+|[[Archivo:Coalici%C3%B3n_Canaria.svg|20x20px]] [[Coalición Canaria|CC]]<br>[[Archivo:Logo_PP_Canarias_2022.svg|20x20px]] [[Partido Popular de Canarias|PP]]<br> [[Agrupación Herreña Independiente|AHI]]
+|-
+| height="2%" |<small>Mayoría, sumando a [[Agrupación Socialista Gomera|ASG]]</small>
+|-
+| rowspan="2" | {{ESP|CB}}
+| rowspan="2" |[[Gobierno de Cantabria]]
+| rowspan="2" |[[Archivo:Mar%C3%ADa_Jos%C3%A9_S%C3%A1enz_de_Buruaga_2018_(cropped).jpg|149x149px]]
+| rowspan="2" |{{Renglóndoble|[[María José Sáenz de Buruaga]]|[[Presidente de Cantabria|Presidenta de Cantabria]]}}
+| rowspan="2" bgcolor="#1E90FF" |
+| rowspan="2" |[[Archivo:Logo PP Cantabria 2022.svg|20x20px]] [[Partido Popular de Cantabria|PP]]
+| rowspan="2" | '''[[Elecciones al Parlamento de Cantabria de 2023|2023]]''''''-Actual'''
+|[[Archivo:Logo PP Cantabria 2022.svg|20x20px]] [[Partido Popular de Cantabria|PP]]
+|-
+| height="2%" |<small>Minoría</small>
+|-
+| rowspan="2" | {{ESP|CM}}
+| rowspan="2" |[[Junta_de_Comunidades_de_Castilla-La_Mancha#Consejo_de_Gobierno|Junta de Comunidades de Castilla-La Mancha]]
+| rowspan="2" |[[Archivo:Emiliano García-Page 2018 (cropped).jpg|100px]]
+| rowspan="2" |{{Renglóndoble|[[Emiliano García-Page]]|[[Presidente de la Junta de Comunidades de Castilla-La Mancha]]}}
+| rowspan="2" bgcolor="#ff0000" |
+| rowspan="2" |[[Archivo:Logo PSOE Castilla La Mancha.png|20x20px]] [[Partido Socialista de Castilla-La Mancha|PSOE]]
+| rowspan="2" | 2015-2019<br>2019-2023<br>'''[[Elecciones a las Cortes de Castilla-La Mancha de 2023|2023]]-Actual'''
+|[[Archivo:Logo PSOE Castilla La Mancha.png|20x20px]] [[Partido Socialista de Castilla-La Mancha|PSCLM-PSOE]]
+|-
+| height="2%" |<small>Mayoría</small>
+|-
+| rowspan="2" | {{ESP|CL}}
+| rowspan="2" |[[Junta de Castilla y León]]
+| rowspan="2" |[[Archivo:Alfonso_Fernández_Mañueco_2020_(cropped).jpg|149x149px]]
+| rowspan="2" |{{Renglóndoble|[[Alfonso Fernández Mañueco]]|[[Presidente de la Junta de Castilla y León]]}}
+| rowspan="2" bgcolor="#1E90FF" |
+| rowspan="2" |[[Archivo:Logo PP Castilla y León 2022.svg|20x20px]] [[Partido Popular de Castilla y León|PP]]
+| rowspan="2" |2019-2022<br>'''[[Elecciones a las Cortes de Castilla y León de 2022|2022]]-Actual'''
+|[[Archivo:Logo PP Castilla y León 2022.svg|20x20px]] [[Partido Popular de Castilla y León|PP]]
+|-
+| height="2%" |<small>Minoría</small>
+|-
+| rowspan="2" | {{ESP|CT}}
+| rowspan="2" |[[Generalidad de Cataluña]]
+| rowspan="2" |[[Archivo: Salvador Illa i Roca, President de la Generalitat de Catalunya (cropped).png |146x146px]]
+| rowspan="2" |{{Renglóndoble|[[Salvador Illa]]|[[Presidente de la Generalidad de Cataluña]] '''}}
+| rowspan="2" bgcolor="#ff0000" |
+| rowspan="2" |[[Archivo:Logotip del PSC.svg |20x20px]] [[Partido de los Socialistas de Cataluña|PSC]]
+| rowspan="2" | '''[[Elecciones al Parlamento de Cataluña de 2024|2024]]''''''-Actual'''
+|[[Archivo:Logotip del PSC.svg|20x20px]] [[Partido de los Socialistas de Cataluña|PSC]]
+|-
+| height="2%" |<small>Minoría</small>
+|-
+| rowspan="2" | {{Bandera2|Ceuta}}
+| rowspan="2" |[[Asamblea de Ceuta |Consejo de Gobierno de Ceuta]]
+| rowspan="2" |[[Archivo:Juan Jesús Vivas 2011 (cropped).jpg|149x149px]]
+| rowspan="2" |{{Renglóndoble|[[Juan Jesús Vivas]]|[[Presidente de la Ciudad Autónoma de Ceuta]]}}
+| rowspan="2" bgcolor="#1E90FF" |
+| rowspan="2" |[[Archivo:Logo PP Ceuta 2022.svg|20x20px]] [[Partido Popular de Ceuta|PP]]
+| rowspan="2" | 2001-2003<br>2003-2007<br>2007-2011<br>2011-2015<br>2015-2019<br>2019-2023<br>'''[[Elecciones a la Asamblea de Ceuta de 2023|2023]]''''''-Actual'''
+|[[Archivo:Logo PP Ceuta 2022.svg|20x20px]] [[Partido Popular de Ceuta|PP]]
+|-
+| height="2%" |<small>Minoría</small>
+|-
+| rowspan="2" | {{ESP|VC}} 
+| rowspan="2" |[[Generalidad Valenciana]]
+| rowspan="2" |[[Archivo:JuanFran_Perez_Llorca_-_2023.jpg|149x149px]]
+| rowspan="2" |{{Renglóndoble|[[Juan Francisco Pérez Llorca]]|[[Presidente de la Generalidad Valenciana]]}}
+| rowspan="2" bgcolor="#1E90FF" |
+| rowspan="2" |[[Archivo:Logo_PP_Comunidad_Valenciana_2022.svg|20x20px]] [[Partido Popular de la Comunidad Valenciana|PP]]
+| rowspan="2" | '''2025<ref>{{cita noticia|nombre1=Plaza|título=El BOE publica el nombramiento de Pérez Llorca como president de la Generalitat|url=https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/el-boe-publica-el-nombramiento-de-perez-llorca-como-president-de-la-generalitat|agencia=Valencia Plaza|fecha=29/11/2025}}</ref>-Actual'''
+|[[Archivo:Logo_PP_Comunidad_Valenciana_2022.svg|20x20px]] [[Partido Popular de la Comunidad Valenciana|PP]] 
+|-
+| height="2%" |<small>Minoría</small>
+|-
+| rowspan="2" | {{ESP|EX}}
+| rowspan="2" |[[Junta de Extremadura]]
+| rowspan="2" |[[Archivo:Mar%C3%ADa_Guardiola_2023_(cropped).jpg|148x148px]]
+| rowspan="2" |{{Renglóndoble|[[María Guardiola]]|[[Presidente de la Junta de Extremadura|Presidenta de la Junta de Extremadura]]}}
+| rowspan="2" bgcolor="#1E90FF" |
+| rowspan="2" |[[Archivo:Logo PP Extremadura 2022.svg|20x20px]] [[Partido Popular de Extremadura|PP]]
+| rowspan="2" | '''[[Elecciones a la Asamblea de Extremadura de 2023|2023]]''''''-Actual'''
+|[[Archivo:Logo PP Extremadura 2022.svg|20x20px]] [[Partido Popular de Extremadura|PP]]
+|-
+| height="2%" |<small>Minoría</small>
+|-
+| rowspan="2" | {{ESP|GA}}
+| rowspan="2" |[[Junta de Galicia]]
+| rowspan="2" |[[Archivo:Alfonso Rueda 2022 (cropped).jpg|100px]]
+| rowspan="2" |{{Renglóndoble|[[Alfonso Rueda]]|[[Presidente de la Junta de Galicia]]}}
+| rowspan="2" bgcolor="#1E90FF" |
+| rowspan="2" |[[Archivo:Logo PP Galicia 2022.svg|20x20px]] [[Partido Popular de Galicia|PP]]
+| rowspan="2" | 2022-2024<br>'''[[Elecciones al Parlamento de Galicia de 2024|2024]]''''''-Actual'''
+|[[Archivo:Logo PP Galicia 2022.svg|23x23px]] [[Partido Popular de Galicia|PP]]
+|-
+| height="2%" |<small>Mayoría</small>
+|-
+| rowspan="2" | {{ESP|RI}}
+| rowspan="2" |[[Gobierno de La Rioja]]
+| rowspan="2" | [[Archivo:Gonzalo Capellán de Miguel 26 de mayo de 2023 (3).jpg|150x150px]]
+| rowspan="2" |{{Renglóndoble|[[Gonzalo Capellán]]|[[Presidente de La Rioja]]}}
+| rowspan="2" bgcolor="#1E90FF" |
+| rowspan="2" |[[Archivo:Logo PP La Rioja 2022.svg|20x20px]] [[Partido Popular de La Rioja|PP]]
+| rowspan="2" | '''[[Elecciones al Parlamento de La Rioja de 2023|2023]]-Actual'''
+|[[Archivo:Logo PP La Rioja 2022.svg|20x20px]] [[Partido Popular de La Rioja|PP]]
+|-
+| height="2%" |<small>Mayoría</small>
+|-
+| rowspan="2" | {{ESP|MD}}
+| rowspan="2" |[[Gobierno de la Comunidad de Madrid]]
+| rowspan="2" |[[Archivo:Isabel Díaz Ayuso 2019b (cropped).jpg|sinmarco|149x149px]]
+| rowspan="2" |{{Renglóndoble|[[Isabel Díaz Ayuso]]|[[Presidenta de la Comunidad de Madrid]]}}
+| rowspan="2" bgcolor="#1E90FF" |
+| rowspan="2" |[[Archivo:Logo PP Comunidad de Madrid 2022.svg|20x20px]] [[Partido Popular de la Comunidad de Madrid|PP]]
+| rowspan="2" |2019-2021<br>2021-2023<br>'''[[Elecciones a la Asamblea de Madrid de 2023|2023]]-Actual'''
+|[[Archivo:Logo PP Comunidad de Madrid 2022.svg|20x20px]] [[Partido Popular de la Comunidad de Madrid|PP]]
+|-
+| height="2%" | <small>Mayoría</small>
+|-
+| rowspan="2" | {{ESP|ML}}
+| rowspan="2" |[[Consejo de Gobierno de Melilla]]
+| rowspan="2" | [[Archivo:Juan_Jos%C3%A9_Imbroda_2016_(cropped).jpg|149x149px]]
+| rowspan="2" |{{Renglóndoble|[[Juan José Imbroda]]|[[Presidente de la Ciudad Autónoma de Melilla]]}}
+| rowspan="2" bgcolor="#1E90FF" |
+| rowspan="2" |[[Archivo:Logo_PP_Melilla_2022.svg|20x20px]] [[Partido Popular de Melilla|PP]]
+| rowspan="2" |2000-2003<br>2003-2007<br>2007-2011<br>2011-2015<br>2015-2019<br>'''[[Elecciones a la Asamblea de Melilla de 2023|2023]]-Actual'''
+|[[Archivo:Logo_PP_Melilla_2022.svg|20x20px]] [[Partido Popular de Melilla|PP]]<br>
+|-
+| height="2%" |<small>Mayoría</small>
+|-
+| rowspan="2" | {{ESP|MC}}
+| rowspan="2" |[[Gobierno de la Región de Murcia]]
+| rowspan="2" |[[Archivo:Fernando López Miras 2019 (cropped).jpg|149x149px]]
+| rowspan="2" |{{Renglóndoble|[[Fernando López Miras]]|[[Presidente de la Región de Murcia]]}}
+| rowspan="2" bgcolor="#1E90FF" |
+| rowspan="2" |[[Archivo:Logo PP Región de Murcia 2022.svg|20x20px]] [[Partido Popular de la Región de Murcia|PP]]
+| rowspan="2" | 2017-2019<br>2019-2023<br>'''[[Elecciones a la Asamblea Regional de Murcia de 2023|2023]]-Actual'''
+|[[Archivo:Logo PP Región de Murcia 2022.svg|20x20px]] [[Partido Popular de la Región de Murcia|PP]]
+|-
+| height="2%" |<small>Minoría</small>
+|-
+| rowspan="2" | {{ESP|NA}}
+| rowspan="2" |[[Gobierno de Navarra]]
+| rowspan="2" |[[Archivo:Mar%C3%ADa_Chivite_2023_(cropped).jpg|161x161px]]
+| rowspan="2" |{{Renglóndoble|[[María Chivite]]|[[Presidente del Gobierno de Navarra|Presidenta del Gobierno de Navarra]]}}
+| rowspan="2" bgcolor= "#FF0000" |
+| rowspan="2" |[[Archivo:Logo PSN-PSOE.svg|20x20px]] [[Partido Socialista Obrero Español|PSOE]]
+| rowspan="2" |2019-2023<br>'''[[Elecciones al Parlamento de Navarra de 2023|2023]]-Actual'''
+|[[Archivo:Logo PSN-PSOE.svg|20x20px]] [[Partido Socialista de Navarra|PSN-PSOE]]<br>[[Archivo:Geroa Bai (current isotype).svg|25x25px]] [[Geroa Bai]]<br>[[Archivo:Imagotipo_Contigo_Navarra_-_Zurekin_Nafarroa.png|45x45px]] [[Contigo Navarra-Zurekin Nafarroa|Contigo-Zurekin]]
+|-
+| height="2%" |<small>Minoría</small>
+|-
+| rowspan="2" | {{ESP|PV}}
+| rowspan="2" |[[Gobierno Vasco]]
+| rowspan="2" |[[Archivo:Imanol Pradales 2024 Pasaia (53506246383) (cropped).jpg|100px]]
+| rowspan="2" |{{Renglóndoble|[[Imanol Pradales]]|[[Lendakari|Presidente del Gobierno Vasco]]}}
+| rowspan="2" bgcolor="#008000" |
+| rowspan="2" |[[Archivo:Logo_EAJ-PNV_(2012).png|35x35px]] [[Partido Nacionalista Vasco|PNV]]
+| rowspan="2" |'''[[Elecciones al Parlamento Vasco de 2024|2024]]-Actual'''
+| [[Archivo:Logo_EAJ-PNV_(2012).png|35x35px]] [[Partido Nacionalista Vasco|PNV]]<br>[[Archivo:Logotipo PSE-EE.svg|21x21px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|-
+| height="2%" |<small>Mayoría</small>
+|}
+
+{{bar box|title= Porcentaje actual de Presidencias por partido<ref>{{Cita web|url=https://www.20minutos.es/noticia/5530652/0/asi-queda-espana-autonomica-tras-ruptura-vox-con-pp/|título=El nuevo mapa de poder autonómico tras la salida de Vox: así quedan todos los Gobiernos|fechaacceso=2025-06-07|apellido=20minutos|fecha=2024-07-13|sitioweb=www.20minutos.es - Últimas Noticias|idioma=es|urlarchivo=https://web.archive.org/web/20240918160811/https://www.20minutos.es/noticia/5530652/0/asi-queda-espana-autonomica-tras-ruptura-vox-con-pp/|fechaarchivo=2024-09-18|urlmuerta=no}}</ref>|titlebar=#ddd|barwidth=350px|bars=
+{{bar percent|[[PP]]|{{Color político|PP}}|68.42|note=(13 presidencias)}}
+{{bar percent|[[PSOE]]|{{color político|PSOE}}|21.05|note=(4 presidencias)}}
+{{bar percent|[[PNV]]|{{color político|PNV}}|5.26|note=(1 presidencia)}}
+{{bar percent|[[Coalición Canaria|CC]]|{{color político|CC}}|5.26|note=(1 presidencia)}}}}
+
+== Véase también ==
+* [[Estado regional]]
+* [[Estatuto de Autonomía]]
+* [[Provincias de España]]
+* [[Construcción del Estado de las autonomías]]
+* [[Anexo:Comunidades y ciudades autónomas de España]]
+* [[Anexo:Presidencias de las comunidades autónomas españolas]]
+* [[Anexo:Capitales de comunidades autónomas de España]]
+* [[Anexo:Comunidades autónomas de España por IDH]]
+* [[Anexo:Provincias y ciudades autónomas de España]]
+* [[Anexo:Municipios de España por población]]
+
+== Notas ==
+{{listaref|group="n"|colwidth=30em}}
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+{{wikinoticias|Categoría:Comunidades autónomas de España}}
+*[https://administracion.gob.es/ Portal de acceso general a las Administraciones públicas del Reino de España]
+
+{{control de autoridades}}
+[[Categoría:Comunidades autónomas de España]]
+[[Categoría:Derecho de España]]
+[[Categoría:Organización territorial de España en la Constitución de 1978]]
+[[Categoría:Política de España]]
+[[Categoría:Descentralización]]

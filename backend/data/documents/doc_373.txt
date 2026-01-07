@@ -1,0 +1,81 @@
+{{Ficha de taxón
+| name = ''Carya''
+| image = Hickory07103.jpg
+| image_width = 250px
+| image_caption = ''Carya ovata'', vista general. 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| ordo = [[Fagales]]
+| familia = [[Juglandaceae]]
+| genus = '''Carya'''
+| genus_authority = [[Nutt.]], ''Gen. N. Amer.'', pl.2, p. 220, 1818
+| subdivision_ranks = [[Especie]]s
+| subdivision = 
+*Ver texto
+*Véase: [[Anexo: especies del género Carya (Juglandaceae)]]
+}}
+[[Archivo:Carya cordiformis.jpg|thumb|Follaje de ''[[Carya cordiformis]].'']]
+[[Archivo:Carya illinoinensis catkins.jpg|thumb|Amento masculino de ''Carya illinoinensis''.]]
+[[Archivo:Hickory nuts 6060.JPG|right|thumb|Nueces maduras de ''Carya ovata'', a punto de caer, Andrews, [[Carolina del Sur]] ([[Estados Unidos]]).]]
+[[File:Phylloxera galls. Carya glabra.jpg|thumb|''[[Carya glabra]]'' con amentos y agallas de ''[[Phylloxera perniciosa]]'' sp.]]
+
+'''''Carya''''', '''caria''' o '''pacana''' es un [[Género (biología)|género]] de plantas [[árbol|arbóreas]], más raramente [[arbusto|arbustivas]], de la familia [[Juglandaceae]]. Incluye una treintena de [[taxón|taxones]] aceptados —entre específicos, infraespecíficos e [[Híbrido (biología)|híbridos]]— de los casi 150 descritos.<ref name = TPL>[http://www.theplantlist.org/tpl/search?q=carya ''Carya'' en The Plant List-Aworking list of all plants species; consultado 16 de noviembre de 2013]</ref><ref name=GRIN>[http://www.ars-grin.gov/cgi-bin/npgs/html/taxgenform.pl?language=es ''Carya'' en USDA/GRIN Taxonomy for Plants (requiere búsqueda)] {{Wayback|url=http://www.ars-grin.gov/cgi-bin/npgs/html/taxgenform.pl?language=es |date=20140916193643 }}</ref> 
+
+== Etimología ==
+'''''carya''''': derivado del [[idioma griego|griego]] ''κάρυον'', "[[Nuez (fruto)|nuez]]".
+
+== Descripción ==
+Árboles, más raramente arbustos, de 3 hasta 50 metros de altura, [[monoico]]s como todos los representantes de la familia, con corteza de color gris o parduzco, lisa con fisuras en individuos jóvenes, tornándose arrugada y ocasionalmente profundamente surcada o exfoliada en escamas laminares o bien en cintas largas o anchas. Las [[hoja]]s son [[imparipinnada]]s, con [[peciolo]] de glabro a pubescente o escamoso y 3-21 [[folíolo]]s peciolulados de margen asserado —los distales más grande— que miden de 2-26 por 1-14&nbsp;cm. Los [[amento]]s masculinos, colgantes, son de 3 fascículos de flores con 3-15 [[estambre]]s pubesentes o no. Las flores femeninas se organizan en [[espiga]]s terminales. Los [[fruto]]s son drupáceos ([[Fruta#Fruto carnosos|"drupa involucrada"]] o [[Terminología descriptiva de las plantas#Tipos de frutos simples|"trima"]]) de [[involucro]] dehiscentes en 4 valvas de suturas lisas o aladas, con nuez comprimida o no, angulosa o lisa, suave o verrugosa, de cáscara fina o gruesa y de color pardo, ocasionalmente moteado de negro o marrón. La semilla puede ser dulce o amarga.<ref name = FNA>[http://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=105766 ''Carya'' en Flora of North America]</ref> 
+
+== Distribución ==
+Una docena de especies son nativas de [[Norteamérica]] (11 en [[EE.{{esd}}UU.]], 1 en [[México]]), y unas 5–6 de [[China continental|China]] e [[Indochina]]. Un cierto número de especies han sido introducidas en diversas regiones del mundo con fines ornamentales, alimenticios o industriales.
+
+== Especies y clasificación ==
+* Véase: [[Anexo: especies del género Carya (Juglandaceae)]]
+;Asia:
+* '''''Carya'' sección ''Sinocarya''''' – Pacanas asiáticas
+:Por ejemplo:
+:* ''[[Carya cathayensis]]'' <small>Sarg.<!--1916--></small> 
+:* ''[[Carya dabieshanensis]]'' <small>M.C. Liu<!--1984--></small> (puede ser sinónimo de ''C. cathayensis'')
+:* ''[[Carya hunanensis]]'' <small>W.C.Cheng & R.H.Chang<!--1979--></small> 
+:* ''[[Carya kweichowensis]]'' <small>Kuang & A.M.Lu<!--1979--></small> 
+:* ''[[Carya poilanei]]'' <small>Leroy<!--1950--></small> 
+:* ''[[Carya tonkinensis]]'' <small>Lecomte<!--1921--></small><ref>{{cita web |url=http://www.tropicos.org/NameSubordinateTaxa.aspx?nameid=40002070 |título=Subordinate Taxa of ''Carya'' Nutt. |obra=TROPICOS |editorial=Missouri Botanical Garden |fechaacceso=19 de octubre de 2009}}</ref>
+
+;Norteamérica:
+* '''''Carya'' sección ''Carya''''' – Pacanas típicas
+:Por ejemplo:
+:* ''[[Carya floridana]]'' <small>Sarg.<!--1913--></small> 
+:* ''[[Carya glabra]]'' <small>(Mill.) Sweet<!--1826--></small> 
+:* ''[[Carya myristiciformis]]'' <small>([[François André Michaux|F.Michx.]]) Nutt.<!--1818--></small> 
+:* ''[[Carya ovalis]]'' <small>(Wangenh.) Sarg.<!--1913--></small> (tratada como un sinónimo de ''C. glabra'' por ''Flora N. Amer.'')
+:* ''[[Carya ovata]]'' <small>(Mill.) K.Koch</small> 
+:** ''Carya ovata'' var. ''ovata'' 
+:** ''Carya ovata'' var. ''australis'' (sin. ''C. carolinae-septentrionalis'')
+:* ''[[Carya laciniosa]]'' <small>(Mill.) K.Koch</small> 
+:* ''[[Carya pallida]]'' <small>(Ashe) Engl. & Graebn.<!--1902--></small> 
+:* ''[[Carya texana]]'' <small>Buckley<!--1861--></small> 
+:* ''[[Carya tomentosa]]'' <small>(Poir.) Nutt.<!--1818--></small> (sin. ''C. alba'')
+
+* '''''Carya'' sección ''Apocarya''''' – Pacanas
+Por ejemplo:
+:* ''[[Carya aquatica]]'' <small>(F.Michx.) Nutt.<!--1818--></small> 
+:* ''[[Carya cordiformis]]'' <small> ([[Asch.]]) [[Graebn.]]</small> 
+:* ''[[Carya illinoensis]]'' <small>[[K.Koch]] </small>; "pacana"
+:* ''[[Carya palmeri]]'' <small>W.E. Manning<!--1949--></small> – Mexican Hickory
+
+== Usos ==
+El género tiene cierta importancia económica: por ejemplo, ''Carya illinoinensis'', el pacano y su fruto la [[pacana]], es el más importante productor nativo de «nueces» de [[Norteamérica]], y la madera de los verdaderos «nogales americanos» es sin igual para la fabricación de mangos de herramientas y palos de golf por su solidez y resistencia a los golpes. También las pacanas son una buena fuente alimenticia para la fauna salvaje y están muy apreciadas en la [[gastronomía]] humana. Además, la madera del pacano es bastante popular en los asados en Estados Unidos y otros países, siendo utilizada frecuentemente en los [[ahumado|ahumados]] de carnes, conocido por dar un característico toque de aroma y sabor al quemarse mientras se cocina la carne.
+
+Por otra parte, ''Carya cordiformis'', ''C. glabra'' y ''C. ovata'' están cultivados extensivamente en la [[Europa central]] como madera de construcción.<ref name = FNA/>
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Carya| ]]
+[[Categoría:Nueces y semillas oleaginosas]]
+[[Categoría:Frutos secos]]
+[[Categoría:Plantas descritas por Nuttall]]
+[[Categoría:Plantas descritas en 1818]]

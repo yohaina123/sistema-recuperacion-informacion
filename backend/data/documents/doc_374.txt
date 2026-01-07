@@ -1,0 +1,45 @@
+{{Ficha de taxón
+| name = ''Cyclocarya''
+| image = 
+| image_width = 240px
+| image_caption = 
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| subclassis = [[Hanmamelididae]]
+| ordo = [[Fagales]]
+| familia = [[Juglandaceae]]
+| genus = '''''Cyclocarya'''''
+| genus_authority = [[Thomas Nuttall|Nutt.]] ex [[Christian Horace Bénédict Alfred Moquin-Tandon|Moq.]]
+| species = '''''Cyclocarya paliurus'''''
+| species_authority = ([[Batalin]]) [[Iljinsk.]]
+}}
+
+La '''''Cyclocarya''''' es un [[género (biología)|género]] [[monotípico]] de la familia [[Juglandaceae]]. Su única [[especie]], '''''Cyclocarya paliurus''''', estaba anteriormente incluida en el género ''[[Pterocarya]]'' como ''Pterocarya paliurus''. Es nativa del este y centro de [[China continental|China]].<ref name=foc>Flora of China: [http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=108834 ''Cyclocarya'']</ref><ref name=foc1>Flora of China: [http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200006101 ''Cyclocarya paliurus'']</ref>
+
+== Descripción ==
+Se trata de un [[árbol]] [[caduco]] que alcanza hasta los 30 m de altura. El follaje es similar al de ''[[Pterocarya]]'', con las [[hoja]]s [[Foliolo|pinna]]das de 20-25 cm de largo con cinco a  once [[foliolo]]s, los folíolos son de 5-14 cm de largo y 2-6 cm de ancho. Las flores son [[amento]]s, las de sexo masculino (polen) se producen en [[racimo]]s (no por separado como en ''Pterocarya''), los amentos femeninos de 25-30 cm de largo en su madurez, tienen varias pequeñas nueces con alas de 2.5-6 cm de diámetro.
+
+== Distribución y hábitat ==
+Se encuentra en los [[bosque]]s húmedos de las montañas, a una altitud de 400-2500 [[msnm|metros]], en [[Anhui]], [[Fujian]], [[provincia de Cantón|Cantón]], [[Guangxi]], [[Guizhou]], [[Hainan]], [[Hubei]], [[Hunan]], [[Jiangsu]], [[Jiangxi]], [[Sichuan]], [[Taiwán]], [[Yunnan]] y [[Zhejiang]].
+
+== Taxonomía ==
+''Cyclocarya paliurus'' fue descrita por ([[Batalin]]) [[Iljinsk.]] y publicado en ''[[Trudy Bot. Inst. Akad. Nauk S.S.S.R., Ser. 1, Fl. Sist. Vyssh. Rast.]]'' 10: 115 1953.<ref name = Trop/>
+;Sinonimia:
+* ''Cyclocarya paliurus var. micropaliurus'' ([[Tsoong]]) [[P.S.Hsu]], X.Z. Feng & L.G. Xu
+* ''Pterocarya micropaliurus'' Tsoong
+* ''Pterocarya paliurus'' [[Batalin]]<ref name = Trop>{{cita web |url=http://www.tropicos.org/NameSynonyms.aspx?nameid=16700158 |título= ''Cyclocarya paliurus''|fechaacceso=3 de agosto de 2010 |obra=  Tropicos.org. Missouri Botanical Garden}}</ref>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+
+{{traducido ref|en|Cyclocarya}}
+
+{{Control de autoridades}}
+[[Categoría:Juglandaceae]]
+[[Categoría:Flora de China]]
+[[Categoría:Plantas descritas en 1953]]
+[[Categoría:Plantas descritas por Batalin]]
+[[Categoría:Plantas descritas por Iljinsk.]]

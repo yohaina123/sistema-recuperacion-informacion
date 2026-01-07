@@ -1,0 +1,54 @@
+{{Ficha de taxón
+| name = ''Casuarina''
+| image = Filao-Réunion.JPG
+| image_width = 257px
+| image_caption = Rama de ''Casuarina equisetifolia''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Magnoliopsida]]
+| ordo = [[Fagales]]
+| familia = [[Casuarinaceae]]
+| genus = '''Casuarina'''
+| genus_authority = [[Linneo|L.]], ''Amoen. Acad., Linnaeus'', ed. 4, p. 123, 143, 1759 ''non'' [[J.R.Forst.]] & [[G.Forst.]], ''Char. Gen. Pl.'', ed. 2, pl. 52, p. 103, 1776
+| subdivision_ranks = species
+| subdivision = 
+Ver texto
+}}
+[[File:C.cunnin.-fr-1.jpg|thumb|250px|Conos inmaduros ''in situ'' de ''Casuarina cunninghamiana''.]]
+[[File:Casuarina sp. MHNT.BOT.2007.40.60.jpg|thumb|250px|'Conos' y semillas aladas.]]
+
+'''''Casuarina''''' (nombre común '''casuarinas''') es un [[genus|género]] de [[arbusto]]s y [[árbol]]es [[Perennifolio|perennes]] compuesto por una quincena de especies —[[monoica]]s o [[dioica]]s— aceptadas, de unas 35 descritas.
+
+Sus esbeltas y delicadas ramas con [[verticilo]]s de inconspicuas [[hoja]]s escuamoides y sus [[infrutescencia]]s [[estróbilo|estrobiloide]]s les dan apariencia de [[Pinus|pinos]]. Sin embargo, a pesar de lo que pueda parecer, '''no''' son [[Gimnospermas]] sino [[Angiospermas]] con caracteres morfológicos muy particulares y que tienen una familia propia ([[Casuarinaceae]]).
+
+== Distribución ==
+Son originarios de [[Australia]] y las islas del [[Océano Pacífico]], pero son muy comunes en las regiones [[Zona intertropical|tropicales]] y [[subtropical]]es.
+
+== Cultivo ==
+Comúnmente conocidas como '''roble hembra''' (she-oak o sheoak), '''palo hierro''' (ironwood), o '''palo res''' (beefwood), las casuarinas son comúnmente cultivadas en áreas tropicales, subtropicales y templadas en todo el mundo.
+
+== Especies aceptadas ==
+*''[[Casuarina collina]]'' [[Poiss.]] ex [[Pancher]] & [[Sebert]]		 	
+*''[[Casuarina cristata]]'' [[Miq.]]			
+*''[[Casuarina cunninghamiana]]'' Miq.		 	
+*''[[Casuarina equisetifolia]]'' L.		
+*''[[Casuarina glauca]]'' [[Sieber]] ex [[Spreng.]]			
+*''[[Casuarina grandis]]'' [[L.A.S.Johnson]]	 	
+*''[[Casuarina junghuhniana]]'' Miq.		 		
+*''[[Casuarina obesa]]'' Miq.			
+*''[[Casuarina oligodon]]'' L.A.S.Johnson			
+*''[[Casuarina orophila]]'' L.A.S.Johnson			
+*''[[Casuarina pauper]]'' [[F.Muell.]] ex L.A.S.Johnson		 		
+*''[[Casuarina potamophila]]'' [[Schltr.]]		 	
+*''[[Casuarina tenella]]'' Schltr.		 	
+*''[[Casuarina teres]]'' Schltr.<ref name = TPL>[http://www.theplantlist.org/1.1/browse/A/Casuarinaceae/Casuarina/ ''Casuarina'' en The Plant List, vers. 1,1, 2013]</ref>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{Wikcionario|Casuarina}}
+* [http://www.arbolesibericos.es/genero/casuarina El género Casuarina en Árboles Ibéricos]
+
+{{Control de autoridades}}
+[[Categoría:Casuarina| ]]

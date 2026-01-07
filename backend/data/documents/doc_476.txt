@@ -1,0 +1,107 @@
+{{Ficha de taxón
+| name = ''Calathea''
+| image = Starr_080716-9470_Calathea_crotalifera.jpg 
+| image_caption = ''[[Calathea crotalifera]]''
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| ordo = [[Zingiberales]]
+| familia = [[Marantaceae]]
+| genus = '''''Calathea'''''
+| genus_authority = [[Georg Friedrich Wilhelm Meyer|G.Mey.]]
+| subdivision_ranks = Especies
+| subdivision = '''[[Anexo:Especies de Calathea|Lista de especies de ''Calathea'']]'''
+| synonyms =
+*''Goeppertia'' [[Nees]], Linnaea 6: 337 (1831).
+*''Endocodon'' [[Raf.]], Fl. Tellur. 4: 49 (1838).
+*''Psydaranta'' [[Neck.]] ex Raf., Fl. Tellur. 4: 53 (1838).
+*''Zelmira'' Raf., Fl. Tellur. 4: 50 (1838).
+*''Monostiche'' [[Körn.]], Gartenflora 7: 88 (1858).
+*''Thymocarpus'' [[Nicolson]], Steyerm. & Sivad., Brittonia 33: 22 (1981).<ref name = Kew>{{cita web |url=http://apps.kew.org/wcsp/synonomy.do?accepted_id=222922&repSynonym_id=-9998&name_id=222922&status=true |título= ''Calathea''|fechaacceso=22 de abril de 2010 |formato= |obra=  [[Real Jardín Botánico de Kew]]: World Checklist of Selected Plant Families}}</ref> 
+}}
+
+'''''Calathea''''' es un género de plantas de la familia [[Marantaceae]], nativo de [[América]] [[zona intertropical|tropical]], principalmente de [[Brasil]] y [[Perú]], muchas de las especies son populares como plantas hogareñas o de ornato, algunas conocidas como de la plegaria o cebra. Comprendía 287 especies aceptadas,<ref>{{cita web |url= http://www.theplantlist.org/tpl1.1/search?q=Calathea |título= ''Calathea''|formato= |obra= [[The Plant List]] |fechaacceso=30 de julio de 2015}}</ref> pero, tras su estudio [[Filogenia|filogenético]] más de 200 especies fueron asignadas al género ''[[Goeppertia]]''.<ref>{{cita revista|autor=Borchsenius, Fina; Luz Stella Suárez Suárez and Linda M. Prince|año=2012|título=Molecular Phylogeny and Redefined Generic Limits of Calathea (Marantaceae)|revista=Systematic Botany|volumen= 37|número=3|páginas=620-635|doi=10.1600/036364412X648571}}</ref>
+
+== Descripción ==
+Son plantas [[herbácea]]s, [[rizoma]]tosas, que en estado espontáneo pueden alcanzar un metro de altura, mientras que si son cultivadas no rebasan los 50-60 cm. Tiene [[hoja]]s muy hermosas, con extraordinario colorido en alternancia de verdes, rosas y púrpuras, en varias tonalidades y matices.
+
+Se utilizan como plantas de interior: en las regiones tropicales se convierten en espléndidas plantas de jardín.
+
+Al ser una planta selvática, debe permanecer en una estancia cálida de entre (16 y 20 °C), húmeda y en una posición en la que tenga sombra parcial, nunca sol directo.<ref>{{Cita web|url=https://magnolierplants.com/blogs/plantpedia/calathea|título=▷ Descubre Todo Sobre la Calathea|fechaacceso=2021-03-10|sitioweb=Magnolier|idioma=es}}</ref> Necesitan luz difusa, nada de sol directo, no soportan temperaturas inferiores a los 18&nbsp;°C y necesitan ambientes húmedos.
+
+Para su cultivo en maceta requiere de 3 partes de tierra de hojarasca, 3 de tierra de jardín, 3 de turba y 1 parte de arena. El posible cambio de maceta se realiza a finales del invierno. Su multiplicación se hace por división de las plantas al comienzo de la primavera.
+
+== Taxonomía ==
+El género fue descrito por [[Georg Friedrich Wilhelm Meyer]] y publicado en ''[[Primitiae Florae Essequeboensis]]'' . . . 6–7. 1818.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40034484 |título= ''Calathea''|fechaacceso=30 de julio de 2015 |formato= |obra=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref>  
+
+== Especies ==
+Las siguientes son las especies aceptadas:<ref name = "30001411-2" >{{cite web |url=https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30001411-2 |title=''Calathea'' G.Mey. |author=<!--Not stated--> |date=2017 |website=Plants of the World Online |publisher=Board of Trustees of the Royal Botanic Gardens, Kew |access-date=6 May 2021 }}</ref>
+{{lista de columnas|2|
+*''[[Calathea anderssonii]]'' <small>H.Kenn.</small>
+*''[[Calathea anulque]]'' <small>H.Kenn.</small>
+*''[[Calathea asplundii]]'' <small>H.Kenn.</small>
+*''[[Calathea barryi]]'' <small>H.Kenn.</small>
+*''[[Calathea brenesii]]'' <small>Standl.</small>
+*''[[Calathea caesariata]]'' <small>H.Kenn.</small>
+*''[[Calathea calderon-saenzii]]'' <small>H.Kenn. & M.Serna</small>
+*''[[Calathea carlae]]'' <small>H.Kenn.</small>
+*''[[Calathea casupito]]'' <small>(Jacq.) G.Mey.</small>
+*''[[Calathea chiriquensis]]'' <small>H.Kenn.</small>
+*''[[Calathea cofaniorum]]'' <small>H.Kenn.</small>
+*''[[Calathea confusa]]'' <small>H.Kenn.</small>
+*''[[Calathea congesta]]'' <small>H.Kenn.</small>
+*''[[Calathea croatii]]'' <small>H.Kenn.</small>
+*''[[Calathea crotalifera]]'' <small>S.Watson</small>
+*''[[Calathea erythrolepis]]'' <small>L.B.Sm. & Idrobo</small>
+*''[[Calathea fredgandersii]]'' <small>H.Kenn.</small>
+*''[[Calathea fredii]]'' <small>H.Kenn.</small>
+*''[[Calathea galdamesiana]]'' <small>H.Kenn. & Rod.Flores</small>
+*''[[Calathea gentryi]]'' <small>H.Kenn.</small>
+*''[[Calathea grandifolia]]'' <small>Lindl.</small>
+*''[[Calathea guzmanioides]]'' <small>L.B.Sm. & Idrobo</small>
+*''[[Calathea hagbergii]]'' <small>H.Kenn.</small>
+*''[[Calathea harlingii]]'' <small>H.Kenn.</small>
+*''[[Calathea inscripta]]'' <small>(W.Bull) N.E.Br.</small>
+*''[[Calathea ischnosiphonoides]]'' <small>H.Kenn.</small>
+*''[[Calathea jondule]]'' <small>H.Kenn. & Hammel</small>
+*[[Calathea jerome]] <small>H.Kenn. </small>
+*''[[Calathea lanibracteata]]'' <small>H.Kenn.</small>
+*''[[Calathea lanicaulis]]'' <small>H.Kenn.</small>
+*''[[Calathea louisae]]'' <small></small>
+*''[[Calathea lasiostachya]]'' <small>Donn.Sm.</small>
+*''[[Calathea lateralis]]'' <small>(Ruiz & Pav.) Lindl.</small>
+*''[[Calathea latrinotecta]]'' <small>H.Kenn.</small>
+*''[[Calathea lutea]]'' <small>(Aubl.) E.Mey. ex Schult.</small>
+*''[[Calathea marantina]]'' <small>(Willd. ex Körn.) K.Koch</small>
+*''[[Calathea monstera]]'' <small>H.Kenn.</small>
+*''[[Calathea multispicata]]'' <small>H.Kenn. & M.Serna</small>
+*''[[Calathea neillii]]'' <small>H.Kenn.</small>
+*''[[Calathea neurophylla]]'' <small>H.Kenn.</small>
+*''[[Calathea nitens]]'' <small>(W.Bull) Ender</small>
+*''[[Calathea oscariana]]'' <small>H.Kenn.</small>
+*''[[Calathea platystachya]]'' <small>Standl. & L.O.Williams</small>
+*''[[Calathea pluriplicata]]'' <small>H.Kenn.</small>
+*''[[Calathea plurispicata]]'' <small>H.Kenn.</small>
+*''[[Calathea ravenii]]'' <small>H.Kenn.</small>
+*''[[Calathea recurvata]]'' <small>H.Kenn.</small>
+*''[[Calathea retroflexa]]'' <small>H.Kenn.</small>
+*''[[Calathea rubribracteata]]'' <small>H.Kenn.</small>
+*''[[Calathea shishicoensis]]'' <small>H.Kenn.</small>
+*''[[Calathea similis]]'' <small>H.Kenn.</small>
+*''[[Calathea spiralis]]'' <small>H.Kenn.</small>
+*''[[Calathea striata]]'' <small>H.Kenn.</small>
+*''[[Calathea tarrazuensis]]'' <small>H.Kenn.</small>
+*''[[Calathea timothei]]'' <small>H.Kenn.</small>
+*''[[Calathea toroi]]'' <small>S.Suárez</small>
+*''[[Calathea trianae]]'' <small>L.B.Sm. & Idrobo</small>
+*''[[Calathea utilis]]'' <small>H.Kenn.</small>
+*''[[Calathea velutinifolia]]'' <small>H.Kenn.</small>
+*''[[Calathea verruculosa]]'' <small>H.Kenn.</small>
+*''[[Calathea yawankama]]'' <small>H.Kenn.</small>
+}}
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Calathea| ]]

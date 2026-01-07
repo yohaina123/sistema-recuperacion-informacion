@@ -1,0 +1,103 @@
+{{Ficha de taxón
+| name = Agrostis
+| image = Gewoon struisgras Agrostis tenuis.jpg
+| image_caption = ''A. tenuis
+| regnum = [[Plantae]]
+| divisio = [[Magnoliophyta]]
+| classis = [[Liliopsida]]
+| subclassis = [[Commelinidae]]
+| ordo = [[Poales]]
+| familia = [[Poaceae]]
+| subfamilia = [[Pooideae]]
+| tribus = [[Poeae]]
+| subtribus = [[Agrostidinae]]
+| genus_authority = [[L.]], 1753
+| genus = '''Agrostis'''
+| subdivision_ranks = Especies
+| subdivision = Ver [[Anexo:Especies de Agrostis]]
+| synonyms = * ''Agraulus'' [[P.Beauv.]]  
+* ''Agrestis'' [[Bubani]] (SUS) 
+* ''Anomalotis'' [[Steud.]]
+* ''Bromidium'' [[Nees]] & [[Meyen]] 
+* ''Candollea'' Steud. (SUS) 
+* ''Decandolia'' [[Bastard]] (SUS)  
+* ''Didymochaeta'' Steud. 
+* ''Heptaseta'' [[Koidz.]] (SUI) 
+* ''Lachnagrostis'' [[Trin.]] 
+* ''Linkagrostis'' [[Romero García]], Blanca & [[C.Morales]] 
+* ''Neoschischkinia'' [[Tzvelev]] 
+* ''Notonema'' [[Raf.]] 
+* ''Pentatherum'' [[Nábelek]]  
+* ''Podagrostis'' ([[Griseb.]]) [[Scribn.]] & [[Merr.]] 
+* ''Senisetum'' Honda 
+* ''Trichodium'' [[Michx.]] 
+* ''Vilfa'' [[Adans.]]
+}}
+
+'''''Agrostis''''' es un género de plantas de la familia de las [[Poaceae|poáceas]]<ref name = Poa>{{cita web |url=http://delta-intkey.com/grass/www/agrostis.htm |título=The grass genera of the world: descriptions, illustrations, identification, and information retrieval; including synonyms, morphology, anatomy, physiology, phytochemistry, cytology, classification, pathogens, world and local distribution, and references |fechaacceso=19 de agosto de 2009 |autor=Watson L, Dallwitz MJ. |fecha=2008 |obra=The Grass Genera of the World |fechaarchivo=24 de julio de 2008 |urlarchivo=https://web.archive.org/web/20080724221848/http://www.delta-intkey.com/grass/www/agrostis.htm |deadurl=yes }}</ref> que consta de más de 100 [[especies]] de [[hierba]]s, la mayoría [[Planta perenne|perennes]]. Algunas de ellas se utilizan para praderas de césped. Las flores aparecen en panículos sueltos; cada una de las pequeñas espiguillas contiene una sola flor. Como especie de interés [[pasto (ganadería)|forrajero]] presenta escaso valor nutritivo y son poco productivas. Entre las especies más corrientes destacan ''Agrostis castellana'' y ''Agrostis stolonifera'', esta última muy usada en campos de [[golf]] ya que es muy invasora y crea un tapete perfecto para la práctica de este deporte.
+
+== Identificación ==
+El género ''Agrostis'' se caracteriza por tener panículas más o menos abiertas, con espiguillas pequeñas y pediceladas sobre pedúnculos [[Verticilo|verticilados]] en el eje de la [[inflorescencia]]. [[Gluma]]s más o menos iguales, agudas, apuntadas o aristadas y aquilladas, más largas que las glumillas, y encerrando una sola flor fértil, a menudo con otra rudimentaria. Con [[hoja]]s puntiagudas de color verde azulado, lígula corta y sin aurículas. Tiene [[rizoma]]s bien desarrollados, los [[tallo]]s son rastreros y enraízan en las nudosidades. Son plantas de poca talla y consistencia, la mayoría son anuales, con hojas planas.
+
+El grano, en [[cariópside]], está envuelto en las glumillas y puede tener forma oblonga o [[Elipse|elipsoidea]] y coloración ámbar-oscuro o rojizo.
+
+Las [[semilla]]s son muy pequeñas, un [[gramo]] contiene alrededor de 15&nbsp;000 semillas,<ref>{{Google books|ZnqVVd6lVPYC|Césped: una guía esencial para el cuidado y la renovación del césped de todo ... Escrito por Martha Álvarez|page=98}}</ref> por lo que su recolección resulta complicada y el precio, elevado.
+
+== Distribución y hábitat ==
+Son especies abundantes en los [[pastizal]]es españoles. También se encuentran en el norte de Europa, Argentina, Brasil y Norteamérica. Están adaptadas al período de invierno y resisten bien el frío y el exceso de humedad, motivo por el que suelen desarrollarse en [[Depresión|depresiones]] inundadas, orillas y márgenes de zanjas.
+
+Entre las especies más interesantes en la [[península ibérica]] se encuentran:
+* ''[[Agrostis stolonifera]]'' vive en casi toda España, en altitudes medias, aunque sube hasta el piso montano.
+* ''[[Agrostis castellana]]'' vive en menores altitudes, en toda la mitad oeste de la Península, principalmente en [[Extremadura]], junto a especies del género ''Lollium''.
+* ''[[Agrostis nevadensis]]'' se localiza en [[Sierra Nevada (España)|Sierra Nevada]].
+* ''[[Agrostis alpina]]'' en la [[cordillera Cantábrica]] y [[Pirineos]].
+* ''[[Agrostis rupestris]]'', se encuentra también en pastos [[Zonación Altitudinal#La Cliserie|alpino]]s y subalpinos del norte y centro de la Península.
+
+== Cultivo y necesidades ambientales ==
+
+[[Archivo:Agrostis stolonifera seeds.jpg|thumb|Semillas de ''[[Agrostis stolonifera]]'']]
+Son plantas rústicas capaces de crecer en medios pobres y ácidos. Además resisten bien el exceso de humedad del invierno y es bastante apetecible para el ganado. Proporcionan una cantidad apreciable de material vegetal que no sería posible obtener con especies más exigentes.
+
+Cada especie tiene sus requerimientos específicos, pero de forma general, no se desarrollan en altitudes superiores a los 1000 metros de altitud. El terreno debe estar bien preparado, con abundante tierra fina, debido al pequeño tamaño de sus semillas.
+
+La época más adecuada para su [[siembra]] es a finales de verano o principios de otoño. La temperatura óptima de [[germinación]] oscila entre los 20-30&nbsp;°C. Tarda entre 10 y 15 días en germinar desde la siembra si las condiciones son las adecuadas. Se trata una especie de [[fotoperiodo]] largo, siendo necesarias más de 16 horas de luz al día. Tiene unas necesidades de agua, en términos de ETc anual aproximada, de 1200 mm.
+
+Para la producción de semilla, su período de fructificación puede ser bastante largo, desarrollándose entre abril y septiembre, aunque la mayor cantidad de semilla se puede recoger durante el mes de julio.
+
+== Adversidades del cultivo ==
+
+Es relativamente delicado al ataque de [[hongo]]s [[patógeno]]s, principalmente ''Pythium'' y ''Fusarium roseum''.
+Los tratamientos [[fungicida]]s preventivos deben ser aplicados de forma sistemática en los momentos de mayor riesgo.<ref>{{cita web |título=Conceptos básicos de resistencia a fungicidas |url=https://www.aapresid.org.ar/blog/conceptos-basicos-resistencia-fungicidas |editorial=AAPRESID |idioma=es |fecha=2020-02-04 |fechaacceso=2025-09-23}}</ref>
+
+Son especies poco agresivas al implantarse y tienen un índice de ocurrencia bajo, es decir, poca facilidad de implantación.
+
+Su producción se ve superada en cantidad y calidad por otras especies, por lo que su objetivo no son los pastos productivos sino [[césped]]es ornamentales o deportivos, y en menor grado, revegetaciones.
+
+== Usos y aprovechamientos ==
+
+Las especies espontáneas en los pastizales de la península ibérica son abundantes, aunque de escaso valor nutritivo.
+
+El forraje de ''A. stolonifera'' es poco apetecible por el [[ganado ovino]] y algo más por el [[ganado vacuno|vacuno]], siendo su composición media: agua, 15&nbsp;%; materia seca, 80&nbsp;%; [[proteína]] bruta, 7&nbsp;%; [[grasa]]s, 2&nbsp;%; [[fibra alimentaria|fibra]]s, 25&nbsp;%; [[ceniza]]s, 6,5&nbsp;%. Esta especie es típica en los greens de campos de golf, ya que presenta una superficie vegetal uniforme y baja susceptibilidad de ser degradada.
+
+El género ''Agrostis'' incluye especies que aun no siendo muy productivas, con un correcto [[Abono|abonado]], pueden producir de 2 a 3 cortes anuales de un [[heno|forraje]] que admite una buena [[Henificado|henificación]].
+
+== Taxonomía ==
+El género fue descrito por [[Carlos Linneo]] y publicado en ''[[Species Plantarum]]'' 1: 61. 1753.<ref name = Trop>{{cita web |url=http://www.tropicos.org/Name/40034657 |título= ''Agrostis''|fechaacceso=1 de octubre de 2014 |sitioweb=  Tropicos.org. [[Missouri Botanical Garden]]}}</ref> La [[especie tipo]] es: ''Agrostis canina'' L. 
+;[[Etimología]]:
+''Agrostis'': nombre genérico que deriva del [[idioma griego|griego]] ''agrostis'' = (una planta forrajera, una especie de hierba), cf. ''agros'' = (campo).<ref name = Poa/>
+
+;Híbrido intergenérico:
+* ''Agrostis'' + ''Polypogon'' (×'Agropogon' [[P.Fourn.]]).<ref name = Poa/>
+
+== Referencias ==
+{{listaref}}
+
+==Bibliografía==
+* {{cita publicación |apellidos= San Miguel Ayanz|nombre= Alfonso|año= 2008|título= Gramíneas de interés para la implantación de praderas y la revegetación de zonas degradadas. Ecología y pautas básicas de utilización|publicación=Departamento de Silvopascicultura. E.T.S. Ingenieros de Montes |ubicación=Universidad Politécnica de Madrid |editorial= |issn= |url=http://www2.montes.upm.es/Dptos/Dsrn/SanMiguel/APUNTES_PRESENTACIONES/PASCICULTURA%20Y%20SAF/Gram%C3%ADneas_de_inter%C3%A9s_para_praderas.pdf |fechaacceso= de de 2021}}
+
+* {{cita web|título=Utilización agronómica de gramíneas pratenses de la Cordillera Cantábrica |url=https://www.researchgate.net/publication/242247532_Utilizacion_agronomica_de_gramineas_pratenses_de_la_Cordillera_Cantabrica |apellido= Oliveira Prendes|nombre=José Alberto |fecha=2002 |otros= ResearchGate|idioma= es|sitioweb=Área de Producción Vegetal. Dpto. de Biología de Organismos y Sistemas |fechaacceso= 24 de febrero de 2021}}
+
+{{Control de autoridades}}
+[[Categoría:Agrostis| ]]
+[[Categoría:Plantas descritas por Linnaeus]]
+[[Categoría:Plantas descritas en 1753]]

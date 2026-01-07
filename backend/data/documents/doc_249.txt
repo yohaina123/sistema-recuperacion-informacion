@@ -1,0 +1,18 @@
+El '''bit de redundancia''' es un [[bit]] (o conjunto de ellos) que, a veces, se introducen deliberadamente en la [[Transmisión (informática)|transmisión]] o grabación de información sin ser parte de ésta, pero que sirven para [[Detección y corrección de errores|detectar posibles errores]].
+
+Por ejemplo, si queremos representar cuatro símbolos <code>{1,2,3,4}</code> y hacemos un [[Código fuente|código]] sin [[redundancia]]s, se necesitan dos [[bit]]s para representarlo.
+
+*Si por algún error, obtenemos otro símbolo del [[alfabeto]], no tenemos manera de detectarlo.
+*Si al código anterior le añadimos un bit al final, se podrán detectar algunos [[Error de software|errores]] determinados.
+*Si el bit que hemos añadido lo ponemos a cero, y por un error se produce un cambio en el último bit, se detectaría que ese símbolo recibido es un símbolo inválido.
+
+Por ejemplo si recibimos un <code>001</code> en vez de un <code>000</code>, sabríamos que el símbolo recibido es erróneo puesto que no existe en nuestro alfabeto.
+
+Normalmente el valor del bit o de los bits de redundancia se pone con un valor que sea función de alguno o algunos de los bits anteriores, de forma que ayude a identificar errores de [[comunicación]] en otros bits. Habitualmente esta función es la suma o <code>XOR</code> de todos los bits anteriores.
+
+== Véase también ==
+
+*[[Bit de paridad]]
+
+{{Control de autoridades}}
+[[Categoría:Detección y corrección de errores]]

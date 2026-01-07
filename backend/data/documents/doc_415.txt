@@ -1,0 +1,664 @@
+[[Archivo:Amazing Stories, April 1926. Volume 1, Number 1.jpg|thumb|250px|''[[Amazing Stories (revista)|Amazing Stories]]'', primera [[revista]] estadounidense de ciencia ficción.]]
+'''Ciencia ficción''' es la denominación de uno de los géneros derivados de la literatura de [[ficción]], junto con la [[literatura fantástica]] y la [[Novela de terror|narrativa de terror]]. Algunos autores estiman que el término es una mala traducción del inglés ''science fiction'' y que la correcta es ''ficción científica''.<ref name="Diez 2012">{{cita libro|apellido-editor=Díez|nombre-editor=Julian|título=Antología de la ciencia ficción española 1982 -2002|idioma=español|edición=1ª|año=2003|editorial=Ediciones Minotauro|isbn=84-450-7364-8|página=11|cita=La traducción correcta sería «ficción científica» (o, siguiendo el modelo italiano, «fantaciencia»), pero no cuajó y los hablantes terminaron por optar por la traducción directa, que no supone una definición correcta del género.}}</ref> Nacida como [[literatura de género|género]] en la década de 1920 (aunque hay obras reconocibles muy anteriores) y exportada posteriormente a otros medios, como el [[Cine de ciencia ficción|cinematográfico]], [[historieta de ciencia ficción|historietístico]] y [[Ciencia ficción en la televisión|televisivo]], tiene un gran auge desde la segunda mitad del {{SIGLO|XX||s}} debido al interés popular acerca del futuro que despertó el espectacular avance tanto científico como tecnológico alcanzado durante todos estos años.
+
+Es un género especulativo que relata acontecimientos posibles desarrollados en un marco imaginario, cuya verosimilitud se fundamenta narrativamente en los campos de las [[ciencias físicas]], [[ciencias naturales|naturales]] y [[ciencias sociales|sociales]]. La acción puede girar en torno a un abanico grande de posibilidades ([[Viaje espacial en la ciencia ficción|viajes interestelares]], conquista del espacio, consecuencias de una hecatombe terrestre o cósmica, evolución humana a causa de mutaciones, evolución de los robots, realidad virtual, civilizaciones alienígenas, etc.). Esta acción puede tener lugar en un tiempo pasado, presente o futuro, o, incluso, en tiempos alternativos ajenos a la realidad conocida, y tener por escenario espacios físicos (reales o imaginarios, terrestres o extraterrestres) o el espacio interno de la mente. Los personajes son igualmente diversos: a partir del patrón natural humano, recorre y explota modelos antropomórficos hasta desembocar en la creación de entidades artificiales de forma humana ([[robot]], [[androide]], [[cíborg]]) o en criaturas no antropomórficas.
+
+== Introducción ==
+Entre los estudiosos del género no se ha podido llegar a un consenso amplio sobre una definición formal, siendo este un tema de gran controversia. En general se considera ciencia ficción a los [[cuento]]s o [[historia]]s que versan sobre el impacto que producen los avances [[ciencia|científicos]], [[tecnología|tecnológicos]], [[sociedad|sociales]] o [[cultura]]les, [[presente (tiempo)|presentes]] o [[futuro]]s, sobre la sociedad o los individuos.
+
+{{cita|La ciencia ficción es un género de narraciones imaginarias que no pueden darse en el mundo que conocemos, debido a una transformación del escenario narrativo, basado en una alteración de coordenadas científicas, espaciales, temporales, sociales o descriptivas, pero de tal modo que lo relatado es aceptable como especulación racional.<ref>{{cita web| url = http://www.ciencia-ficcion.com/opinion/op00842.htm | título = ¿Qué es la ciencia ficción?	| nombre = Eduardo | apellidos = Gallego | nombre2 = Guillem | apellidos2 = Sánchez| año = 2003}}</ref>}}
+{{cita|La ciencia ficción es un tipo de ficción no realista que no está basada en fenómenos sobrenaturales.<ref>{{cita libro| título = Teoría de la literatura de ciencia ficción: poética y retórica de lo prospectivo| nombre = Fernando Ángel | apellidos = Moreno | año = 2010 | ISBN = 9788493707576}}</ref>}}
+
+Su nombre deriva de una traducción bastante literal del término en inglés, ya que la traducción apropiada siguiendo las reglas del castellano sería «ficción de/sobre la ciencia» (dos sustantivos, como el nombre original en inglés), y algunos lo llevan a traducir «ficción científica» (sustantivo más adjetivo) pero esto sería en inglés «scientific fiction». Si bien muchos expertos opinan que debería utilizarse este último, ''ficción científica'', el término ya está arraigado a la cultura popular.
+
+El término original en inglés se escribe con un guion de unión cuando ocupa la función de un adjetivo o de un complemento. Por ejemplo: ''science-fiction novel'' (novela de ciencia ficción). Para tales casos, en inglés, puede usarse si se lo desea la abreviatura «sci-fi». Este uso anglosajón del guion ha dado lugar a nuevos malentendidos lingüísticos pues el guion en español aglutina sustantivos donde el segundo modifica al primero,<ref>{{cita DPD|guion}}</ref> es decir, al contrario que en inglés. Por tanto, el uso «ciencia-ficción» en castellano no solo es una falta de ortografía sino que se distancia aún más del significado original en inglés. En español la regla ortográfica del término «ciencia ficción», escrito correctamente siempre sin guion, no es otra que la de la adjetivación del segundo substantivo, como en los términos «hombre lobo» u «hombre rana», escritos siempre sin guion. En castellano también se utilizan las iniciales «CF» para referirse al género.
+
+== Historia de la literatura de ciencia ficción ==
+{{AP|Historia de la ciencia ficción}}
+El término «ciencia ficción» fue acuñado en 1926 por [[Hugo Gernsback]] (por el cual se llaman así los [[Premios Hugo]]) cuando lo incorporó a la portada de una de las revistas de narrativa especulativa más conocidas de los años 1920 en [[Estados Unidos]]: ''[[Amazing Stories (revista)|Amazing Stories]]''. El uso más temprano del mismo parece datar de 1851 y es atribuido a [[William Wilson]],<ref>{{Cita libro|apellidos=Willson|nombre=William|título=A little earnest book upon a great old subject|url=https://archive.org/details/alittleearnestb00wilsgoog/page/n140/mode/2up|fechaacceso=21-09-2024|año=1851|editorial=Darton and Company|ubicación=Holborn Hill|página=139|idioma=inglés|capítulo=X}}</ref> pero se trata de un uso aislado y el término no se generalizó con su acepción actual, hasta que Gernsback lo utilizó de forma consistente (después de hacer un intento previo con el término «scientifiction», el cual no llegó a cuajar).
+
+Es muy posible que hoy se usara la palabra «cientificción», pero Gernsback se vio obligado a vender su primera publicación, que tenía ese nombre. Sin darse cuenta, había vendido los derechos sobre el término y muy a pesar suyo se vio obligado a dejar de usarlo y utilizar en su lugar el término «ciencia ficción».
+
+De modo, que hasta el año 1926 la ciencia ficción no existía como tal. Hasta esa fecha las narraciones que hoy día no dudamos en calificar de ciencia ficción recibían diversos nombres, tales como «viajes fantásticos», «relatos de mundos perdidos», «utopías», o «[[Novela científica |novelas científicas]]».
+
+El canadiense [[John Clute]] denomina a esta época anterior a la eclosión del género ''proto ciencia ficción''.
+
+=== Proto ciencia ficción y ciencia ficción primitiva (1818-1937) ===
+A pesar de la existencia de una proto ciencia ficción francesa que consta de ''Le voyageur philosophe dans un pays inconnu aux habitants de la Terre'' (1761) de [[Daniel Jost de Villeneuve]] y ''El año 2440'' (1771) del prerromántico francés [[Louis-Sébastien Mercier]], e incluso de una española integrada por el ''Viaje estático al mundo planetario'', 1780, de [[Lorenzo Hervás y Panduro]] y el ''Viaje de un filósofo a Selenópolis'' (1804) de [[Antonio Marqués y Espejo]], para muchos (para los anglosajones, sobre todo) la primera obra de ciencia ficción con contenidos similares a los del género, tal y como hoy se entiende, se remonta a 1818, año en que se publica ''[[Frankenstein (novela)|Frankenstein o El moderno Prometeo]]'' de [[Mary Shelley]]. Aunque algunos ven elementos de ciencia ficción en [[leyenda]]s y mitos muchos siglos antes. En la [[mitología griega]], se cuenta que [[Dédalo]], el padre de [[Ícaro]] y constructor del [[Laberinto de Creta]], construyó estatuas de madera que eran capaces de moverse solas, lo que podría ser una idea primitiva del concepto moderno de [[robot]]. Y en el folclore [[judío]] también está presente el mito del [[Golem]]. Incluso el [[viaje a la Luna]] fue objeto de iniciativas literarias antes de 1818. [[Luciano de Samosata]], {{siglo|II||s}}, en una novela corta, ''Historia Verdadera'', relata un viaje a la Luna en un barco arrastrado por una providencial tromba de agua. Sin embargo, las más conocidas primerizas historias de viajes a la Luna son la de [[Cyrano de Bergerac]], en el {{siglo|XVII||s}}, y la del [[Barón de Münchhausen]], {{siglo|XVIII||s}}. Sin embargo, [[Carl Sagan]] e [[Isaac Asimov]] coinciden en que ''[[Somnium]]'' (1634) de [[Johannes Kepler]] es el primer relato de ciencia ficción como tal. ''Somnium'' describe a un aventurero que viaja a la Luna y muestra la preocupación de Kepler por el tema de cómo se verían los movimientos de la Tierra desde la Luna. Un siglo antes, [[Juan Maldonado (humanista)|Juan Maldonado]], publicaría una obra de idéntico nombre y partes de la trama que Kepler en 1541, posiblemente la obra de Kepler se publicará póstumamente por acusaciones de plagio.
+
+[[Archivo:Cyrano Sonne.jpg|thumbnail|Ilustración de ''L’histoire comique contenant les états et empires du soleil'' de Cyrano de Bergerac.]]
+
+Habrá algunos que cuestionen la calificación de estas obras como ciencia ficción (ni siquiera como proto ciencia ficción). El propio [[John Clute]] excluye la obra de [[Cyrano de Bergerac|Bergerac]] frente a otros que consideran que ''Otros Mundos'' es auténtica ciencia ficción, ya que a pesar de estar escrito en tono de comedia recurre a los términos científicos de la época. En cualquier caso, cualquiera de estos clásicos cuentos heredan gran parte del espíritu del [[racionalismo]] [[René Descartes|cartesiano]] del {{siglo|XVII||}} que sentó las bases de la ciencia moderna.
+
+Resulta difícil establecer límites. Clute, en su enciclopedia ilustrada, pone en duda la existencia del género antes de finales del {{siglo|XVII||s}} pero cita como precursor a [[Tomás Moro]]; que en su más famosa obra, ''[[Utopía (Tomás Moro)|Utopía]]'' (1516), describe en forma de narración una sociedad perfecta que reside felizmente en la isla Utopía.
+
+Sin embargo, como se comenta más arriba, casi todos los expertos reconocen que la obra que supuso un antes y un después en la concepción de la literatura de ficción científica fue la obra de Shelley.
+
+Los primeros años tras la aparición de ''Frankenstein'' dieron pocos frutos. Se puede destacar quizá otra de las obras de [[Mary Shelley|Shelley]] como ''El último hombre''.
+
+En la década de 1830, el estadounidense [[Edgar Allan Poe]] anticipó igualmente la narrativa de ciencia ficción (o ficción científica) en relatos como ''[[La incomparable aventura de un tal Hans Pfaall]]'', ''[[El poder de las palabras]]'', ''[[Revelación mesmérica]]'', ''[[La verdad sobre el caso del señor Valdemar]]'', ''[[Un descenso al Maelström]]'', ''[[Von Kempelen y su descubrimiento]]'', etc.<ref>{{cita libro| título = La ciencia ficción de Edgar Allan Poe| otros = Trad. y notas de Julio Gómez de la Serna| editorial = Ultramar| ubicación = Barcelona| año = 1985}}</ref> Dichos relatos reúnen algunos de los elementos primitivos de la ciencia ficción, como el [[mesmerismo]] y los viajes en globo —muy en boga en aquella época— y la especulación cosmológica, también presente en su visionario ensayo ''[[Eureka (ensayo)|Eureka]]'', en el cual parecen describirse los [[agujeros negros]] y algo parecido al [[Big Crunch]] (''op. cit''. p. 11).
+
+Posteriormente, en la década de 1850 aparece el que probablemente pasa por ser uno de los autores más prolíficos del {{siglo|XIX||s}} en el campo de las aventuras de corte científico: [[Julio Verne]], quien en 1863 publicó su primera obra con contenido de ficción científica: ''[[Cinco semanas en globo]]''. La aparición de esta obra supone un hito. A partir de su publicación, este género empieza a transformar sus intenciones. La ciencia subyacente pasa de ser un motivo de inquietud o de preocupación por lo desconocido, a ser un soporte de historias de aventuras y descubrimientos.
+
+==== Ciencia ficción primitiva ====
+===== Europa =====
+[[Archivo:War-of-the-worlds-tripod.jpg|thumb|Ilustración de un [[Máquina de guerra (La guerra de los mundos)|trípode]] realizada por Alvim Corréa para la edición francesa de 1906 del clásico de [[H.G. Wells]] ''[[La guerra de los mundos (novela)|La guerra de los mundos]]''.]]
+La rama europea de la ciencia ficción comenzó propiamente a finales del {{siglo|XIX||s}} con las [[Novela científica |novelas científicas]] de [[Julio Verne]] (1828-1905), cuya ciencia se centraba más bien en invenciones, así como con las novelas de crítica social con orientación científica de [[H. G. Wells]] (1866-1946). Sin embargo, aunque Wells suele ser reconocido como el gran iniciador del género, Roger Luckhurst demuestra que solo fue el más influyente de una corriente que comenzó pocos años antes.
+
+Wells y Verne rivalizaron en la primitiva ciencia ficción. Los relatos y novelas cortas con temas fantásticos aparecieron en las publicaciones periódicas en los últimos años del {{siglo|XIX||s}}, y muchos de ellos emplearon ideas científicas como una excusa para lanzarse a la imaginación. Aunque es más conocido por otros trabajos, [[Arthur Conan Doyle]] también escribió ciencia ficción. El único libro en el que [[Charles Dickens]] se aventura en el territorio de la especulación científica y los extraños misterios de la naturaleza (en contraposición a los claramente sobrenaturales fantasmas de Navidad) fue en su novela ''Bleak House'' (1852) en la que uno de sus personajes muere por «[[combustión humana espontánea]]». Dickens investigó casos registrados de tal efecto antes de escribir sobre el tema para ser capaz de contestar a los escépticos que se escandalizaran con su novela.
+
+El siguiente gran escritor británico de ciencia ficción tras H. G. Wells fue [[John Wyndham]] (1903-1969). A este autor le gustaba referirse a la ciencia ficción con el nombre de «fantasía lógica». Antes de la [[Segunda Guerra Mundial]] Wyndham escribió exclusivamente para las revistas ''pulp'', pero tras la contienda se hizo famoso entre el público en general, más allá de la estrecha audiencia de los [[fan]]es de la ciencia ficción. La fama le vino de la mano de sus novelas ''[[El día de los trífidos]]'' (1951), ''El [[kraken]] acecha'' (1953), ''Las crisálidas'' (1955) y ''[[Los cuclillos de Midwich]]'' (1957).
+
+Fuera del ámbito anglosajón hay que destacar la figura de [[Karel Čapek]], introductor del término [[robot]] en su [[obra teatral]] ''[[R.U.R. (Robots Universales Rossum)|R.U.R.]]'' y creador del clásico de la ciencia ficción ''[[La guerra de las salamandras]]'' en 1937.
+
+Mucho tiempo antes de que la novela de [[H.G. Wells]], [[La máquina del tiempo]], viera la luz, el escritor [[Enrique Gaspar]] ya había publicado una novela sobre viajes temporales. De su imaginación nació ''El Anacronópete'', que podría ser considerada como la primera novela en la que una máquina del tiempo aparece como elemento central. Editada en Barcelona a principios de 1887. No obstante, a finales del {{siglo|XIX||s}} y principios del {{siglo|XX||s}}, numerosos escritores de prestigio escriben relatos, novelas y obras de teatro de ciencia ficción, como por ejemplo [[Miguel de Unamuno]], [[Azorín]], [[Vicente Blasco Ibáñez]], [[Agustín de Foxá]], [[Ramiro de Maeztu]] o [[Jardiel Poncela]]. Muchos de estos relatos fueron publicados en una antología por Santiáñez-Tió e incluso se van editando poco a poco textos inéditos o de difícil acceso.
+
+===== América =====
+{{AP|Ciencia ficción en Venezuela|Ciencia ficción en Ecuador|Ciencia ficción en Costa Rica|Ciencia ficción en Colombia|Ciencia ficción en Perú}}
+El primer antecedente de la ciencia ficción en América Latina (y en todo el continente americano) lo escribió el fraile [[Orden Franciscana|franciscano]] [[Manuel Antonio de Rivas]] a finales del {{siglo|XVII||s}}, en [[Mérida (México)|Mérida]], [[Yucatán]]. Se trata de ''Sizigias y cuadraturas lunares'', un librito de once folios que narra un viaje a la luna.<ref name=":2">{{Cita publicación|título=The Birth of Science Fiction in Spanish America|apellidos=Dziubinskyj|nombre=Aaron|fecha=2003|publicación=Science Fiction Studies|volumen=30|número=1|páginas=21-32|idioma=Inglés}}</ref><ref name=":3">{{Cita libro|apellidos=Trujillo Muñoz|nombre=Manuel|enlaceautor=|título=Biografías del futuro: La ciencia ficción mexicana y sus autores|url=https://books.google.es/books?id=gJ759gS-u18C&pg=PA27&lpg=PA27&dq=manuel+antonio+de+rivas&source=bl&ots=PwyE35PS3P&sig=ACfU3U3OFUVXN_7b4IA8JGLimoNsvbh9mg&hl=es&sa=X&ved=2ahUKEwih9q7WtNnoAhVTC2MBHT0aDYM4ChDoATACegQIBxAB#v=onepage&q=manuel%20antonio%20de%20rivas&f=false|fechaacceso=|año=2000|editorial=Universidad Autónoma de Baja California|isbn=970-9051-21-0|editor=|ubicación=|página=|idioma=|capítulo=Manuel Antonio de Rivas: El fraile fundador|páginas=27-32}}</ref>
+
+Luego, a mediados de {{siglo|XIX||s}}, surgen autores ligados al romanticismo que incursionan en la ciencia ficción, como [[Sebastián Camacho y Zulueta]] en México, [[Juan Vicente Camacho]] y [[Nicanor Bolet Peraza]] en Venezuela, [[Eduardo Ladislao Holmberg]] y [[Leopoldo Lugones]] en Argentina, [[Francisco Campos Coello]] en Ecuador, o [[Máximo Soto Hall]] en Guatemala.<ref name=":1">{{Cita publicación|url=https://dialnet.unirioja.es/servlet/articulo?codigo=7701527|título=La ciencia ficción en Venezuela: orígenes y realizaciones (1861-1955)|apellidos=Sandoval|nombre=Carlos|fecha=2020|publicación=Historia de la ciencia ficción Latinoamericana,  Vol. 1, 2020 (Desde los orígenes hasta la modernidad), ISBN 978-84-9192-177-6, págs. 417-443|editorial=Iberoamericana Vervuert|páginas=417–443|fechaacceso=2023-06-13}}</ref>
+
+Será a principios del {{siglo|XX||s}} cuando el género conocerá un auge con obras como ''Guayaquil: novela fantástica'' (1901) de [[Manuel Gallegos Naranjo]], ''Granja blanca'' (1904) de ''[[Clemente Palma]],'' ''[[La tienda de muñecos]]'' (1927) de [[Julio Garmendia]], ''Una triste aventura de catorce sabios'' (1928) [[José Félix Fuenmayor]], ''[[La galera de Tiberio]]'' (1932) de [[Enrique Bernardo Núñez]], ''El regreso de Eva'' (1933) de [[Pepe Alemán]], o los cuentos de [[Pablo Palacio]]. Posteriormente, conocerá su consolidación a mediados del {{siglo|XX||s}} con autores como [[Hugo Correa]], [[Oscar Hurtado]], [[Adolfo Bioy Casares]], [[Angélica Gorodischer]], [[José Balza]], [[Luis Britto García]].<ref name=":1" /><ref name="Burgos">BURGOS LOPEZ, Campo (2000), La narrativa de ciencia ficción en Colombia, en: Literatura y Cultura, Narrativa colombiana del siglo XX, vol. 1, Ministerio de Cultura</ref>
+
+En los Estados Unidos el género puede remontarnos a [[Mark Twain]] y su novela ''[[Un yanqui en la corte del rey Arturo]]'', una novela que exploraba términos científicos aunque fueran enmarcados en una ficción caballeresca. Mediante el recurso a la «transmigración del alma» y la «transposición de épocas y cuerpos» el yankee de Twain es transportado hacia atrás en el tiempo y arrastra consigo todo el conocimiento de la tecnología del {{siglo|XIX||s}}. Los resultados son catastróficos, ya que la caballeresca aristocracia del rey Arturo se ve pervertida por el notable poder de destrucción que ofrecen máquinas como las ametralladoras, los explosivos y el alambre de espino.
+
+{{caja de cita|'''Ciencia ficción '''<br /> «Narraciones en las que se habla de viajes interplanetarios». |<small> [[Michel Butor]].</small>}}
+
+Otro autor que escribió algunas historias de este tipo es [[Jack London]]. El autor de las novelas de aventuras en el salvaje Yukon, Alaska, y el Klondike, también escribió historias sobre extraterrestres (''The Red One''), sobre el futuro (''[[El talón de hierro]]'') o sobre los conflictos del futuro (''La invasión sin precedentes''). También escribió una historia sobre la invisibilidad y otra sobre un arma de energía para la que no existía defensa alguna. Estas historias impactaron en el público estadounidense y comenzaron a perfilar algunos de los temas clásicos de la ciencia ficción.
+
+Pero el autor estadounidense que mejor simboliza el nacimiento en Estados Unidos de la ciencia ficción como género de masas es [[Edgar Rice Burroughs]] quien, poco antes de la Primera Guerra Mundial, publicó ''[[Una princesa de Marte|Bajo las lunas de Marte]]'' (1912) en varios números de una revista especializada en aventuras. Burroughs siguió publicando en este medio durante el resto de su vida, tanto fantasía científica como historias de otros géneros (misterio, horror, fantasía y, cómo no, su personaje más conocido: Tarzán); pero, las historias de [[John Carter]] (ciclo de Marte) y [[Carson Napier]] (ciclo de Venus), aparecidas en aquellas páginas, hoy día se consideran joyas de la ciencia ficción más temprana.
+
+{{caja de cita|'''Ciencia ficción '''<br /> «Ciencia ficción es todo lo que los editores publican bajo la etiqueta ‘ciencia ficción’». |<small> [[Norman Spinrad]].</small>}}
+
+No obstante, el desarrollo de la ciencia ficción estadounidense como género literario específico hay que retrasarlo hasta 1926, año en el que [[Hugo Gernsback]] funda ''[[Amazing Stories (revista)|Amazing Stories]]'', creándose la primera revista dedicada exclusivamente a las historias de ciencia ficción. Por otra parte, dado que como es bien conocido, fue él quien eligió el término ''scientifiction'' para describir a este género incipiente, el nombre de Gernsback y el vocablo al que dio origen han quedado unidos para la posteridad. Las historias que se publicaban en esta y otras exitosas revistas ''[[Pulp (revista)|pulp]]'' (''[[Weird Tales]]'', ''Black Mask''...), no gozaban del aval de la crítica seria, que en su mayoría las consideraban sensacionalismo literario, sin embargo fue en estas revistas, que mezclaban a partes iguales la fantasía científica con el terror, donde empezaron a brillar algunos de los grandes nombres del género, como [[Howard Phillips Lovecraft]], [[Fritz Leiber]], [[Robert Bloch]], [[Robert E. Howard]], etc. Todo ello atrajo a muchos lectores a las historias de especulación científica propiamente dicha.
+
+=== La Edad de Oro (1938-1950) ===
+{{AP|Edad de Oro de la ciencia ficción}}
+Con el surgir en 1938 del editor [[John W. Campbell]] y su actividad en la revista ''[[Astounding Science Fiction]]'' (fundada en 1930) y con la consagración de los nuevos maestros del género: [[Isaac Asimov]], [[Arthur C. Clarke]] y [[Robert A. Heinlein]], la ciencia ficción empezó a ganar estatus como género literario, especialmente con este último, que fue el primer autor que consiguió que se editaran historias del género en publicaciones más generales, y fue también el que le dio mayor madurez al género e influyó poderosamente en su desarrollo posterior.
+
+Las incursiones en el género de autores que no se dedicaban exclusivamente a la ciencia ficción también generaron un mayor respeto hacia el mismo; cabe destacar [[Karel Čapek]], [[Aldous Huxley]], [[C. S. Lewis]] y en castellano [[Adolfo Bioy Casares]] y [[Jorge Luis Borges]].
+
+Después de la [[Segunda Guerra Mundial]] se produce una transición del género. Es la época en la que los cuentos empiezan a ser desplazados por las novelas y los argumentos ganan en complejidad. Las revistas mostraban llamativas portadas con monstruos de ojos de mosca y mujeres medio desnudas, dando una imagen atrayente para lo que era su público principal: los [[adolescencia|adolescentes]].
+Se fundan nuevas revistas: hasta 15 nuevas publicaciones en un solo año; y alguna incluso atraviesa el océano Atlántico como la francesa ''Galaxie'' (prima hermana de la estadounidense ''[[Galaxy Science Fiction|Galaxy]]'' que empieza a publicarse el año 1950), pero ahora el género empieza a salir del terreno exclusivo del ''pulp''.
+
+=== La Edad de Plata (1951-1965) ===
+[[Archivo:Helmuth Ellgaard 1953.jpg|thumb|Aviones despegando desde una plataforma en la estratosfera. Ilustración de 1953 para un periódico realizada por [[Helmuth Ellgaard]].]]
+Posiblemente, el que puede tal vez considerarse como primer título notable de la posguerra no fue escrito por un autor habitualmente catalogado como escritor de ciencia ficción y, de hecho, el libro ni siquiera fue catalogado como tal por su editor; pero sin duda lo es, y le dio a su autor fama mundial; nos referimos a ''[[1984 (novela)|1984]]'' (1948) de [[George Orwell]]. Pero la mejor tarjeta de visita del período de los años 1950 es su interminable lista de escritores que han sido la columna vertebral del género hasta casi finales de siglo: [[Robert A. Heinlein]], [[Isaac Asimov]], [[Clifford D. Simak]], [[Arthur C. Clarke]], [[Poul Anderson]], [[Philip K. Dick]], [[Ray Bradbury]], [[Frank Herbert]], [[Stanislav Lem]] y muchos otros.
+
+En cuanto a los títulos, de esta época son libros que hoy son considerados clásicos: ''[[Crónicas marcianas (libro)|Crónicas marcianas]]'' o ''[[Fahrenheit 451]]'' de [[Ray Bradbury]], ''[[Mercaderes del espacio]]'' de [[Frederik Pohl]] y [[Cyril M. Kornbluth]], ''[[Más que humano]]'' de [[Theodore Sturgeon]]; sin olvidar ''[[El fin de la Eternidad]]'' de [[Isaac Asimov]], y ''[[Lotería solar]]'' o ''[[El hombre en el castillo]]'' de [[Philip K. Dick]]. Algunas de ellas serían adaptadas al cine o la televisión; ''[[La naranja mecánica]]'' de [[Anthony Burgess]] es un buen ejemplo de ello. También es en esta época cuando empiezan a otorgarse los [[Premio Hugo|premios Hugo]], cuya primera edición fue en 1953.
+
+En realidad, pese a que desde el punto de vista académico se ha venido en calificar como «edad de oro» a la etapa comprendida entre los años 1938 y 1950, para muchos, esta época debería extenderse unos quince años.
+
+Otra novela importante de este período es ''[[Dune]]'' (1965) de [[Frank Herbert]].
+
+=== La Nueva Ola ===
+{{AP|Nueva ola (literatura)|l1=Nueva ola literaria}}
+
+Los años transcurridos entre 1965 y 1972 son el período de mayor experimentación literaria de la historia del género. En Reino Unido, se puede asociar con la llegada de [[Michael Moorcock]] a la dirección de la revista ''[[New Worlds]]''. Moorcock, entonces un joven de 24 años, dio espacio a las nuevas técnicas ejemplificadas en la literatura de [[William Burroughs]] y [[J.G. Ballard]]. Los temas empezaron a distanciarse de los tan manidos robots e imperios galácticos de las edades de oro y plata de la ciencia ficción, centrándose en temas hasta entonces inexplorados: la consciencia, los mundos interiores, relativización de los valores morales, etcétera.
+
+En Estados Unidos, los ecos de los cambios experimentados en el panorama británico tuvieron su reflejo. Autores como [[Samuel R. Delany|Samuel Ray Delany]], [[Judith Merril]], [[Fritz Leiber]], [[Roger Zelazny]], [[Philip K. Dick]], [[Ursula K. Le Guin|Ursula K. LeGuin]], [[Philip José Farmer]] y [[Robert Silverberg]], representan la esencia de las nuevas vías de este género literario.
+
+=== El ciberpunk ===
+{{AP|Ciberpunk}}
+
+En la década de 1980 las [[computadora]]s cada vez más ubicuas y la aparición de las primeras redes informáticas globales dispararon la imaginación de jóvenes autores, convencidos de que tales prodigios producirían profundas transformaciones en la sociedad. Este germen cristalizó principalmente a través del llamado movimiento [[ciberpunk]], un término que aglutinaba una visión pesimista y desencantada de un futuro dominado por la tecnología y el [[capitalismo]] salvaje con un ideario «[[punk]]» rebelde y subversivo, frecuentemente [[Anarquismo|anarquista]]. Una nueva generación de escritores surgió bajo esta etiqueta, encabezados por [[William Gibson]], [[Bruce Sterling]] y [[Neal Stephenson]].
+
+=== Postciberpunk ===
+{{AP|Postciberpunk}}
+
+A principios de la década de 1990 ocurrió un cambio significativo en la literatura de ciencia ficción. Autores antes plenamente ciberpunk o que nunca habían pertenecido a esa corriente, comenzaron a rechazar explícitamente los clichés de dicho género, y de paso, a considerar a la tecnología con una visión más positiva. Es notorio que esto ocurría casi al mismo tiempo que se daba la acelerada introducción de las [[computadora]]s e [[Internet]] en la vida cotidiana. Conforme los autores empezaron realmente a usar las computadoras y la red global, sus opiniones y obras empezaron a cambiar y a rechazar la rebeldía y exaltación de la marginalidad del ciberpunk.
+
+En las novelas postciberpunk, es mucho más frecuente que los protagonistas sean integrantes respetables de sus comunidades: científicos, militares, policías e incluso políticos. Aun en el caso de personajes más marginales, su interés suele residir en mantener o mejorar el ''statu quo'', no en destruirlo, tal y como era lo típico en el ciberpunk; y cuando no lo hacen, suelen ser los antagonistas.
+
+La primera novela etiquetada como postciberpunk es ''[[Snow Crash]]'' (1992) de [[Neal Stephenson]]. Además de Stephenson, han sido etiquetados como postciberpunk autores tan dispares como [[Nancy Kress]], [[Greg Egan]], [[Tad Williams]], [[Charles Stross]] o [[Richard Morgan]].
+
+=== Subgéneros contemporáneos ===
+En épocas recientes, a la ciencia ficción se le han agregado varios subgéneros cuyos nombres usan también el postfijo «punk». Esto por analogía con el «ciberpunk», que es ciencia ficción centrada en la cibernética. Estos subgéneros responden en ocasiones a impulsos estilísticos de los autores, o a la demanda de los lectores y espectadores, pidiendo más obras con el mismo estilo de ciertas obras originales. Entre estos subgéneros están:
+* El [[Steampunk]], o ciencia ficción centrada en la presencia anacrónica de ciertas tecnologías avanzadas basadas en, o coexistiendo con el [[motor a vapor]], y situadas durante la [[Revolución Industrial]] y la [[época victoriana]].
+* El [[Biopunk]], donde la ficción se centra en el impacto de grandes avances de la [[biotecnología]]. Pudiendo situarse tanto en el futuro, presente o en un pasado anacrónico. Ejemplos de obras de este estilo son el filme [[Gattaca]], o la saga de videojuegos [[Bioshock]].
+* El [[Retrofuturismo]], que retoma en tono serio o irónico, el entusiasmo por el futuro y la imaginería optimista de los años 1930, 1940 y 1950, ejemplos de este género serían obras como [[Sky Captain y el mundo del mañana]].
+* El [[Solarpunk]], es fundamentalmente un ciencia [[ficción climática]], con una estética que enverdece las ciudades, y una organización social comunitaria.
+
+== La ciencia ficción en otros medios ==
+=== En las revistas ===
+[[Archivo:Amazing Stories Quarterly 1928 Spring.jpg|thumb|Portada de la revista ''Amazing Stories'' (1928).]]
+La ciencia ficción está ineludiblemente ligada a las revistas. La propia expresión ''ciencia ficción'' apareció en una de ellas. Probablemente, la primera revista periódica con algunos cuentos de este género (todavía sin nombre oficial) se podría considerar ''[[Argosy|The Argosy]]'' 1896. No obstante, ''The Argosy'' no era una revista exclusivamente dedicada a las historias fantásticas con contenido científico. Otra revista temprana fue ''[[Argosy|All Story]]'', que comenzó a publicarse en 1911; en ella aparecieron la mayoría de los cuentos de Edgar R. Burroughs de fantasía científica.
+
+Sin embargo, las dos revistas precursoras más famosas no llegarían hasta la década de 1920; en 1923 empezó a publicarse ''[[Weird Tales]]'' (cuya versión española se llamó ''Narraciones Terroríficas''), y 1926, año en el que [[Hugo Gernsback]] acuñó el término con el que definitivamente se conocería el género para la otra de las dos «precursoras oficiales»: ''[[Amazing Stories (revista)|Amazing Stories]]''. ''Amazing'' fue la primera de todas ellas en dedicarse de forma exclusiva a la ficción de corte científico y tuvo una larga trayectoria. Sus primeras historias eran principalmente reimpresiones de obras de Poe, Wells y Verne; pero también se publicaron relatos inéditos de gente como Burroughs y Merrit. ''Amazing'' se puede considerar como la revista más influyente durante muchos años y un punto de referencia durante todo el curso de su existencia. En 1980, tras su última etapa bajo la edición de [[Kim Mohan]], la revista dejó de publicarse y, aunque varios editores han intentado resucitarla desde entonces, actualmente se puede considerar fuera de circulación.
+
+En 1930 surgió otra de las revistas clásicas que todos los historiadores incluyen en su relación de publicaciones de la «edad de oro», ''[[Analog Science Fiction and Fact|Astounding Stories]]'', la que más tarde sería reeditada por [[John W. Campbell]] como ''Astounding Science Fiction'' (1938) y que finalmente derivaría en la actual ''Analog Science Fiction and Fact'' (1960) y en la que escribieron los grandes escritores del género de aquellos días, entre los que se incluyen a Isaac Asimov, Robert A. Heinlein y Poul Anderson. ''Astounding/Analog'' (también conocida por sus siglas ''ASF'') es considerada una revista de corte más «cientificista» que otras, siendo una de las publicaciones esenciales desde sus inicios hasta el presente. En 1971, tras la muerte de Campbell, ''[[Analog]]'' pasó a ser editada por [[Ben Bova]], también conocido por ser el valedor de Orson Scott Card y aquel que lo lanzó a la fama. Desde 1978 la edita Stanley Schmidt.
+
+En 1949 empezó a publicarse otra revista que tiene en su haber la mayor serie de colaboraciones (en este caso ensayos científicos) de Isaac Asimov, un total de 399 colaboraciones mensuales a lo largo de 33 años. Se trata de ''[[The Magazine of Fantasy & Science Fiction]]''. Esta revista fue primeramente editada por Antony Boucher, y su editor actual, Gordon van Gelder, mantiene una revista de gran calidad literaria. En sus páginas se han publicado clásicos como ''Flores para Algernon'' de Daniel Keyes.
+
+Otra de las revistas que no podíamos dejar de mencionar es ''[[Galaxy Science Fiction|Galaxy]]'' (1950). Inicialmente editada por Horace Leonard Gold tiene en su haber las mejores críticas literarias gracias a la aceptación del público de un género que empezaba a consagrarse fuera de los círculos del ''pulp''. Con ver la lista de autores que publicaron en su primer número podemos hacernos una idea de su calidad y empuje: Clifford D. Simak, Theodore Sturgeon, Fritz Leiber o [[Isaac Asimov]]. Esta revista llegó a publicarse en Europa (en Francia y Alemania), tuvo cierto éxito durante casi treinta años hasta que en 1980 dejó de publicarse. A principio de los años 1990 el hijo de su fundador retomó la publicación de ''Galaxy'', pero finalmente la empresa terminó de forma infructuosa en 1995.
+
+El género está en alza. Todos los años aparecen nuevas revistas. Algunas intentan aprovechar el tirón publicitario de un nombre conocido para entrar en un mercado muy competitivo. Es, por ejemplo, el caso de ''[[Asimov's Science Fiction]]'' que empezó a publicarse en 1977 bajo la dirección del propio [[Isaac Asimov]] y con [[George H. Scithers]] como editor. Este hecho, no obstante, no tiene porqué restar calidad a estas empresas y, por ejemplo, las historias publicadas en ''Asimov's'' han sido galardonadas con frecuencia con premios Hugo y Nébula.
+
+También en español, llegaron a publicarse algunas revistas clásicas, como la anteriormente mencionada ''Narraciones''. Aunque también hubo iniciativas puramente autóctonas. De ellas, la más conocida comenzó su vida en 1968. Se trata de ''[[Nueva Dimensión]]'' (''ND''), fundada por [[Domingo Santos]], y estuvo en circulación hasta 1983, habiendo obtenido durante esos años varios premios internacionales. Otra revista, esta mucho más moderna, con cierto renombre es ''Gigamesh'', que empezó a publicarse en 1991; no obstante, nunca ha llegado a tener la repercusión literaria de ''ND''. Tras varias publicaciones sin periodicidad alguna ha dejado también de publicarse. También la revista ''Galaxia'', que bajo la dirección de [[León Arsenal]], obtuvo en 2003 el premio a la mejor publicación de literatura fantástica, concedido por la Sociedad Europea de Ciencia ficción. Como vemos, muchas revistas han sufrido una trayectoria muy irregular, con sucesivas resucitaciones y desapariciones, hecho que ha impedido que lleguen a ser conocidas de forma extensa. Volvió a aparecer durante un tiempo una de estas últimas: ''Asimov Ciencia Ficción'' (versión española de su homónima estadounidense), pero cerró definitivamente al cabo de unos pocos años. Ninguna de las importaciones de la célebre revista estadounidense en España ha tenido éxito.
+
+Ya en los últimos años, ha aparecido el magazín en línea ''[http://www.scifiworld.es/ Scifiworld Magazine]'' que dedicado principalmente al género fantástico en el medio audiovisual informa cada mes de las novedades del género junto a artículos de diversa índole. A partir de julio de 2006, la revista pasa a formar parte de la cadena de televisión [[Sci Fi]] y pasa a llamarse ''scifi.es''. Otras publicaciones digitales han sido Revista Exégesis, surgida en el 2009 y especializada en el cómic de ciencia ficción; y en el género de cuento figura [[Axxón]] (una de las más antiguas revista digitales de ciencia ficción, originada en 1989).
+
+También en 2006, la A.C. [[Xatafi (asociación)|Xatafi]] comienza la publicación digital de la revista ''Hélice: reflexiones críticas sobre ficción especulativa''. Desde entonces ha mantenido una regularidad notable con un considerable éxito. Esta revista ha sido la primera en plantear una dignificación del género en España mediante estudios y críticas de mayor nivel, entre la difusión y el academicismo, con una consideración profesional de la figura del crítico. Ganó el premio Ignotus de la AEFCFT a la mejor revista publicada en 2007.
+
+En 2008 también la A.C. Xatafi publicó el primer número digital de ''Artifex'', revista de cuentos de género que recoge el relevo de la edición en papel. Su precursora, tras pasar por varios formatos, se ha mantenido durante años como el referente para la publicación de relatos de ciencia ficción en España.
+
+2008 es también el año en el que aparece la versión impresa de ''Scifiworld Magazine'', independizados ya del canal SyFy, y que hasta el momento ha sobrepasado los 40 números convirtiéndose en la revista más longeva en España dedicada a la ciencia ficción, la fantasía y el terror en la cultura y el entretenimiento.
+
+En 2009 nace ''[https://webs.ucm.es/BUCM/revcul/sci-fdi Sci-FdI]'', revista creada en la Facultad de Informática de la Universidad Complutense y dedicada única y exclusivamente al género de la ciencia ficción. La revista está centrada especialmente en relatos cortos, pero también incluye ensayos y algunas entrevistas, así como reseñas e introducciones de nuevos libros.
+
+=== En el cine ===
+{{AP|Cine de ciencia ficción}}
+
+El género de la ciencia ficción ha estado presente en el cine bien mediante la adaptación de cuentos y novelas, bien mediante la producción de películas con guiones especialmente creados para la pantalla. El cine de ciencia ficción se ha utilizado en ocasiones para la crítica de aspectos políticos o sociales y para la exploración de cuestiones filosóficas como la propia definición del ser humano.
+
+El género ha existido desde los comienzos del [[cine mudo]], cuando el ''[[Viaje a la Luna]]'' (1902) de [[Georges Méliès]] asombró a su audiencia con sus efectos fotográficos. Desde la década de 1930 hasta la de 1950, el género consistía principalmente en películas [[Cine Serie B|de serie B]] de bajo presupuesto. Tras el hito de [[Stanley Kubrick]] de ''[[2001: A Space Odyssey (película)|2001: A Space Odyssey]]'' (1968), el cine de ciencia ficción fue tomado más en serio. A finales de la década de 1970, películas de presupuesto alto con [[efectos especiales]] se convirtieron en populares entre la audiencia. Películas como ''[[Una nueva esperanza|Star Wars]]'' o ''[[Close Encounters of the Third Kind]]'' allanaron el camino de éxitos de ventas en las siguientes décadas como ''[[Alien: el octavo pasajero]]'' (1979), ''[[E.T., el extraterrestre]]'' (1982), ''[[Blade Runner]]'' (1982), ''[[Back to the Future|Volver al futuro]]'' (1985), ''[[Hombres de negro (película)|Hombres de negro]]'' (1997) y ''[[El quinto elemento]]'' (1997).
+
+=== En la televisión ===
+{{AP|Ciencia ficción en la televisión}}
+[[Archivo:Leonard Nimoy William Shatner Star Trek 1968.JPG|thumb|[[Leonard Nimoy]] y [[William Shatner]], protagonistas de la serie original de [[Star Trek: La serie original|Star Trek]]]]
+
+La ciencia ficción apareció primeramente en [[televisión]] durante la época de oro de la ciencia ficción, primero en [[Reino Unido]] y después en los [[Estados Unidos]]. Los [[efectos especiales]] y otras técnicas de producción permiten que los creadores presenten una imagen viviente de un mundo imaginario que no se limita a la realidad; esto hace de la televisión un medio excelente para la ciencia ficción, que a su vez contribuye a su popularidad de esta forma.
+
+Debido a su modo de presentación visual, la televisión emplea mucha menos exposición que los libros para explicar los apuntalamientos de la puesta de ficción. Como resultado, la definición y los límites del género son observados de una forma menos estricta que en los medios impresos. Como el costo de crear un programa de televisión es relativamente alto en comparación con el costo de escribir e imprimir libros, los programas de televisión están obligados a atraer a una audiencia mucho mayor que la ficción impresa. Algunos escritores y lectores creen que un efecto de mínimo común denominador le resta calidad de la ciencia ficción en televisión, en relación con los libros.
+
+Al debilitarse los límites del género, los guionistas y espectadores deben utilizar estándares más inclusivos que los autores y lectores, de tal modo que en muchos contextos se considera que la categoría de ciencia ficción en televisión incluye a todos los géneros especulativos, entre ellos el de fantasía y el de terror. En Reino Unido, a este grupo se le llama «telefantasía».
+
+Los ejemplos más famosos y duraderos sobre trabajos en este campo son [[Doctor Who]], [[Star Trek]], [[Battlestar Galactica|Galáctica]] y [[Stargate]], aunque muchas otras series han atraído audiencias grandes y pequeñas durante décadas.
+
+=== En la historieta ===
+{{AP|Historieta de ciencia ficción}}
+
+La historieta o cómic de ciencia ficción constituye uno de los géneros más importantes en los que puede dividirse la producción [[historietística]]. Los años 1970 y 1980 fue el momento de mayor auge de la ciencia ficción en este medio, que popularizó el género entre millones de lectores. Las historietas ofrecieron las escenas más acertadas de la navegación interestelar, de los [[Alunizaje (Luna)|alunizajes]], de las [[Bomba atómica|bombas atómicas]] o de las sociedades hiperindustrializadas.
+
+=== En los juegos ===
+La ciencia ficción también está presente en numerosos [[:Categoría:Videojuegos de ciencia ficción|videojuegos]] y [[:Categoría:Juegos de rol de ciencia ficción|juegos de rol]].
+
+== Premios ==
+=== Literarios ===
+Los tres premios más importantes del género son los [[premios Hugo]], los [[premios Nébula]] y los [[premios Saturn]].
+
+Los premios Hugo, llamados así en memoria del pionero de la ciencia ficción [[Hugo Gernsback]], son concedidos en diversas categorías por la [[Sociedad mundial de ciencia ficción]] (WSFS) durante la celebración anual de la ''[[Convención mundial de ciencia ficción|Worldcon]]''. Durante la misma se entrega además el [[premio John W. Campbell]] al mejor autor novel del año.
+
+Los premios Nébula son concedidos anualmente también en varias categorías por la [[Asociación de escritores de ciencia ficción y fantasía de Estados Unidos]] (SFWA). Esta asociación además concede los cotizados premios [[Premio Gran Maestro Damon Knight Memorial|Gran Maestro]] a los más importantes escritores del género por la labor de toda una vida.
+
+Algunos otros premios también tienen nombres de otros insignes autores y editores del ramo: [[Premio John W. Campbell Memorial|John W. Campbell Memorial]] (no confundir con el del mismo nombre al mejor autor novel) y los premios [[Premio Arthur C. Clarke|Clarke]], [[Premio Theodore Sturgeon Memorial|Sturgeon]] y [[Premio Philip K. Dick|Philip K. Dick]].
+
+También las publicaciones especializadas otorgan algunos premios de relevancia como es el caso de la revista estadounidense ''[[Locus Magazine]]'', que anualmente otorga los [[premios Locus]].
+
+En Europa, la Sociedad Europea de Ciencia Ficción (ESFS) se creó en 1972 y reúne a diversos profesionales del sector. Inicialmente programaba una convención bianual que a partir de 1982 se convirtió en anual, durante la cual se otorgan los [[premios europeos de ciencia ficción]] en los que se nomina al mejor: autor, traductor, promotor, publicación periódica, editorial, artista y revista.
+
+En España, existen dos grandes premios. Los [[premios Ignotus]], otorgados por la [[AEFCFT]], que son votados por los socios y por los asistentes a la convención nacional anual Hispacón. Serían los equivalentes españoles a los Hugo. Han sido otorgados desde 1991 y cuentan con varias categorías. Por otra parte, el [http://tienda.cyberdark.net/premio-xatafi.php Premio Xatafi-Cyberdark] es otorgado por la A.C. Xatafi y por la librería virtual Cyberdark. Los premiados son elegidos por un jurado rotativo compuesto por varios críticos de toda España que a lo largo de un año discuten en lista privada sobre todo lo publicado el año anterior. Se concede desde 2006 e incluye las categorías de Mejor libro español, Mejor libro extranjero, Mejor cuento español, Mejor cuento extranjero y Mejor iniciativa editorial en España. Desde 2012, la revista Scifiworld concede también un premio en el que incluye obras literarias y audiovisuales.
+
+Otros países también tienen sus premios nacionales: el [[premio Seiun]] en [[Japón]], los BSFA [[Reino Unido|británicos]], los Ditmar [[Australia|australianos]], etcétera.
+
+=== Cinematográficos ===
+En Estados Unidos, se otorgan los [[Premio Saturno|Saturno]] por la Academia de cine de ciencia ficción, fantasía y horror, siendo, probablemente, los premios más importantes del género.
+
+En Europa los premios están más relacionados con festivales concretos, en los que se exhiben diferentes películas. El [[Festival de Cine de Sitges]] junto con el Festival Internacional de Cine Fantástico de [[Bruselas]] son las dos citas europeas más importantes del género.
+
+En [[Latinoamérica]] existen pocos festivales especializados, uno de ellos es el [[Buenos Aires Rojo Sangre]].
+
+== Subgéneros ==
+{{AP|Subgéneros de ciencia ficción}}
+=== Ciencia ficción ''hard'' y ''soft'' ===
+Esta clasificación dicotómica, literalmente ''dura'' y ''blanda'', se refiere a dos tendencias opuestas a la hora de elaborar los planteamientos científicos sobre los que se basa la obra.
+
+En el caso de la ciencia ficción ''[[Ciencia ficción dura|hard]]'' los elementos científicos y técnicos están tratados con el máximo rigor, incluso cuando estos entran dentro de la pura especulación, y la narración se subordina a este rigor. La película de ciencia ficción ''hard'' por excelencia es ''[[2001: A Space Odyssey (película)|2001: Una odisea del espacio]]''. Gran parte de la ciencia ficción soviética se inscribe en esta línea.{{harvtxt|Barceló|1990}} dice con referencia al ''hard'':
+
+{{cita|Cuando la ciencia ficción retoma los temas más estrictamente científicos y se basa principalmente en el mundo de la ciencia, se habla de ciencia ficción «dura», comúnmente de ciencia ficción ''hard'', utilizando directamente la palabra original inglesa ya que casi nadie usa su traducción literal del castellano. Por lo general, la física, la química de la biología, con sus derivaciones el ámbito de la tecnología, las ciencias que soportan la mayor parte de especulación temática de la ciencia ficción hard.|{{harvtxt|Barceló|1990|p=55}}}}
+
+Respecto a la ciencia ficción ''soft'' escribe:
+
+{{cita|En contraposición a la base científico-tecnológica de la ciencia ficción más clásica, los años sesenta contemplaron [...] los intentos [...] por incorporar las ciencias sociales como la antropología, la historia, la sociología y la psicología al ámbito de la ciencia ficción. [...] Sus autores suelen caracterizarse por una escasa o nula formación científica y un interés casi exclusivo por lo meramente literario. Gracias a ello [...] ha incorporado una mayor calidad literaria a la ciencia ficción y [...] ha provocado una evidente mejora del género. |{{harvtxt|Barceló|1990|p=59}}}}
+
+Obviamente la distinción entre ambas vertientes es difusa y podemos encontrarnos obras que comparten ambos enfoques. Pero, por lo general, los autores de ciencia ficción se pueden englobar en una categoría u otra.
+
+=== Principales géneros ===
+* [[Distopía]]s
+* [[Ucronía]]s
+* [[Historia contrafactual]]
+* [[Cyberpunk]]
+* [[Postcyberpunk|Postciberpunk]]
+* [[Ciencia ficción militar]]
+* [[Space opera]]
+* [[Romance planetario]]
+* [[Espada y planeta]]
+* [[Space western]]
+* [[Steampunk]]
+* [[Utopía]]
+
+== Temas frecuentes ==
+{{AP|Anexo:Recursos de la ciencia ficción|l1=Recursos de la ciencia ficción}}
+En la ciencia ficción se tratan una gran cantidad de temas. Algunos de ellos son:
+* Los posibles inventos o descubrimientos científicos y técnicos futuros ([[tecnología de ficción]]) y los avances en campos como la [[biotecnología]], [[nanotecnología]], [[biónica]], etc.
+* [[Ingeniería genética]] y [[clonación]].
+* [[Futuro]] [[utópico]], [[distopía|distópico]] o [[Ficción apocalíptica y posapocalíptica|apocalíptico]]. 
+* [[Ucronía]].
+* [[Viaje en el tiempo|Viajes en el tiempo]].
+* [[Vida extraterrestre]].
+* [[Exploración espacial|Exploración]] y [[Colonización del espacio|colonización]] del [[espacio exterior]].
+* [[Viaje interestelar|Viaje por el espacio interestelar]] y el [[espacio intergaláctico]].
+* [[Inteligencia artificial]] y [[robótica]].
+* [[Computadora|Ordenadores]] o computadoras y [[Red de computadoras|redes informáticas]].
+* [[Solipsismo]].
+
+== Aportes de la ciencia ficción a la ciencia ==
+[[Archivo:1967 CPA 3546.jpg|thumb|Sello soviético, perteneciente a una serie de 1967 dedicada a la ciencia ficción. El texto dice: «En la luna. Ciencia ficción espacial».]]
+De igual manera que la ciencia ficción ha tomado muchos de sus argumentos y elementos de ambientación de conceptos o creaciones de la [[ciencia]], esta ha tomado en ocasiones elementos de la literatura de ciencia ficción para convertirlos en conceptos reales o hipótesis de trabajo de cara al futuro científico o tecnológico.
+
+Los casos más conocidos de esta transferencia son los del término [[robot]] empleado por primera vez por el escritor checo [[Karel Čapek]] -el cual deriva de la palabra «''robota''», que en su idioma significa «trabajo duro y pesado»; dado que se entendía por estos como máquinas específicas para realizar estas funciones- en su obra ''[[R.U.R. (Robots Universales de Rossum)]]'', el término derivado [[robótica]], creado en las novelas de robots de [[Isaac Asimov]], el [[ascensor espacial]], imaginado por [[Arthur C. Clarke]] y [[Charles Sheffield]] de manera independiente, o el concepto de [[órbita geoestacionaria]], desarrollado por [[Herman Potočnik]] y posteriormente por Arthur C. Clarke. Es por ello que también se conoce como [[órbita de Clarke]].
+
+Otros conceptos han sido profusamente desarrollados por la ciencia ficción incluso antes de ser tenidos en cuenta por la ciencia. Por ejemplo, [[Julio Verne]] en ''[[De la Tierra a la Luna]]'' (1865) describió cómo tres hombres son lanzados desde [[Florida]] hacia la Luna. De ese mismo punto partieron los astronautas del [[Apolo 11]] cien años después.<ref>{{cita web|url= http://education.jsc.nasa.gov/explorers/sp/p5.html|título= ¿Qué va a sustituir a la nave espacial|fechaacceso= 21 de mayo de 2012|autor= Roger Crouch and Marc Timm|urlarchivo= https://web.archive.org/web/20080210094134/http://education.jsc.nasa.gov/explorers/sp/p5.html |fechaarchivo= 10 de febrero de 2008}}</ref> En ''[[The world set free]]'' (''El mundo liberado'', 1914), [[H.G. Wells]] predijo la energía nuclear y la utilización de la bomba atómica en una futura guerra con Alemania.<ref>{{cita libro|apellido=Dyson|nombre=George |título=Project Orion |editorial=Macmillan |fecha=2002 |páginas=10 |isbn=9780805059854|url=http://books.google.com/books?id=4S2KocYp8AkC&pg=PA10}}</ref><ref>{{cita libro|apellido=Flynn|nombre=John L.|título=War of the Worlds|editorial=Galactic Books |fecha=2005 |páginas=14 |isbn=9780976940005 |url=http://books.google.com/books?id=T0aCSs1-23sC&pg=PA14}}</ref><ref>{{cita libro|apellido=Parrinder|nombre=Parrinder|título=H.G. Wells |editorial=Routledge |fecha=1997 |páginas=11 |isbn=9780415159104 |url=http://books.google.com/books?id=73q85EPQwDQC&pg=PA11}}</ref> Y en la novela '' [[Ralph 124C 41+]]'' (1911), [[Hugo Gernsback]] describió detalladamente el [[radar]] antes de haber sido inventado.<ref>{{cita libro| título = Glide Path	| año = 1963| enlaceautor = Arthur C. Clarke	| nombre = Arthur C.| nombre = Clarke}}</ref> La ciencia ficción también ha especulado sobre la [[antimateria]], los [[agujero de gusano|agujeros de gusano]] o la [[nanotecnología]] antes que la propia ciencia.
+
+Algunos conceptos han tenido una notable influencia, a pesar de no ser en la actualidad más que meras invenciones de la imaginación. Por ejemplo, la [[psicohistoria (ficción)|psicohistoria]] de Asimov ha influido levemente en la forma de ver la [[sociología]] desde un punto de vista matemático.
+
+Finalmente, y de modo sorprendente, algunas invenciones de la ciencia ficción han inspirado alguna de las líneas de investigación actual, como la comunicación instantánea ([[ansible]], [[taquión|taquiones]]).
+
+=== Terminología ===
+{{AP|Anexo:Terminología de la ciencia ficción|l1=Terminología de la ciencia ficción}}
+
+Dentro de la terminología de la ciencia ficción, existen palabras que resultan comunes para los lectores asiduos del género pero no para los nuevos lectores.
+
+Sin embargo, no están creadas como una forma de lenguaje identificativo, sino que la mayor parte de las veces son ideas y conceptos interesantes que se han convertido en dominio público, dentro del género e incluso fuera de él, en el mundo de la ciencia.
+
+Estos términos son muy usados dentro de los relatos y novelas de ciencia ficción. Como ejemplo tenemos el [[hiperespacio]], que es una especie de «espacio alternativo» por el que se puede viajar de un punto a otro; las sociedades o [[mente colmena|mentes colmena]], que son sistemas con inteligencia compuestos por la mente de muchos seres y no solo de uno, etcétera.
+
+== Véase también ==
+* La ciencia ficción en el mundo:
+:* Ciencia ficción en [[idioma castellano|castellano]]:
+:** [[Ciencia ficción de Chile]]
+:** [[Ciencia ficción en Colombia]]
+:** [[Ciencia ficción en Cuba]]
+:** [[Ciencia ficción en Ecuador]]
+:** [[Ciencia ficción en España]]
+:** [[Ciencia ficción en México]] 
+:** [[Ciencia ficción en Perú]]
+:* Ciencia ficción en otros idiomas:
+:** [[Ciencia ficción en Japón]]
+
+* Anexos
+** [[Anexo:Subgéneros de la ciencia ficción]]
+** [[Anexo:Recursos de la ciencia ficción]]
+** [[Anexo:Terminología de la ciencia ficción]]
+** [[Anexo:Obras de ciencia ficción con extraterrestre]]
+** [[Anexo:Películas de ciencia ficción]]
+
+* Ezines:
+** [[Axxón]]
+
+* [[Fanzine de ciencia ficción]]
+* [[Clima ficción]]
+* [[Teatro de ciencia ficción]]
+* [[Internet en la ciencia ficción]]
+* [[Ciencia ficción apocalíptica]]
+* ''[[Space opera]]''
+* [[Evolución especulativa]]
+* [[Kaijū]]
+
+== Referencias ==
+{{listaref|2}}
+
+== Bibliografía adicional ==
+{{Refcomienza|2}}
+* {{cita libro
+	| apellidos = Aldiss
+	| nombre = Brian W.
+	| enlaceautor = Brian W. Aldiss
+	| apellidos2 = Wingrove
+	| nombre2 = David
+	| título = Trillion Year Spree: The History of Science Fiction
+	| editorial = Atheneum
+	| año = 1986.
+	| isbn = 0-689-11839-2
+	| url = https://archive.org/details/trillionyearspre00aldi
+	}}
+* {{ cita libro
+	| apellidos = Amis
+	| nombre = Kingsley 
+	| enlaceautor = Kingsley Amis
+	| título = El universo de la ciencia ficción
+	| ubicación = Madrid
+	| editorial = Editorial Ciencia Nueva
+	| año = 1966
+	}}
+* {{ cita libro
+	| apellidos = Asimov
+	| nombre = Isaac 
+	| enlaceautor = Isaac Asimov
+	| título = Cuentos completos I y Cuentos completos II
+	| ubicación = Barcelona
+	| editorial = Ediciones B
+	| año = 2005
+	| id = ISBN 978-84-666-2181-6, ISBN 978-84-666-2285-1 
+	}}
+* {{ cita libro
+	| apellidos = Barceló
+	| nombre = Miquel 
+	| título = Ciencia ficción, guía de lectura
+	| url = https://archive.org/details/cienciaficciongu0000barc
+        | ubicación = Barcelona
+	| editorial = Ediciones B
+	| año = 1990
+	| isbn = 84-406-1420-9
+	}}
+* {{ cita libro 
+	| apellidos = Capanna
+	| nombre = Pablo 
+	| título = El sentido de la ciencia ficción
+	| ubicación = Buenos Aires
+	| editorial = Editorial Columba
+	| año = 1969
+	}}
+* {{ cita libro 
+	| apellido-editor = Clute
+	| nombre-editor = John
+	| apellido-editor2 = Nicholls
+	| nombre-editor2 = Peter 
+	| título = The Encyclopedia of Science Fiction
+	| editorial = St. Martin's Press
+	| año = 1995
+	| isbn = 0-312-13486-X
+	}}
+* {{ cita libro 
+	| apellidos = Csicsery-Ronay Jr.
+	| nombre = Istvan
+	| título = The Seven Beauties of Science Fiction
+	| ubicación = Middletown, CT, Wesleyan University Press
+	| año = 2008
+	}}
+* {{ cita publicación 
+	| apellidos = Díez
+	| nombre = Julián
+	| título = Secesión
+	| publicación = Hélice: Reflexiones críticas sobre ficción especulativa
+	| año = 2008
+	| número = 10
+	| páginas = 5-11
+	}}
+* {{ cita publicación 
+	| apellidos = Díez
+	| nombre = Julián
+	| máscaraautor = 1
+	| título = Analogía
+	| publicación = Prospectiva: Miradas al futuro desde la ficción
+	| año = 2009
+	}}
+* {{ cita libro 
+	| apellidos = Disch
+	| nombre = Thomas M. 
+	| título = The Dreams Our Stuff Is Made Of
+	| url = https://archive.org/details/dreamsourstuffis00disc
+        | editorial = Touchstone
+	| año = 1998
+	| isbn = 
+	}}
+* {{ cita libro 
+	| apellidos = Ferreras
+	| nombre = Juan Ignacio
+	| título = La novela de ciencia ficción
+	| ubicación = Madrid
+	| editorial = {{SIGLO|XXI||S}}
+	| año = 1972
+	}}
+* {{ cita libro
+	| apellidos = Ferrini
+	| nombre = Franco 
+	| título = Qué es verdaderamente la ciencia ficción
+	| ubicación = Madrid
+	| editorial = Doncel 
+	| año = 1971
+	}}
+* {{ cita libro 
+	| apellido-editor = Gunn
+	| nombre-editor = James
+	| apellido-editor2 = Candelaria
+	| nombre-editor2 = Matheew 
+	| título = Speculations on Speculations: Theories of Science Fiction
+	| ubicación = Lanham–Toronto–Oxford: 
+	| editorial = Scarecrow Press
+	| año = 2005
+	}}
+* {{ cita libro 
+	| apellido-editor = Hollinger
+	| nombre-editor = Veronica
+	| apellido-editor2 = Gordon
+	| nombre-editor2 = Joan 
+	| título = Edging into the Future: Science Fiction and Contemporary Cultural Transformation
+	| ubicación = Filadelfia
+	| editorial = University of Pennsylvania Press
+	| año = 2002
+	}}
+* {{ cita libro 
+	| apellidos = James
+	| nombre = Edward
+	| título = The Cambridge companion to science fiction
+	| ubicación = Cambridge
+	| editorial = [[Cambridge University Press]]
+	| año = 2003
+	| isbn = 0-521-01657-6
+	}}
+* {{ cita libro 
+	| apellidos = Jameson
+	| nombre = Fredric
+	| título = Arqueologías del futuro: El deseo llamado utopía y otras aproximaciones de ciencia ficción
+	| ubicación = Madrid
+	| editorial = Akal
+	| año = 2009
+	}}
+* {{ cita libro 
+	| apellidos = Kagarlitski
+	| nombre = Yuli
+	| título = ¿Qué es la ciencia ficción?
+	| ubicación = Barcelona
+	| editorial = Ediciones Guadarrama
+	| año = 1977
+	}}
+* {{ cita libro 
+	| apellidos = Ketterer
+	| nombre = David
+	| título = Apocalipsis, utopía, ciencia ficción. La imaginación apocalíptica, la ciencia ficción y la literatura norteamericana
+	| ubicación = Buenos Aires
+	| editorial = Las Paralelas
+	| año = 1976
+	}}
+* {{ cita libro 
+	| apellidos = Lecaye
+	| nombre = Alexis
+	| título = Les pirates du paradis: essai sur la science fiction
+	| ubicación = París
+	| editorial = Denoël-Gonthier
+	| año = 1981
+	}}
+* {{cita libro
+ |apellido-editor  = López Pellisa
+ |nombre-editor    = Teresa
+ |apellido-editor2 = Moreno
+ |nombre-editor2   = Fernando Ángel
+ |url              = http://www.congresoliteraturafantastica.com/pdf/EnsayosCFyLF.pdf
+ |título          = Ensayos sobre ciencia ficción y literatura fantástica
+ |ubicación       = Madrid
+ |editorial        = Universidad Carlos III y Asociación Cultural Xatafi
+ |año             = 2009
+ |urlarchivo       = https://web.archive.org/web/20120605164143/http://www.congresoliteraturafantastica.com/pdf/EnsayosCFyLF.pdf
+ |fechaarchivo     = 5 de junio de 2012
+}}
+* {{ cita libro 
+	| apellidos = Lorca
+	| nombre = Javier
+	| título = De las naves espaciales a los cyborgs. Historia de la ciencia ficción y sus relaciones con las máquinas
+	| ubicación = Buenos Aires
+	| editorial = Capital Intelectual
+	| año = 2010
+	}}
+* {{ cita libro 
+	| apellidos = Luckhurst
+	| nombre = Roger
+	| título = Science Fiction
+	| url = https://archive.org/details/sciencefiction0000luck
+        | ubicación = Cambridge
+	| editorial = Polity
+	| año = 2005
+	}}
+* {{ cita libro 
+	| apellidos = Lundwall
+	| nombre = Sam J.
+	| título = Historia de la ciencia ficción
+	| ubicación = Barcelona
+	| editorial = Dronte
+	| año = 1976
+	}}
+* {{ cita publicación 
+	| apellidos = Malmgren
+	| nombre = Carl D.
+	| título = Towards a Definition of Science Fiction
+	| publicación = Science Fiction Studies
+	| volumen = 15
+	| número = 46
+	| año = 1988
+	| páginas = 259-281
+	}}
+* {{ cita libro 
+	| apellidos = Moreno
+	| nombre = Fernando Ángel
+	| título = Estudio del futuro: didáctica de la ciencia ficción
+        | url = http://generospopulares.filos.unam.mx/descarga-genpop/
+        | ubicación = Ciudad de México
+	| editorial = Bonilla Artigas Editores.
+	| año = 2017
+	| isbn = 978-607-8450-80-0
+	}}
+* {{ cita libro 
+	| apellidos = Moreno
+	| nombre = Fernando Ángel
+	| máscaraautor = 1
+	| título = Teoría de la literatura de ciencia ficción: Poética y retórica de lo prospectivo
+	| ubicación = Vitoria
+	| editorial = PortalEditions
+	| año = 2010
+	| otros = Premio Ignotus y Premio Scifiworld
+	| isbn = 978-84-937075-7-6
+	}}
+* {{ cita publicación 
+	| apellidos = Moreno
+	| nombre = Fernando Ángel
+	| máscaraautor = 1
+	| título = Notas para una historia de la ciencia ficción en España
+	| publicación = Dicenda. Cuadernos de Filología Hispánica
+	| número = 27
+	| año = 2007
+	| páginas = 125-138
+	| issn = 0212-2952
+	}}
+* {{ cita publicación 
+	| apellidos = Moreno
+	| nombre = Fernando Ángel
+	| máscaraautor = 1
+	| título = Planteamientos retóricos de la novela de ciencia ficción
+	| publicación = Letras de Deusto
+	| volumen = 38
+	| número = 120
+	| año = 2008
+	| páginas = 95-106
+	| issn = 0210-3516
+	}}
+* {{ cita publicación 
+	| apellidos = Moreno
+	| nombre = Fernando Ángel
+	| máscaraautor = 1
+	| título = Sobre la naturaleza ficcional de la ciencia ficción: aportaciones teóricas para su estudio
+	| publicación = Revista de Literatura Hispanoamericana
+	| número = 59
+	| fecha = julio-diciembre de 2009
+	| año = 2009
+	| páginas = 65-91
+	| issn = 0252-9017
+	}}
+* {{ cita publicación 
+	| apellidos = Moreno
+	| nombre = Fernando Ángel
+	| máscaraautor = 1
+	| título = Desarrollo del contrato ficcional en dos subgéneros de la ciencia ficción: dura y prospectiva
+	| publicación = Interlitteraria
+	| número = 16
+	| páginas = 247-268
+	}}
+* {{ cita libro 
+	| apellidos = Moreno
+	| nombre = Fernando Ángel
+	| máscaraautor = 1
+	| título = Prospectivas: Antología del cuento de ciencia ficción española actual
+	| ubicación = Madrid
+	| editorial = Salto de Página
+	| año = 2012
+	| isbn = 978-84-15065-31-9
+	}}
+* {{ cita libro 
+	| apellido-editor = Parrinder
+	| nombre-editor = Patrick
+	| título = Science Fiction: a Critical Guide
+	| url = https://archive.org/details/sciencefictionit0000parr
+        | ubicación = Londres
+	| editorial = Longman
+	| año = 1979
+	}}
+* {{ cita libro 
+	| apellidos = Plans
+	| nombre = Juan José
+	| título = La literatura de ciencia-ficción
+           | serie = Biblioteca Cultural RTVE
+	| ubicación = Madrid
+	| editorial = Coedición de Editorial Prensa Española y Editorial Magisterio Español
+	| año = 1975
+	| isbn = 84-287-0347-7
+	}}
+* {{ cita libro 
+	| apellidos = Rose
+	| nombre = Mark
+	| título = Alien Encounters: Anatomy of Science Fiction
+	| url = https://archive.org/details/alienencountersa0000rose
+        | ubicación = Londres
+	| editorial = [[Harvard University Press]]
+	| año = 1981
+	}}
+* {{ cita libro 
+	| apellidos = Saint-Gelais
+	| nombre = Richard
+	| título = L’Empire du pseudo: Modernites de la sciencefiction
+	| ubicación = Quèbec
+	| editorial = Editions Nota Beue
+	| año = 1999
+	}}
+* {{ cita libro 
+	| autor = VV.AA. 
+	| título = Obras Maestras: La Mejor Ciencia Ficción del {{SIGLO|XX||S}}
+	| ubicación = Barcelona
+	| editorial = Ediciones B
+	| año = 2007
+	| isbn = 978-84-666-3391-8
+	}}
+* {{ cita libro 
+	| autor = VV.AA.
+	| título = The Routledge Company of Science Fiction
+	| ubicación = Londres y Nueva York
+	| editorial = Routledge
+	| año = 2009
+	}}
+* {{ cita libro 
+	| apellido-editor = Weldes
+	| nombre-editor = Jutta
+	| título = To Seek Out New Worlds: Science Fiction and Politics
+	| editorial = Macmillan
+	| año = 2003
+	| isbn = 0-312-29557-X
+	}}
+{{Reftermina}}
+
+== Enlaces externos ==
+{{commonscat|Science fiction}}
+* [https://web.archive.org/web/20110505015127/http://www.bne.es/es/Micrositios/Guias/ciencia_ficcion/index.html Introducción a la Ciencia Ficción] Biblioteca Nacional de España.
+
+{{control de autoridades}}
+[[Categoría:Ciencia ficción| ]]
+[[Categoría:Géneros cinematográficos]]
+[[Categoría:Géneros literarios]]

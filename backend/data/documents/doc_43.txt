@@ -1,0 +1,668 @@
+{{Ficha de sistema de escritura
+|nombre        = Alfabeto griego
+|tipo          = [[Alfabeto]]
+|idiomas       = [[Idioma griego|Griego]]
+|fam1          = [[Jeroglíficos egipcios]]
+|fam2          = [[Alfabeto protocananeo]]
+|fam3          = [[Alfabeto fenicio]]
+|historia      = [[Alfabetos griegos arcaicos]]
+|época         = {{esd|800 a C.}} a la actualidad
+|hermanados    = [[Alfabeto arameo]], [[Escritura paleohispánica|paleohispánico]]
+|dio_lugar     =
+* [[Alfabetos itálicos|Itálicos:]] [[Alfabeto latino|latino]], [[Alfabeto etrusco|etrusco]], [[Alfabeto rúnico|rúnico]]
+* [[Alfabetos de Asia Menor|Anatolios]]: [[Alfabeto cario|cario]], [[Alfabeto frigio|frigio]], [[Alfabeto licio|licio]]
+* Otros: [[Alfabeto cirílico|cirílico]], [[Alfabeto copto|copto]], [[Alfabeto armenio|armenio]], [[Alfabeto georgiano|georgiano]], [[Alfabeto glagolítico|glagolítico]], [[Alfabeto gótico|gótico]]
+|unicode       = [http://www.unicode.org/charts/PDF/U0370.pdf U0370]<br />[http://www.unicode.org/charts/PDF/U1F00.pdf U1F00] extendido
+|ejemplo       = Modern Greek alphabet sample.svg
+|imagen_modo_oscuro = sí
+|tamaño_imagen = 270px
+}}
+El '''alfabeto griego''' (en [[Griego ático|griego clásico]])<ref>{{Cita web|url=https://elgriegoclasicodelagente.blogspot.com/2013/03/curso-de-griego-clasico-generalidades-1.html?m=1|título=Curso de Griego Clásico - Generalidades 1: El alfabeto griego}}</ref> consta de veinticuatro [[letra]]s utilizadas para escribir la [[Idioma griego|lengua griega]]. Desarrollado alrededor del {{Siglo|IX|a|s}}, a partir del [[Alfabeto fenicio|alfabeto consonántico fenicio]], los griegos adoptaron el primer alfabeto completo de la historia, entendiéndolo como la escritura que expresa los sonidos individuales del idioma, es decir que prácticamente a cada [[vocal]] y cada [[consonante]] corresponde un [[Grafema|símbolo]] distinto.
+
+Puesto que el alfabeto griego es el origen del [[alfabeto latino|abecedario latino]] y del [[alfabeto cirílico]], toda la escritura europea proviene del primero y comparten la forma de sus letras. Respecto al alfabeto latino, 14 de las 24 letras griegas son [[Homoglifo|homóglifas]] en sus formas mayúsculas (11 con valor similar y 3 con distinto valor: [[Η]], [[Ρ]], [[Χ]]); de las 10 restantes 5 tienen equivalente latino pero una forma más angulosa: [[Γ]], [[Δ]], [[Λ]], [[Π]], [[Σ]] y otras 5 no existen en el alfabeto latino: [[Θ]], [[Ξ]], [[Φ]], [[Ψ]], [[Ω]].
+
+Su uso continúa hasta nuestros días, tanto como [[alfabeto]] nativo del griego moderno como un modo de crear [[Alfabeto griego utilizado en matemáticas, ciencias e ingeniería|denominaciones técnicas para las ciencias]], en especial la [[lógica]], la [[matemática]], la [[química]], la [[física]], la [[biología]], la [[economía]], la [[astronomía]] y la [[informática]].
+
+== Historia ==
+=== Antecedentes: lineal B ===
+[[Archivo:NAMA Linear B tablet of Pylos.jpg|miniatura|izquierda|Tablilla de Pilos en escritura [[lineal B]]]]
+Entre los siglos {{Siglo|XVI}} y {{Siglo|XII|a}} de la [[Edad del Bronce]], antes de la existencia del alfabeto griego, la [[civilización micénica]] griega empleaba la escritura [[lineal B]], que era un [[Silabario (sistema de escritura)|silabario]] utilizado en la isla de [[Creta]] y zonas de [[Grecia]] continental como [[Micenas]] o [[Pilos]]. Las [[Epigrafía griega|epigrafías]] en lineal B están escritas en [[griego micénico]], que parece una versión antecesora del [[griego arcado-chipriota]]. Debido a que el lineal B proviene de un silabario anterior llamado [[Lineal A]], empleado para escribir el [[idioma minoico]] que era la lengua hablada en Creta antes de la invasión griega de la isla, no representa del todo correctamente la [[fonética]] del griego micénico. Con el [[Colapso de la Edad del Bronce Final|colapso de la Edad del Bronce]] acabó esta civilización, y con ella su escritura, sumiendo Grecia en la [[Edad Oscura]].
+
+=== Alfabetos griegos arcaicos ===
+{{AP|Alfabetos griegos arcaicos}}
+[[Archivo:Greek epichoric alphabets.png|miniatura|Distribución arcaica de los alfabetos griegos occidental, meridional y oriental de la tabla adjunta.<ref>{{Cita libro |apellidos=Kirchhoff |nombre=Adolf |título=Studien zur geschichte des griechischen alphabets |url=https://archive.org/details/studienzurgeschi00kirc |año=1877 |editorial=F. Dümmler |ubicación=Berlin |edición=3rd rev |idioma=de |ol=24337090M}}</ref>]]
+Se cree que el alfabeto griego deriva de una variante del [[alfabeto fenicio|fenicio]], introducido en Grecia por mercaderes de esa nacionalidad. El fenicio, como los alfabetos semíticos posteriores, no empleaba signos para registrar las [[vocal]]es; para salvar esta dificultad, que lo hacía incompleto para la transcripción de la lengua griega, los griegos adaptaron algunos signos utilizados en fenicio para indicar aspiración para representar las vocales. Este aporte puede considerarse fundamental; la inmensa mayoría de los alfabetos que incluyen signos vocálicos derivan de la aportación original griega. Además de las vocales, el griego añadió tres letras nuevas al final del alfabeto: [[fi]] y [[ji]], para representar sonidos aspirados que no existían en fenicio, y [[Ψ|psi]].
+
+Originariamente existieron variantes del alfabeto griego, siendo las más importantes la occidental (calcídica) y la oriental (jónica). La variante occidental originó el [[alfabeto etrusco]] y de este procede el [[Alfabeto latino|alfabeto romano]]. La escritura se realizaba a menudo de derecha a izquierda, que era como se hacía en su antecesor fenicio, y [[bustrofedon]], que era la alternancia de líneas de izquierda a derecha y de derecha a izquierda, de manera que se empezaba por el lado donde se había concluido la línea anterior. Según la dirección en la que se escribiese, se invertían los caracteres en el proceso.
+
+{| class="wikitable center" style="margin:2em auto 1em; text-align:center"
+|- style="background:#eaecf0"
+! Fenicio
+|[[Archivo:Phoenician_aleph.svg|12x12px]]
+|[[Archivo:Phoenician_beth.svg|12x12px]]
+|[[Archivo:Phoenician_gimel.svg|12x12px]]
+|[[Archivo:Phoenician_daleth.svg|12x12px]]
+|[[Archivo:Phoenician_he.svg|12x12px]]
+|[[Archivo:Phoenician_waw.svg|12x12px]]
+|[[Archivo:Phoenician_zayin.svg|12x12px]]
+|[[Archivo:Phoenician_heth.svg|12x12px]]
+|[[Archivo:Phoenician_teth.svg|12x12px]]
+|[[Archivo:Phoenician_yodh.svg|12x12px]]
+|[[Archivo:Phoenician_kaph.svg|12x12px]]
+|[[Archivo:Phoenician_lamedh.svg|12x12px]]
+|[[Archivo:Phoenician_mem.svg|12x12px]]
+|[[Archivo:Phoenician_nun.svg|12x12px]]
+|[[Archivo:Phoenician_samekh.svg|12x12px]]
+|[[Archivo:Phoenician_ayin.svg|12x12px]]
+|[[Archivo:Phoenician_pe.svg|12x12px]]
+|[[Archivo:Phoenician_sade.svg|12x12px]]
+|[[Archivo:Phoenician_qoph.svg|12x12px]]
+|[[Archivo:Phoenician_res.svg|12x12px]]
+|[[Archivo:Phoenician_sin.svg|12x12px]]
+|[[Archivo:Phoenician_taw.svg|12x12px]]
+|-
+! style="background-color:#B0FFB0;" | Meridional
+| {{GrGl|Alpha 06}}
+| {{GrGl|Beta 15}}
+| {{GrGl|Gamma 07}}
+| {{GrGl|Delta normal}}
+| {{GrGl|Epsilon 04}}
+| {{GrGl|Digamma 02}}
+| {{GrGl|Zeta archaic}}
+| {{GrGl|Eta archaic}}
+| {{GrGl|Theta archaic}}
+| {{GrGl|Iota Z-shaped}}
+| {{GrGl|Kappa 04}}
+| {{GrGl|Lambda Athenian}}
+| {{GrGl|Mu 08}}
+| {{GrGl|Nu archaic}}
+| &nbsp;
+| {{GrGl|Omicron normal}}
+| {{GrGl|Pi archaic}}
+| {{GrGl|Mu 03}}
+| {{GrGl|Koppa normal}}
+| {{GrGl|Rho 01}}
+| {{GrGl|Sigma normal}}
+| {{GrGl|Tau normal}}
+| {{GrGl|Upsilon Twig-shaped}}
+|-
+! style="background-color:#FFB0B0;" | Occidental
+| {{GrGl|Alpha 09}}
+| {{GrGl|Beta 15}}
+| {{GrGl|Gamma 09}}
+| {{GrGl|Delta 03}}
+| {{GrGl|Epsilon 04}}
+| {{GrGl|Digamma oblique}}
+| {{GrGl|Zeta archaic}}
+| {{GrGl|Eta archaic}}
+| {{GrGl|Theta archaic}}
+| {{GrGl|Iota normal}}
+| {{GrGl|Kappa normal}}
+| {{GrGl|Lambda Athenian}}
+| {{GrGl|Mu 06}}
+| {{GrGl|Nu archaic}}
+| &nbsp;
+| {{GrGl|Omicron normal}}
+| {{GrGl|Pi rounded}}
+| {{GrGl|Mu 03}}
+| {{GrGl|Koppa normal}}
+| {{GrGl|Rho 03}}
+| {{GrGl|Sigma Z-shaped}}
+| {{GrGl|Tau normal}}
+| {{GrGl|Upsilon Twig-shaped}}
+| {{GrGl|Chi normal}}
+| {{GrGl|Phi archaic}}
+| {{GrGl|Psi straight}}
+|-
+! style="background-color:#A0A0FF;" | Oriental
+| {{GrGl|Alpha 04}}
+| {{GrGl|Beta 15}}
+| {{GrGl|Gamma 02}}
+| {{GrGl|Delta normal}}
+| {{GrGl|Epsilon 04}}
+| {{GrGl|Digamma oblique}}
+| {{GrGl|Zeta archaic}}
+| {{GrGl|Eta archaic}}
+| {{GrGl|Theta archaic}}
+| {{GrGl|Iota normal}}
+| {{GrGl|Kappa 04}}
+| {{GrGl|Lambda Gamma-shaped}}
+| {{GrGl|Mu 04}}
+| {{GrGl|Nu archaic}}
+| {{GrGl|Xi archaic}}
+| {{GrGl|Omicron normal}}
+| {{GrGl|Pi archaic}}
+| {{GrGl|Mu 03}}
+| {{GrGl|Koppa normal}}
+| {{GrGl|Rho 01}}
+| {{GrGl|Sigma normal}}
+| {{GrGl|Tau normal}}
+| {{GrGl|Upsilon V-shaped}}
+| &nbsp;
+| {{GrGl|Phi normal}}
+| {{GrGl|Chi normal}}
+| {{GrGl|Psi straight}}
+|- style="background:#eaecf0"
+! Sonido antiguo
+|a
+|b
+|g
+|d
+|e
+|w
+|zd
+|h/ē
+|tʰ
+|i
+|k
+|l
+|m
+|n
+|ks
+|o
+|p
+|s
+|k
+|r
+|s
+|t
+|u
+|ks
+|pʰ
+|kʰ
+|ps
+|}
+
+==== Letras obsoletas y numeración ====
+Las siguientes letras no forman parte del alfabeto griego común, pero estuvieron en uso en la época antigua (siglos {{Siglo|VII}} y {{Siglo|VI|a}}) en algunos [[Dialectos del griego antiguo|dialectos]].
+
+Estas letras desaparecieron del alfabeto; la [[digamma]], que adaptaba la [[𐤅|wau]] fenicia, se utilizaba sólo en algunos dialectos occidentales, y desapareció antes del período clásico; la [[San (letra)|san]], homófona con la [[sigma]], fue desplazada por esta última; la [[qoppa]], una adaptación de la [[𐤒|qop]] fenicia cuyo sonido –una explosiva uvular– no existía en el griego.
+
+En la región de [[Jonia]] se desarrolló un [[numeración griega|sistema de numeración]] en el que cada letra representaba un número. Las letras que dejaron de usarse en el alfabeto (digamma, san y qoppa) se conservaron en el sistema de numeración, y para completar la serie de las centenas se introdujo además la letra [[sampi]]. Estas letras se volvieron obsoletas mucho antes de que se desarrollara la forma [[minúscula]] de escritura; las formas minúsculas de digamma, qoppa, san y sampi son inferencias reconstructivas a partir de formas manuscritas en su uso para la numeración. Si bien responden a hipótesis muy robustas sobre el uso de la grafía, están parcialmente basadas en el uso histórico; para el valor numérico de digamma (6) era mucho más común escribir la combinación στ o la forma ligada Ϛ (llamada ''[[Ϛ|stigma]]'').
+
+Las letras [[Ϝ|digamma]], [[Ϙ|qoppa]], y [[Ͳ|sampi]] permanecieron como signos exclusivos del [[sistema de numeración jónico]], con los valores indicados en la tabla.<ref>{{Cita web |url=http://www.opoudjis.net/unicode/nonattic.html |título=Non-Attic Letters |sitioweb=opoudjis.net |idioma=en}}</ref>
+[[Archivo:Dipylon Inscription.JPG|miniatura|[[Inscripción del Dípilon]], uno de los ejemplos más antiguos conocidos de uso del alfabeto griego, {{circa|{{esd|740 a. C.}}}}]]
+{| class="wikitable"
+! Letra
+! Forma <br /> numérica
+! Nombre
+! [[Alfabeto fonético internacional|Sonido <br /> AFI]]
+! Valor
+! [[Alfabeto fenicio|Alfabeto <br /> semítico]]
+|-----
+| {{unicode|Ϝ ϝ}} || – || [[Ϝ|Digamma]] || [w] || 6 || [[𐤅|wau]] (𐤅) /w/
+|-----
+| – || {{unicode|Ϛ ϛ}} || [[Ϛ|Stigma]] || [st] || 6 || [[𐤔|šin]] (𐤔) /ʃ/+[[𐤕|tau]] (𐤕) /t/
+|-----
+| {{unicode|Ͱ ͱ}} || – || [[Ͱ|Heta]] || [h] || – || [[𐤇|ḥet]] (𐤇) /ḥ/
+|-----
+| {{unicode|Ϻ ϻ}} || – || [[Ϻ|San]] || [s] || – || [[𐤑|ṣade]] (𐤑) /ṣ/
+|-----
+| {{unicode|Ϙ ϙ}} || {{unicode|Ϟ ϟ}} || [[Ϙ|Qoppa]] || [q] || 90 || [[𐤒|qop]] (𐤒) /q/
+|-----
+| {{unicode|Ͳ ͳ}} || {{unicode|Ϡ ϡ}} || [[Ͳ|Sampi]] || [sː] [ks] [ts] || 900 || incierto
+|-----
+| {{unicode|Þ þ}} || – || [[Ϸ|Sho]] || [ʃ] || – || incierto
+|}
+
+=== Alfabeto griego euclídico o clásico ===
+[[Atenas]] adoptó en el año {{esd|403 a. C.}} la variante oriental, lo que dio lugar a que poco después desaparecieran las demás formas existentes del alfabeto. Ya para esta época el griego había adoptado la escritura de izquierda a derecha.
+
+=== Escritura uncial ===
+Tras la [[Grecia clásica|época clásica]] el alfabeto griego evoluciona de forma y se desarrollará la [[Caligrafía uncial|escritura uncial]] griega. 
+
+=== Minúsculas ===
+La [[minúscula griega]] fue un estilo posterior que se usó como escritura libraria en manuscritos [[imperio bizantino|bizantinos]] desde los siglos {{Siglo|IX}} y {{Siglo|X}}.<ref name="thompson">{{Cita libro |apellidos=Thompson |nombre=Edward M. |título=An Introduction to Greek and Latin Palaeography |año=1911 |editorial=Clarendon |ubicación=Oxford |páginas=191–194 |idioma=en}}</ref>
+
+Las diferencias entre las letras griegas mayúsculas y las minúsculas obedecen a los instrumentos con los que se escribían. Originalmente las mayúsculas se esculpían con cincel y martillo sobre piedra o mármol, quedando disparejos sus rasgos; los [[Gracia (tipografía)|patines]] que rematan sus rasgos fueron una solución práctica y estética para este problema. Por su parte, las minúsculas surgieron de la [[Caligrafía|escritura manuscrita]], la cual se hacía con cálamos (plumas) o pinceles, de ahí sus trazos y adornos.
+
+<gallery class="center">
+Codex_Vaticanus_end_or_Luke.jpg|Uncial del [[Codex Vaticanus]] ({{Siglo|IV||s}})
+File:Greek manuscript cursive 6th century.png|Cursiva de una carta privada ({{Siglo|VI||s}})
+File:Greek manuscript vetustissimus Thucydides.png|Minúscula del ''Codex Vetustissimus'' ({{Siglo|X||s}})
+Greek uncial, cursive and minuscule.jpg|Comparación por siglos de los tres estilos
+</gallery>
+
+Al igual que con el [[Alfabeto latino|abecedario latino]] y otras escrituras alfabéticas, el griego originalmente sólo tenía una forma única de cada letra, sin distinción entre [[mayúscula]]s y [[minúscula]]s. Esta distinción es una innovación de la [[Imperio bizantino|era bizantina]] (siglos {{Siglo|IX}} y {{Siglo|X}}), que se basa en diferentes líneas de desarrollo de las formas de las letras en la escritura anterior.
+
+Las formas más antiguas de las letras son las versiones mayúsculas. Además de las formas de inscripción verticales y rectas (capiteles) que se encuentran en tallas de piedra o cerámica incisa, también se desarrollaron durante la antigüedad estilos de escritura más fluidos adaptados para la escritura a mano en materiales blandos. Esta escritura se ha conservado especialmente de los manuscritos en [[papiro]] en Egipto desde el [[período helenístico]]. La escritura antigua desarrolló dos estilos distintos: escritura [[Caligrafía uncial|uncial]], con letras mayúsculas redondeadas cuidadosamente dibujadas de aproximadamente el mismo tamaño, utilizada para manuscritos literarios y religiosos cuidadosamente producidos, y escritura [[cursiva]], utilizada para fines cotidianos.<ref name="thompson2">{{harvnb|Thompson|1912|pp=102–103}}</ref> Las formas cursivas se acercaron al estilo de las letras minúsculas, con [[Asta ascendente|ascendentes]] y [[Asta descendente|descendentes]], así como muchas líneas de conexión y [[Ligadura (tipografía)|ligaduras]] entre letras.
+
+En los siglos {{siglo|IX}} y {{siglo|X}}, las manecillas unciales de los libros fueron reemplazadas por un estilo de escritura nuevo y más compacto, con formas de letras adaptadas en parte de la cursiva anterior.<ref name="thompson2"/> Este estilo en minúscula siguió siendo la forma dominante del griego escrito a mano en la era moderna. Durante el [[Renacimiento]], los impresores occidentales adoptaron las formas de letras [[Minúscula griega|minúsculas]], mientras modelaban letras mayúsculas en las formas de [[Epigrafía|inscripción]] antiguas. La práctica [[Ortografía|ortográfica]] de distinguir entre mayúsculas y minúsculas para marcar [[Nombre propio|nombres propios]], títulos, etcétera, se desarrolló en paralelo a la práctica en [[latín]] y otros idiomas occidentales.
+[[Archivo:Gospel Estienne 1550.jpg|miniatura|Una edición del {{siglo|XVI||s}} del [[Nuevo Testamento]] (Evangelio de Juan), impresa en un tipo de letra [[renacentista]] por [[Claude Garamond]].]]
+{|class="wikitable"
+!colspan="2"|Inscripción
+!colspan="2"|Manuscrito
+!colspan="2"|Impresión moderna
+|- style="font-size: smaller;"
+!Arcaica!!Clásica!![[caligrafía uncial|Uncial]]!![[Minúscula griega|Minúscula]]!!Minúscula!!Mayúscula
+|-
+|{{GrGl|Alpha 03}}
+|{{GrGl|Alpha classical}}
+|{{GrGl|uncial Alpha}}
+|[[Archivo:Greek minuscule Alpha.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|α
+|style="font-family:serif;font-size:larger;"|Α
+|-
+|{{GrGl|Beta 16}}
+|{{GrGl|Beta classical}}
+|{{GrGl|uncial Beta}}
+|[[Archivo:Greek minuscule Beta.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|β
+|style="font-family:serif;font-size:larger;"|Β
+|-
+|{{GrGl|Gamma archaic 1}}
+|{{GrGl|Gamma classical}}
+|{{GrGl|uncial Gamma}}
+|[[Archivo:Greek minuscule Gamma.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|γ
+|style="font-family:serif;font-size:larger;"|Γ
+|-
+|{{GrGl|Delta 04}}
+|{{GrGl|Delta classical}}
+|{{GrGl|uncial Delta}}
+|[[Archivo:Greek minuscule Delta.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|δ
+|style="font-family:serif;font-size:larger;"|Δ
+|-
+|{{GrGl|Epsilon archaic}}
+|{{GrGl|Epsilon classical}}
+|{{GrGl|uncial Epsilon}}
+|[[Archivo:Greek minuscule Epsilon.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|ε
+|style="font-family:serif;font-size:larger;"|Ε
+|-
+|{{GrGl|Zeta archaic}}
+|{{GrGl|Zeta classical}}
+|{{GrGl|uncial Zeta}}
+|[[Archivo:Greek minuscule Zeta.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|ζ
+|style="font-family:serif;font-size:larger;"|Ζ
+|-
+|{{GrGl|Eta archaic}}
+|{{GrGl|Eta classical}}
+|{{GrGl|uncial Eta}}
+|[[Archivo:Greek minuscule Eta.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|η
+|style="font-family:serif;font-size:larger;"|Η
+|-
+|{{GrGl|Theta archaic}}
+|{{GrGl|Theta classical}}
+|{{GrGl|uncial Theta}}
+|[[Archivo:Greek minuscule Theta.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|θ
+|style="font-family:serif;font-size:larger;"|Θ
+|-
+|{{GrGl|Iota normal}}
+|{{GrGl|Iota classical}}
+|{{GrGl|uncial Iota}}
+|[[Archivo:Greek minuscule Iota.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|ι
+|style="font-family:serif;font-size:larger;"|Ι
+|-
+|{{GrGl|Kappa normal}}
+|{{GrGl|Kappa classical}}
+|{{GrGl|uncial Kappa}}
+|[[Archivo:Greek minuscule Kappa.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|κ
+|style="font-family:serif;font-size:larger;"|Κ
+|-
+|{{GrGl|Lambda 09}}
+|{{GrGl|Lambda classical}}
+|{{GrGl|uncial Lambda}}
+|[[Archivo:Greek minuscule Lambda.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|λ
+|style="font-family:serif;font-size:larger;"|Λ
+|-
+|{{GrGl|Mu 04}}
+|{{GrGl|Mu classical}}
+|{{GrGl|uncial Mu}}
+|[[Archivo:Greek minuscule Mu.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|μ
+|style="font-family:serif;font-size:larger;"|Μ
+|-
+|{{GrGl|Nu 01}}
+|{{GrGl|Nu classical}}
+|{{GrGl|uncial Nu}}
+|[[Archivo:Greek minuscule Nu.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|ν
+|style="font-family:serif;font-size:larger;"|Ν
+|-
+|{{GrGl|Xi archaic}}
+|{{GrGl|Xi classical}}
+|{{GrGl|uncial Xi}}
+|[[Archivo:Greek minuscule Xi.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|ξ
+|style="font-family:serif;font-size:larger;"|Ξ
+|-
+|{{GrGl|Omicron 04}}
+|{{GrGl|Omicron classical}}
+|{{GrGl|uncial Omicron}}
+|[[Archivo:Greek minuscule Omicron.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|ο
+|style="font-family:serif;font-size:larger;"|Ο
+|-
+|{{GrGl|Pi archaic}}
+|{{GrGl|Pi classical}}
+|{{GrGl|uncial Pi}}
+|[[Archivo:Greek minuscule Pi.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|π
+|style="font-family:serif;font-size:larger;"|Π
+|-
+|{{GrGl|Rho pointed}}
+|{{GrGl|Rho classical}}
+|{{GrGl|uncial Rho}}
+|[[Archivo:Greek minuscule Rho.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|ρ
+|style="font-family:serif;font-size:larger;"|Ρ
+|-
+|{{GrGl|Sigma normal}}
+|{{GrGl|Sigma classical}}
+|{{GrGl|uncial Sigma}}
+|[[Archivo:Greek minuscule Sigma.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|σ, -ς
+|style="font-family:serif;font-size:larger;"|Σ
+|-
+|{{GrGl|Tau normal}}
+|{{GrGl|Tau classical}}
+|{{GrGl|uncial Tau}}
+|[[Archivo:Greek minuscule Tau.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|τ
+|style="font-family:serif;font-size:larger;"|Τ
+|-
+|{{GrGl|Upsilon normal}}
+|{{GrGl|Upsilon classical}}
+|{{GrGl|uncial Upsilon}}
+|[[Archivo:Greek minuscule Upsilon.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|υ
+|style="font-family:serif;font-size:larger;"|Υ
+|-
+|{{GrGl|Phi 03}}
+|{{GrGl|Phi archaic}}
+|{{GrGl|uncial Phi}}
+|[[Archivo:Greek minuscule Phi.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|φ
+|style="font-family:serif;font-size:larger;"|Φ
+|-
+|{{GrGl|Chi normal}}
+|{{GrGl|Chi classical}}
+|{{GrGl|uncial Chi}}
+|[[Archivo:Greek minuscule Chi.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|χ
+|style="font-family:serif;font-size:larger;"|Χ
+|-
+|{{GrGl|Psi straight}}
+|{{GrGl|Psi classical}}
+|{{GrGl|uncial Psi}}
+|[[Archivo:Greek minuscule Psi.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|ψ
+|style="font-family:serif;font-size:larger;"|Ψ
+|-
+|{{GrGl|Omega normal}}
+|{{GrGl|Omega classical}}
+|{{GrGl|uncial Omega}}
+|[[Archivo:Greek minuscule Omega.svg|x30px]]
+|style="font-family:serif;font-size:larger;"|ω
+|style="font-family:serif;font-size:larger;"|Ω
+|}
+
+== Letras ==
+Los sonidos corresponden a la pronunciación del griego antiguo, indicada con los signos usados por el [[Alfabeto Fonético Internacional]]; bajo el epígrafe ''mod.'' Los valores numéricos corresponden al [[numeración griega#Sistema jónico|sistema de numeración jónico]]. Nótese que el nombre de la letra en [[Idioma español|castellano]] no necesariamente corresponde con el sonido que tenía la letra en griego antiguo, algo de esperar debido a la evolución independiente que las dos lenguas han tenido a lo largo de su historia.
+
+=== Consonantes ===
+{| class="wikitable" border="1" style="text-align:center;"
+|-----
+! rowspan=2 |Letra
+! colspan=3 |Nombre
+! colspan=2 |Sonido [[Alfabeto Fonético Internacional|AFI]]
+! rowspan=2 |Valor<br /> numérico
+! rowspan=2 |Alfabeto<br /> fenicio
+|-----
+! Adaptado !! [[griego antiguo|Griego<br /> clásico]] !! [[Idioma griego|Griego<br /> moderno]]
+! [[Griego antiguo|Ant.]]<ref name="amenos">{{Cita libro |apellidos=Berenguer Amenós |nombre=Jaime |título=Gramática griega |año=2002 |editorial=Bosch |isbn=84-7676-964-4 |ubicación=Barcelona |edición=37.ª |idioma=es}}</ref><ref name="g35">{{Cita libro |apellidos=García Gual |nombre=Carlos |título=Griego 1 |año=2004 |editorial=Santillana |isbn=8429482563 |edición=1.ª |página=35-37 |idioma=es |capítulo=Normas de transcripción: Transliteración y transcripción |apellidos2=Lucas de Dios |nombre2=José María |apellidos3=Morales Otal |nombre3=Concepción}}</ref> || [[Idioma griego|Mod.]]
+|-----
+| Α α || [[Α|alfa]] || alpha || alfa || [a̠] [a̠ː] || [a̠] || 1 || [[𐤀|ʾalp]] (𐤀) /ʔ/
+|-----
+| Β β || [[Β|beta]] || bēta || vita || [b] || [v/ʋ] || 2 || [[𐤁|bet]] (𐤁) /b/
+|-----
+| Γ γ || [[Γ|gamma]] || gamma || ghama || [g] || [ɣ/ɰ] ([ʝ/j] ante [e̞] y [i]) || 3 || [[𐤂|gaml]] (𐤂) /g/
+|-----
+| Δ δ || [[Δ|delta]] || delta || dhelta || [d̪] || [ð/ð̞] || 4 || [[𐤃|delt]] (𐤃) /d/
+|-----
+| Ε ε || [[Ε|épsilon]] || épsilon || épsilon || [e] || [e̞] || 5 || [[𐤄|he]] (𐤄) /h/
+|-----
+| Ζ ζ || [[Ζ|dseta]] || zēta || zita || [z̠d̠] o [d̠͡z̠] o [z̠] || [z̠] || 6 || [[𐤆|zai]] (𐤆) /z/
+|-----
+| Η η || [[Η|eta]] || ēta || ita || [{{IPA|ɛː}}] || [i] || 7 || [[𐤇|ḥet]] (𐤇) /ḥ/
+|-----
+| Θ θ || [[Θ|zeta]] || thēta || thita || [{{IPA|t̪ʰ}}] || [θ] || 8 || [[𐤈|ṭet]] (𐤈) /ṭ/
+|-----
+| Ι ι || [[Ι|iota]] || iota || iota || [i] [iː] || [i] || 9 || [[𐤉|yod]] (𐤉) /j/
+|-----
+| Κ κ || [[Κ|kappa]] (tb. ''cappa'') || kappa || kapa || [k] || [k] ([c] ante [e̞] y [i]) || 10 || [[𐤊|kap]] (𐤊) /k/
+|-----
+| Λ λ || [[Λ|lambda]] || lambda || lamda || [l] || [l] || 20 || [[𐤋|lamd]] (𐤋) /l/
+|-----
+| Μ μ || [[Μ|mi]] || my || mi || [m] || [m] || 30 || [[𐤌|mem]] (𐤌) /m/
+|-----
+| Ν ν || [[Ν|ni]] || ny || ni || [n] || [n] || 40 || [[𐤍|nun]] (𐤍) /n/
+|-----
+| Ξ ξ || [[Ξ|xi]] || xi || xi || [k͡s̠] || [k͡s̠] || 50 || [[𐤎|semk]] (𐤎) /s/
+|-----
+| Ο ο || [[Ο|ómicron]] || ómicron || ómicron || [o] || [o̞] || 60 || [[𐤏|ʿain]] (𐤏) /ʕ/
+|-----
+| Π π || [[Π|pi]] || pi || pi || [p] || [p] || 70 || [[𐤐|pe]] (𐤐) /p/
+|-----
+| Ρ ρ || [[Ρ|ro]] || rho || ro || [{{IPA|ɾ}}] [r]; [ɾʰ], [rʰ]|| [{{IPA|ɾ}}] [r] || 80 || [[𐤓|roš]] (𐤓) /r/
+|-----
+| Σ σ ς || [[Σ|sigma]] || sigma || sigma || [s̠] || [s̠] || 90 || [[𐤔|šin]] (𐤔) /ʃ/
+|-----
+| Τ τ || [[Τ|tau]] || tau || taf || [t̪] || [t̪] || 100 || [[𐤕|tau]] (𐤕) /t/
+|-----
+| Υ υ || [[Υ|ípsilon]] || ýpsilon || ípsilon || [u] [uː] > [y] [yː] || [i] || 200 || [[𐤅|wau]] (𐤅), /w/
+|-----
+| Φ φ || [[Φ|fi]] || phi || fi || [{{IPA|pʰ}}] || [f] || 300 || incierto
+|-----
+| Χ χ || [[Χ|ji]] || chi || ji || [{{IPA|kʰ}}] || [x] ([ç] ante [e̞] y [i]) || 400 || incierto
+|-----
+| Ψ ψ || [[Ψ|psi]] || psi || psi || [p͡s̠] || [p͡s̠] || 500 || incierto
+|-----
+| Ω ω || [[Ω|omega]] || ōmega || omega ||[{{IPA|ɔː}}] || [o̞] || 600 || [[𐤏|ʿain]] (𐤏) /ʕ/
+|}
+
+==== Alófonos y dígrafos ====
+* Ya que «β, γ y δ» representan los fonemas [v], [ɣ] y [ð]; para representar los fonemas [b], [g] y [d̪] se utilizan los [[dígrafo]]s «μπ» ([mb] en posición media), «γκ» ([ŋg] en posición media) y «ντ» ([n̪d̪] en posición media), respectivamente.
+* [ʝ], [c] y [ç] son considerados alófonos de [ɣ], [k] y [x], respectivamente, ante vocales anteriores (es decir, [e̞] y [i]).
+* [[Dígrafos y trígrafos|Dígrafos]]: «γγ» [ŋg] (si este dígrafo precede a los fonemas [e] o [i], adopta el sonido [ɲʝ]), «ρρ» [r], «τσ» [t̠͡s̠] y «τζ» [d̠͡z̠].
+
+=== Vocales ===
+{| class="IPA wikitable" style="margin: 1em"
+|-
+! rowspan="2" | [[Alfabeto Griego|Alfabeto<br />griego]] !! colspan="2" | AFI !! rowspan="2" | Ejemplos !! rowspan="2" | Equivalente español<br /> para el griego moderno
+|-
+! [[Griego Antiguo|Ant.]] !! [[Griego Moderno|Mod.]]
+|-
+| rowspan="2" align="center" |α
+| align="center" |{{IPA|a̠}}
+| rowspan="2" align="center" |{{IPA|a̠}}
+|
+| rowspan="2" | p'''a'''r, esp'''á'''
+|-
+| align="center" |a̠ː
+|
+|-
+| align="center" |αι
+| align="center" |a̠i̯
+| rowspan="2" align="center" |{{IPA|e̞}}
+|
+| rowspan="2" | '''e'''n, coch'''e'''
+|-
+| align="center" |ε
+| align="center" |{{IPA|e}}
+|
+|-
+| align="center" |ει
+| align="center" |iː
+| rowspan="7" align="center" |{{IPA|i}}
+|
+| rowspan="7" | s'''i'''n
+|-
+| align="center" |η
+| align="center" |ɛː
+|
+|-
+| rowspan="2" align="center" |ι
+| align="center" |{{IPA|i}}
+|
+|-
+| align="center" |iː
+|
+|-
+| rowspan="2" align="center" |υ
+| align="center" |{{IPA|y}}
+|
+|-
+| align="center" |yː
+|
+|-
+| align="center" |οι
+| align="center" |ɔi̯
+|
+|-
+| align="center" |ο
+| align="center" |{{IPA|o}}
+| rowspan="2" align="center" |{{IPA|o̞}}
+|
+| rowspan="2" | b'''o'''rde
+|-
+| align="center" |ω
+| align="center" |ɔː
+|
+|-
+| align="center" |ου
+| align="center" |uː
+| align="center" |{{IPA|u}}
+|
+| cr'''u'''do
+|-
+| align="center" |αυ
+| align="center" |a̠u̯
+| align="center" |a̠v, a̠f
+|
+| [a̠] seguida de [v] / [f]
+|-
+| align="center" |ευ
+| align="center" |eu̯
+| align="center" |e̞v, e̞f
+|
+| [e̞] seguida de [v] / [f]
+|-
+| align="center" |ηυ
+| align="center" |ɛːu̯
+| align="center" |iv, if
+|
+| [i] seguida de [v] / [f]
+|}
+
+El fenómeno por el que un alto número de sonidos tienden en [[griego moderno]] al fonema {{IPA|/i/}} se denomina [[iotacismo]]. Dicha evolución ya se había completado en [[griego bizantino]].
+
+Los diptongos de vocales largas e [i] (ᾱι, ηι, ωι) se transformaron en monoptongos (/aː/, /ɛː/, /ɔː/) y fueron escritos como ᾳ, ῃ, ῳ.
+
+{| class="IPA wikitable" style="margin: 1em"
+! colspan="4" | [[Acento prosódico]] y [[Tono (lingüística)|tono]]
+|-
+! Símbolo !! AFI !! Ejemplos !!
+|-
+! colspan="4" | Griego antiguo
+|-
+|{{IPA|ά}}
+|{{IPA|á̠}}
+|
+| Agudo: Tono alto en las vocales cortas.
+|-
+|{{IPA|ά}}
+|{{IPA|á̠ː}}
+|
+| Subiendo el tono en vocales largas y diptongos.
+|-
+|{{IPA|ὰ}}
+|{{IPA|à̠}}
+|
+| Grave: tono bajo.
+|-
+|{{IPA|ᾶ}}
+|{{IPA|â̠ː}}
+|
+| Circunflejo: Alto y bajando de tono en vocales largas y diptongos.
+|-
+! colspan="4" | Griego moderno
+|-
+|ά
+|{{IPA|ˈ}}
+| {{lang|el|προβλήματα}}<br />{{IPA|[pɾo̞.ˈvli.ma̠.ˌt̪a̠]}}
+| Representado en ortografía monotónica como ''tonos''.<br />Ocurre en una de tres sílabas finales, incluyendo cualquier enclítica.
+|}
+
+== Alfabeto griego en física y matemáticas ==
+Es común la utilización del alfabeto griego en [[física]], [[matemáticas]] y [[Ciencias exactas|ciencias]], tanto en [[Constantes hemodinámicas|constantes]], como en signos y operaciones:
+:* <math>
+ \pi = 3,14159265358979323846...
+</math>
+:* <math>
+ \alpha \; \beta \; \rho
+</math>
+:* <math>
+ \Pi \; \Sigma
+</math>
+
+Si bien es un alfabeto griego simplificado, es aconsejable conocer la correcta [[tipografía]] y el reconocimiento de este alfabeto.
+[[Archivo:Alfabeto Griego 00.svg|700px|centrado]]
+
+Así como el tamaño relativo de cada letra y su posición respecto al renglón:
+[[Archivo:Alfabeto Griego 03.svg|700px|centrado]]
+
+En mayo de 2021, la [[Organización Mundial de la Salud]] anunció que las variantes del virus [[SARS-CoV-2]] se nombrarían usando letras del alfabeto griego. La finalidad de esta decisión buscó evitar el estigma y simplificar las comunicaciones para audiencias no científicas.<ref>{{Cita web |url=https://www.who.int/news/item/31-05-2021-who-announces-simple-easy-to-say-labels-for-sars-cov-2-variants-of-interest-and-concern |título=WHO Announces Simple, Easy-To-Say Labels for Sars-Co V-2 Variants of Interest and Concern |fechaacceso=2021-06-01 |sitioweb=World Health Organization |idioma=en}}</ref><ref>{{Cita noticia |apellidos=Mohamed |nombre=Edna |título=Covid-19 Variants to be Given Greek Alphabet Names to Avoid Stigma |url=http://www.theguardian.com/world/2021/jun/01/covid-19-variants-to-be-given-greek-alphabet-names-to-avoid-stigma |fecha=2021-05-31 |fechaacceso=2021-06-01 |periódico=The Guardian |idioma=en}}</ref>
+
+== Codificación digital ==
+Durante los primeros años de escritura con [[computadora]] era difícil escribir el alfabeto griego. Hoy en día los sistemas más usados son: el juego de caracteres [[ISO-8859-7]], que sólo permite escribir [[Sistema monotónico|griego monotónico]] (adecuado para el griego moderno), y el sistema [[Unicode]], que permite escribir [[Sistema politónico|griego politónico]] (adecuado para el griego antiguo y moderno). Hay dos rangos de caracteres Unicode para el alfabeto griego: Griego y [[Alfabeto copto|copto]] (U+0370 a U+03FF) y Griego extendido (U+1F00 a U+1FFF).
+
+== Véase también ==
+{{XCols|n_cols = 3|líneas =
+* [[Alfabeto]]
+* [[Idioma griego]]
+* [[Romanización del griego]]
+* [[Sistema monotónico]]
+* [[Sistema politónico]]
+* [[Wikipedia:Transliteración/Griego|Transliteración del griego]]
+* [[Alfabeto latino]]}}
+
+== Referencias ==
+{{listaref|2}}
+
+== Bibliografía ==
+* {{Cita libro |apellidos=Gelb |nombre=Ignace J. |título=Historia de la escritura |año=1987 |isbn=84-206-2155-2 |ubicación=Madrid |idioma=es}}
+* {{Cita libro |apellidos=Février |nombre=James G. |título=Histoire de l'écriture |año=1995 |isbn=2-228-88976-8 |ubicación=París |idioma=fr}}
+* {{Cita libro |apellidos=Rubio Gil |nombre=Alejandro |título=El alfabeto griego clásico. Prácticas básicas de lectoescritura griega |año=2016 |isbn=978-84-370-9929-3 |ubicación=Valencia |idioma=es}}
+* {{Cita libro |apellidos=Cook |nombre=B. F. |título=Greek Inscriptions |url=https://archive.org/details/greekinscription0000cook |año=1987 |editorial=University of California Press/British Museum |idioma=en |url-access=registration}}
+* Tomas, Helena (2018). «La escritura lineal A». ''Arqueología e historia'' (Madrid: Desperta Ferro Ediciones).  
+* Jean-Pierre Olivier (2012). «Las escrituras egeas: «jeroglífica» cretense, lineal A, lineal B, chiprominoicas y escrituras silábicas chipriotas del milenio {{siglo|i|a}}». ''Faventia Supplementa 1. Actas del Simposio Internacional: 55 Años de Micenología (1952-2007)''.
+* Gaya Nuño, Benito (1952). ''Estudios de escritura y lengua cretenses''. Minoiká. Introducción a la epigrafía cretense.  
+* Rafael Agusti Torres (2020). ''LINEAL A: LA ANTIGUA ESCRITURA DE LA CRETA MINOICA.''
+* Ventris, Michael; Chadwick, John (1956). ''Documents in Mycenaean Greek.''
+* Chadwick, John (1958). ''The Decipherment of Linear B.''
+
+== Enlaces externos ==
+{{commons|Greek alphabet}}
+{{Traducido ref|en|Greek alphabet|oldid=1031959137|trad=parcial}}
+* [https://www.typofonts.com/alphaspa.html Cómo escribir griego clásico con ordenador] - página con información para saber cómo escribir griego antiguo con ordenador.
+* [https://web.archive.org/web/20061023203221/http://www3.usal.es/~clasicas/soft.htm Escribir griego, latín y otras lenguas indoeuropeas.]
+* Tablas Unicode de caracteres [https://web.archive.org/web/20040920195447/http://www.unicode.org/charts/PDF/U0370.pdf griego y copto] y [https://web.archive.org/web/20040920175602/http://www.unicode.org/charts/PDF/U1F00.pdf griego extendido] en formato pdf.
+* {{Enlace roto|1=[http://fondosdigitales.us.es/public_thesis/274/6765.pdf#search=%22eteocretense%22 Un estudio de los sistemas gráficos en los alfabetos "verdes"]|2=http://fondosdigitales.us.es/public_thesis/274/6765.pdf|bot=InternetArchiveBot}}
+* [https://www.typofonts.com/Tecleador_Griego.htm Tecleador griego] - un pequeño programa para escribir griego clásico fuera de línea.
+* [https://greek.typeit.org/ Escribir con letras griegas] {{en}}
+
+{{Control de autoridades}}
+[[Categoría:Alfabeto griego| ]]
+[[Categoría:Idioma griego]]
+[[Categoría:Sistemas de escritura con norma ISO 15924]]
+[[Categoría:Literatura del siglo IX a. C.]]
+[[Categoría:Grecia en el siglo IX a. C.]]

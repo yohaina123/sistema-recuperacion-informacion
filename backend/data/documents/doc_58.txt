@@ -1,0 +1,182 @@
+{{otros usos|Ampere (desambiguación)}}
+{{Ficha de unidad
+| bgcolour =
+| nombre = Amperio
+| imagen = [[Archivo:Amperemeter hg.jpg|250px]] 
+| pie = La corriente puede ser medida por un [[galvanómetro]], mediante el desplazamiento angular de una aguja magnética en el campo magnético creado por la corriente
+| estándar = [[Unidades básicas del Sistema Internacional ]]
+| magnitud = [[Intensidad de corriente eléctrica]]
+| símbolo = A<ref>[https://web.archive.org/web/20121026170315/http://www.rae.es/dpd/apendices/apendice3.html Lista símbolos alfabetizables en el diccionario panhispánico de dudas, apéndice 3]</ref>
+| nombradapor = [[André-Marie Ampère]] (1775-1836)&nbsp;
+| denominacion= Amperaje
+| unidad1 = [[Unidades de Planck]]
+| enunidad1 = 6,241 &nbsp;509×10<sup>18</sup> [[Carga eléctrica#Carga eléctrica elemental|e]]<ref group="n." name="amperio">Calculado como 1/''e'', donde ''e'' es el valor de la [[carga elemental]].</ref><ref name="nist-e">{{cita web |url=http://physics.nist.gov/cgi-bin/cuu/Value?e |título= The NIST Reference on Constants, Units, and Uncertainty: ''elementary charge'' |editorial=[[NIST]] |año=2006 |fechaacceso=28 de febrero de 2008}}</ref>
+| unidad2 =
+| enunidad2 =
+| unidad3 =
+| enunidad3 =
+| unidad4 =
+| enunidad4 =
+| unidad5 =
+| enunidad5 =
+|urlarchivo=http://web.archive.org/web/http://www.rae.es/dpd/apendices/apendice3.html|fechaarchivo=2 de diciembre de 2015}}
+[[Archivo:Galvanometer 1890 drawing.png|mini|Grabado representando un galvanómetro (1890)]]
+El '''amperio''',<ref>{{cita DRAE|amperio|fechaacceso=21 de marzo de 2015}}</ref>(en inglés, '''ampere''';<ref>{{cita DRAE|ampere|fechaacceso=21 de marzo de 2015}}</ref> en francés, '''''ampère'''''; símbolo '''A''') es la unidad de [[intensidad de corriente eléctrica]]. Forma parte de las [[Unidad básica del SI|unidades básicas]] en el [[Sistema Internacional de Unidades]] y recibió ese nombre en honor al matemático y físico francés [[André-Marie Ampère]] (1775-1836).
+
+Se define al fijar el valor numérico de la [[carga elemental]], {{math|''e''}}, en {{esd|1.602 176 634 × 10<sup>-19</sup>}}, cuando se expresa en la unidad [[Culombio|C]], igual a A·[[Segundo|s]], donde el segundo se define en función de Δ''ν''<sub>Cs</sub>. El efecto de esta definición es que el amperio es la [[corriente eléctrica]] correspondiente al flujo de {{esd|1/(1.602 176 634 × 10<sup>−19</sup>)}} = {{esd|6.241 509 074 × 10<sup>18</sup>}} [[Carga elemental|cargas elementales]] por segundo.
+
+Esta definición se adoptó el 16 de noviembre de 2018 en la 26ª [[Conferencia General de Pesas y Medidas]] acordándose su entrada en vigor el 20 de mayo de 2019.
+
+El amperio y el [[culombio]] se relacionan mediante la expresión: <math>\mathrm{1 \,A= 1 \frac{\,C}{s}} \,</math> Si bien el amperio es unidad básica y el culombio no lo es, en la práctica, la actual definición de amperio depende de la de culombio.
+
+== Definiciones históricas ==
+Desde mediados del {{siglo|XIX||s}}, con el desarrollo del [[electromagnetismo]] y la [[electrotecnia]], comenzó a usarse el amperio como unidad de corriente eléctrica. La definición y cuantificación no era uniforme, sino que cada país desarrolló sus propios estándares. El primer estándar internacional que definió el amperio, así como otras unidades eléctricas, se estableció en el Congreso Eléctrico Internacional de Chicago en 1893, y confirmada en la Conferencia Internacional de Londres de 1908. El "amperio internacional" se definió en términos de la corriente eléctrica que provoca la [[electrólisis|deposición electrolítica]] de la [[plata]] de una solución de [[nitrato de plata]] a un promedio de 0.001118 g/s.<ref>{{Cita libro
+| autor = Northrop, Robert B.
+| título = Introducción a Instrumentación y las Medidas
+| editorial = CRC Press
+| año = 1997
+| url = http://books.google.com/books?vid=ISBN0849378982&id=mcpcfpQfxB4C&pg=PA21&lpg=PA21&ots=ZTUUMNAShz&dq=ampere+1948+electrolytic++silver+international&sig=1Xv1-zsZ1pNuQuFjRzlhJaCWXiY}}</ref><ref>{{Cita publicación
+| título = The Ampere and Electrical Standards
+| publicación = Journal of Research of the National Institute of Standards and Technology
+| volumen = 106
+| número = 1
+| páginas = 65-103
+| año = 2001
+| url = http://nvlpubs.nist.gov/nistpubs/jres/106/1/j61elm.pdf
+| formato = pdf
+}}</ref>
+Su valor, expresado en términos del amperio absoluto, equivalía a 0,99985&nbsp;A.
+
+La unidad de [[carga eléctrica]], el [[culombio]], se deriva del amperio: un culombio es la cantidad de carga eléctrica desplazada por una corriente de un amperio fluyendo durante un [[segundo]].<ref>Kuzman Ražnjević, ''Cantidades físicas y las Unidades del sistema internacional (Si)'', Begell House Publishers, 1995 [http://books.google.com/books?vid=ISBN1567000479&id=Dhd7jxDk0hIC&pg=PA64&lpg=PA64&ots=_A07F0tdP7&dq=ampere+%22International+Committee+for+Weights+and+Measures%22&sig=gPjXB1DK78FWSnTZVpwnifIktZY#PPA107,M1 online]</ref>
+Por tanto, la [[corriente eléctrica]] (I), puede expresarse como el promedio de carga (Q) que fluye por unidad de tiempo (t):
+
+:<math>\rm I =\frac{Q}{t}</math>
+
+Aunque conceptualmente parecería más lógico tomar la carga como unidad básica, se optó por la corriente porque, por razones operativas, resultaba más fácil de medir [[Experimento|experimentalmente]]. Así se llegó a la anterior definición de amperio, la establecida en la 9ª [[Conferencia General de Pesas y Medidas]] de 1948, de la siguiente manera: Un amperio es la corriente constante que, mantenida en dos conductores rectos paralelos de longitud infinita, de sección circular despreciable, y colocados a un metro de distancia en el vacío, produciría entre estos conductores una fuerza igual a 2&nbsp;x&nbsp;10<sup>−7</sup> newton por metro de longitud.<ref name="def">{{Cita web
+| url = http://www.bipm.org/en/si/si_brochure/chapter2/2-1/ampere.html
+| título = Unit of electric current (ampere).
+| editorial = [[Oficina Internacional de Pesas y Medidas]]
+| fechaacceso = 19 de agosto de 2013
+| cita = The ampere is that constant current which, if maintained in two straight parallel conductors of infinite length, of negligible circular cross-section, and placed 1 metre apart in vacuum, would produce between these conductors a force equal to 2&nbsp;x&nbsp;10<sup>–7</sup> newton per metre of length.}}</ref>
+
+El proceso de redefinición que condujo a la definición de amperio adoptada en el año 2018 inició formalmente en el 2010 cuando el Comité del [[Oficina Internacional de Pesas y Medidas|BIPM]] propuso sustituir las definiciones entonces vigentes de varias unidades del [[Sistema internacional de unidades|sistema internacional]], por otras basadas en [[Constante física|constantes]] de la naturaleza, como la [[constante de Planck]], la de [[constante de Boltzmann|Boltzmann]], la [[carga elemental]] y el [[número de Avogadro]]. {{AP|Redefinición de las unidades del SI}}
+
+== Valor de la permeabilidad del vacío ==
+[[Archivo:Ampere-def-en.svg |miniatura |Ilustración de la definición del Amperio. La fuerza ejercida en los conductores es la [[fuerza de Lorentz]]]]
+
+De la definición de amperio de 1948 se seguía un valor exacto para la [[permeabilidad magnética]] del vacío. La fuerza ejercida sobre dos conductores paralelos rectilíneos por los que circula una intensidad de corriente viene dada por la [[ley de Biot-Savart]]:
+{{ecuación|
+<math> \frac{F}{l} = \frac{\mu_0 \cdot I^2}{2\pi \cdot r}</math>
+||left}}
+donde:
+: <math>F</math> es la [[fuerza]], que es de atracción cuando el sentido de la corriente es el mismo,
+: <math>l</math> es la longitud de conductores considerada,
+: <math>\mu_0</math> es la permeabilidad magnética del vacío,
+: <math>I</math> es la intensidad de [[corriente eléctrica]] que circula por los conductores,
+: <math>r</math> es la distancia entre los conductores,
+
+Despejando de la anterior ecuación se tiene que:
+{{ecuación|
+<math> \mathbf{\mu_0} = \frac{2\pi \cdot f \cdot r}{I^2 \cdot l} = \frac{2\pi \cdot 2 \cdot 10^{-7} N \cdot 1 m}{ (1 A)^2 \cdot 1 m} = 4\pi \times10^{-7} \mathrm{N/A^2} = 1,2566370614\ldots \times 10^{-6} \mathrm{H/m}</math>
+||left}}
+era el valor exacto para la permeabilidad del vacío.<ref name="def" />
+Además, dado que la [[permitividad]] y la [[impedancia característica]] del vacío están relacionadas con la permeabilidad y la velocidad de la luz en el vacío se obtenían otros valores definidos exactos:
+* La permitividad del vacío <math> \mathbf{\varepsilon_0} = \frac{1}{c^2\mu_0} = 8,8541878176\ldots \times 10^{-12} \ \mathrm{F/m},</math>
+* la impedancia característica del vacío <math> Z_0 = \mu_0 \cdot c = 119,9169832 \; \pi \ \Omega</math>
+donde <math>c</math> es la [[velocidad de la luz]] en el vacío.
+
+Con la definición de amperio del año 2018 esas tres magnitudes: [[permeabilidad magnética]], [[permitividad]] e [[impedancia característica]] ya no tienen valores exactos definidos en el [[Sistema Internacional de Unidades]] y han de ser objeto de determinación experimental.
+
+== Múltiplos del amperio ==
+A continuación se muestra una tabla de los múltiplos y submúltiplos del amperio conforme a la [[Prefijos del Sistema Internacional|nomenclatura]] del [[Sistema Internacional de Unidades]]:
+
+{{Múltiplos del Sistema Internacional
+|símbolo=A
+|unidad=amperio
+|nota=Los prefijos comunes de unidades están en negrita.
+|n=|mc=|m=|k=|M=
+|anchor=SI_prefijos_del_amperio
+|right=
+}}
+{{SI unidad minúscula|André-Marie Ampère|amperio|A}}
+
+== Ejemplos ==
+
+* 1 fA: Orden de magnitud de la corriente mínima medible con un electrómetro de laboratorio;
+* 100 pA: Orden de magnitud de la corriente mínima medible con un multímetro comercial;
+* 2 µA: Reloj con pantalla de cristal líquido; (Es decir una duración de 10 años con una batería de 96 mAh).
+* 1 mA: Audífono intraauricular, (Es decir una autonomía de cuatro días con una batería de 105 mAh);
+* 10 A: Calentador eléctrico de 2300 W alimentado a 230 V;
+* 15 A: Corriente máxima suministrada por una toma de corriente NEMA-15 estándar de 120 V en Norteamérica;
+* 16 A: Corriente máxima en una toma de corriente europea estándar;
+* 500 A: Corriente máxima típica de una batería de plomo-ácido para automóvil;
+* 871 A: Corriente máxima de un cable de alta tensión tipo A enterrado (sección transversal del conductor: 10 cm²).
+
+== Métodos de medida ==
+=== Métodos de medida: Medidas que requiere inserción en el circuito ===
+
+==== Amperímetro ====
+Para corriente continua, la medición de corriente con un [[amperímetro]] (o la función de amperímetro de un [[multímetro]]) se realiza insertando una resistencia eléctrica calibrada R en el circuito. Esto permite convertir la corriente en una tensión eléctrica V entre sus terminales. La corriente se calcula mediante la ley de Ohm: I = U/R.
+
+==== Galvanómetro ====
+
+El [[galvanómetro]] de bobina móvil es un sistema que utiliza una bobina que transporta la corriente a medir, un imán permanente y un resorte de retorno cuya deformación refleja la fuerza ejercida por el imán sobre la corriente.
+
+==== Electrómetro ====
+
+Los electrómetros modernos se basan en un amplificador de corriente electrónico. A diferencia de los multímetros, imponen una caída de tensión casi constante, en lugar de una proporcional a la corriente.
+
+Los electrómetros antiguos medían la carga acumulada, y la corriente se deducía como el cambio de carga por unidad de tiempo.
+
+=== Medición del campo magnético generado ===
+
+==== Pinza amperimétrica ====
+[[Archivo:Pince ampèremétrique.jpg|miniatura|Multímetro con pinza amperimétrica.]]
+
+Una pinza amperimétrica se basa en un circuito magnético (hierro dulce, ferrita, etc.) que se cierra alrededor del cable que transporta la corriente alterna a medir. Esto crea un transformador de corriente cuyo devanado primario consta de una sola espira (el conductor sobre el que se realiza la medición) y cuyo devanado secundario, enrollado dentro de la pinza, contiene un gran número de espiras (n), por ejemplo, n = 1000. Por lo tanto, la corriente que circula por el devanado secundario es n veces menor que la del devanado primario, y es esta corriente la que se mide con un amperímetro interno (pinza amperimétrica integrada) o un amperímetro externo (sonda de corriente). El devanado secundario generalmente se conecta a una resistencia shunt (resistencia calibrada); la corriente secundaria, y por lo tanto la corriente primaria (n veces mayor), se deduce de la tensión en sus terminales. La salida proporciona así una tensión instantánea proporcional a la corriente instantánea que circula por las mordazas de la pinza. <ref>{{Cita web|url=https://www.hioki.com/us-en/learning/usage/clamp-meters_5.html|título=Clamp meter measurement principles {{!}} HIOKI|fechaacceso=2025-10-30|sitioweb=www.hioki.com|idioma=en}}</ref>
+
+Dado que el dispositivo se basa en la inducción electromagnética, solo puede medir corrientes alternas, las cuales inducen variaciones de flujo en el entrehierro (ley de Lenz-Faraday), lo que a su vez provoca una corriente en el devanado secundario. Para las sondas de medición de corriente, deben observarse las mismas precauciones que con los transformadores de corriente tradicionales: el devanado secundario nunca debe estar abierto, ya que esto provocaría la ruptura del aislamiento y la destrucción del transformador. El fabricante puede integrar una pinza amperimétrica (por ejemplo, un diodo Transil) para este fin.
+
+==== Captadores de efecto Hall ====
+Los captadores de [[efecto Hall]] son generalmente pinzas amperimétricas que miden directamente el campo magnético creado por la corriente. Se pueden utilizar para medir tanto corriente continua como alterna.
+
+El efecto Hall produce un voltaje proporcional a la intensidad del campo magnético que atraviesa el entrehierro, lo cual es muy conveniente para su modelado y visualización. Sin embargo, existe un problema: el circuito magnético está sujeto a saturación y la medición no puede ser lineal en un amplio rango de medición.
+
+Las pinzas que sujetan la barra semiconductora están equipadas con un devanado (de N2 espiras) alimentado por un generador de corriente interno de intensidad IS. El principio es el siguiente: el generador de corriente, controlado por la tensión Hall, induce un campo magnético en el entrehierro de igual magnitud y ángulo opuesto al campo principal, resultante de la corriente a medir, IP. Cuando la tensión Hall se anula, ambos campos tienen la misma amplitud.
+
+En efecto, como en un transformador, tenemos N1.IP = N2.IS. Basta entonces con medir la intensidad de corriente IS necesaria para cancelar la tensión Hall y determinar IP: tenemos IP = Is·N2/N1, es decir, Ip = Is·N2, ya que la lectura de la pinza amperimétrica corresponde a un solo paso del conductor a medir a través de las pinzas[c].
+
+Este principio requiere más electrónica, primero por la presencia adicional del generador de corriente servocontrolado y, segundo, porque es necesario medir una corriente (IS) y no una tensión. Pero esta topología presenta una ventaja innegable: sea cual sea el valor de IS, el campo magnético en el entrehierro es cero. (Elegir un N2 grande permite, para una corriente determinada que se va a medir, reducir en consecuencia el valor de Is, la corriente de compensación, y por lo tanto, hacer un devanado con un gran número de vueltas y una sección transversal muy pequeña) Esto se traduce en una excelente linealidad, independiente de la corriente medida. Se dice que el sensor de efecto Hall está compensado, y esta topología se designa con la expresión «bucle cerrado» (literalmente, «bucle cerrado», ya que el campo de compensación se controla mediante un servocontrol en función de la tensión Hall).
+
+==== Captadores de efecto Néel ====
+Los captadores de efecto Néel son sensores de corriente que pueden presentarse en forma de lazo abierto flexible o de barra colectora y que miden el campo magnético creado por la corriente primaria que circula por el conductor. Pueden medir corriente alterna y corriente continua con una alta precisión, comparable a la de las mediciones que requieren inserción en el circuito.
+
+El nombre es un homenaje a [[Louis Néel]], premio Nobel de Física de 1970 francés, por su trabajo sobre el [[superparamagnetismo]].
+
+== Véase también ==
+* [[Corriente eléctrica]]
+* [[Amperímetro]]
+* [[Carga eléctrica]]
+* [[Resistencia eléctrica]]
+* [[Ley de Ohm]]
+* [[Ohmio]]
+* [[Voltio]]
+* [[Voltaje]]
+* [[Vatio]]
+
+== Notas ==
+{{listaref|grupo="n."}}
+
+== Referencias ==
+{{listaref|2}}
+
+== Enlaces externos ==
+* [http://www.bipm.org/ Bureau International des Poids et Mesures] {{en}}.
+* [http://physics.nist.gov/cuu/ La Referencia de la NIST en Constantes, Unidades, e Incertidumbre] {{en}}.
+* [https://web.archive.org/web/20090429035624/http://alpha.montclair.edu/~kowalskiL/SI/SI_PAGE.HTML Una corta historia de las unidades SI en la electricidad] {{en}}.
+
+{{Control de autoridades}}
+[[Categoría:Unidades básicas del Sistema Internacional]]
+[[Categoría:Unidades de electromagnetismo]]
+[[Categoría:Unidades epónimas]]
+[[Categoría:André-Marie Ampère]]

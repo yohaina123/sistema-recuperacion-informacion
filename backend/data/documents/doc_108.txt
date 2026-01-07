@@ -1,0 +1,138 @@
+{{Ficha de lenguaje de programación
+|nombre               = ALGOL
+|logo                 = 1965 ALGOL-20 A Language Manual, Fierst et al - cover.jpg
+|tamaño_logo          = 150px
+|pie                  = Manual de ALGOL-20 de 1965.
+|paradigma            = [[Programación imperativa|Imperativo]] ([[Programación procedural|Procedural]]), [[Programación estructurada|Estructurado]]
+|año                  = 1958
+|diseñador            = 
+|desarrollador        = [[John Backus|Backus]], Bauer, Bottenbruch, Green, Katz, [[John McCarthy (científico)|McCarthy]], [[Peter Naur|Naur]], [[Alan Perlis]], Rutishauser, Samelson, Vauquois, Wegstein, [[Adriaan van Wijngaarden|van Wijngaarden]] y Woodger
+|última_versión       = 
+|fecha_última_versión = 
+|tipo_dato            = s
+|extensiones_comunes  = 
+|implementaciones     = 
+|dialectos            = ALGOL 58, ALGOL 60, ALGOL 68
+|influido_por         = 
+|ha_influido          = [[Simula]], [[C (lenguaje de programación)|C]], [[Combined Programming Language|CPL]], [[Pascal (lenguaje de programación)|Pascal]], [[Ada (lenguaje de programación)|Ada]], [[BASIC]]
+|sistema_operativo    = 
+|web                  = 
+}}
+
+'''ALGOL''' ({{IPAc-en|ˈ|æ|l|g|ɒ|l|,_|-|g|ɔː|l}}; abreviatura de '''Algorithmic Language''', "lenguaje algorítmico") es una familia de [[Lenguaje de programación|lenguajes de programación]] [[Programación imperativa|imperativos]] desarrollados originalmente en 1958. ALGOL influyó profundamente en muchos otros lenguajes posteriores que sí alcanzaron gran difusión, como [[Lenguaje de programación Pascal|Pascal]], [[C (lenguaje de programación)|C]] y [[Lenguaje de programación Ada|Ada]]; también fue el método estándar para la descripción de [[algoritmo]]s utilizado por la Association for Computing Machinery (ACM) en libros de texto y fuentes académicas durante más de treinta años.<ref>[http://calgo.acm.org/ ''Collected Algorithms of the ACM''] {{webarchive|url=http://archive.wikiwix.com/cache/20111017235805/http://calgo.acm.org/ |date=2011-10-17}} Compressed archives of the algorithms. [[Association for Computing Machinery|ACM]].</ref> 
+
+Hacia 1965 dos corrientes se distinguieron sobre el tema de un sucesor para Algol. Como resultado se definieron los lenguajes [[#Algol W|Algol W]] que es un lenguaje ''minimalista'', rápidamente implementado y distribuido y, por otra parte, [[#Algol 68|Algol 68]] que para la época estaba en la frontera entre un lenguaje para programar en él y un lenguaje para investigar sobre él.
+
+== Ejemplo de programa en ALGOL 60 ==
+<div style="background:#f2f2f2">
+:'''procedure''' ''Absmax''(''a'') ''Dimensiones'':(''n'', ''m'') ''Resultado'':(''y'') ''Subíndices'':(''i'', ''k'');
+::'''value''' ''n'', ''m''; '''array''' ''a''; '''integer''' ''n'', ''m'', ''i'', ''k''; '''real''' ''y'';
+:'''comment''' De la matriz a se toma el elemento con el valor absoluto mayor y se coloca en y.
+::Los subíndices del elemento se colocan en i y k;
+:'''begin''' '''integer''' ''p'', ''q'';
+::''y'':= 0; ''i'':= ''k'':= 1;
+::'''for''' ''p'':= 1 '''step''' 1 '''until''' ''n'' '''do'''
+::'''for''' ''q'':= 1 '''step''' 1 '''until''' ''m'' '''do'''
+:::'''if''' ''abs''(''a''[''p'', ''q'']) > ''y'' '''then'''
+::::'''begin''' ''y'':= ''abs''(''a''[''p'', ''q'']);
+:::::''i'':= ''p''; ''k'':= ''q''
+::::'''end'''
+:'''end''' ''Absmax''
+</div>
+
+== Algol W ==
+Lenguaje elaborado diseñado por [[Niklaus Wirth]] y [[C. A. R. Hoare|Tony Hoare]] a partir de los trabajos del grupo ALGOL de la [[IFIP]]. Se trata de un lenguaje conciso, simple de implementar, que evita todos los defectos conocidos del lenguaje Algol e incluye sus propias características adicionales. Sin embargo, el grupo Algol no lo adoptó como sucesor de Algol prefiriendo en su lugar al que terminó siendo Algol 68. Algol W fue utilizado por gran cantidad de usuarios y sembró el camino para el nacimiento del lenguaje [[Lenguaje de programación Pascal|Pascal]].
+
+Entre las características del lenguaje se destacan: [[Aritmética de doble precisión]], [[números complejos]], Strings y [[estructuras de datos dinámicas]], evaluación por valor, pasaje de parámetros por valor, valor resultado o resultado.
+
+== Algol 68 ==
+La definición del lenguaje fue presentada en la reunión del comité ALGOL de la IFIP en 1965. Después de varios años de revisión del diseño se llegó a una versión definitiva en 1968. El principal autor es [[Adriaan van Wijngaarden]].
+
+Los objetivos principales de ALGOL 68 son permitir comunicar algoritmos, permitir una eficiente ejecución de los mismos en diferentes arquitecturas y servir como herramienta para la enseñanza.
+
+Una característica interesante de ALGOL 68 es que su semántica fue definida formalmente antes de ser implementado en base al formalismo llamado [[gramáticas de dos niveles]]. 
+
+=== Ejemplo de programa en Algol 68 ===
+
+ proc absmax=(ref[]real a)real:
+ begin   
+   int i, k; real y:=0;
+   comment De la matriz a se toma el elemento con el valor absoluto mayor y se coloca en y. x
+           Los subíndices del elemento se colocan en i y k;peme comment
+   i:= k:= 1⌊a;     
+   for p from  1⌊a by 1 to 1⌈a  do
+     for q from 2⌊a by 1 to 2⌈a do
+       if abs a[p, q] > y then           
+          y:= abs a[p, q];
+          i:= p; k:= q
+       fi
+     od
+   od;
+   y
+ end
+
+{|border="1" style="border-collapse: collapse; border: 5px double grey;"  align="left" 
+|| Algol68 Versión de manual
+ int sum sq:=0;
+ for i
+ while
+   sum sq≤1000
+ do
+   sum sq+:=i↑2
+ od 
+|| Código para el compilador de 7-bit/ascii
+ INT sum sq:=0;
+ FOR i
+ WHILE
+   sum sq<=1000
+ DO
+   sum sq+:=i**2
+ OD 
+|| Código para el compilador de 6-bits/byte
+ .INT SUM SQ:=0;
+ .FOR I
+ .WHILE
+   SUM SQ.LE 1000
+ .DO
+   SUM SQ.PLUSAB I.UP 2
+ .OD
+|}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== Véase también ==
+* [[ABC ALGOL]]
+== Enlaces externos y bibliografía ==
+*[http://www.masswerk.at/algol60/report.htm Revised Report on the Algorithmic Language Algol 60]
+* [http://www.xs4all.nl/~jmvdveer/algol.html '''Algol 68''' Genie - a GNU GPL Algol 68 interpreter]
+*[http://www.fh-jena.de/~kleine/history/languages/VanWijngaarden-MR76.pdf Orthogonal design and description of a formal language] Adriaan Van Wijngarden
+*[https://web.archive.org/web/20120626051455/http://www.fh-jena.de/~kleine/history/ Historic Documents in Computer Science] Karl Kleine
+
+*''A contribution to the development of ALGOL,'' Niklaus Wirth and C. A. R. Hoare, Comm ACM 9(6), 413-432 (1966), {{ISSN|0001-0782}}
+*''The Emperor's Old Clothes - the ACM Turing Award lecture by Tony Hoare'', 1980, Comm ACM 24(2), 75-83 (1981)
+*''ALGOL W Implementation'', H. Bauer et al, TR CS98, Stanford U, 1968
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Lenguajes de programación]]
+[[Categoría:Lenguajes compilados]]
+[[Categoría:Acrónimos de informática]]
+[[Categoría:Software de 1958]]
+[[Categoría:Introducciones relacionadas a la ciencia de la computación de 1958]]
+[[Categoría:Lenguajes de programación de sistemas]]
+[[Categoría:Lenguajes de programación por procedimientos]]
